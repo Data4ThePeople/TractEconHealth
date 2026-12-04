@@ -9,7 +9,7 @@ Post: spotlight-north-flint
 Step: 2g (one email for all five city posts). 2b-2f done 2026-11-27; draft awl9PxEAACkAZv2F, publish 2026-11-27 7:30 a.m. CST. Eric is off the week of Nov. 30; the rural posts start the week of Dec. 7. Step 1 closed by Eric 2026-11-27; 2a is Claude's story-first draft. El Segundo Barrio published 2026-11-26 9 a.m. CST (draft awhAohEAAC4ANVK7).
 Since: 2026-11-27
 
-Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton (step 3 done 2026-12-04); steps 3 and 4 for spotlight-west-baltimore and spotlight-north-birmingham, and for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
+Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton and spotlight-west-baltimore (step 3 done 2026-12-04); steps 3 and 4 for spotlight-north-birmingham, and for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
 
 
 Queued (Eric, 2026-11-26): after El Segundo Barrio, run the story-first method (~/.claude/d4tp-process/STORY_FIRST.md) on each remaining spotlight before its 2b: North Flint, Clarksdale, Clarksville (Texas), McDowell County, Owsley County, Pine Ridge. Each gets a locator map and a health-coverage check.
@@ -120,3 +120,4 @@ None.
 - 2026-11-27 spotlight-north-flint: 2f pushed: Prismic draft awl9PxEAACkAZv2F in the Migration Release (69 slices, 13 images). Awaiting Eric's confirmation and scheduling for 7:30 a.m. CST.
 - 2026-11-27 spotlight-north-flint: 2f done (Eric). 2g: five-post email updated (expansion thread and chart 07b, Flint blurb, week-off note with rural posts the week of Dec. 7), email hero JPG 233KB.
 - 2026-12-04 spotlight-west-dayton: Step 3 confirmed by Eric (social posts published). Step 4 stays deferred to mid-December.
+- 2026-12-04 spotlight-west-baltimore: Step 3 confirmed by Eric (SOCIAL.md and social/work-since-1940.gif, scripts/96_social_gif_westbaltimore.py). Step 4 deferred to mid-December. Step 3 drafts for North Birmingham, El Segundo Barrio and North and East Flint await Eric.
