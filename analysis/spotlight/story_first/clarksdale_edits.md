@@ -144,3 +144,13 @@ The paragraph stays as written. Edit 5 adds the county timing next to it and doe
 The two old charts below are no longer referenced if edits 1 and 5 are accepted. The files stay on disk.
 - `01-map.png`
 - `01b-county-population.png`
+
+## 12. Source for the 1900 ownership sentence (accepted and applied Dec. 6)
+
+**Original:**
+
+> Only 235 of its 3,797 Black farm households, 6%, owned land.
+
+**Replacement:**
+
+> Only 235 of its 3,797 Black farm households, 6%, owned land ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/); [1900 Census of Agriculture, via NHGIS](https://www.nhgis.org/)).

@@ -53,7 +53,7 @@ The map below shows the five tracts inside Coahoma County.
 
 ::: spacer 5px
 
-In 1900, Coahoma County had 26,293 people ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). Only 235 of its 3,797 Black farm households, 6%, owned land. By 1930, 94% of all farmers in the county were tenants or sharecroppers, and the county had only 462 factory workers ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/)).
+In 1900, Coahoma County had 26,293 people ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). Only 235 of its 3,797 Black farm households, 6%, owned land ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/); [1900 Census of Agriculture, via NHGIS](https://www.nhgis.org/)). By 1930, 94% of all farmers in the county were tenants or sharecroppers, and the county had only 462 factory workers ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/)).
 
 [Eric: the story of Black families leaving Clarksdale by train for Chicago after cotton prices fell around 1920 rests on one page of Nicholas Lemann's *The Promised Land*. We could only read it secondhand, so I left it out until the book is pulled.]
 
