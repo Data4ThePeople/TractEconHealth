@@ -69,23 +69,26 @@ L.to_csv(A / "land_jobs_clarksdale.csv")
 
 # 2. farms, tenure, croppers
 F = [
-    dict(year=1900, farms=nh("ds31_1900", "AZN001") + nh("ds31_1900", "AZN002"), black_operated=nh("ds31_1900", "AZN002"),
-         black_owner=nh("ds31_1900", "AZO007"), croppers=None, tenants=sum(nh("ds31_1900", c) for c in ("AZO005", "AZO006", "AZO011", "AZO012"))),
-    dict(year=1910, farms=nh("ds37_1910", "A4T001"), black_operated=None, black_owner=None, croppers=None, tenants=nh("ds37_1910", "A4X002")),
-    dict(year=1920, farms=nh("ds43_1920", "A8G001"), black_operated=None, black_owner=None, croppers=nh("ds43_1920", "A8W002"), tenants=nh("ds43_1920", "A8Q003")),
-    dict(year=1930, farms=nh("ds212_1930", "AB96001"), black_operated=nh("ds212_1930", "AB96010"), black_owner=nh("ds212_1930", "AB96011"),
+    dict(year=1900, farms=nh("ds31_1900", "AZN001") + nh("ds31_1900", "AZN002"), nonwhite_operated=nh("ds31_1900", "AZN002"),
+         nonwhite_full_owner=nh("ds31_1900", "AZO007"), croppers=None, tenants=sum(nh("ds31_1900", c) for c in ("AZO005", "AZO006", "AZO011", "AZO012"))),
+    dict(year=1910, farms=nh("ds37_1910", "A4T001"), nonwhite_operated=None, nonwhite_full_owner=None, croppers=None, tenants=nh("ds37_1910", "A4X002")),
+    dict(year=1920, farms=nh("ds43_1920", "A8G001"), nonwhite_operated=None, nonwhite_full_owner=None, croppers=nh("ds43_1920", "A8W002"), tenants=nh("ds43_1920", "A8Q003")),
+    dict(year=1930, farms=nh("ds212_1930", "AB96001"), nonwhite_operated=nh("ds212_1930", "AB96010"), nonwhite_full_owner=nh("ds212_1930", "AB96011"),
          croppers=nh("ds212_1930", "AB96008") + nh("ds212_1930", "AB96016"), tenants=nh("ds212_1930", "AB96006") + nh("ds212_1930", "AB96014")),
-    dict(year=1935, farms=nh("ds213_1935", "ACH3001"), black_operated=sum(nh("ds213_1935", f"ACIJ{i:03d}") for i in range(6, 11)),
-         black_owner=nh("ds213_1935", "ACIJ006"), croppers=nh("ds213_1935", "ACIJ004") + nh("ds213_1935", "ACIJ009"), tenants=nh("ds213_1935", "ACH5004")),
-    dict(year=1940, farms=nh("ds78_1940", "BY1001"), black_operated=nh("ds78_1940", "BY2002"), black_owner=None,
+    dict(year=1935, farms=nh("ds213_1935", "ACH3001"), nonwhite_operated=sum(nh("ds213_1935", f"ACIJ{i:03d}") for i in range(6, 11)),
+         nonwhite_full_owner=nh("ds213_1935", "ACIJ006"), croppers=nh("ds213_1935", "ACIJ004") + nh("ds213_1935", "ACIJ009"), tenants=nh("ds213_1935", "ACH5004")),
+    dict(year=1940, farms=nh("ds78_1940", "BY1001"), nonwhite_operated=nh("ds78_1940", "BY2002"), nonwhite_full_owner=None,
          croppers=None, tenants=nh("ds78_1940", "BY8004")),
-    dict(year=1950, farms=nh("ds84_1950", "B3Z001"), black_operated=nh("ds84_1950", "B32002"), black_owner=None,
+    dict(year=1950, farms=nh("ds84_1950", "B3Z001"), nonwhite_operated=nh("ds84_1950", "B32002"), nonwhite_full_owner=None,
          croppers=nh("ds84_1950", "B34004"), tenants=nh("ds84_1950", "B33004")),
 ]
 F = pd.DataFrame(F).set_index("year")
 F["tenant_pct"] = 100 * F.tenants / F.farms
 F["cropper_pct"] = 100 * F.croppers / F.farms
 F["cotton_acres"] = pd.Series({1930: nh("ds212_1930", "ACBD002"), 1935: nh("ds213_1935", "ACIY001")})  # crop years 1929, 1934
+F["cotton_crop_year"] = pd.Series({1930: 1929, 1935: 1934})  # census of 1930 and 1935 report the prior year's crop
+# nonwhite_operated: NHGIS "Colored" farm operators (1900, 1930, 1935) and "Non-white" (1940, 1950); not Black alone.
+# nonwhite_full_owner: full owners only; part owners are excluded.
 F.to_csv(A / "farms_tenure_clarksdale.csv")
 
 # 3. population by race (Black and white; 1900 white = total minus all "colored")

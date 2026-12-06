@@ -25,7 +25,7 @@ def style(a):
 
 
 # 01c: population by race
-fig, ax = plt.subplots(figsize=(10, 6.2)); fig.subplots_adjust(left=0.09, right=0.86, top=0.76, bottom=0.12)
+fig, ax = plt.subplots(figsize=(10, 6.4)); fig.subplots_adjust(left=0.09, right=0.86, top=0.72, bottom=0.12)
 for x, lab in ((1944, "1944: first crop\ngrown and picked\nby machine"), (1949, "1949: pickers\ngo on sale")):
     ax.axvline(x, color=MUTED, lw=1, ls=":")
     ax.annotate(lab, (x, 1200), xytext=(-4 if x == 1944 else 4, 0), textcoords="offset points", ha="right" if x == 1944 else "left", va="bottom", color=INK_DIM, fontsize=8.5)
@@ -39,7 +39,8 @@ ax.set_xlim(1895, 2025); ax.set_ylim(0, 42000); ax.set_xticks(range(1900, 2021, 
 ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}")); style(ax)
 titleblock(fig, "Coahoma County's Black population peaked in 1940, its white population in 1960",
            "People living in Coahoma County in each census, 1900 to 2020, by race. Labels show the first year, the peak\n"
-           "and 2020. From 1970 on, counts are for people who listed one race.")
+           "and 2020. From 2000 on, when people could first list more than one race, counts are for people\n"
+           "who listed one race.")
 credit(fig, "Source: NHGIS (IPUMS), decennial census county tables, 1900-1960, and time series table B18, 1970-2020.")
 fig.savefig(OUT / "01c-population-race.png"); plt.close(fig)
 
@@ -75,7 +76,7 @@ for y in (1969, 2022):
     axs[1].plot(y, fj[y], marker="o", ms=7, color=BLUE, mec=SURFACE, mew=2)
     axs[1].annotate(f"{fj[y]:,.0f}\n{y}", (y, fj[y]), xytext=(0, 10), textcoords="offset points", ha="center", color=INK, fontsize=9.5)
 axs[1].set_ylim(0, 4200); axs[1].yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}"))
-axs[1].set_title("Farm jobs, including farm owners", loc="left", color=INK, fontsize=11); style(axs[1])
+axs[1].set_title("Farm jobs, including farm operators", loc="left", color=INK, fontsize=11); style(axs[1])
 axs[1].set_xlim(1966, 2025); axs[1].set_xticks(range(1970, 2021, 10))
 drop = 100 * (1 - fj[2022] / fj[1969])
 titleblock(fig, f"Crop sales are close to where they were in 1969. Farm jobs fell {drop:.0f}%.",
@@ -85,7 +86,7 @@ credit(fig, "Source: U.S. Bureau of Economic Analysis, tables CAINC45 (farm inco
 fig.savefig(OUT / "05-land-jobs.png"); plt.close(fig)
 
 # 06: jobs by industry, SIC and NAICS kept apart
-fig, ax = plt.subplots(figsize=(10, 6.4)); fig.subplots_adjust(left=0.09, right=0.83, top=0.75, bottom=0.13)
+fig, ax = plt.subplots(figsize=(10, 6.6)); fig.subplots_adjust(left=0.09, right=0.83, top=0.71, bottom=0.13)
 for ind, col, dy in (("Farm", BLUE, -16), ("Manufacturing", YELLOW, 8), ("Government", MAGENTA, 8)):
     for sysn in ("SIC", "NAICS"):
         s = E[(E.system == sysn) & (E.industry == ind)].set_index("year").jobs
@@ -100,7 +101,8 @@ ax.set_xlim(1966, 2025); ax.set_ylim(0, 4000); ax.set_xticks(range(1970, 2021, 1
 ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}")); style(ax)
 titleblock(fig, "Farm jobs fell first. Factory jobs fell later.",
            "Jobs located in Coahoma County, 1969 to 2022. The lines break in 2001, when the government changed how it sorts\n"
-           "jobs into industries, so the two sides are not exactly the same. Labels show 1969, 2000 and 2022.")
+           "jobs into industries, so the two sides are not exactly the same. Labels show 1969, 2000 and 2022. The government rise\n"
+           "in 2021-2022 is mostly the hospital moving to a public owner, not new jobs (BLS QCEW).")
 credit(fig, "Source: U.S. Bureau of Economic Analysis, tables CAEMP25S (1969-2000, SIC) and CAEMP25N (2001-2022, NAICS).")
 fig.savefig(OUT / "06-jobs-industry.png"); plt.close(fig)
 print("done")
