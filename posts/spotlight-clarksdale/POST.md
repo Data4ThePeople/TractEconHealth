@@ -44,18 +44,21 @@ Clarksdale is the seat of Coahoma County, in the Mississippi Delta. This story c
 
 Clarksdale took a long series of hits over more than a century. This post walks through them in order, with a link to the source for each one. Our census numbers for these tracts start in 1990, so the early chapters come from county records and historical sources.
 
-The map below shows the five tracts inside Coahoma County.
+The map below shows where the five tracts sit in Coahoma County, between the Mississippi River and the farmland to the south and east of town.
 
-![Map of Coahoma County, Mississippi, with the five census tracts in this story shaded blue and outlined in white. They cover the town of Clarksdale and the farmland to its south and east. Main roads are drawn in gray.](images/01-map.png)
-*Tract and road lines from the Census Bureau.*
+![Map titled "Clarksdale and the farmland around it." It shows Coahoma County, Mississippi, with the Mississippi River along its western edge. The five census tracts in this story are shaded pink: four small tracts in the town of Clarksdale, outlined by a dashed city line, and one large tract of farmland south and east of town. U.S. 61 and U.S. 49 cross the tracts, and rail lines run alongside them. An inset shows the county's place in northwest Mississippi.](images/00b-locator.png)
+*Tract, road, rail and water lines from the Census Bureau.*
 
 ## Land worked by people who did not own it
 
 ::: spacer 5px
 
-In 1900, Coahoma County had 26,293 people ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). Only 235 of its 3,797 Black farm households, 6%, owned land ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/); [1900 Census of Agriculture, via NHGIS](https://www.nhgis.org/)). By 1930, 94% of all farmers in the county were tenants or sharecroppers, and the county had only 462 factory workers ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/)).
+In 1900, Coahoma County had 26,293 people ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). Only 235 of its 3,797 Black farm households, 6%, owned land ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/); [1900 Census of Agriculture, via NHGIS](https://www.nhgis.org/)). By 1930, 96% of the county's farms were run by tenants or sharecroppers ([1930 Census of Agriculture, via NHGIS](https://www.nhgis.org/)), and the county had only 462 factory workers ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/)).
 
-[Eric: the story of Black families leaving Clarksdale by train for Chicago after cotton prices fell around 1920 rests on one page of Nicholas Lemann's *The Promised Land*. We could only read it secondhand, so I left it out until the book is pulled.]
+Most of those tenants were sharecroppers. A sharecropper family worked a plot on someone else's land and paid with part of the crop. The census counted each family's plot as its own farm. In 1930, sharecroppers ran 7,640 of the county's 9,319 farms, 82%. Farmers the census counted as "colored," a group that was mostly Black, ran 8,440 farms. Only 114 of them owned all the land they farmed ([1930 Census of Agriculture, via NHGIS](https://www.nhgis.org/)). The chart below shows farms and sharecropper farms in each farm census from 1900 to 1950.
+
+![Line chart titled "In 1930, sharecroppers ran 82% of the county's farms." All farms in Coahoma County: 4,055 in 1900, 6,726 in 1910, 8,628 in 1920, 9,319 in 1930, 8,147 in 1935, 7,758 in 1940 and 6,411 in 1950. Farms run by sharecroppers, counted only in some years: 5,377 in 1920, 7,640 in 1930, 6,722 in 1935 and 4,971 in 1950.](images/01d-farms-croppers.png)
+*Census of Agriculture county tables, via NHGIS. The census did not count sharecroppers separately in 1900, 1910 or 1940.*
 
 ## The machine that picked cotton
 
@@ -65,10 +68,12 @@ In late 1944, the Hopson Planting Company, just south of Clarksdale, grew the fi
 
 Historians disagree about which came first. Donald Holley writes that "migration greatly accelerated mechanization," as higher wages in the North pulled workers away. He finds that machines explain less than 40% of the drop in hand picking ([Holley, EH.Net Encyclopedia](https://eh.net/encyclopedia/mechanical-cotton-picker/)).
 
-Coahoma County's population peaked at 49,361 in the 1950 census ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
+Coahoma County's population peaked at 49,361 in the 1950 census ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). But the county's Black population had already peaked a decade earlier, at 37,267 in 1940. By 1970 it was 26,013, 30% lower. The white population kept growing until 1960, when it reached 14,630. It then fell 71% by 2020, most of it after 1990 ([decennial census county counts, via NHGIS](https://www.nhgis.org/)).
 
-![Line chart of Coahoma County's population in each census from 1900 to 2020. It rises from 26,293 in 1900 to a peak of 49,361 in 1950, then falls in every census after, to 21,390 in 2020.](images/01b-county-population.png)
-*Whole county, not just the five tracts in this story.*
+These counts show when people left, not why they left. The chart below shows both groups in every census since 1900, with the 1944 Hopson crop and the first picker sales in 1949 marked.
+
+![Line chart titled "Coahoma County's Black population peaked in 1940, its white population in 1960." Black residents: 23,183 in 1900, rising to a peak of 37,267 in 1940, then falling to 26,013 in 1970 and 16,281 in 2020. White residents: 3,081 in 1900, rising to a peak of 14,630 in 1960, then falling to 4,312 in 2020. Dotted lines mark 1944, the first crop grown and picked by machine, and 1949, when pickers went on sale.](images/01c-population-race.png)
+*Whole county, not just the five tracts in this story. From 2000 on, when people could first list more than one race, counts are for people who listed one race.*
 
 ## Civil rights and hunger
 
@@ -90,11 +95,21 @@ In fall 2015, Coahoma County's three private schools were 7% Black, while its pu
 
 ::: spacer 5px
 
+The farms around Clarksdale still sell about as much in crops as they did in 1969. In 2022 dollars, the county's crops sold for $199 million in 1969 and $195 million in 2022. Sales swing a lot from year to year, as the chart shows, and dipped to $89 million in 2001 before coming back. Over the same years, farm jobs, counting the people who run farms, fell 85%, from 3,404 to 521 ([U.S. Bureau of Economic Analysis, county farm income and jobs](https://apps.bea.gov/regional/downloadzip.htm)). The money paid to hired farm workers fell 81% after adjusting for inflation, from $52 million to $9.8 million. The chart below shows crop sales and farm jobs from 1969 to 2022.
+
+![Two-panel line chart titled "Crop sales are close to where they were in 1969. Farm jobs fell 85%." Top panel: Coahoma County crop sales in 2022 dollars, $199 million in 1969, a low of $89 million in 2001, and $195 million in 2022. Bottom panel: farm jobs, including farm operators, 3,404 in 1969 falling to 521 in 2022.](images/05-land-jobs.png)
+*Crop sales include all crops, not only cotton. Dollars adjusted with the consumer price index.*
+
+The 1950 farm census shows a similar level of sales before the pickers took over: about $221 million in crops sold in 1949, in 2022 dollars ([1950 Census of Agriculture, via NHGIS](https://www.nhgis.org/)). That year, sharecroppers still ran 4,971 of the county's 6,411 farms, 78%.
+
 By 1980, farm jobs had fallen sharply, though the county still ranked fifth in Mississippi for farm employment. Most factory jobs were in food processing and metal products. More than a third of residents had less than five years of schooling, and the county ranked second in the state for public assistance payments ([Mississippi Encyclopedia, "Coahoma County"](https://mississippiencyclopedia.org/entries/coahoma-county/)).
 
 In 2004, Cooper Tire said it would stop making inner tubes at its Clarksdale plant, which had been open since 1956. About 30 of its 159 workers would stay ([Cooper Tire, SEC Form 8-K, 2004](https://www.sec.gov/Archives/edgar/data/24491/000095015204006717/l09501ae8vk.htm)).
 
-[Eric: we have not sourced the other job losses of the 1970s to 2000s, such as other plant closings, the hospital or casino jobs. That would take the Clarksdale Press Register archive. The post works without them, but this is the thinnest stretch of the story.]
+Factory jobs lasted longer than farm jobs. The county had 1,674 manufacturing jobs in 1969 and 1,730 in 1995, then 1,295 in 2000. In 2001 the government changed how it sorts jobs into industries, so the counts before and after are not exactly the same. From 2001 to 2022, manufacturing jobs fell 52%, from 1,169 to 562. Restaurant and hotel jobs fell 40%, from 1,602 to 964, and retail jobs fell 30%. All told, the county had 15,429 jobs in 1969 and 10,894 in 2022, 29% fewer ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows farm, factory and government jobs from 1969 to 2022.
+
+![Line chart titled "Farm jobs fell first. Factory jobs fell later." Jobs in Coahoma County, 1969 to 2022, with a break at 2001 when industry codes changed. Farm jobs: 3,404 in 1969, 762 in 2000 and 521 in 2022. Manufacturing jobs: 1,674 in 1969, 1,295 in 2000 and 562 in 2022. Government jobs: 2,781 in 1969, 2,476 in 2000 and 2,237 in 2022. A note says the government rise in 2021-2022 is mostly the hospital moving to a public owner.](images/06-jobs-industry.png)
+*Jobs located in the county, held by people who live anywhere. Government jobs rose in 2021 and 2022 mostly because the county hospital moved to a public owner, so its jobs are now counted as government jobs.*
 
 ## People leave
 
@@ -119,6 +134,8 @@ The health numbers in the table at the top are today's. We do not have tract hea
 ![Bar chart of life expectancy at birth, 2021 to 2023: Coahoma County 65.3 years, Mississippi 72.5 years, United States 77.6 years.](images/04-life-expectancy.png)
 *Life expectancy from County Health Rankings & Roadmaps, based on death records.*
 
+Health care is now one of the county's larger employers. Counting public and private employers together, health care jobs were 1,618 in 2021 and 1,567 in 2022 ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)). On Feb. 1, 2021, Community Health Systems sold Northwest Mississippi Medical Center, the 181-bed hospital in Clarksdale, to Delta Health System ([Community Health Systems, 2020 annual report (Form 10-K)](https://www.chs.net/_assets/docs/CYH_2020Report_10K.pdf)).
+
 ::: divider
 
 ## How we built this
@@ -127,6 +144,9 @@ The health numbers in the table at the top are today's. We do not have tract hea
 
 - **The neighborhood.** Clarksdale here is five 2020 census tracts in Coahoma County, Mississippi: 28027950300, 28027950400, 28027950500, 28027950600 and 28027950700. All five are in the bottom 20% of U.S. tracts on both median household income and our health index. Tract 28027950300 is the farmland south of town, including Hopson.
 - **Then and now.** Tract counts from 1990 to 2010 come from [NHGIS (IPUMS)](https://www.nhgis.org/) and are fitted to today's tract lines. Earlier tracts do not line up well enough to compare, so the long view uses county counts from the census, 1900-1990 ([NBER copy of the Census Bureau file](https://data.nber.org/census/population/cencounts/cencounts.csv)) and 2000-2020 ([Census API](https://api.census.gov/data/2020/dec/pl)). 2020-2024 numbers are from the Census Bureau's [American Community Survey](https://www.census.gov/programs-surveys/acs) five-year estimates.
+- **Farms and sharecroppers, and people by race.** County farm counts by tenure, 1900-1950, and county population by race, 1900-2020, are from the census, via [NHGIS (IPUMS)](https://www.nhgis.org/). The census counted each sharecropper's plot as a farm. It did not count sharecroppers separately in 1900, 1910 or 1940. From 2000 on, when people could first list more than one race, race counts are for people who listed one race. Farm operators by race are those the census counted as "colored" (1900-1935) or "nonwhite" (1940-1950), not Black alone.
+- **Farm sales and jobs.** Farm jobs include farm operators (owners and tenants who run farms) as well as hired workers. Crop sales, hired farm labor costs and jobs by industry are from the [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm), tables CAINC45, CAEMP25S (1969-2000) and CAEMP25N (2001-2022), for the whole county. Jobs are counted where they are located. The industry codes changed in 2001, so we do not join the two series. Dollars are adjusted to 2022 with the annual average of the consumer price index for all urban consumers ([FRED, CPIAUCNS](https://fred.stlouisfed.org/series/CPIAUCNS)). The 1949 sales figure is the value of crops sold from the 1950 Census of Agriculture.
+- **Health care jobs.** [Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/), county annual averages, all owners. The BEA counts jobs at public hospitals as government jobs, not health care jobs.
 - **The table at the top.** Rates are computed from counts summed across the five tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are [CDC PLACES](https://www.cdc.gov/places/) model estimates for adults, weighted by each tract's adult population. Life expectancy is from the [U.S. Small-Area Life Expectancy Estimates Project](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html), 2010-2015.
 - **County life expectancy.** [County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation), 2026 supplemental release, 2021-2023.
 - **City vs. tracts.** We use tracts and the county, not the city of Clarksdale, because the city's borders changed between 1990 and 2000.
