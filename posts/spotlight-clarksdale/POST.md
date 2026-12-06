@@ -35,7 +35,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how Clarksdale compares with the country today.
 
 ![Table comparing Clarksdale with the United States. Economy: median household income $36,600 vs. $80,700; people in poverty 38% vs. 12%; unemployment 10% vs. 5%; households on SNAP 28% vs. 12%; homes vacant 16% vs. 10%. Health: life expectancy 71.3 vs. 78.7 years; adults in fair or poor health 36% vs. 20%; diabetes 23% vs. 12%; high blood pressure 55% vs. 34%; frequent mental distress 20% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
 

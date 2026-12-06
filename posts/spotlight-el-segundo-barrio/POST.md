@@ -5,6 +5,8 @@ subtitle: A 1916 cleanup, a border treaty, clearance projects and code sweeps to
 slug: spotlight-el-segundo-barrio
 date: 2026-11-26
 time: 09:00:00-06:00
+updated: 2026-12-07
+updated_time: 08:00:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-el-segundo-barrio-hero-1680x1080.png
@@ -35,7 +37,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how El Segundo Barrio and Chamizal compare with the country today.
 
 ![Table comparing El Segundo Barrio and Chamizal with the United States. Economy: median household income $18,300 vs. $80,700; people in poverty 58% vs. 12%; unemployment 11% vs. 5%; households on SNAP 54% vs. 12%; homes vacant 14% vs. 10%. Health: life expectancy 76.7 vs. 78.7 years; adults in fair or poor health 55% vs. 20%; diabetes 32% vs. 12%; high blood pressure 49% vs. 34%; frequent mental distress 22% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 5px
 

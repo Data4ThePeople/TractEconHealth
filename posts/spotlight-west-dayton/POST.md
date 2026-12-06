@@ -5,6 +5,8 @@ subtitle: Ninety years of hits to a Black neighborhood on Dayton's west side, fr
 slug: spotlight-west-dayton
 date: 2026-11-23
 time: 09:30:00-05:00
+updated: 2026-12-07
+updated_time: 08:00:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-west-dayton-hero-1680x1080.png
@@ -35,7 +37,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how West Dayton compares with the country today.
 
 ![Table comparing West Dayton with the United States. Economy: median household income $29,600 vs. $80,700; people in poverty 42% vs. 12%; unemployment 10% vs. 5%; households on SNAP 41% vs. 12%; homes vacant 28% vs. 10%. Health: life expectancy 69.3 vs. 78.7 years; adults in fair or poor health 42% vs. 20%; diabetes 29% vs. 12%; high blood pressure 55% vs. 34%; frequent mental distress 23% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
 

@@ -5,6 +5,8 @@ subtitle: Convict labor, racial zoning and a redlining map came first. Then the 
 slug: spotlight-north-birmingham
 date: 2026-11-25
 time: 08:00:00-06:00
+updated: 2026-12-07
+updated_time: 08:00:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-north-birmingham-hero-1680x1080.png
@@ -35,7 +37,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how North Birmingham compares with the country today.
 
 ![Table comparing North Birmingham with the United States. Economy: median household income $23,900 vs. $80,700; people in poverty 49% vs. 12%; unemployment 6% vs. 5%; households on SNAP 47% vs. 12%; homes vacant 21% vs. 10%. Health: life expectancy 67.5 vs. 78.7 years; adults in fair or poor health 43% vs. 20%; diabetes 30% vs. 12%; high blood pressure 60% vs. 34%; frequent mental distress 22% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 5px
 

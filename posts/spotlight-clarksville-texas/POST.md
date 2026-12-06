@@ -35,7 +35,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how Clarksville compares with the country today.
 
 ![Table comparing Clarksville with the United States. Economy: median household income $37,500 vs. $80,700; people in poverty 15% vs. 12%; unemployment 4% vs. 5%; households on SNAP 29% vs. 12%; homes vacant 23% vs. 10%. Health: life expectancy 71.3 vs. 78.7 years; adults in fair or poor health 29% vs. 20%; diabetes 20% vs. 12%; high blood pressure 49% vs. 34%; frequent mental distress 18% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
 

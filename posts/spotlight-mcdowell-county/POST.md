@@ -35,7 +35,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how McDowell County's coal camps compare with the country today.
 
 ![Table comparing McDowell County's coal camps with the United States. Economy: median household income $33,300 vs. $80,700; people in poverty 33% vs. 12%; unemployment 6% vs. 5%; households on SNAP 38% vs. 12%; homes vacant 33% vs. 10%. Health: life expectancy for the whole county 65.5 vs. 77.6 years; adults in fair or poor health 39% vs. 20%; diabetes 23% vs. 12%; high blood pressure 53% vs. 34%; frequent mental distress 25% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
 

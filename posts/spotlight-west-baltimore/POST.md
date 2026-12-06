@@ -5,6 +5,8 @@ subtitle: A segregation law, a redlining map, public housing placed by race and 
 slug: spotlight-west-baltimore
 date: 2026-11-24
 time: 09:30:00-05:00
+updated: 2026-12-07
+updated_time: 08:00:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-west-baltimore-hero-1680x1080.png
@@ -35,7 +37,7 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 Here is how West Baltimore compares with the country today.
 
 ![Table comparing West Baltimore with the United States. Economy: median household income $24,800 vs. $80,700; people in poverty 38% vs. 12%; unemployment 13% vs. 5%; households on SNAP 52% vs. 12%; homes vacant 24% vs. 10%. Health: life expectancy 68.9 vs. 78.7 years; adults in fair or poor health 39% vs. 20%; diabetes 24% vs. 12%; high blood pressure 53% vs. 34%; frequent mental distress 23% vs. 17%.](images/00-key-measures.png)
-*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults.*
+*Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 5px
 
