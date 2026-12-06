@@ -13,7 +13,7 @@ New charts are in `posts/spotlight-clarksdale/images/`:
 
 **What the analyses found**
 
-1. **Land and jobs.** In 2022 dollars, the county's crop sales were $199M in 1969 and $195M in 2022. The low point was $89M in 2001. Farm jobs fell 85% over the same years, from 3,404 to 521. Pay for hired farm labor fell 81%. The 1949 census of crops sold gives a similar figure, $221M in 2022 dollars, but it comes from a different source. The land produces about as much in crops as it did, with far fewer people working it.
+1. **Land and jobs.** In 2022 dollars, the county's crop sales were $199M in 1969 and $195M in 2022. The low point was $89M in 2001. Farm jobs fell 85% over the same years, from 3,404 to 521. Pay for hired farm labor fell 81%. The 1949 census of crops sold gives a similar figure, $221M in 2022 dollars, but it comes from a different source. The farms sell about as much in crops as they did, with far fewer people working them.
 2. **Who left, and when.** The county's Black population peaked in 1940 and fell 30% by 1970. The white population kept growing until 1960. It fell 71% from 1960 to 2020, and most of that drop came after 1990.
 3. **Jobs after the farms.**
    - Farm jobs fell 70% from 1969 to 1990.
@@ -99,7 +99,7 @@ The paragraph stays as written. Edit 5 adds the county timing next to it and doe
 
 **Insert at the top of the section, before "By 1980, farm jobs had fallen sharply...":**
 
-> The machines did not make the land around Clarksdale less valuable. In 2022 dollars, the county's crops sold for $199 million in 1969 and $195 million in 2022. Sales dipped to $89 million in 2001 and came back. Over the same years, farm jobs, counting farm owners, fell 85%, from 3,404 to 521 ([U.S. Bureau of Economic Analysis, county farm income and jobs](https://apps.bea.gov/regional/downloadzip.htm)). The money paid to hired farm workers fell 81% after adjusting for inflation, from $52 million to $9.8 million. The chart below shows crop sales and farm jobs from 1969 to 2022.
+> The farms around Clarksdale still sell about as much in crops as they did in 1969. In 2022 dollars, the county's crops sold for $199 million in 1969 and $195 million in 2022. Sales swing a lot from year to year, as the chart shows, and dipped to $89 million in 2001 before coming back. Over the same years, farm jobs, counting farm owners, fell 85%, from 3,404 to 521 ([U.S. Bureau of Economic Analysis, county farm income and jobs](https://apps.bea.gov/regional/downloadzip.htm)). The money paid to hired farm workers fell 81% after adjusting for inflation, from $52 million to $9.8 million. The chart below shows crop sales and farm jobs from 1969 to 2022.
 >
 > ![Two-panel line chart titled "Crop sales are close to where they were in 1969. Farm jobs fell 85%." Top panel: Coahoma County crop sales in 2022 dollars, $199 million in 1969, a low of $89 million in 2001, and $195 million in 2022. Bottom panel: farm jobs, including farm owners, 3,404 in 1969 falling to 521 in 2022.](images/05-land-jobs.png)
 > *Crop sales include all crops, not only cotton. Dollars adjusted with the consumer price index.*
