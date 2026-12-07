@@ -141,7 +141,7 @@
         "drop_cap_text": [
           {
             "type": "paragraph",
-            "text": "Helena-West Helena sits on the Mississippi River in Phillips County, Arkansas, across the river from Mississippi. Elaine is a small town about 20 miles to the southwest. This story covers four census tracts: three in Helena-West Helena and one around Elaine. About 8,900 people live there, and about 75% of them are Black. Median household income is about $32,200, 40% of the U.S. figure.",
+            "text": "Helena-West Helena sits on the Mississippi River in Phillips County, Arkansas, across the river from Mississippi. Elaine is a small town about 20 miles to the southwest. This story covers four census tracts: three that take in much of Helena-West Helena and the land around it, and one around Elaine. About 8,900 people live there, and about 75% of them are Black. Median household income is about $32,200, 40% of the U.S. figure.",
             "spans": [],
             "direction": "ltr"
           }
@@ -179,7 +179,7 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Map titled \"Helena-West Helena and Elaine, on the Mississippi River.\" Phillips County, Arkansas, sits on the west bank of the Mississippi River. Four census tracts shaded pink cover the city of Helena-West Helena in the northeast and a large area in the south and east around the town of Elaine. Dashed lines mark the town limits. A solid line shows U.S. 49 crossing the county to the river and Mississippi. A note says Clarksdale, Miss., is about 23 miles east. An inset shows Arkansas.",
+          "alt": "Map titled \"Helena-West Helena and Elaine, on the Mississippi River.\" Phillips County, Arkansas, sits on the west bank of the Mississippi River. Four census tracts shaded pink cover much of the city of Helena-West Helena in the northeast and a large area in the south and east around the town of Elaine. Dashed lines mark the town limits. A solid line shows U.S. 49 crossing the county to the river and Mississippi. A note says Clarksdale, Miss., is about 23 miles east. An inset shows Arkansas.",
           "copyright": null
         },
         "source_text": [
@@ -333,7 +333,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In Phillips County, Black ownership rose to 16% in 1920 and then fell to 11% by 1925. Its Delta neighbors fell at the same time, by about the same amount. The census data cannot tell us why.",
+            "text": "In Phillips County, Black ownership rose to 16% in 1920 and then fell to 11% by 1925. Its six Delta neighbors fell at the same time, from 15% to 11%. The census data cannot tell us why.",
             "spans": [],
             "direction": "ltr"
           }
@@ -486,7 +486,7 @@
           },
           {
             "type": "paragraph",
-            "text": "In 1923, in Moore v. Dempsey, the U.S. Supreme Court ruled 6 to 2 that federal courts could review state trials that had been dominated by a mob. Justice Oliver Wendell Holmes wrote that a trial could not stand if \"counsel, jury and judge were swept to the fatal end by an irresistible wave of public passion\" (Moore v. Dempsey, 261 U.S. 86, via Cornell Law School). The ruling sent the case back for a hearing. The men were released on January 13, 1925, after they pleaded guilty to second-degree murder (Encyclopedia of Arkansas; Encyclopedia of Arkansas, \"Moore v. Dempsey\").",
+            "text": "In 1923, in Moore v. Dempsey, the U.S. Supreme Court ruled 6 to 2 that federal courts could review state trials that had been dominated by a mob. Justice Oliver Wendell Holmes wrote that a trial could not stand if \"counsel, jury and judge were swept to the fatal end by an irresistible wave of public passion\" (Moore v. Dempsey, 261 U.S. 86, via Cornell Law School). The ruling sent the case back for a hearing. The six men in the Moore case were released on January 13, 1925, after they pleaded guilty to second-degree murder (Encyclopedia of Arkansas; Encyclopedia of Arkansas, \"Moore v. Dempsey\").",
             "spans": [
               {
                 "start": 12,
@@ -504,8 +504,8 @@
                 }
               },
               {
-                "start": 506,
-                "end": 530,
+                "start": 528,
+                "end": 552,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -514,8 +514,8 @@
                 }
               },
               {
-                "start": 532,
-                "end": 576,
+                "start": 554,
+                "end": 598,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1090,11 +1090,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "The losses did not stop. In its report on the 2010 census, the Census Bureau listed the area around Helena-West Helena as the second-fastest-shrinking metro or micro area in the country from 2000 to 2010, down 17.7%. The five fastest were all \"tightly clustered along the lower Mississippi River\" (U.S. Census Bureau, \"Patterns of Metropolitan and Micropolitan Population Change: 2000 to 2010\"). From 2010 to 2020, by our count of census figures, it lost 23.8%, the largest share of any of the 927 metro and micro areas (Census API; Census Bureau area definitions).",
+            "text": "The losses did not stop. In its report on the 2010 census, the Census Bureau listed the area around Helena-West Helena as the second-fastest-shrinking micro area in the country from 2000 to 2010, down 17.7%. No metro area lost as large a share. The five fastest-shrinking micro areas were all \"tightly clustered along the lower Mississippi River\" (U.S. Census Bureau, \"Patterns of Metropolitan and Micropolitan Population Change: 2000 to 2010\"). From 2010 to 2020, by our count of census figures, it lost 23.8%, the largest share of any of the 927 metro and micro areas (Census API; Census Bureau area definitions).",
             "spans": [
               {
-                "start": 298,
-                "end": 393,
+                "start": 348,
+                "end": 443,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1103,8 +1103,8 @@
                 }
               },
               {
-                "start": 521,
-                "end": 531,
+                "start": 571,
+                "end": 581,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1113,8 +1113,8 @@
                 }
               },
               {
-                "start": 533,
-                "end": 563,
+                "start": 583,
+                "end": 613,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1223,7 +1223,7 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Line chart titled \"Fewer people with low incomes than in 1990, but more homes empty.\" Share of people below 200% of the poverty line in Helena and Elaine: 72% in 1990, 63% in 2000, 70% in 2010 and 61% in 2020-2024. U.S. share below 200% is about 30% in each year. Share of homes vacant rises from 8% in 1990 to 12% in 2000, 18% in 2010 and 29% in 2020-2024.",
+          "alt": "Line chart titled \"Fewer people with low incomes than in 1990, but more homes empty.\" Share of people below 200% of the poverty line in Helena and Elaine: 72% in 1990, 63% in 2000, 70% in 2010 and 61% in 2020-2024. U.S. share below 200% is between 28% and 34%. Share of homes vacant rises from 8% in 1990 to 12% in 2000, 18% in 2010 and 29% in 2020-2024.",
           "copyright": null
         },
         "source_text": [
@@ -1391,7 +1391,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Life expectancy in Phillips County is 67.0 years, the lowest of Arkansas's 75 counties. Only 42 of 3,066 U.S. counties with a figure are lower (County Health Rankings & Roadmaps). This is not new. An earlier study put life expectancy in 2014 at 74.8 years for women and 67.6 for men, near the bottom of 3,142 U.S. counties for both. From 1980 to 2014, it rose only 3% for women and 4% for men. The same study put the county's death rate from diabetes and related diseases among the highest in the country, 135.5 deaths per 100,000 women in 2014, compared with 49.6 for U.S. women (Institute for Health Metrics and Evaluation, 2015).",
+            "text": "Life expectancy in Phillips County is 67.0 years, the lowest of Arkansas's 75 counties. Only 42 of 3,066 U.S. counties with a figure are lower (County Health Rankings & Roadmaps). This is not new. An earlier study put life expectancy in 2014 at 74.8 years for women and 67.6 for men, near the bottom of 3,142 U.S. counties for both. From 1980 to 2014, it rose only 3% for women and 4% for men. The same study put the county's death rate from diabetes and related diseases (urogenital, blood and endocrine), adjusted for age, among the highest in the country: 135.5 deaths per 100,000 women in 2014, compared with 49.6 for U.S. women (Institute for Health Metrics and Evaluation, 2015).",
             "spans": [
               {
                 "start": 144,
@@ -1404,8 +1404,8 @@
                 }
               },
               {
-                "start": 581,
-                "end": 630,
+                "start": 634,
+                "end": 683,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1704,11 +1704,21 @@
           },
           {
             "type": "paragraph",
-            "text": "Arkansas has tried a Medicaid work requirement before. In June 2018, it became the first state to require some adults on Medicaid to work or volunteer 80 hours a month. In five months, \"more than 18,000 people\" lost coverage, about 25% of those subject to the rule. A federal court stopped the program in March 2019, and an appeals court agreed in 2020 (Gresham v. Azar). In 2022 the Supreme Courtset those rulings aside as moot (U.S. Supreme Court, docket 20-38).",
+            "text": "Arkansas has tried a Medicaid work requirement before. In June 2018, it became the first state to require some adults on Medicaid to work or volunteer 80 hours a month (Encyclopedia of Arkansas, \"Health and Medicine\"). In five months, \"more than 18,000 people\" lost coverage, about 25% of those subject to the rule. A federal court stopped the program in March 2019, and an appeals court agreed in 2020 (Gresham v. Azar). In 2022 the Supreme Court set those rulings aside as moot (U.S. Supreme Court, docket 20-38).",
             "spans": [
               {
-                "start": 354,
-                "end": 369,
+                "start": 169,
+                "end": 216,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://encyclopediaofarkansas.net/entries/health-and-medicine-392/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 404,
+                "end": 419,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1717,8 +1727,8 @@
                 }
               },
               {
-                "start": 430,
-                "end": 462,
+                "start": 481,
+                "end": 513,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1731,11 +1741,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Now a federal law passed in 2025 requires states that expanded Medicaid to add work requirements by January 1, 2027. Arkansas began a trial run on July 1, 2026. Starting January 1, 2027, adults ages 19 to 64 in the state's Medicaid expansion who are not exempt must work, volunteer or go to school at least 80 hours a month. Those who do not will have 30 days to show they meet the rule before their coverage is suspended (Office of the Governor of Arkansas, June 26, 2026).",
+            "text": "Now a federal law, the One Big Beautiful Bill Act, requires states that expanded Medicaid to set up work requirements by January 1, 2027. Arkansas began a trial run on July 1, 2026. Starting January 1, 2027, adults ages 19 to 64 in the state's Medicaid expansion who are not exempt must work, volunteer or go to school at least 80 hours a month. Those who do not will have 30 days to show they meet the rule before their coverage is suspended (Office of the Governor of Arkansas, June 26, 2026).",
             "spans": [
               {
-                "start": 423,
-                "end": 472,
+                "start": 444,
+                "end": 493,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1854,7 +1864,7 @@
         "paragraph_text": [
           {
             "type": "list-item",
-            "text": "The neighborhood. The story covers four 2020 census tracts in Phillips County, Arkansas: 05107480300, 05107480400, 05107480500 and 05107480600. All four are in the bottom 20% of U.S. tracts on both median household income and our health index. Three are in Helena-West Helena, and 05107480600 covers Elaine and the rural south and east of the county. We left out tract 05107480201, which is half of an older 2010 tract and could not be matched to 1990 tract counts, and two neighboring tracts in Lee County, Arkansas, and Coahoma County, Mississippi, that our screen grouped with these.",
+            "text": "The neighborhood. The story covers four 2020 census tracts in Phillips County, Arkansas: 05107480300, 05107480400, 05107480500 and 05107480600. All four are in the bottom 20% of U.S. tracts on both median household income and our health index. Three take in much of Helena-West Helena and the land around it; part of the city is in tract 05107480100, which is not in the set. Tract 05107480600 covers Elaine and the rural south and east of the county. Our screen grouped four more tracts with these. We left out 05107480201, which is half of a 2010 tract, so its history could not be matched well to earlier censuses; two tracts in Lee County, Arkansas, around Marianna; and one in Coahoma County, Mississippi, across the river.",
             "spans": [
               {
                 "start": 0,

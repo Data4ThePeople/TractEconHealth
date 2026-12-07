@@ -72,7 +72,7 @@ ar.plot(ax=ins, color="#2c3033", lw=0); ar.boundary.plot(ax=ins, color=MUTED, lw
 ins.plot([h.x], [h.y], marker="o", ms=7, color=MAGENTA, mec=SURFACE); ins.set_axis_off()
 ins.annotate("Arkansas", (0.5, -0.06), xycoords="axes fraction", color=INK_DIM, fontsize=9, ha="center")
 titleblock(fig, "Helena-West Helena and Elaine, on the Mississippi River",
-           "The four census tracts in this story (pink) inside Phillips County, Arkansas: three in Helena-West Helena and one\n"
-           "around Elaine. Dashed lines are the town limits. The solid line is U.S. 49, which crosses the river to Mississippi.")
+           "The four census tracts in this story (pink) inside Phillips County, Arkansas: three take in much of Helena-West\n"
+           "Helena and one is around Elaine. Dashed lines are the town limits. The solid line is U.S. 49, which crosses the river to Mississippi.")
 credit(fig, "Source: Census Bureau 2020 tracts and places, TIGER/Line roads and water.")
 fig.savefig(ROOT / "posts/spotlight-helena-elaine/images/00b-locator.png"); plt.close(fig)

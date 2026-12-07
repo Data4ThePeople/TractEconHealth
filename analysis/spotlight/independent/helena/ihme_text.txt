@@ -1,0 +1,444 @@
+COUNTY PROFILE: Phillips County, Arkansas
+http://www.healthdata.org
+ Phillips County, Arkansas | page 1
+US COUNTY PERFORMANCE
+The Institute for Health Metrics and Evaluation (IHME) at the University of Washington analyzed the performance of all 3,142
+US counties or county-equivalents in terms of life expectancy at birth, mortality rates for select causes, alcohol use, smoking
+prevalence, obesity prevalence, and recommended physical activity using novel small area estimation techniques and the
+most up-to-date county-level information.
+Explore more results using the interactive US Health Map data visualization (http://vizhub.healthdata.org/subnational/usa).
+FINDINGS: LIFE EXPECTANCY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+74.8
+78.9
+81.5
+3123
++2.9
+Male
+67.6
+73.5
+76.7
+3128
++3.9
+ life expectancy at birth (years), 2014
+ Fig. 1: Female life expectancy, 2014
+ Fig. 2: Male life expectancy, 2014
+FINDINGS: ALL-CAUSE MORTALITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+1022.4
+811.6
+667.8
+3090
+-6.6
+Male
+1585.1
+1150.3
+930.1
+3123
+-10.0
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 3: Female all-cause mortality, 2014
+ Fig. 4: Male all-cause mortality, 2014
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 2
+FINDINGS: ISCHEMIC HEART DISEASE
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+205.8
+163.2
+124.9
+2948
+-45.1
+Male
+376.2
+252.2
+191.5
+3114
+-31.6
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 5: Female ischemic heart disease, 2014
+ Fig. 6: Male ischemic heart disease, 2014
+FINDINGS: CEREBROVASCULAR DISEASE (STROKE)
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+74.1
+62.0
+47.4
+2997
+-45.7
+Male
+97.5
+62.4
+48.8
+3130
+-46.4
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 7: Female cerebrovascular disease (stroke), 2014
+ Fig. 8: Male cerebrovascular disease (stroke), 2014
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 3
+FINDINGS: TRACHEAL, BRONCHUS, AND LUNG CANCER
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+74.4
+53.2
+43.8
+3054
++76.8
+Male
+129.4
+97.4
+67.6
+3017
+-21.4
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 9: Female tracheal, bronchus, and lung cancer, 2014
+ Fig. 10: Male tracheal, bronchus, and lung cancer, 2014
+FINDINGS: BREAST CANCER
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+40.5
+27.6
+25.9
+3129
++13.2
+Male
+0.5
+0.3
+0.3
+3041
+-16.3
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 11: Female breast cancer, 2014
+ Fig. 12: Male breast cancer, 2014
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 4
+FINDINGS: MALIGNANT SKIN MELANOMA
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+1.4
+1.9
+1.9
+142
+-15.7
+Male
+3.3
+4.7
+4.5
+185
++17.5
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 13: Female malignant skin melanoma, 2014
+ Fig. 14: Male malignant skin melanoma, 2014
+FINDINGS: DIABETES, UROGENITAL, BLOOD, AND ENDOCRINE DISEASES MORTALITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+135.5
+60.9
+49.6
+3129
++70.4
+Male
+150.6
+73.7
+63.8
+3129
++58.3
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 15: Female diabetes, urogenital, blood, and endocrine diseases
+ mortality, 2014
+ Fig. 16: Male diabetes, urogenital, blood, and endocrine diseases
+ mortality, 2014
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 5
+FINDINGS: SELF-HARM AND INTERPERSONAL VIOLENCE MORTALITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+17.0
+13.3
+9.0
+3037
+-10.7
+Male
+83.5
+42.6
+30.9
+3125
++22.3
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 17: Female self-harm and interpersonal violence mortality, 2014
+ Fig. 18: Male self-harm and interpersonal violence mortality, 2014
+FINDINGS: TRANSPORT INJURIES MORTALITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+22.3
+14.5
+8.1
+2899
++26.9
+Male
+52.7
+33.6
+19.8
+2923
+-12.2
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 19: Female transport injuries mortality, 2014
+ Fig. 20: Male transport injuries mortality, 2014
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 6
+FINDINGS: MENTAL AND SUBSTANCE USE DISORDERS MORTALITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+5.3
+7.1
+8.2
+673
++208.6
+Male
+14.8
+15.1
+18.7
+1462
++127.3
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 21: Female mental and substance use disorders mortality, 2014
+ Fig. 22: Male mental and substance use disorders mortality, 2014
+FINDINGS: CIRRHOSIS AND OTHER CHRONIC LIVER DISEASES MORTALITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1980-2014
+Female
+13.9
+13.8
+11.8
+2063
++14.2
+Male
+30.2
+24.5
+22.2
+2593
++15.4
+ rate per 100,000 population, age-standardized, 2014
+ Fig. 23: Female cirrhosis and other chronic liver diseases mortality,
+ 2014
+ Fig. 24: Male cirrhosis and other chronic liver diseases mortality, 2014
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 7
+FINDINGS: HEAVY DRINKING
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 2005-2012
+Female
+4.3
+5.1
+6.7
+1146
++71.2
+Male
+9.6
+8.8
+9.9
+1283
++22.3
+ prevalence (%), age-standardized, 2012
+ Fig. 25: Female heavy drinking, 2012
+ Fig. 26: Male heavy drinking, 2012
+FINDINGS: BINGE DRINKING
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 2002-2012
+Female
+7.3
+9.0
+12.4
+667
++21.0
+Male
+20.8
+20.4
+24.5
+919
++8.4
+ prevalence (%), age-standardized, 2012
+ Fig. 27: Female binge drinking, 2012
+ Fig. 28: Male binge drinking, 2012
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 8
+FINDINGS: SMOKING
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 1996-2012
+Female
+22.6
+23.6
+17.9
+1803
+-8.6
+Male
+34.8
+27.6
+22.2
+3113
++5.7
+ prevalence (%), age-standardized, 2012
+ Fig. 29: Female smoking, 2012
+ Fig. 30: Male smoking, 2012
+FINDINGS: OBESITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 2001-2011
+Female
+53.8
+39.3
+36.1
+3095
++22.0
+Male
+40.3
+37.2
+33.8
+2655
++16.2
+ prevalence (%), age-standardized, 2011
+ Fig. 31: Female obesity, 2011
+ Fig. 32: Male obesity, 2011
+
+
+=====PAGE=====
+
+http://www.healthdata.org
+ Phillips County, Arkansas | page 9
+Institute for Health Metrics and Evaluation
+2301 Fifth Ave., Suite 600
+Seattle, WA 98121 USA
+Telephone: +1-206-897-2800
+E-mail: engage@healthdata.org
+www.healthdata.org
+Institute for Health Metrics and Evaluation (IHME),
+US County Profile: Phillips County, Arkansas.
+Seattle, WA: IHME, 2016.
+CITATION:
+FINDINGS: RECOMMENDED PHYSICAL ACTIVITY
+ Sex
+Phillips County
+Arkansas
+National
+National rank
+% change 2001-2011
+Female
+31.4
+45.2
+52.6
+3131
++10.7
+Male
+47.1
+51.3
+56.3
+2633
++9.5
+ prevalence (%), age-standardized, 2011
+ Fig. 33: Female recommended physical activity, 2011
+ Fig. 34: Male recommended physical activity, 2011

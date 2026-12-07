@@ -4,7 +4,8 @@ item,computed,shown,text,in_post,ok
 1900 white owners %,55.21,55,compared with 55% of white farmers,True,True
 1920 Black owners %,16.054,16,rose to 16% in 1920,True,True
 1925 Black owners %,11.208,11,fell to 11% by 1925,True,True
-"neighbors fell 1920-25 too (pts, Phillips minus neighbors within 1.5)",0.991,0,by about the same amount,True,True
+neighbors 1920 %,14.711,15,"Its six Delta neighbors fell at the same time, from 15% to 11%",True,True
+neighbors 1925 %,10.856,11,,,True
 1935 Phillips (chart alt),11.521,12,to 12% and 11% in 1935,True,True
 1935 neighbors (chart alt),10.63,11,,,True
 1935 Arkansas (chart alt),15.909,16,to 16% in 1935,True,True

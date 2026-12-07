@@ -1,0 +1,152 @@
+section,item,post_value,my_value,result,note
+ACS 2020-2024,"People in four tracts (""About 8,900"")","8,900",8867,PASS,
+ACS 2020-2024,"Population 2020-2024 on chart 02 (8,867)",8867,8867,PASS,
+ACS 2020-2024,"Share Black alone (""about 75%"")",75%,74.8%,PASS,
+ACS 2020-2024,"Median household income, four tracts ($32,200)","$32,200","$32,178",PASS,
+ACS 2020-2024,"U.S. median household income ($80,700)","$80,700","$80,734",PASS,
+ACS 2020-2024,"Tract median as share of U.S. (""40%"")",40%,39.9%,PASS,uses unrounded values
+ACS 2020-2024,"People in poverty, four tracts",35%,35.2%,PASS,
+ACS 2020-2024,"People in poverty, U.S.",12%,12.5%,PASS,
+ACS 2020-2024,"Unemployment, four tracts",19%,18.6%,PASS,
+ACS 2020-2024,"Unemployment, U.S.",5%,5.2%,PASS,
+ACS 2020-2024,"Households on SNAP, four tracts",38%,38.4%,PASS,
+ACS 2020-2024,"Households on SNAP, U.S.",12%,12.1%,PASS,
+ACS 2020-2024,"Homes vacant, four tracts",29%,28.6%,PASS,
+ACS 2020-2024,"Homes vacant, U.S.",10%,10.1%,PASS,
+ACS 2020-2024,"Households with SSI, four tracts",19%,18.8%,PASS,
+ACS 2020-2024,"Households with SSI, U.S.",5%,5.1%,PASS,
+ACS 2020-2024,"Below 200% poverty, four tracts, 2020-2024 (chart 03)",61%,60.8%,PASS,
+ACS 2020-2024,"Below 200% poverty, U.S., 2020-2024 (chart 03 ""about 30%"")",~30%,28.2%,PASS,
+ACS 2020-2024,Check: under-100% from C17002 vs B17001 poverty,35%,35.2%,NOTE,internal consistency only
+ACS 2020-2024,"Medicaid/means-tested, ages 19-64, Helena and Elaine (chart 08)",47%,47.4%,PASS,
+ACS 2020-2024,"Medicaid/means-tested, ages 19-64, Phillips County (chart 08)",39%,38.9%,PASS,
+ACS 2020-2024,"Medicaid/means-tested, ages 19-64, Arkansas (chart 08)",20%,20.1%,PASS,
+ACS 2020-2024,"Medicaid/means-tested, ages 19-64, United States (chart 08)",16%,15.8%,PASS,
+ACS 2020-2024,Medicaid four-tract MOE (+/- 5 points),5,5.5,PASS,
+Screen,All four tracts in bottom 20% of U.S. tracts on median household income,yes,"480300: $37,865 pctl 5.5; 480400: $23,043 pctl 0.8; 480500: $30,685 pctl 2.5; 480600: $33,971 pctl 3.6",PASS,"77,709 tracts after 500-person, group-quarters and KY/PA filters (main build reports 77,708 with income incl. KY/PA placed); health index not rebuilt"
+Tract history,2010 tracts matching the four 2020 tracts,(4 tracts implied),"480300,480400,480500,480600",PASS,">=50% land rule, relationship file downloaded fresh"
+Tract history,Population 2010 (chart 02),12667,12667,PASS,
+Tract history,Population 2000 (chart 02),15651,15651,PASS,API 2000 SF1 + NHGIS crosswalk wt_pop
+Tract history,Population 1990 (chart 02),17626,17626,PASS,NHGIS geog2010 standardized CL8 (raw extract)
+Tract history,Population 2000 NHGIS standardized (cross-check),15651,15651,NOTE,NHGIS geog2010 CL8
+Tract history,"Change 1990 to 2020-2024 (""50% fewer"")",50%,49.7%,PASS,
+Tract history,Vacant homes 1990 (text and chart 03),8%,8.1%,PASS,"CM9AA occupied, CM9AB vacant"
+Tract history,Vacant homes 2000 (chart 03),12%,11.7%,PASS,API 2000 SF1 + crosswalk wt_hu
+Tract history,"Vacant homes 2010 census (chart 03 shows 18% for ""2010"")",18%,17.8%,PASS,chart caption lists ACS 2008-2012 too; see ACS row
+Tract history,"Vacant homes, 2020 census, four tracts (""17%"")",17%,16.8%,PASS,
+Tract history,Vacant homes ACS 2008-2012 (alternative for 2010 point),18%,18.8%,NOTE,chart 03 2010 point; which source is used is not stated in DATASETS
+Tract history,"Below 200% poverty, 2010 point (ACS 2008-2012)",70%,70.5%,PASS,
+Tract history,"Below 200% poverty U.S., 2008-2012 (""about 30%"")",~30%,33.6%,FAIL,
+Tract history,Below 200% poverty 1990 (chart 03),72%,71.7%,PASS,NHGIS C20 + crosswalk (raw extract)
+Tract history,Below 200% poverty 2000 (chart 03),63%,63.2%,PASS,NHGIS C20 + crosswalk (raw extract)
+Tract history,"Below 200% poverty U.S. 1990 (""about 30%"")",~30%,31.0%,PASS,
+Tract history,"Below 200% poverty U.S. 2000 (""about 30%"")",~30%,29.6%,PASS,
+Farms (NHGIS raw extracts),"1900: farms run by Black farmers, Phillips (""83%"")",83%,83.2%,PASS,
+Farms (NHGIS raw extracts),"1900: Black farmers owning (""15%"")",15%,14.9%,PASS,
+Farms (NHGIS raw extracts),"1900: white farmers owning (""55%"")",55%,55.2%,PASS,
+Farms (NHGIS raw extracts),"Phillips Black ownership 1920 (""rose to 16%"")",16%,16.1% (1910 14.0%),PASS,
+Farms (NHGIS raw extracts),"Phillips Black ownership 1925 (""fell to 11%"")",11%,11.2%,PASS,
+Farms (NHGIS raw extracts),"Neighbors fell 1920-1925 ""by about the same amount""",about the same,"Phillips -4.8 pts, neighbors -3.9 pts",PASS,
+Farms (NHGIS raw extracts),"Chart 06: Arkansas 1900 (""25%"")",25%,25.4%,PASS,75 AR counties
+Farms (NHGIS raw extracts),"Chart 06: Arkansas 1935 (""16%"")",16%,15.9%,PASS,
+Farms (NHGIS raw extracts),"Chart 06: Phillips/neighbors 1900 (""about 15%"")",~15%,"Ph 14.9%, Nb 15.7%",PASS,
+Farms (NHGIS raw extracts),"Chart 06: 1935 ""12% and 11%"" (Phillips, neighbors in some order)","12%, 11%","Ph 11.5%, Nb 10.6%",PASS,
+Farms (NHGIS raw extracts),"Chart 06: Coahoma+Tunica 1900 (""7%"")",7%,7.4%,PASS,
+Farms (NHGIS raw extracts),"Chart 06: Coahoma+Tunica 1935 (""3%"")",3%,2.5%,PASS,
+Farms (NHGIS raw extracts),Black (nonwhite) farm operators 1940,4646,4646,PASS,"census category is ""nonwhite""; post says Black"
+Farms (NHGIS raw extracts),Black (nonwhite) farm operators 1950,2948,2948,PASS,
+Farms (NHGIS raw extracts),"Drop 1940-1950 (""37%"")",37%,36.5%,PASS,
+Population by race (NHGIS raw),"1900 share Black (""79%"")",79%,78.6%,PASS,"Negro M+F over total; NHGIS ""Other Colored"" columns not used"
+Population by race (NHGIS raw),"Black population peak year and count (1920, 32,929)","1920: 32,929","1920: 32,929",PASS,
+Population by race (NHGIS raw),"Black population 2020 (10,343)","10,343","10,343",PASS,"NHGIS B18AB2020, Black alone"
+Population by race (NHGIS raw),Black alone 2020 via Census API PL P1_004N,"10,343","10,343",PASS,
+County population,Phillips County population 1900,"26,561","26,561",PASS,
+County population,Phillips County population 1920,"44,530","44,530",PASS,
+County population,Phillips County population 1950,"46,254","46,254",PASS,
+County population,Phillips County population 2020,"16,568","16,568",PASS,
+County population,Dip in 1930,dip,"1920 44,530, 1930 40,683, 1940 45,970",PASS,
+County population,Peak in 1950,1950,1950,PASS,
+County population,Falls in every census after 1950,yes,"[46254, 43997, 40046, 34772, 28838, 26445, 21757, 16568]",PASS,
+County population,"Loss 1950-2020 (""64%"")",64%,64.18%,PASS,
+County population,"Counties in both 1950 and 2020 files (3,094)","3,094","3,094",PASS,
+County population,U.S. rank of 1950-2020 loss (47th),47,47,PASS,
+County population,Arkansas rank of 1950-2020 loss (4th),4,4,PASS,"ahead: AR Woodruff County, AR Monroe County, AR Lee County, AR Phillips County"
+Metro and micro areas,Number of areas (927),927,927,PASS,0 county rows lacking a census count: []
+Metro and micro areas,Helena-West Helena area is Phillips County alone,yes,['05107'],PASS,
+Metro and micro areas,"2010-2020 change (""lost 23.8%"")",-23.8%,-23.85%,PASS,
+Metro and micro areas,"2010-2020 rank (""largest share of any"")",1,1,PASS,"next: Forrest City, AR -18.3%; Clarksdale, MS -18.2%"
+Metro and micro areas,"2000-2010 change, census counts (post cites report: -17.7%)",-17.7%,-17.73%,NOTE,"own computation; rank 2nd taken from report, checked against report text separately"
+Population estimates components,"Natural increase positive, 2000-2009",>0,"births-deaths=882 (births 3,776, deaths 2,894)",PASS,
+Population estimates components,"Net domestic out-migration, 2000-2009 (""about 6,400"")","6,400","6,446",PASS,international 46
+Population estimates components,"Natural increase positive, 2010-2020",>0,"births-deaths=245 (births 2,989, deaths 2,744)",PASS,
+Population estimates components,"Net domestic out-migration, 2010-2020 (""about 4,700"")","4,700","4,741",PASS,international -14
+BEA,Jobs: farm 1969,"2,980",2980,PASS,
+BEA,Jobs: manufacturing 1969,"2,919",2919,PASS,
+BEA,Jobs: farm 2000,711,711,PASS,
+BEA,Jobs: manufacturing 2000,"1,117",1117,PASS,
+BEA,Jobs: farm 2022,654,654,PASS,
+BEA,Jobs: manufacturing 2022,448,448,PASS,
+BEA,Jobs: total 1969,"13,948",13948,PASS,
+BEA,Jobs: total 2022,"7,899",7899,PASS,
+BEA,Jobs: government 1969,"1,677",1677,PASS,
+BEA,Jobs: government 2022,"1,231",1231,PASS,
+BEA,"All jobs drop 1969-2022 (""43%"")",43%,43.4%,PASS,
+BEA,"Government jobs ""about 2,200 in the 1990s""","~2,200","1990s range 2,113-2,298; peak 1992: 2,298",PASS,
+BEA,"Transfers share of personal income, Phillips 1969 (""15%"")",15%,15.1%,PASS,
+BEA,"Transfers share, Phillips 2025 (""45%"")",45%,44.6%,PASS,
+BEA,"Wages share, Phillips 1969 (""58%"")",58%,58.2%,PASS,
+BEA,"Wages share, Phillips 2025 (""31%"")",31%,31.1%,PASS,
+BEA,"Transfers share, U.S. 1969 (""8%"")",8%,7.9%,PASS,
+BEA,"Transfers share, U.S. 2025 (""19%"")",19%,18.7%,PASS,
+BEA,"Transfers larger than wages ""since 2007""",2007,"first year of unbroken run 2007; all years above: [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]",PASS,
+County Health Rankings v147,Phillips life expectancy (67.0),67.0,67.045,PASS,
+County Health Rankings v147,Arkansas (74.0),74.0,73.983,PASS,
+County Health Rankings v147,U.S. (77.6),77.6,77.551,PASS,
+County Health Rankings v147,Gap to U.S. (10.6 years),10.6,10.506 (rounded values: 10.6),FAIL,
+County Health Rankings v147,Lowest of Arkansas counties,lowest of 75,rank 1 of 75,PASS,
+County Health Rankings v147,"U.S. counties with a figure (3,066)","3,066","3,066",PASS,
+County Health Rankings v147,Counties lower than Phillips (42),42,42,PASS,ties at same value: 0
+IHME county profile 2015,women LE 2014 74.8,74.8,found in PDF text,PASS,
+IHME county profile 2015,men LE 2014 67.6,67.6,found in PDF text,PASS,
+IHME county profile 2015,"3,142 counties","3,142",found in PDF text,PASS,
+IHME county profile 2015,diabetes etc. mortality women 2014 135.5,135.5,found,PASS,
+IHME county profile 2015,U.S. women 49.6,49.6,found,PASS,
+USALEEP,"Tract life expectancy 2010-2015, four tracts (70.6)",70.6,70.64 (coverage 100%),PASS,
+USALEEP,U.S. life expectancy in table (78.7),78.7,78.65 (pop-weighted mean of all USALEEP tracts),FAIL,
+CDC PLACES 2025,GHLTH four tracts,39%,39.13%,PASS,years ['2023']
+CDC PLACES 2025,"GHLTH U.S. (adult-weighted, all tracts)",20%,20.15%,PASS,n=78815
+CDC PLACES 2025,DIABETES four tracts,23%,22.88%,PASS,years ['2023']
+CDC PLACES 2025,"DIABETES U.S. (adult-weighted, all tracts)",12%,11.99%,PASS,n=78815
+CDC PLACES 2025,BPHIGH four tracts,57%,56.65%,PASS,years ['2023']
+CDC PLACES 2025,"BPHIGH U.S. (adult-weighted, all tracts)",34%,34.06%,PASS,n=78815
+CDC PLACES 2025,MHLTH four tracts,22%,21.76%,PASS,years ['2023']
+CDC PLACES 2025,"MHLTH U.S. (adult-weighted, all tracts)",17%,16.80%,PASS,n=78815
+Locator map,"Elaine ""about 20 miles to the southwest""",~20 mi SW,"20.3 mi, bearing angle -130 deg from east",PASS,
+Locator map,"Clarksdale ""about 23 miles east""",~23 mi E,23.5 mi,PASS,
+Sources,EoA Elaine massacre: 3 quoted passages (mostly sharecroppers...; to obtain better payments...; estimates ... five white people lost their lives),verbatim,found verbatim,PASS,"Source sentence continues 'during the Jim Crow era'; post ends quote at 'the area' (truncation, no ellipsis needed mid-sentence end)"
+Sources,"EoA Elaine: Sept 30 1919, about 100, Hoop Spur, 3 miles north, PFHUA, Oct 1 request, >500 troops Camp Pike, arrived morning Oct 2",as post,all found,PASS,
+Sources,"EoA Elaine: Oct 31 grand jury 122; by Nov 5 first 12 convicted, death; 65 plea deals up to 21 years",as post,all found,PASS,
+Sources,"EoA Elaine/Moore: released Jan 13, 1925 after pleading guilty to second-degree murder",as post,found (EoA Elaine page); applies to the six Moore defendants,PASS,"Post says 'The men'; the six Ware defendants were freed separately earlier, so 'the men' means the Moore six only"
+Sources,EoA Moore v. Dempsey: 6-2 decision,6 to 2,6-2 found,PASS,
+Sources,Cornell LII 261 U.S. 86: Holmes quote,verbatim,found verbatim,PASS,
+Sources,EoA Cotton Industry: 1933 plow-up payments; quote 'some owners chose to evict tenants rather than share payments',verbatim,found verbatim,PASS,
+Sources,"EoA STFU: July 1934, Poinsett County",as post,found,PASS,
+Sources,"EoA Lake View: dedicated 1938, one of three for Black farm families, 95 farms of 44 acres, purchase after trial rental",as post,found,PASS,
+Sources,EoA Phillips County: freed slaves became tenant farmers and sharecroppers; synthetic fabrics; soybeans,as post,found,PASS,"EoA places these 'after the war ended' (WWII); post also says pop peaked in 1950, supported by census counts on the same page"
+Sources,EH.Net Holley: first commercial pickers 1949; late 1960s nearly whole crop; mechanization <40% of handpicking decrease; migration accelerated mechanization,as post,found,PASS,
+Sources,"EoA Helena-West Helena: 1960s jobs quote; 1927/1937 floods, lumber market; 2005 vote, merged 2006",verbatim / as post,found verbatim,PASS,"Merger effective Jan 1, 2006"
+Sources,EoA Elaine (town): 2006 school consolidation with Marvell,as post,found,PASS,
+Sources,"Census C2010SR-01: Helena-West Helena -17.7%, 2nd; 'tightly clustered along the lower Mississippi River'",as post,found; table ranks micro areas only (Greenville MS -18.8% first),PASS,"Report ranks it 2nd among micro areas; no metro lost more than 11.3%, so 2nd among metro and micro combined also holds, but the report itself does not list a combined ranking. Quote refers to 'the five fastest-declining micro areas'"
+Sources,"ACHI infographic (image): 69% of births 2019, L&D closed 2020, median 6 -> 48 minutes 2019-2024, statewide median 16",as post,found in infographic image,PASS,'typical drive' = ACHI median minutes traveled
+Sources,Sheps Center REH list: Progressive Health of Helena converted 2023-12-05,"Dec 5, 2023",found,PASS,
+Sources,"Arkansas Advocate (States Newsroom, Jul 28 2026): REH 'reduced inpatient services in exchange for more federal funds'",as post,found,PASS,
+Sources,Arkansas Advocate via UALR (Oct 6 2025): 127 beds before purchase,127,found,PASS,
+Sources,UAMS Jun 25 2026: co-management pending Arkansas Department of Health approval; REH with two rural health clinics,as post,found,PASS,
+Sources,"Gresham v. Azar: 2014 expansion via private plans with state-paid premiums; >18,000 lost coverage, about 25%, five months; 80 hours; district court March 27, 2019; D.C. Cir. 2020",as post,found,PASS,
+Sources,Gresham v. Azar: 'first state' to require work,first state,NOT in the opinion,FAIL,"Claim not supported by the cited source (true or not, needs another citation)"
+Sources,Gresham v. Azar: 'work or volunteer',volunteer,"opinion says work or 'specified educational, job training, or job search activities' ('community engagement'); 'volunteer' not in the text",NOTE,wording looser than the source
+Sources,Gresham v. Azar: started June 2018 for 'some adults',June 2018,"June 1, 2018 for ages 30-49",PASS,
+Sources,"SCOTUS docket 20-38: April 18, 2022 judgments vacated, case to be dismissed as moot",as post,found,PASS,Typo in post: 'Supreme Courtset'
+Sources,"Governor of Arkansas Jun 26 2026: soft launch July 1, 2026; Jan 1, 2027; 80 hours work/volunteer/school; ages 19-64 in ARHOME; 30 days before suspension",as post,found,PASS,
+Sources,"Governor page: 'a federal law passed in 2025 requires states that expanded Medicaid to add work requirements by January 1, 2027'",as post,"page mentions only that new requirements 'from the One, Big, Beautiful Bill were signed into law'; no year, no expansion-state scope, no federal deadline",FAIL,Claim not supported by the cited source; needs a source for the federal law's scope and deadline
+Sources,"Library of Congress photo records (4 items): titles, dates, 'no known restrictions'",as post,loc.gov returned HTTP 403 to automated requests,NOT CHECKED,Open in a browser

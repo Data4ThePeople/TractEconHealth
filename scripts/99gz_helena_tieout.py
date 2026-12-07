@@ -58,7 +58,8 @@ NB = ["05077", "05095", "05123", "05035", "05041", "05017"]
 n20 = nhgis("ds210_1920", NB); n25 = nhgis("ds211_1925", NB)
 nd = 100 * n20["AB38003"] / n20["AB3R004"] - 100 * (n25["AB7N011"] + n25["AB7N012"]) / n25["AB7N010"]
 pd_ = 100 * x20["AB38003"] / x20["AB3R004"] - 100 * (x25["AB7N011"] + x25["AB7N012"]) / x25["AB7N010"]
-check("neighbors fell 1920-25 too (pts, Phillips minus neighbors within 1.5)", abs(pd_ - nd), 0, "by about the same amount", 1.5)
+check("neighbors 1920 %", 100 * n20["AB38003"] / n20["AB3R004"], 15, "Its six Delta neighbors fell at the same time, from 15% to 11%")
+check("neighbors 1925 %", 100 * (n25["AB7N011"] + n25["AB7N012"]) / n25["AB7N010"], 11, None)
 x35 = nhgis("ds213_1935", [F]); n35 = nhgis("ds213_1935", NB); a35 = nhgis("ds213_1935", state="05"); m35 = nhgis("ds213_1935", ["28027", "28143"])
 own35 = lambda d: 100 * (d["ACIJ006"] + d["ACIJ007"]) / sum(d[f"ACIJ{i:03d}"] for i in range(6, 11))
 check("1935 Phillips (chart alt)", own35(x35), 12, "to 12% and 11% in 1935")
