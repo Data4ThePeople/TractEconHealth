@@ -42,3 +42,9 @@ https://www.data4thepeople.com/p/spotlight-mcdowell-county
 
 #DataJournalism #WestVirginia #Appalachia #Coal #PublicHealth
 ```
+
+First comment (216 characters, Eric's text):
+
+```
+LinkedIn suppresses posts with external links. Let's fight back against this with likes and comments to get Data 4 The People's work on more people's feeds. If you appreciate our work, please like or comment. Thanks!
+```
