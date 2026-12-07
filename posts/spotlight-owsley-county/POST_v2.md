@@ -129,7 +129,7 @@ A federal law passed in 2025 requires states to tie Medicaid expansion coverage 
 
 In Owsley, 57% of adults ages 25 to 54 had a job in 2020-2024, compared with 76% in Kentucky ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). We do not know how many adults here without a job would qualify for an exemption.
 
-Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)).
+Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)). A Harvard study found that more than 95% of the people the rule targeted appeared to meet it or qualify for an exemption, and found no significant change in employment. The authors wrote that lack of awareness and confusion about reporting were common and may explain why thousands lost coverage anyway ([Sommers et al., New England Journal of Medicine, 2019](https://www.nejm.org/doi/full/10.1056/NEJMsr1901772)).
 
 For most of a century, a federal rule set what Owsley's farms could grow. Today, the largest single source of money for residents' care is Medicaid, and its rules change on Jan. 1, 2027.
 
