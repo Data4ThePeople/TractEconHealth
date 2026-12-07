@@ -75,7 +75,7 @@ In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 (
 
 The largest single loss came at Gary. In March 1982, U.S. Steel laid off about 550 miners there. By the end of that year, it had closed all of its mines in McDowell County, and Gary's unemployment rate neared 90% in March 1983 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). From 1980 to 1990, the county lost 29% of its people, its largest percentage drop of any decade ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)).
 
-With most of the mining jobs gone, the money that kept the county going had to come from somewhere else.
+As the mining jobs went, the makeup of the county's income changed.
 
 ## Paychecks give way to government payments
 
@@ -96,7 +96,7 @@ The jobs that were left kept thinning out, and so did the towns.
 
 On July 8, 2001, the Tug Fork reached 19.77 feet. On May 2, 2002, it crested at a record 22.10 feet. The 2002 floods and related weather killed four people ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). McDowell was named in federal disaster declarations both years ([FEMA, DR-1378](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%201378%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54'); [FEMA, DR-1410](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%201410%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54')). From 2000 to 2010, the county's population fell 19% and its housing units fell 17% ([Census API](https://api.census.gov/data/2010/dec/sf1)). No source we read ties that drop to the floods.
 
-Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2020, 52% fewer ([NHGIS (IPUMS)](https://www.nhgis.org/)). In the 2020 census, 20% of homes in the five tracts stood empty, up from 16% in 1990 ([Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl); [NHGIS (IPUMS)](https://www.nhgis.org/)). The Census Bureau's survey puts the share at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the true share is likely closer to one in five than one in three.
+Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2020, 52% fewer ([NHGIS (IPUMS)](https://www.nhgis.org/)). In the 2020 census, 20% of homes in the five tracts stood empty, up from 16% in 1990 ([Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl); [NHGIS (IPUMS)](https://www.nhgis.org/)). The Census Bureau's survey puts the share at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the survey figure may overstate how many homes stand empty.
 
 In January 2016, Walmart closed its store in Kimball as part of 269 closings across the company. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)).
 
@@ -113,9 +113,7 @@ From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to 
 ![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. McDowell County rises from 45 in 2003 to 165 in 2021. The middle U.S. county rises from about 7 to 25.](images/04-overdose.png)
 *These are CDC model estimates for the whole county.*
 
-The heavy pill shipments and the short life spans came after decades of job loss. The timing lines up, but no source we read connects them directly.
-
-With so few jobs, most residents' health care is paid for by public programs.
+That leads to the question of who pays for their care.
 
 ## Who pays for care
 
@@ -126,13 +124,15 @@ West Virginia expanded Medicaid to low-income adults in 2014 ([KFF, Status of St
 ![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
 *The five tracts' figure has a margin of error of about 8 points.*
 
-A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work starting Jan. 1, 2027, with exemptions for some groups ([KFF, 2025](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)). The rule applies to adults covered through the expansion. Census data cannot tell us how many adults here are in that group, or how many would qualify for an exemption. In a place where government payments are most of the income and Medicaid covers about half of working-age adults, the answer will matter.
+A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work starting Jan. 1, 2027, with exemptions for some groups ([KFF, 2025](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)). The rule applies to adults covered through the expansion. Census data cannot tell us how many adults here are in that group, or how many would qualify for an exemption.
 
 ## Still here
 
 ::: spacer 5px
 
 The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak. On Feb. 15, 2025, the Tug Fork again crested at 22.10 feet, and three people in McDowell County died ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577); [FEMA, DR-4861](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204861%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54')).
+
+McDowell was built to mine coal. In 2022, the county had 823 mining jobs, down from 9,523 in 1976. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
 
 ::: divider
 
