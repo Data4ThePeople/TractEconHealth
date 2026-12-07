@@ -124,8 +124,6 @@ West Virginia expanded Medicaid to low-income adults in 2014 ([KFF, Status of St
 ![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
 *The five tracts' figure has a margin of error of about 8 points.*
 
-A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work starting Jan. 1, 2027, with exemptions for some groups ([KFF, 2025](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)). The rule applies to adults covered through the expansion. Census data cannot tell us how many adults here are in that group, or how many would qualify for an exemption.
-
 ## Still here
 
 ::: spacer 5px
@@ -133,6 +131,18 @@ A federal law passed in 2025 requires states to tie Medicaid expansion coverage 
 The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak.
 
 McDowell was built to mine coal. In 2022, the county had 823 mining jobs, down from 9,523 in 1976. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
+
+## What the 2027 work rules could mean here
+
+::: spacer 5px
+
+A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work ([KFF, 2025](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)). In West Virginia, the rule starts Jan. 1, 2027. Some Medicaid members ages 19 to 64 must complete at least 80 hours a month of work or approved community activities, unless they are exempt. People already on Medicaid face the rule at their next renewal, starting with renewals due in March 2027 ([West Virginia Bureau for Medical Services](https://bms.wv.gov/new-medicaid-rules-are-coming)). The state will also check eligibility every six months instead of once a year. People who are exempt include parents caring for children 13 and under, people who are pregnant, disabled or medically frail, and people with a substance use disorder ([Mountain State Spotlight, Aug. 27, 2025](https://mountainstatespotlight.org/2025/08/27/medicaid-cuts-timeline/)).
+
+Statewide, nearly 160,000 adults are covered through the expansion. Based on estimates from the state's Department of Human Services, about 40,000 of them, 25%, are at risk of losing coverage because state records do not show that they already meet the rule or have an exemption ([West Virginia Center on Budget & Policy, Nov. 10, 2026](https://wvpolicy.org/medicaid-changes-are-coming-hr-1-and-what-it-means-for-west-virginians/)). KFF estimated that nearly 55,000 West Virginians will lose Medicaid over the next decade ([Mountain State Spotlight, Aug. 27, 2025](https://mountainstatespotlight.org/2025/08/27/medicaid-cuts-timeline/)).
+
+Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)).
+
+Census data cannot tell us how many adults in the five tracts are covered through the expansion, or how many already work or would be exempt. But 53% of working-age adults here have Medicaid or other public coverage based on income, compared with 24% across West Virginia. That means any coverage losses from the new rule could reach a larger share of this community than of the state as a whole.
 
 ::: divider
 
