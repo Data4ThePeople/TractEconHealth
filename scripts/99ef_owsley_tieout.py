@@ -30,6 +30,7 @@ PI = {f: bea("CAINC30", f, 10) for f in ("21189", "21000", "00000")}
 TR = {f: bea("CAINC30", f, 50) for f in ("21189", "21000", "00000")}
 share = lambda f, y: 100 * TR[f][y] / PI[f][y]
 for y, e in ((1969, 34), (1990, 48), (2004, 50), (2014, 59), (2025, 64)): chk(f"Owsley transfers share {y} (%)", e, share("21189", y), 0.5)
+for y, e in ((2013, 54), (2019, 59), (2020, 65)): chk(f"Owsley transfers share {y} (%) (jumps in 2014 and 2020)", e, share("21189", y), 0.5)
 for f, nm, pairs in (("21000", "Kentucky", ((1969, 10), (2025, 27))), ("00000", "U.S.", ((1969, 8), (2025, 19)))):
     for y, e in pairs: chk(f"{nm} transfers share {y} (%)", e, share(f, y), 0.5)
 CR = bea("CAINC45", "21189", 60)
@@ -80,6 +81,14 @@ for nm, geo, w, exp in (("Owsley", "county:189", "state:21", (57, 8, 57)), ("Ken
     chk(f"{nm} Medicaid 19-64 (%)", exp[0], 100 * sum(a[v] for v in med_n) / sum(a[v] for v in med_d), 0.5)
     chk(f"{nm} uninsured 19-64 (%)", exp[1], 100 * sum(a[v] for v in uni_n) / sum(a[v] for v in uni_d), 0.5)
     chk(f"{nm} employed 25-54 (%)", exp[2], 100 * sum(b[v] for v in job_n) / sum(b[v] for v in job_d), 0.5)
+
+# Key measures fixes from the independent tie-out: published county median and PLACES 2024 U.S. values
+km = pd.read_csv(ROOT / "analysis/spotlight/key_measures.csv"); km = km[km.cand_id == "R004"].set_index("measure")
+cm = acs(["B19013_001E"], "county:189", "state:21")["B19013_001E"]
+chk("Owsley median household income, B19013 ($)", 22188, cm, 0.5)
+chk("Median as % of U.S. B19013 (%)", 27, 100 * cm / km.loc["Median household income", "us_value"], 0.5)
+for lab, e in (("Fair or poor health (%)", 19), ("Diabetes (%)", 12), ("High blood pressure (%)", 33), ("Frequent mental distress (%)", 17)):
+    chk(f"U.S. {lab} PLACES 2024 (table)", e, km.loc[lab, "us_value"], 0.5)
 
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")

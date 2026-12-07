@@ -53,8 +53,8 @@ for s, c, nm in ((e, INK_DIM, "Earnings from all work\nlocated in the county"), 
     for y in (1990, 2014, 2022):
         ax.plot([y], [s[y]], marker="o", ms=6, color=c, mec=SURFACE, mew=1.5)
         earn = nm.startswith("Earn")
-        off = {(True, 1990): (0, 8), (False, 1990): (0, -16), (True, 2014): (14, -16), (False, 2014): (-30, 4),
-               (True, 2022): (0, -18), (False, 2022): (-34, 0)}[(earn, y)]
+        off = {(True, 1990): (-22, 8), (False, 1990): (0, -16), (True, 2014): (14, -16), (False, 2014): (-30, 4),
+               (True, 2022): (0, -24), (False, 2022): (-34, 0)}[(earn, y)]
         ax.annotate(f"${s[y]:.1f}M", (y, s[y]), xytext=off, textcoords="offset points", ha="center", color=INK, fontsize=9.5)
     ax.annotate(nm, (2022, s[2022]), xytext=(12, 0), textcoords="offset points", va="center", color=c, fontsize=10, annotation_clip=False)
 ax.set_xlim(1966, 2024); ax.set_ylim(0, 60); ax.set_xticks(range(1970, 2021, 10))

@@ -4,6 +4,9 @@ Owsley transfers share 1990 (%),48.0,47.865,True
 Owsley transfers share 2004 (%),50.0,49.903,True
 Owsley transfers share 2014 (%),59.0,58.775,True
 Owsley transfers share 2025 (%),64.0,64.322,True
+Owsley transfers share 2013 (%) (jumps in 2014 and 2020),54.0,54.391,True
+Owsley transfers share 2019 (%) (jumps in 2014 and 2020),59.0,58.871,True
+Owsley transfers share 2020 (%) (jumps in 2014 and 2020),65.0,64.604,True
 Kentucky transfers share 1969 (%),10.0,9.721,True
 Kentucky transfers share 2025 (%),27.0,26.826,True
 U.S. transfers share 1969 (%),8.0,7.877,True
@@ -57,3 +60,9 @@ Kentucky employed 25-54 (%),76.0,75.957,True
 U.S. Medicaid 19-64 (%),16.0,15.833,True
 U.S. uninsured 19-64 (%),12.0,11.746,True
 U.S. employed 25-54 (%),79.0,79.493,True
+"Owsley median household income, B19013 ($)",22188.0,22188.0,True
+Median as % of U.S. B19013 (%),27.0,27.483,True
+U.S. Fair or poor health (%) PLACES 2024 (table),19.0,19.158,True
+U.S. Diabetes (%) PLACES 2024 (table),12.0,12.076,True
+U.S. High blood pressure (%) PLACES 2024 (table),33.0,32.941,True
+U.S. Frequent mental distress (%) PLACES 2024 (table),17.0,17.016,True

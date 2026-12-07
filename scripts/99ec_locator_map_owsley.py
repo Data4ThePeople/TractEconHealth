@@ -43,8 +43,8 @@ rd.plot(ax=ax, color=INK, lw=1.4)
 town.plot(ax=ax, color=INK, lw=0)
 ax.set_xlim(frame.bounds[0], frame.bounds[2]); ax.set_ylim(frame.bounds[1], frame.bounds[3]); ax.set_axis_off()
 c = town.union_all().centroid
-ax.annotate("Booneville", (c.x, c.y), xytext=(c.x + 6500, c.y + 3500), color=INK, fontsize=11, fontweight="bold",
-            arrowprops=dict(arrowstyle="-", color=INK_DIM, lw=1))
+ax.annotate("Booneville", (c.x, c.y), xytext=(c.x + 300, c.y + 1700), ha="center", va="bottom", color=INK,
+            fontsize=11, fontweight="bold")
 for _, r in nb.iterrows():
     p = r.geometry.intersection(frame).representative_point()
     ax.annotate(r.NAME, (p.x, p.y), ha="center", va="center", color=INK_DIM, fontsize=9.5)
