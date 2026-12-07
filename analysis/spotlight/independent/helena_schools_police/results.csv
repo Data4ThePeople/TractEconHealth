@@ -1,0 +1,48 @@
+item,post_value,your_value,result
+Elaine schools merged with Marvell in 2006 (EOA Elaine),2006,"EOA: ""In 2006, the Elaine school system was consolidated with the Marvell (Phillips County) schools."" CCD: Elaine LEA 0505740 schools listed closed in fall 2006; Lucilia Wood Elem reappears under Marvell LEA",pass
+Helena and West Helena combined 2006 after 2005 vote (EOA),2005 vote / 2006,"EOA: voted in 2005; new city replaced predecessors Jan 1, 2006",pass
+Chart 10 subtitle: cities merged January 1 2006,"Jan 1, 2006","EOA: January 1, 2006",pass
+Elaine High School last listed for 2005-06,2005-06,"Last year with students: fall 2005 (145). Still listed in fall 2006 with status 2 (closed), enrollment -2",pass (note wording)
+Elaine elementary last listed for 2008-09,2008-09,"Lucilia Wood Elem last with students fall 2008 (93); listed closed (status 2) fall 2009",pass (note wording)
+District's only schools in Marvell since then,Marvell only,"Fall 2009-2023: only Marvell High and Marvell Primary (later Marvell-Elaine) with students",pass
+Lake View sued in 1992,1992,EOA: 1992,pass
+Lake View suit: unequal and not enough,inequitable and inadequate,EOA: inequitable and inadequate,pass
+EOA quote verbatim,"""Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District""",Identical sentence on EOA page,pass
+Lake View consolidation effective July 1 2004 (Wikipedia),"July 1, 2004","Wikipedia: ""On July 1, 2004, the district was consolidated into the Barton-Lexa School District."" CCD: Lake View schools listed under Barton-Lexa LEA from fall 2004",pass (see wording note on EOA order)
+Students fall 1986,7641,7641,pass
+Students fall 2023,2698,2698,pass
+Change 1986-2023,65% fewer,-64.7%,pass
+Enrollment change 1990-2020,-55%,6925 to 3107 = -55.1%,pass
+County population change 1990-2020,-43%,"28,838 (1990 census; CO-99-8 revised base 28,830) to 16,568 (2020 census) = -42.5%",pass (1990 count not from Census API; from Census CO-99-8 file + known count)
+HWH district students 1986,4759,4759,pass
+HWH district students 2023,977,977,pass
+HWH district schools 1986,9,9 (includes Jefferson Kindergarten),pass (note)
+HWH district schools 2023,2,2 (Central High; J.F. Wahl Elem),pass
+KIPP Delta opened in Helena 2002,2002,First listed fall 2002 (status 3 = new),pass
+KIPP students 2002 (alt text),69,69,pass
+KIPP about 1000 mid-2010s (alt text),about 1000,"939-1009 in 2012-2016 (peak 1009 in 2015)",pass
+KIPP Helena students 2023,869,869 (Phillips County KIPP schools only; KIPP Delta statewide 1307),pass (wording note)
+Chart 09 title/labels/lines,65%; 7641; 4759; 2698; 977; 869,match my series by eye,pass
+Helena+West Helena officers 1990s range,28 to 39,28 (1990) to 39 (1992/1995),pass*
+Merged dept officers 2009,40,40,pass*
+Merged dept officers 2015,14,14,pass*
+Officers 2023 and 2024,11 and 11,11 and 11,pass*
+Officers per 1000 2024,1.3,1.31 (11 / 8404 FBI pop),pass*
+Officers per 1000 1990s,about 2,1.63-2.29; mean 2.05,pass*
+Alt 10: 1985,30,30,pass*
+Alt 10: 1995,39,39,pass*
+Alt 10: 2005,22,22,pass*
+Alt 10: 2006,29,29 (AR0540200),pass*
+Alt 10: 2012,32,32,pass*
+Alt 10: 2019,13,13,pass*
+Chart 10 bars all years,see chart,match my series by eye,pass*
+ORI match by population 2000,"6,323 and 8,689","FBI pop 6323 (AR0540100) and 8689 (AR0540200); census 2000 Helena 6323, West Helena 8689",pass* (census side independently downloaded)
+ORI match by population 2010,"12,282","FBI pop 12282 (AR0540100); census 2010 Helena-West Helena 12282",pass* (census side independently downloaded)
+FBI rate field consistency,n/a,(officers+civilians)/pop*1000 equals FBI rate field every year,pass*
+AR0540300 identity (DATASETS implies Elaine),Elaine (implied),"FBI pop 2010 = 1186 = Marvell census 2010; Elaine 2010 = 636. AR0540300 looks like Marvell",note (not in post)
+Four patrol officers fired Feb 2024 (WREG),four patrol officers,"WREG Feb 7 2024: ""Four Helena-West Helena patrolmen were fired Tuesday""",pass
+Fired by the police chief,the police chief fired,"WREG quotes Chief Vincent Bell but does not say who fired them; ASP says HWHPD terminated four officers",note
+Seven patrol officers left,seven,"""This takes the Helena-West Helena Police Department down to seven patrol officers""",pass
+Arrest in December 2023,Dec 2023,"WREG: Dec 19 (no year); ASP: December 19, 2023",pass
+Dept asked ASP to investigate use of force (ASP Feb 16 2024),as stated,ASP release Feb 16 2024: HWHPD requested ASP CID investigate alleged use of force incident Dec 19 2023,pass
+NOTE pass*,,,"Computed from copies of the cached FBI files data/raw/fbi_pe (not independently downloaded; FBI API demo key returned 429 with retry-after ~7 hours)"

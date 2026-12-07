@@ -34,13 +34,13 @@ fig.savefig(OUT / "09-schools.png"); plt.close(fig)
 P = pd.read_csv(A / "police_helena.csv")
 fig, ax = plt.subplots(figsize=(10, 6.2)); fig.subplots_adjust(top=0.80, bottom=0.12, left=0.08, right=0.97)
 ax.bar(P.year, P.officers, color=[BLUE if y < 2006 else MAGENTA for y in P.year], width=0.75)
-for y in (1995, 2009, 2024):
+for y in (1995, 2009, 2024):  # labeled bars
     v = int(P.set_index("year").officers[y]); ax.annotate(str(v), (y, v), xytext=(0, 4), textcoords="offset points", ha="center", color=INK, fontsize=10)
 ax.annotate("Helena and West Helena\npolice departments, added together", (1995, 44), ha="center", color=BLUE, fontsize=10)
 ax.annotate("Helena-West Helena\npolice department", (2015, 44), ha="center", color=MAGENTA, fontsize=10)
 ax.axvline(2005.5, color=GRID, lw=1, ls=":")
 ax.set_ylim(0, 50); ax.set_xlim(1984, 2025.5)
-titleblock(fig, "Police officers fell from 40 in 2009 to 11 in 2024",
+titleblock(fig, "Police officers: 29 to 40 a year in 2006-2012, 11 in 2024",
            "Full-time sworn officers each department reported to the FBI as of October 31.\n"
            "The two cities merged on January 1, 2006.")
 credit(fig, "Source: FBI Uniform Crime Reporting Program, police employee data, via the Crime Data Explorer.")

@@ -239,12 +239,12 @@ check("HWH district students 1986", tot(c86, "0507680"), 4759, "4,759 students i
 check("HWH district schools 1986", sum(r["leaid"] == "0507680" for r in c86), 9, "in nine schools", 0)
 check("HWH district students 2023", tot(c23, "0507680"), 977, "977 students in two", 0)
 check("HWH district schools 2023", sum(r["leaid"] == "0507680" for r in c23), 2, "977 students in two", 0)
-check("KIPP students 2023", tot(c23, "0500062"), 869, "had 869 students in 2023", 0)
+check("KIPP students 2023 (Helena schools)", tot(c23, "0500062"), 869, "had 869 students in its Helena schools in 2023", 0)
 check("KIPP first year 2002", min(y for y in range(1986, 2024) if any(r["leaid"] == "0500062" for r in ccd(y))), 2002, "opened in Helena in 2002", 0)
 check("KIPP 2002 students (alt text)", tot(ccd(2002), "0500062"), 69, "from 69 students in 2002", 0)
 el = {y: [r for r in ccd(y) if str(r.get("city_location") or "").upper() == "ELAINE"] for y in range(2002, 2024)}
-check("Elaine High last year 2005", max(y for y, rs in el.items() if any("HIGH" in r["school_name"].upper() for r in rs)), 2005, "Elaine High School is last listed", 0)
-check("Elaine elementary last year 2008", max(y for y, rs in el.items() if rs), 2008, "elementary school for 2008-09", 0)
+check("Elaine High last year 2005", max(y for y, rs in el.items() if any("HIGH" in r["school_name"].upper() for r in rs)), 2005, "Elaine High School last reported students", 0)
+check("Elaine elementary last year 2008", max(y for y, rs in el.items() if rs), 2008, "elementary school in 2008-09", 0)
 check("Marvell-Elaine schools all in Marvell 2009-2023", all(str(r.get("city_location")).upper() == "MARVELL" for y in range(2009, 2024) for r in ccd(y) if r["leaid"] == "0509510"), True)
 FB = {o: _json.loads((RAW / f"fbi_pe/{o}.json").read_text()) for o in ("AR0540100", "AR0540200")}
 def off(y):
@@ -255,6 +255,8 @@ check("West Helena 2000 FBI pop = census West Helena 2000", FB["AR0540200"]["pop
 check("HWH 2010 FBI pop = census 2010", FB["AR0540100"]["populations"]["Participated Population"]["2010"], 12282, None, 0)
 check("1990s officers min", min(off(y) for y in range(1990, 2000)), 28, "28 to 39 full-time officers", 0)
 check("1990s officers max", max(off(y) for y in range(1990, 2000)), 39, "28 to 39 full-time officers", 0)
+check("officers 2006-2012 min", min(off(y) for y in range(2006, 2013)), 29, "reported 29 to 40 officers each year", 0)
+check("officers 2006-2012 max", max(off(y) for y in range(2006, 2013)), 40, "reported 29 to 40 officers each year", 0)
 for y, v in ((2009, 40), (2015, 14), (2023, 11), (2024, 11), (1985, 30), (1995, 39), (2005, 22), (2006, 29), (2012, 32), (2019, 13)):
     check(f"officers {y}", off(y), v, None, 0)
 check("officers per 1,000 2024", 1000 * off(2024) / popf(2024), 1.3, "1.3 officers for every 1,000 residents", 0.05)

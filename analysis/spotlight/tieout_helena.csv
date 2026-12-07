@@ -95,17 +95,19 @@ HWH district students 1986,4759,4759,"4,759 students in nine schools",True,True
 HWH district schools 1986,9,9,in nine schools,True,True
 HWH district students 2023,977,977,977 students in two,True,True
 HWH district schools 2023,2,2,977 students in two,True,True
-KIPP students 2023,869,869,had 869 students in 2023,True,True
+KIPP students 2023 (Helena schools),869,869,had 869 students in its Helena schools in 2023,True,True
 KIPP first year 2002,2002,2002,opened in Helena in 2002,True,True
 KIPP 2002 students (alt text),69,69,from 69 students in 2002,True,True
-Elaine High last year 2005,2005,2005,Elaine High School is last listed,True,True
-Elaine elementary last year 2008,2008,2008,elementary school for 2008-09,True,True
+Elaine High last year 2005,2005,2005,Elaine High School last reported students,True,True
+Elaine elementary last year 2008,2008,2008,elementary school in 2008-09,True,True
 Marvell-Elaine schools all in Marvell 2009-2023,1,True,,,True
 Helena 2000 FBI pop = census Helena 2000,6323,6323,,,True
 West Helena 2000 FBI pop = census West Helena 2000,8689,8689,,,True
 HWH 2010 FBI pop = census 2010,12282,12282,,,True
 1990s officers min,28,28,28 to 39 full-time officers,True,True
 1990s officers max,39,39,28 to 39 full-time officers,True,True
+officers 2006-2012 min,29,29,reported 29 to 40 officers each year,True,True
+officers 2006-2012 max,40,40,reported 29 to 40 officers each year,True,True
 officers 2009,40,40,,,True
 officers 2015,14,14,,,True
 officers 2023,11,11,,,True
