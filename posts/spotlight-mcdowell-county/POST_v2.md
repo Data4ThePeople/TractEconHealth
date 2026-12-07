@@ -1,7 +1,7 @@
 ---
-title: "McDowell County: Coal, U.S. Steel, Floods and the Pills That Came After"
-prismic_label: "McDowell County: Coal, U.S. Steel, Floods and the Pills That Came After"
-subtitle: How the coal camps of McDowell County, West Virginia, went from the nation's leading coal-producing county to one of the poorest and least healthy places in the country, one cut at a time.
+title: "McDowell County Kept Mining Coal After the Jobs Left. Now Medicaid Covers Half Its Working-Age Adults."
+prismic_label: "McDowell County Kept Mining Coal After the Jobs Left. Now Medicaid Covers Half Its Working-Age Adults."
+subtitle: How the coal camps of McDowell County, West Virginia, went from the nation's leading coal-producing county to one of the poorest and least healthy places in the country.
 slug: spotlight-mcdowell-county
 date:
 time:
@@ -94,7 +94,7 @@ The jobs that were left kept thinning out, and so did the towns.
 
 ::: spacer 5px
 
-On July 8, 2001, the Tug Fork reached 19.77 feet. On May 2, 2002, it crested at a record 22.10 feet. The 2002 floods and related weather killed four people ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). McDowell was named in federal disaster declarations both years ([FEMA, DR-1378](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%201378%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54'); [FEMA, DR-1410](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%201410%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54')). From 2000 to 2010, the county's population fell 19% and its housing units fell 17% ([Census API](https://api.census.gov/data/2010/dec/sf1)). No source we read ties that drop to the floods.
+From 2000 to 2010, the county's population fell 19% and its housing units fell 17% ([Census API](https://api.census.gov/data/2010/dec/sf1)).
 
 Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2020, 52% fewer ([NHGIS (IPUMS)](https://www.nhgis.org/)). In the 2020 census, 20% of homes in the five tracts stood empty, up from 16% in 1990 ([Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl); [NHGIS (IPUMS)](https://www.nhgis.org/)). The Census Bureau's survey puts the share at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the survey figure may overstate how many homes stand empty.
 
@@ -130,7 +130,7 @@ A federal law passed in 2025 requires states to tie Medicaid expansion coverage 
 
 ::: spacer 5px
 
-The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak. On Feb. 15, 2025, the Tug Fork again crested at 22.10 feet, and three people in McDowell County died ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577); [FEMA, DR-4861](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204861%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54')).
+The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak.
 
 McDowell was built to mine coal. In 2022, the county had 823 mining jobs, down from 9,523 in 1976. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
 
