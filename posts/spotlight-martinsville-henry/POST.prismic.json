@@ -715,11 +715,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "From 1990 to 2025, U.S. apparel jobs fell 91% and textile mill jobs fell 83%. Furniture jobs peaked in 2000 and then fell 50% by 2025. All U.S. manufacturing jobs fell 29% over the same years (U.S. Bureau of Labor Statistics, Current Employment Statistics).",
+            "text": "From 1990 to 2025, U.S. apparel jobs fell 91% and textile mill jobs fell 83%. Furniture jobs fell 44% from 1990 to 2025, and 50% from their peak in 2000. All U.S. manufacturing jobs fell 29% over the same years (U.S. Bureau of Labor Statistics, Current Employment Statistics).",
             "spans": [
               {
-                "start": 193,
-                "end": 255,
+                "start": 212,
+                "end": 274,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -857,11 +857,21 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "From 2009 to 2025, the number of unemployed people fell by 3,537. But the number of people working did not go up. It fell by 2,407, or 9%. The labor force fell by 5,944, or 18%. The drop in the unemployment rate came from a smaller labor force, not from more people working. Compared with 1990, 32% fewer people in Martinsville and Henry County were working in 2025 (U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics).",
+            "text": "From 2009 to 2025, the number of unemployed people fell by 3,537. But the number of people working did not go up. It fell by 2,407, or 9%. The labor force fell by 5,944, or 18%. The drop in the unemployment rate came from a smaller labor force, not from more people working. Compared with 1990, 32% fewer people in Martinsville and Henry County were working in 2025 (U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics, Martinsville; Henry County).",
             "spans": [
               {
                 "start": 367,
-                "end": 434,
+                "end": 448,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.bls.gov/timeseries/LAUCN516900000000003",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 450,
+                "end": 462,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -874,11 +884,11 @@
           },
           {
             "type": "paragraph",
-            "text": "The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2012, the survey put unemployment at 15%. In 2020-2024, it put the rate at 4%, below the U.S. rate of 5%. Over those years, the number of people 16 and older fell 13%, and the labor force fell 15%. The number of people working stayed about the same. Today, about 51% of people 16 and older in the tracts are in the labor force, and about 49% are working. For the country, those shares are 63% and 60% (Census Bureau, American Community Survey, table B23025).",
+            "text": "The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2012, the survey put unemployment at 15%. In 2020-2024, it put the rate at 4%, below the U.S. rate of 5%. Over those years, the number of people 16 and older fell 13%, and the labor force fell 15%. The number of people working fell slightly, by about 3%, a change within the survey's margin of error. Today, about 51% of people 16 and older in the tracts are in the labor force, and about 49% are working. For the country, those shares are 63% and 60% (Census Bureau, American Community Survey, table B23025).",
             "spans": [
               {
-                "start": 481,
-                "end": 535,
+                "start": 532,
+                "end": 586,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1493,11 +1503,11 @@
           },
           {
             "type": "paragraph",
-            "text": "A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work. In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older (Virginia Department of Medical Assistance Services).",
+            "text": "A new federal law requires states to tie Medicaid expansion coverage to work. In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older (Virginia Department of Medical Assistance Services).",
             "spans": [
               {
-                "start": 687,
-                "end": 737,
+                "start": 676,
+                "end": 726,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1838,7 +1848,7 @@
           },
           {
             "type": "list-item",
-            "text": "History. Company dates and the Walker quote are from Stokes's 2015 Virginia Tech dissertation, which cites local news reports. DuPont's dates are from the EPA's statement of basis for the plant site.",
+            "text": "History. Company dates and the Walker quote are from Stokes's 2015 Virginia Tech dissertation, which cites the Bassett Historical Center and other published sources. DuPont's dates are from the EPA's statement of basis for the plant site.",
             "spans": [
               {
                 "start": 0,
