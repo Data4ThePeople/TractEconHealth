@@ -70,11 +70,11 @@ That was the high point. From then on, the county's coal business needed fewer o
 
 After 1950, the state encyclopedia says, machines in the mines led to widespread job losses ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). Coal output fell too. State mine records show McDowell's output fell 28% in one year, from 20.24 million tons in 1957 to 14.57 million tons in 1958 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx)). The county lost people in every census after 1950. From 1950 to 1970, its population fell by about half, to 50,666 ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
 
-![Sepia photo from 1908 of a large coal-loading machine sitting on bare ground outside a mine in Gary, West Virginia. It has gears, chain-driven wheels and a toothed scoop at the front, with a conveyor running out the back. A worker stands at the right edge, and a stone wall and hillside are behind.](images/photo-1908-gary-loader.jpg)
-*A coal-loading machine in Gary, 1908. Lewis Hine's caption reads: "Machine used in Gary W. Va. mine that digs the coal and loads it on the car. With it 3 men can do the work of 50 in the old way. Yet they use boys to drive and trap." Hine photographed child labor for the National Child Labor Committee ([Library of Congress](https://www.loc.gov/pictures/item/ncl2004000098/)).*
-
 ![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.](images/01b-county-population.png)
 *Whole county, not just the five tracts in this story.*
+
+![Sepia photo from 1908 of a large coal-loading machine sitting on bare ground outside a mine in Gary, West Virginia. It has gears, chain-driven wheels and a toothed scoop at the front, with a conveyor running out the back. A worker stands at the right edge, and a stone wall and hillside are behind.](images/photo-1908-gary-loader.jpg)
+*A coal-loading machine in Gary, 1908. Lewis Hine's caption reads: "Machine used in Gary W. Va. mine that digs the coal and loads it on the car. With it 3 men can do the work of 50 in the old way. Yet they use boys to drive and trap." Hine photographed child labor for the National Child Labor Committee ([Library of Congress](https://www.loc.gov/pictures/item/ncl2004000098/)).*
 
 In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). Then the jobs fell much faster than the coal. From 1980 to 1990, the coal mined in the county fell 21%, from 9.2 million tons to 7.3 million. Mining jobs fell 78%, from 7,601 to 1,676 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx); [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows coal mined and mining jobs over time.
 
@@ -83,7 +83,9 @@ In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 (
 
 The largest single loss came at Gary. In March 1982, U.S. Steel laid off about 550 miners there. By the end of that year, it had closed all of its mines in McDowell County, and Gary's unemployment rate neared 90% in March 1983 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner [is it still open today?  if so state that, but tell us how many miners work there... "it now runs on a fraction of the labor it used to" something like that with data] ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). 
 
-[add a section header here]
+## Why steel needed less of McDowell's coal
+
+::: spacer 5px
 
 Why did U.S. Steel stop needing so much of this coal? The sources we read point to three changes.
 
@@ -114,7 +116,7 @@ In 1981, wages and salaries from jobs in the county made up 64% of all personal 
 ![Line chart titled "In the 1980s, government payments passed wages in McDowell's income." Share of personal income in McDowell County. Wages and salaries from jobs in the county: 74% in 1969, 64% in 1981, 39% in 1989 and 35% in 2025. Government payments to people: 19% in 1969, 31% in 1981, 40% in 1989 and 55% in 2025. A dashed line shows the U.S. share of income from government payments, 19% in 2025.](images/03-income.png)
 *Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, disability, food aid and other benefits.*
 
-In 2025, government payments made up 55% of the county's personal income, compared with 19% for the country ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). In the five tracts, 54% of households get Social Security, compared with 31% nationwide. And 18% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The share of people with low incomes, meaning below 200% of the poverty line, has stayed near two in three since 1990. [what percent of the people here are 65+? tghere is a story about the social security cuts here as well which we can work into the end]
+In 2025, government payments made up 55% of the county's personal income, compared with 19% for the country ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). In the five tracts, 54% of households get Social Security, compared with 31% nationwide. And 18% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The share of people with low incomes, meaning below 200% of the poverty line, has stayed near two in three since 1990. A quarter of the people in the five tracts are 65 or older, compared with 17% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)).
 
 The jobs that were left kept thinning out, and so did the towns.
 
@@ -140,7 +142,7 @@ The Census Bureau's survey puts the share of empty homes at 33% for 2020-2024, a
 
 In 2016, Walmart closed its store in Kimball. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)).
 
-[can you do a quick search of how many SNAP accessible full grocery stores are left in the county / 5 census tracts? this is a natural transition here to discuss foodf access before health especially as you brought up walmart]
+Today, three supermarkets in McDowell County accept SNAP, the federal food aid program: two in Welch and one in War. Only the War store is inside the five tracts. Two smaller grocery stores, in Bradshaw and near Iaeger, also take SNAP. From the center of Iaeger, the nearest supermarket is about 11 miles away in a straight line, in neighboring Mingo County ([USDA SNAP Retailer Locator](https://www.fns.usda.gov/snap/retailer/historical-data)).
 
 ## Health
 
@@ -167,21 +169,23 @@ West Virginia expanded Medicaid to low-income adults in 2014 ([KFF State Health 
 ![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
 *The five tracts' figure has a margin of error of about 8 points.*
 
-## McDowell is a case study on what happens to a purpose built town when America no longer needs it
+A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work. In West Virginia, the rule starts Jan. 1, 2027: some adults ages 19 to 64 must complete 80 hours a month of work or approved activities unless they are exempt ([West Virginia Bureau for Medical Services](https://bms.wv.gov/new-medicaid-rules-are-coming)). Statewide, about 40,000 of the nearly 160,000 adults covered through the expansion, 25%, are at risk of losing coverage because state records do not show that they meet the rule or are exempt ([West Virginia Center on Budget & Policy, Nov. 10, 2026](https://wvpolicy.org/medicaid-changes-are-coming-hr-1-and-what-it-means-for-west-virginians/)). When Arkansas tried a similar rule in 2018, 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)).
+
+## What happens to a place built for one purpose when America no longer needs it
 
 ::: spacer 5px
 
-Note: This section switches to my opinon.
+Note: This section switches to my opinion.
 
 McDowell was built largely to supply coal for American steel. The country still makes steel, but most of it now comes from mills that do not use coke, and the coal the country uses to make coke fell 85% from 1973 to 2020. 
 
-This post provides the referenced record of what happened to a town that had one purpose that was no longer needed. Mines closed, jobs were eliminated, the people who could leave did so, and the people left have truly been forgotten. Their health is among the worst in the country, despite eeking out an impoverished existence largely through government support.
+This post provides the referenced record of what happened to a county that had one purpose that was no longer needed. Mines closed, jobs were eliminated, the people who could leave did so, and the people left have truly been forgotten. Their health is among the worst in the country, while many eke out an impoverished existence largely through government support.
 
-Now the people of this town, whose ancestors were repsonsible for providing us with a key input to tyeh steel our ancestors needed decades ago, face a double whammy as the federal governmet tightens the clamps on Medicaid and the Social Security trust fund runs dry requiring cuts as soon as 2032.
+Now the people of this county, whose ancestors provided a key input to the steel the country needed decades ago, face a double whammy. The federal government is tightening the rules on Medicaid, and the Social Security retirement trust fund is projected to run out in late 2032. At that point it could pay only 78% of scheduled benefits unless Congress acts ([Social Security Trustees Report, 2026](https://www.ssa.gov/oact/TR/2026/II_A_highlights.html)).
 
 So, I'll leave you with one question:
 
-Is this how America should treat the ancestors of the people who built this country?
+Is this how America should treat the descendants of the people who built this country?
 
 ::: divider
 
