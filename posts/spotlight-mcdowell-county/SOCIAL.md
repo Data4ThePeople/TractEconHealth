@@ -19,7 +19,7 @@ McDowell County, W.Va., was built to mine coal for American steel. From 1980 to 
 Part 6 of Stories of a Forgotten American Community: https://www.data4thepeople.com/p/spotlight-mcdowell-county
 ```
 
-## LinkedIn (1472 characters)
+## LinkedIn (1532 characters)
 
 ```
 In 1950, McDowell County, West Virginia, had 98,887 people, and 65% of residents with jobs worked in mining.
@@ -38,11 +38,7 @@ Today, life expectancy in the county is 65.5 years, against 77.6 for the U.S. In
 
 As you read, ask yourself one question: What would your life be like if you had grown up here?
 
-#DataJournalism #WestVirginia #Appalachia #Coal #PublicHealth
-```
-
-First comment:
-
-```
 https://www.data4thepeople.com/p/spotlight-mcdowell-county
+
+#DataJournalism #WestVirginia #Appalachia #Coal #PublicHealth
 ```
