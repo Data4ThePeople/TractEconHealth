@@ -1,4 +1,4 @@
-"""Claude's tie-out for the McDowell County story-first numbers in posts/spotlight-mcdowell-county/POST_v2.md (2026-12-06).
+"""Claude's tie-out for the McDowell County story-first numbers in posts/spotlight-mcdowell-county/POST.md (2026-12-06).
 
 Recomputes each new number from the raw files with separate parsing (openpyxl for the coal workbook, the csv module
 for BEA files, fresh Census API calls), then checks it against the value written in the post.
@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path.home() / ".claude/d4tp-process"))
 from d4tp_env import read_env_file
 ROOT = Path(__file__).resolve().parents[1]; RAW = ROOT / "data/raw"; A = ROOT / "analysis/spotlight"
 KEY = read_env_file(Path.home() / ".claude/d4tp-process/.env")["CENSUS_API_KEY"]
-POST = (ROOT / "posts/spotlight-mcdowell-county/POST_v2.md").read_text()
+POST = (ROOT / "posts/spotlight-mcdowell-county/POST.md").read_text()
 TR = ["953600", "953800", "954200", "954501", "954504"]
 rows = []
 
@@ -215,6 +215,21 @@ check2("pills 2006-12 (M)", tot["54047"][0] / 1e6, 15.2, "about 15.2 million opi
 check2("pills per resident per year", rate["54047"], 96, "about 96 pills per resident each year")
 check2("pill rank", rk, 66, "66th highest rate", 0)
 check2("counties ranked", len(rate), 3034, "of 3,034 counties", 0)
+
+# Life expectancy rank (edit 15): County Health Rankings 2026 supplement, v147, counties with a value
+with open(RAW / "chr/analytic_supplement_20260325.csv", newline="") as fh:
+    le = {}
+    for r in csv.DictReader(fh):
+        f = r["fipscode"]
+        if f.endswith("000") or not r["v147_rawvalue"]: continue
+        try: le[f] = (float(r["v147_rawvalue"]), r["state"])
+        except ValueError: pass
+mc = le["54047"][0]
+lower = sum(1 for v, _ in le.values() if v < mc)
+check2("LE pct of counties at or below McDowell", 100 * (lower + 1) / len(le), 1.0, "among the lowest 1% of U.S. counties", 0.3)
+wv = sorted((v, f) for f, (v, s) in le.items() if s == "WV")
+check2("LE rank in WV", 1 + sum(1 for v, f in wv if v < mc), 1, "the lowest in West Virginia", 0)
+check2("Mingo LE", le["54059"][0], 65.7, "Mingo County close behind", 0.05)
 
 out = pd.DataFrame(rows); out.to_csv(A / "tieout_mcdowell.csv", index=False)
 print(out[~out.ok].to_string() if (~out.ok).any() else "")

@@ -79,3 +79,6 @@ pills 2006-12 (M),15.219,15.2,about 15.2 million opioid pills,True,True
 pills per resident per year,96.205,96.0,about 96 pills per resident each year,True,True
 pill rank,66.0,66.0,66th highest rate,True,True
 counties ranked,3034.0,3034.0,"of 3,034 counties",True,True
+LE pct of counties at or below McDowell,0.75,1.0,among the lowest 1% of U.S. counties,True,True
+LE rank in WV,1.0,1.0,the lowest in West Virginia,True,True
+Mingo LE,65.695,65.7,Mingo County close behind,True,True
