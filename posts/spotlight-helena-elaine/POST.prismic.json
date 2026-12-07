@@ -635,11 +635,11 @@
         "source_text": [
           {
             "type": "paragraph",
-            "text": "\"Negro member of Lakeview Cooperative Association receiving check from paymaster. Arkansas,\" December 1938, by Russell Lee for the Farm Security Administration, Library of Congress. The title is the archive's.",
+            "text": "A member of the Lakeview Cooperative Association receives a check from the paymaster, Arkansas, December 1938. Photo by Russell Lee for the Farm Security Administration, Library of Congress.",
             "spans": [
               {
                 "start": 0,
-                "end": 209,
+                "end": 190,
                 "type": "em"
               }
             ],
@@ -1461,7 +1461,7 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Bar chart titled \"Helena-West Helena had 11 police officers in 2024, down from 29 to 40 a year in 2006-2012.\" Full-time sworn officers reported to the FBI each year. Helena and West Helena added together: 30 in 1985, 39 in 1995 and 22 in 2005. Helena-West Helena after the 2006 merger: 29 in 2006, 40 in 2009, 32 in 2012, 14 in 2015, 13 in 2019 and 11 in 2023 and 2024.",
+          "alt": "Bar chart titled \"Police officers: 29 to 40 a year in 2006-2012, 11 in 2024.\" Full-time sworn officers reported to the FBI each year. Helena and West Helena added together: 30 in 1985, 39 in 1995 and 22 in 2005. Helena-West Helena after the 2006 merger: 29 in 2006, 40 in 2009, 32 in 2012, 14 in 2015, 13 in 2019 and 11 in 2023 and 2024.",
           "copyright": null
         },
         "source_text": [
@@ -2181,7 +2181,7 @@
           },
           {
             "type": "list-item",
-            "text": "Farms by race and tenure. Census of Agriculture county tables for 1900, 1910, 1920, 1925, 1930, 1935, 1940 and 1950 from NHGIS (IPUMS). Owners are full owners plus part owners. Operators include owners, managers and tenants of all kinds. The census counted \"colored,\" \"Negro and other nonwhite\" or \"nonwhite\" farmers, depending on the year. The six neighbors are Lee, Monroe, St. Francis, Crittenden, Desha and Chicot counties in Arkansas.",
+            "text": "Farms by race and tenure. Census of Agriculture county tables for 1900, 1910, 1920, 1925, 1930, 1935, 1940 and 1950 from NHGIS (IPUMS). Owners are full owners plus part owners. Operators include owners, managers and tenants of all kinds. The census headings for Black farmers changed over the years, and in some years they also took in farmers of other races who were not white. The six neighbors are Lee, Monroe, St. Francis, Crittenden, Desha and Chicot counties in Arkansas.",
             "spans": [
               {
                 "start": 0,

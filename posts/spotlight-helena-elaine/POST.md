@@ -86,7 +86,7 @@ In 1933, to raise the price of cotton, the federal government paid landowners to
 The federal government also tried a different path. In 1938 it dedicated the Lakeview Resettlement Project in Phillips County, one of three farm communities in Arkansas set aside for Black farm families. It had 95 farms of 44 acres each, and families could buy their land after a trial period of renting ([Encyclopedia of Arkansas, "Lake View"](https://encyclopediaofarkansas.net/entries/lake-view-phillips-county-6144/)).
 
 ![Black-and-white photo from December 1938 of a Black farmer in a hat and denim jacket leaning over a counter to sign a payroll ledger, while a white paymaster in a leather jacket holds a check. Other Black men wait behind them, at the Lakeview Cooperative Association in Phillips County, Arkansas.](images/photo-1938-lakeview.jpg)
-*"Negro member of Lakeview Cooperative Association receiving check from paymaster. Arkansas," December 1938, by Russell Lee for the Farm Security Administration, Library of Congress. The title is the archive's.*
+*A member of the Lakeview Cooperative Association receives a check from the paymaster, Arkansas, December 1938. Photo by Russell Lee for the Farm Security Administration, Library of Congress.*
 
 ## Cotton needed fewer hands
 
