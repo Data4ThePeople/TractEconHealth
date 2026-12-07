@@ -19,11 +19,9 @@ components_2010s_domestic,-4741,"co-est2020-alldata.csv, sum of yearly columns 2
 components_2010s_international,-14,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
 components_2010s_residual,54,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
 components_2010s_change,-4456,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
-cbsa_2000_2009_name,"Helena-West Helena, AR",
-cbsa_2000_2009_chg_pct,-20.89,
-cbsa_2000_2009_rank,1,"of 946 metro and micro areas (1 = largest percent loss); cbsa-est2009-alldata.csv, CENSUS2000POP to POPESTIMATE2009"
-cbsa_2000_2009_next,"Tallulah, LA -17.07%",
-cbsa_2010_2020_name,"Helena-West Helena, AR",
-cbsa_2010_2020_chg_pct,-20.49,
-cbsa_2010_2020_rank,1,"of 927 metro and micro areas (1 = largest percent loss); cbsa-est2020-alldata.csv, CENSUS2010POP to POPESTIMATE2020"
-cbsa_2010_2020_next,"Selma, AL -17.62%",
+cbsa_2000_2010_chg_pct,-17.7,"26445 to 21757, census counts"
+cbsa_2000_2010_rank,2,of 927 metro and micro areas with census counts for both years (1 = largest percent loss)
+cbsa_2000_2010_top3,"Greenville, MS -18.8%; Helena-West Helena, AR -17.7%; Cleveland, MS -16.0%",
+cbsa_2010_2020_chg_pct,-23.8,"21757 to 16568, census counts"
+cbsa_2010_2020_rank,1,of 927 metro and micro areas with census counts for both years (1 = largest percent loss)
+cbsa_2010_2020_top3,"Helena-West Helena, AR -23.8%; Forrest City, AR -18.3%; Clarksdale, MS -18.2%",

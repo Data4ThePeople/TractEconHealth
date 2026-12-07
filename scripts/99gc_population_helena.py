@@ -7,8 +7,8 @@
    vintage 2009 (co-est2009-alldata.csv; July 2000 to July 2009 steps, plus April-July 2000) and
    vintage 2020 (co-est2020-alldata.csv; April 2010 to July 2020). Births, deaths, natural increase, net domestic
    migration, net international migration, residual.
-3. Metro and micro area change, ranked: cbsa-est2009-alldata.csv (Census 2000 to the July 2009 estimate) and
-   cbsa-est2020-alldata.csv (Census 2010 to the July 2020 estimate), CBSA totals only (no counties or divisions).
+3. Metro and micro area change, ranked, census to census: 2000-2010 and 2010-2020, each area's counties taken from
+   cbsa-est2020-alldata.csv (2020 delineation for both decades), populations from county_pop_2000_2020.csv.
 Inputs: data/raw/county_pop/, data/raw/popest/ (www2.census.gov/programs-surveys/popest/datasets/...)
 Output: analysis/spotlight/population_helena.csv (measure, value, note)
 """
@@ -49,17 +49,21 @@ for tag, f, yrs, base, end in (("2000s", "co-est2009-alldata.csv", range(2000, 2
     k = comp(f, yrs)
     for m, v in k.items(): add(f"components_{tag}_{m}", v, f"{f}, sum of yearly columns {yrs.start}-{yrs.stop - 1}")
 
-# 3. metro and micro area ranks
-for tag, f, p0, p1 in (("2000_2009", "cbsa-est2009-alldata.csv", "CENSUS2000POP", "POPESTIMATE2009"),
-                       ("2010_2020", "cbsa-est2020-alldata.csv", "CENSUS2010POP", "POPESTIMATE2020")):
+# 3. metro and micro area ranks, census count to census count. Each area is its counties in the 2020 estimates file's
+# delineation (the 2009 file lists counties for metro areas only), summed from the county census counts. The Census
+# Bureau's own 2000-2010 ranking (C2010SR-01, Table 2.3) used the 2009 delineation.
+# Census estimates are not used: from 2000 to the July 2009 estimate they show a 20.9% loss for Helena-West Helena,
+# but the 2010 census count shows 17.7%, second to Greenville, Miss. (Census report C2010SR-01, Table 2.3).
+cp = e.pivot_table(index="fips", columns="year", values="pop")
+for tag, f, yrs in (("2000_2010", "cbsa-est2020-alldata.csv", (2000, 2010)), ("2010_2020", "cbsa-est2020-alldata.csv", (2010, 2020))):
     x = pd.read_csv(P / f, encoding="latin1", dtype=str)
-    x = x[x.MDIV.isna() & x.STCOU.isna()].copy()
-    x["p0"] = pd.to_numeric(x[p0], errors="coerce"); x["p1"] = pd.to_numeric(x[p1], errors="coerce")
-    x["chg"] = 100 * (x.p1 / x.p0 - 1); x["rank"] = x.chg.rank(method="min")
-    h = x[x.NAME.str.startswith("Helena-West Helena", na=False)].iloc[0]
-    add(f"cbsa_{tag}_name", h.NAME); add(f"cbsa_{tag}_chg_pct", round(h.chg, 2))
-    add(f"cbsa_{tag}_rank", int(h["rank"]), f"of {len(x)} metro and micro areas (1 = largest percent loss); {f}, {p0} to {p1}")
-    add(f"cbsa_{tag}_next", f"{x.sort_values('chg').iloc[1].NAME} {x.sort_values('chg').iloc[1].chg:.2f}%" if h["rank"] == 1 else
-        f"{x.sort_values('chg').iloc[0].NAME} {x.sort_values('chg').iloc[0].chg:.2f}%")
+    names = x[x.STCOU.isna() & x.MDIV.isna()].drop_duplicates("CBSA").set_index("CBSA").NAME
+    m = x[x.STCOU.notna()][["CBSA", "STCOU"]].drop_duplicates().join(cp[list(yrs)], on="STCOU")
+    g = m.groupby("CBSA")[list(yrs)].sum(min_count=1).dropna()
+    g["chg"] = 100 * (g[yrs[1]] / g[yrs[0]] - 1); g["rank"] = g.chg.rank(method="min"); g["name"] = names; g = g.sort_values("chg")
+    h = g[g.name.str.startswith("Helena-West Helena", na=False)].iloc[0]
+    add(f"cbsa_{tag}_chg_pct", round(h.chg, 1), f"{int(h[yrs[0]])} to {int(h[yrs[1]])}, census counts")
+    add(f"cbsa_{tag}_rank", int(h["rank"]), f"of {len(g)} metro and micro areas with census counts for both years (1 = largest percent loss)")
+    add(f"cbsa_{tag}_top3", "; ".join(f"{r.name} {r.chg:.1f}%" for r in g.head(3).itertuples()))
 
 pd.DataFrame(rows).to_csv(A / "population_helena.csv", index=False)
