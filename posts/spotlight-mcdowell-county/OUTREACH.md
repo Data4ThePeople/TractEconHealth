@@ -3,7 +3,7 @@
 Post: https://www.data4thepeople.com/p/spotlight-mcdowell-county
 List built Dec. 7, 2026. Eric asked for 6 to 10 contacts this time (the process default is 12 or more). Emails were checked on each outlet's own page unless noted.
 
-## 4a. The list (awaiting Eric's confirmation by number)
+## 4a. The list (Eric confirmed 1-4, Dec. 7, 2026)
 
 | # | Name | Outlet, role | Recent work | Why this post helps | Public contact |
 |---|---|---|---|---|---|
@@ -17,6 +17,13 @@ List built Dec. 7, 2026. Eric asked for 6 to 10 contacts this time (the process 
 
 Checked and left off: Mike Tony (Charleston Gazette-Mail) and The Daily Yonder, because their sites blocked the check and nothing could be confirmed; West Virginians for Affordable Health Care, because no site or contact turned up.
 
-## 4b. Drafts
+## 4b. Drafts (saved in Gmail, not sent)
 
-None yet.
+| # | Recipient | Subject | Drafted |
+|---|---|---|---|
+| 1 | Maria Young, myoung@wvpublic.org | McDowell County's history, from coal to Medicaid | Dec. 7, 2026 |
+| 2 | Henry Culvyhouse, henryculvyhouse@mountainstatespotlight.org | A sourced history of McDowell County's coal camps | Dec. 7, 2026 |
+| 3 | Kelly Allen, kallen@wvpolicy.org (confirm address) | McDowell County and the Medicaid work rule | Dec. 7, 2026 |
+| 4 | Lori Kersey, no address (Eric to add) | What the Medicaid work rule meets in McDowell County | Dec. 7, 2026 |
+
+No URL in any draft. Eric selects the title in each, presses Cmd+K and pastes the post link.
