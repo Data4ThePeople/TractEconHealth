@@ -1,6 +1,6 @@
 """Chart: share of Black farm operators who owned their land, 1900-1935, Phillips County vs. Arkansas Delta neighbors,
 Coahoma and Tunica counties in Mississippi, and Arkansas. Data from scripts/99gd_farms_tenure_helena.py
-(analysis/spotlight/farms_tenure_helena.csv). The census counts are "colored" or "Negro and other nonwhite" operators.
+(analysis/spotlight/farms_tenure_helena.csv). The census headings for Black operators changed by year and some include other nonwhite operators.
 Output: posts/spotlight-helena-elaine/images/06-farm-owners.png
 """
 import sys
