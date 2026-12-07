@@ -1,0 +1,21 @@
+area,measure,num,den,pct,moe_pts
+Five tracts,medicaid_all_ages_pct,5042,9567,52.702,4.03
+Five tracts,medicaid_19_64_pct,2727,5170,52.747,7.66
+Five tracts,uninsured_19_64_pct,760,5170,14.7,3.83
+Five tracts,households_ssi_pct,695,3849,18.057,5.34
+Five tracts,households_social_security_pct,2064,3849,53.624,6.01
+McDowell County,medicaid_all_ages_pct,8153,15798,51.608,3.63
+McDowell County,medicaid_19_64_pct,4332,8603,50.355,4.64
+McDowell County,uninsured_19_64_pct,1279,8603,14.867,3.14
+McDowell County,households_ssi_pct,1147,6467,17.736,4.15
+McDowell County,households_social_security_pct,3457,6467,53.456,2.87
+West Virginia,medicaid_all_ages_pct,461834,1744235,26.478,0.3
+West Virginia,medicaid_19_64_pct,236404,1000617,23.626,0.4
+West Virginia,uninsured_19_64_pct,92563,1000617,9.251,0.26
+West Virginia,households_ssi_pct,50440,728655,6.922,0.23
+West Virginia,households_social_security_pct,298473,728655,40.962,0.25
+United States,medicaid_all_ages_pct,68918083,329980753,20.885,0.05
+United States,medicaid_19_64_pct,31000039,195795742,15.833,0.05
+United States,uninsured_19_64_pct,22998035,195795742,11.746,0.08
+United States,households_ssi_pct,6541562,129227496,5.062,0.02
+United States,households_social_security_pct,40438090,129227496,31.292,0.05

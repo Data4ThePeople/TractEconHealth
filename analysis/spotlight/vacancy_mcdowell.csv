@@ -1,0 +1,8 @@
+period,source,vacant_pct,units,vacant
+1990,census count,15.73,,
+2000,census count,17.8,,
+2010,census count,18.08,,
+2020,"census count (PL H1, pulled)",19.608898457122354,5574.0,1093.0
+2008-2012,ACS survey,25.69,,
+2020-2024,"ACS survey (B25002, pulled)",32.75681341719078,5724.0,1875.0
+2020-2024,ACS survey: other vacant share of vacant (B25004_008),77.70666666666666,,

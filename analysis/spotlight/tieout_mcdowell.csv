@@ -1,0 +1,51 @@
+item,computed,shown,text,in_post,ok
+tons 1957 (M),20.238,20.24,20.24 million tons in 1957,True,True
+tons 1958 (M),14.568,14.57,14.57 million tons in 1958,True,True
+tons drop 1957-58 %,28.017,28.0,fell 28% in one year,True,True
+tons 1980 (M),9.207,9.2,from 9.2 million tons,True,True
+tons 1990 (M),7.261,7.3,to 7.3 million,True,True
+tons drop 1980-90 %,21.143,21.0,fell 21%,True,True
+"tons 1950 (M, chart)",20.781,20.8,20.8 million tons in 1950,True,True
+"tons 2008 (M, chart)",2.974,3.0,3.0 million in 2008,True,True
+mining jobs 1969 (chart),6465.0,6465.0,"6,465 in 1969",True,True
+mining jobs peak 1976,9523.0,9523.0,"peak of 9,523 in 1976",True,True
+1976 is the max,1976.0,1976.0,,,True
+mining jobs 1980,7601.0,7601.0,"from 7,601 to 1,676",True,True
+mining jobs 1990,1676.0,1676.0,,,True
+mining jobs drop 1980-90 %,77.95,78.0,Mining jobs fell 78%,True,True
+mining jobs 2022 (chart),823.0,823.0,823 in 2022,True,True
+wages share 1969,74.198,74.0,74%,True,True
+transfers share 1969,18.621,19.0,19%,True,True
+wages share 1981,63.922,64.0,64%,True,True
+transfers share 1981,30.72,31.0,31%,True,True
+wages share 1989,38.845,39.0,39%,True,True
+transfers share 1989,40.259,40.0,40%,True,True
+wages share 2025,34.538,35.0,35%,True,True
+transfers share 2025,54.695,55.0,55%,True,True
+US transfers share 2025,18.665,19.0,compared with 19% for the country,True,True
+text: wages 64% to 39%,0.0,0.0,"made up 64% of all personal income in McDowell. By 1989, they made up 39%",True,True
+text: transfers 31% to 40%,0.0,0.0,rose from 31% of income to 40%,True,True
+Social Security households tracts,53.624,54.0,54% of households get Social Security,True,True
+Social Security households US,31.292,31.0,compared with 31% nationwide,True,True
+SSI households tracts,18.057,18.0,18% get Supplemental Security Income,True,True
+SSI households US,5.062,5.0,compared with 5% nationwide,True,True
+Medicaid 19-64 tracts,52.747,53.0,53% of people ages 19 to 64,True,True
+Medicaid 19-64 county,50.355,50.0,McDowell County 50%,True,True
+Medicaid 19-64 WV,23.626,24.0,compared with 24% in West Virginia,True,True
+Medicaid 19-64 US,15.833,16.0,16% nationwide,True,True
+uninsured 19-64 tracts,14.7,15.0,About 15% of adults in that age group,True,True
+uninsured 19-64 US,11.746,12.0,compared with 12% nationwide,True,True
+ACS vacancy 2020-2024,32.757,33.0,puts the share at 33% for 2020-2024,True,True
+census vacancy 2020,19.609,20.0,20% of homes in the five tracts stood empty,True,True
+census vacancy 1990,15.73,16.0,up from 16% in 1990,True,True
+ACS vacancy 2008-2012,25.69,26.0,put vacancy at 26%,True,True
+census vacancy 2010,18.08,18.0,the 2010 census counted 18%,True,True
+tract population 1990,21885.25,21885.0,"21,885 people in 1990",True,True
+tract population 2020,10469.0,10469.0,"10,469 in 2020",True,True
+tract population drop %,52.164,52.0,52% fewer,True,True
+low income min 1990-2024,64.98,65.0,near two in three since 1990,True,True
+low income max 1990-2024,66.89,67.0,,,True
+fair or poor health,39.472,39.0,39% of adults say their health is fair or poor,True,True
+fair or poor US,20.15,20.0,compared with 20% nationwide,True,True
+diabetes,23.476,23.0,23% have diabetes,True,True
+diabetes US,11.991,12.0,compared with 12%,True,True
