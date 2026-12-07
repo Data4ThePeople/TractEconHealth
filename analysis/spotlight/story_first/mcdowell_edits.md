@@ -241,3 +241,28 @@ The opinion now says the government is tightening Medicaid, but the facts behind
 **Original:** In McDowell, other work did not grow to take the place of mining [this chart is hard to square...]. In 1980, ... The chart below shows mining jobs and all other jobs from 1969 to 2022.
 **Replacement:**
 > Much of the job loss came before 1970. In 1950, 27,595 residents had jobs. By 1970, 10,779 did, and 44% of them worked in mining ([NHGIS (IPUMS)](https://www.nhgis.org/)). After that, other work did not grow to take the place of mining. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969, the first year of that series, to 2022.
+
+# Independent tie-out fixes (new analyses, 2026-12-07)
+
+## 38. SNAP paragraph: Bradshaw store is not "smaller"
+**Original:** Two smaller grocery stores, in Bradshaw and near Iaeger, also take SNAP.
+**Replacement:** Two other grocery stores, in Bradshaw and near Iaeger, also take SNAP.
+
+## 39. 1950 paragraph: drop the implied "so"
+**Original:** The average household had more than four people, so the county had about 3.6 residents for every job
+**Replacement:** The average household had more than four people. The county had about 3.6 residents for every job
+
+## 40. 1970 mining share: different table base
+**Original:** By 1970, 10,779 did, and 44% of them worked in mining
+**Replacement:** By 1970, 10,779 did, and about 44% of them worked in mining
+
+## 41. Surface mining paraphrase: add the time frame the source gives
+**Original:** Surface mining spread slowly in southern West Virginia, where rugged land made it hard to bring in equipment and ship the coal out
+**Replacement:** In the years after World War I, surface mining failed to expand in southern West Virginia, where rugged land and poor roads and rails made it hard to bring in equipment and ship the coal out
+
+## 42. "How we built this": method bullets for the new numbers
+**Insert before the Photos bullet:**
+> - **Jobs in 1950 and 1970.** Employed residents and jobs by industry from the printed 1950 census for West Virginia (Vol. II, Part 48, Table 43) and NHGIS tables for 1950 and 1970. The census counts workers where they live. The 1970 mining share uses the industry table's own total.
+> - **Mines.** Underground share for 1983 from the U.S. Energy Information Administration's mine-level file, built from federal mine reports. Gary No. 2's later owners and its sealing date are from the Mine Safety and Health Administration's mine records, where it is listed as "Mine No 1 (2s1)"; we matched it to Gary No. 2 by its operator history (U.S. Steel until Aug. 9, 1987, Gary Enterprises from Aug. 10, 1987) and location. Worker counts are operators' average employees, not counting contractors.
+> - **Grocery stores.** USDA SNAP retailer records through 2025 and USDA's live store locator as of Dec. 2, 2026. Supermarkets are USDA's Supermarket and Super Store types. Distances are straight lines from town centers. A SNAP authorization does not prove a store is open.
+> - **Age.** Residents 65 and older from the Census Bureau's American Community Survey 2020-2024, table B01001.
