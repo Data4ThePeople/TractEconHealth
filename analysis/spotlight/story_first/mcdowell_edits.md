@@ -140,3 +140,43 @@ Eric asked for a chart of the share of empty homes over time. All lines are cens
 **Insert after the "Jobs outside mining" bullet:**
 
 > - **Empty homes over time.** Census counts of vacant homes divided by all homes. McDowell County and the U.S., 1970-2020, are from NHGIS time series A43. The five tracts, 1990-2020, are NHGIS counts fitted to 2010 tract lines (time series CM9), the same tracts used for the rest of the tract history. 1940 is from the 1940 census county tables (dwelling units and occupied dwelling units). NHGIS has no county housing counts for 1950 or 1960. The reasons homes stood empty in 2020 are from NHGIS time series CN0.
+
+## 18. Hero alt text (Northfork, Carol Highsmith, 2015)
+
+**Front matter `hero_alt`:**
+
+> A row of two- and three-story brick storefronts on a quiet street in Northfork, West Virginia, in autumn, below a wooded hillside. The corner building's ground floor is boarded up, and faded lettering above it reads "The Clark National Bank." Next door are the Dinner Bucket miners restaurant and a Family Dollar store. A few people stand on the sidewalk.
+
+## 19. "Built for coal": Gary coal camp photo, after the Gary paragraph
+
+**Insert after the paragraph ending "...a quarter of all the coal U.S. Steel used (...)":**
+
+> ![Black-and-white photo from 1946 looking down on a coal camp in Gary, West Virginia. A long line of railroad cars loaded with coal curves through the middle of the frame. Rows of small frame houses with patterned roofs fill the foreground, and a white wooden church and more houses stand on the hillside beyond the tracks. Corn grows in the yards.](images/photo-1946-gary-camp.jpg)
+> *Houses, coal cars and a church at U.S. Coal & Coke's Gary Mines, Aug. 17, 1946. Photo by Russell Lee for the federal Coal Mines Administration's medical survey ([National Archives](https://catalog.archives.gov/id/540872)).*
+
+## 20. "The coal kept coming. The jobs did not.": 1908 loading machine photo, after the section's first paragraph
+
+**Insert after the paragraph that begins "After 1950, the state encyclopedia says, machines in the mines...":**
+
+> ![Sepia photo from 1908 of a large coal-loading machine sitting on bare ground outside a mine in Gary, West Virginia. It has gears, chain-driven wheels and a toothed scoop at the front, with a conveyor running out the back. A worker stands at the right edge, and a stone wall and hillside are behind.](images/photo-1908-gary-loader.jpg)
+> *A coal-loading machine in Gary, 1908. Lewis Hine's caption reads: "Machine used in Gary W. Va. mine that digs the coal and loads it on the car. With it 3 men can do the work of 50 in the old way. Yet they use boys to drive and trap." Hine photographed child labor for the National Child Labor Committee ([Library of Congress](https://www.loc.gov/pictures/item/ncl2004000098/)).*
+
+## 21. "Fewer people, emptier towns": Keystone photo, after the section's first paragraph
+
+**Insert after "From 2000 to 2010, the county's population fell 19% and its housing units fell 17% (...).":**
+
+> ![Color photo from 2015 of a railroad crossing in Keystone, West Virginia, in autumn. Beyond the tracks are an old brick church with arched windows, an American flag and a plywood-covered front door, a pale green one-story building, and a brick building with a faded Coca-Cola sign painted on its side. Wooded hills rise behind.](images/photo-2015-keystone.jpg)
+> *Buildings along the railroad in Keystone, Oct. 24, 2015. Photo by Carol M. Highsmith (West Virginia Collection within the Carol M. Highsmith Archive, [Library of Congress](https://lccn.loc.gov/2015634402), Prints and Photographs Division).*
+
+## 22. "Health": company doctor photo, after the section's first paragraph
+
+**Insert after the paragraph that begins "In the five tracts, 39% of adults say their health is fair or poor...":**
+
+> ![Black-and-white photo from 1946 of a man in shirtsleeves carrying a doctor's bag as he walks up a wooden plank toward a small, weathered board house in Gary, West Virginia. A child stands on the porch, where pots and buckets sit on a shelf. A wooded hillside rises behind the house.](images/photo-1946-gary-doctor.jpg)
+> *"Dr. R. V. Tokar, company doctor, making house call." Gary, Aug. 17, 1946. Photo by Russell Lee for the federal Coal Mines Administration's medical survey ([National Archives](https://catalog.archives.gov/id/540857)).*
+
+## 23. "How we built this": photo credits
+
+**Insert at the end of the method list:**
+
+> - **Photos.** Hero: "Commercial block in the distressed Appalachian town of Northfork, West Virginia," Oct. 24, 2015, by Carol M. Highsmith ([Library of Congress](https://lccn.loc.gov/2015634401)), cropped. The Gary loading machine, 1908, by Lewis Wickes Hine (National Child Labor Committee Collection, Library of Congress). The Gary camp and company doctor, 1946, by Russell Lee (National Archives, Record Group 245). The Keystone photo, 2015, by Carol M. Highsmith. All are in the public domain and reached through [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:McDowell_County,_West_Virginia). Highsmith's photos carry no known restrictions on publication. All except the hero are resized only.
