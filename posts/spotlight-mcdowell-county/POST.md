@@ -8,7 +8,7 @@ time:
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-mcdowell-county-hero-1680x1080.png
-hero_alt:
+hero_alt: "A row of two- and three-story brick storefronts on a quiet street in Northfork, West Virginia, in autumn, below a wooded hillside. The corner building's ground floor is boarded up, and faded lettering above it reads \"The Clark National Bank.\" Next door are the Dinner Bucket miners restaurant and a Family Dollar store. A few people stand on the sidewalk."
 meta_title:
 description:
 keywords:
@@ -57,6 +57,9 @@ McDowell sits on the Pocahontas No. 3 coal seam. Its low-sulfur, "smokeless" coa
 
 In 1901, J. P. Morgan's U.S. Steel began building a huge coal works at Gary on more than 50,000 acres. It ran the works through U.S. Coal & Coke, an affiliate chartered in 1902. Fully built, Gary Hollow had 12 company towns, and nearly 15,000 people lived there by the 1940s ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025); [e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). For decades, Gary was West Virginia's most productive coal operation, supplying coal for U.S. Steel's mills ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). From 1942 to 1945, Gary's mines produced a quarter of all the coal U.S. Steel used ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
 
+![Black-and-white photo from 1946 looking down on a coal camp in Gary, West Virginia. A long line of railroad cars loaded with coal curves through the middle of the frame. Rows of small frame houses with patterned roofs fill the foreground, and a white wooden church and more houses stand on the hillside beyond the tracks. Corn grows in the yards.](images/photo-1946-gary-camp.jpg)
+*Houses, coal cars and a church at U.S. Coal & Coke's Gary Mines, Aug. 17, 1946. Photo by Russell Lee for the federal Coal Mines Administration's medical survey ([National Archives](https://catalog.archives.gov/id/540872)).*
+
 McDowell was the leading coal-producing county in the nation until neighboring Logan County passed it in 1955 ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). The county's population peaked at 98,887 in the 1950 census. [this is interesting.. this tells me that 15,000 people worked in these mines, but that this fueled a town of nearly 100,000! That suggests that lots of other busioness grew around this mining town, which makes logical sense . I think its worth investigating that and if true, stating it plainly. this number is shockingly large after you talk about teh 15,000 number]. 
 
 That was the high point. From then on, the county's coal business needed fewer of its people.
@@ -66,6 +69,9 @@ That was the high point. From then on, the county's coal business needed fewer o
 ::: spacer 5px
 
 After 1950, the state encyclopedia says, machines in the mines led to widespread job losses ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). Coal output fell too. State mine records show McDowell's output fell 28% in one year, from 20.24 million tons in 1957 to 14.57 million tons in 1958 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx)). The county lost people in every census after 1950. From 1950 to 1970, its population fell by about half, to 50,666 ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
+
+![Sepia photo from 1908 of a large coal-loading machine sitting on bare ground outside a mine in Gary, West Virginia. It has gears, chain-driven wheels and a toothed scoop at the front, with a conveyor running out the back. A worker stands at the right edge, and a stone wall and hillside are behind.](images/photo-1908-gary-loader.jpg)
+*A coal-loading machine in Gary, 1908. Lewis Hine's caption reads: "Machine used in Gary W. Va. mine that digs the coal and loads it on the car. With it 3 men can do the work of 50 in the old way. Yet they use boys to drive and trap." Hine photographed child labor for the National Child Labor Committee ([Library of Congress](https://www.loc.gov/pictures/item/ncl2004000098/)).*
 
 ![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.](images/01b-county-population.png)
 *Whole county, not just the five tracts in this story.*
@@ -118,6 +124,9 @@ The jobs that were left kept thinning out, and so did the towns.
 
 From 2000 to 2010, the county's population fell 19% and its housing units fell 17% ([Census API](https://api.census.gov/data/2010/dec/sf1)).
 
+![Color photo from 2015 of a railroad crossing in Keystone, West Virginia, in autumn. Beyond the tracks are an old brick church with arched windows, an American flag and a plywood-covered front door, a pale green one-story building, and a brick building with a faded Coca-Cola sign painted on its side. Wooded hills rise behind.](images/photo-2015-keystone.jpg)
+*Buildings along the railroad in Keystone, Oct. 24, 2015. Photo by Carol M. Highsmith (West Virginia Collection within the Carol M. Highsmith Archive, [Library of Congress](https://lccn.loc.gov/2015634402), Prints and Photographs Division).*
+
 Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2020, 52% fewer ([NHGIS (IPUMS)](https://www.nhgis.org/)).
 
 Homes emptied out too. In 1940, the census counted 1% of the county's homes as vacant. In 1980 it was 7%, below the U.S. share of 9%. By 1990 it was 16%, and by 2020 it was 20%, compared with 10% nationwide. The five tracts in this story follow the county closely: 16% in 1990 and 20% in 2020 ([census counts via NHGIS (IPUMS)](https://www.nhgis.org/); [Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl)). The chart below shows the share of empty homes from 1940 to 2020.
@@ -140,6 +149,9 @@ In 2016, Walmart closed its store in Kimball. About 140 people lost their jobs, 
 The people left today in McDowell are among the least healthy in the country.
 
 In the five tracts, 39% of adults say their health is fair or poor, compared with 20% nationwide, and 23% have diabetes, compared with 12% ([CDC PLACES](https://www.cdc.gov/places/)). For 2021 to 2023, County Health Rankings put life expectancy at 65.5 years for the county, against 77.6 for the U.S. ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)). That is among the lowest 1% of U.S. counties and the lowest in West Virginia, with neighboring Mingo County close behind. An earlier study put it at 67.0 years for men and 73.8 for women in 2014, among the lowest of 3,142 U.S. counties ([Institute for Health Metrics and Evaluation, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_McDowell_County_West_Virginia.pdf)).
+
+![Black-and-white photo from 1946 of a man in shirtsleeves carrying a doctor's bag as he walks up a wooden plank toward a small, weathered board house in Gary, West Virginia. A child stands on the porch, where pots and buckets sit on a shelf. A wooded hillside rises behind the house.](images/photo-1946-gary-doctor.jpg)
+*"Dr. R. V. Tokar, company doctor, making house call." Gary, Aug. 17, 1946. Photo by Russell Lee for the federal Coal Mines Administration's medical survey ([National Archives](https://catalog.archives.gov/id/540857)).*
 
 From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to McDowell County, about 96 pills per resident each year. By our count of federal shipping data, that was the 66th highest rate of 3,034 counties ([DEA ARCOS data, as released by The Washington Post](https://github.com/wpinvestigative/arcos-api/tree/master/data)). The chart below compares McDowell County's drug overdose death rate with the middle U.S. county.
 
@@ -188,3 +200,4 @@ Is this how America should treat the ancestors of the people who built this coun
 - **Care and income support.** Census Bureau, American Community Survey 2020-2024: tables C27007 (Medicaid or other means-tested coverage), B27010 (no health insurance), B19055 (Social Security) and B19056 (Supplemental Security Income), summed across the five tracts.
 - **Pills.** Dosage units per resident per year, 2006-2012, from the DEA ARCOS files [published by The Washington Post](https://github.com/wpinvestigative/arcos-api/tree/master/data). The rank is our own calculation.
 - **Overdose deaths.** CDC National Center for Health Statistics, [Drug Poisoning Mortality by County](https://data.cdc.gov/resource/rpvx-m2md.json?fips=54047). The middle U.S. county is the median of all county rates each year.
+- **Photos.** Hero: "Commercial block in the distressed Appalachian town of Northfork, West Virginia," Oct. 24, 2015, by Carol M. Highsmith ([Library of Congress](https://lccn.loc.gov/2015634401)), cropped. The Gary loading machine, 1908, by Lewis Wickes Hine (National Child Labor Committee Collection, Library of Congress). The Gary camp and company doctor, 1946, by Russell Lee (National Archives, Record Group 245). The Keystone photo, 2015, by Carol M. Highsmith. All are in the public domain and reached through [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:McDowell_County,_West_Virginia). Highsmith's photos carry no known restrictions on publication. All except the hero are resized only.

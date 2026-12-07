@@ -180,3 +180,39 @@ Eric asked for a chart of the share of empty homes over time. All lines are cens
 **Insert at the end of the method list:**
 
 > - **Photos.** Hero: "Commercial block in the distressed Appalachian town of Northfork, West Virginia," Oct. 24, 2015, by Carol M. Highsmith ([Library of Congress](https://lccn.loc.gov/2015634401)), cropped. The Gary loading machine, 1908, by Lewis Wickes Hine (National Child Labor Committee Collection, Library of Congress). The Gary camp and company doctor, 1946, by Russell Lee (National Archives, Record Group 245). The Keystone photo, 2015, by Carol M. Highsmith. All are in the public domain and reached through [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:McDowell_County,_West_Virginia). Highsmith's photos carry no known restrictions on publication. All except the hero are resized only.
+
+# 2b look-over (Eric's edit pass, 2026-12-07)
+
+## 24. Move the 1908 photo below the population chart
+The photo now sits between "The chart below shows the county's population in every census since 1900." and that chart. Move the photo and its caption to right after the chart's caption ("*Whole county, not just the five tracts in this story.*").
+
+## 25. Section header at [add a section header here]
+**Replacement:** `## Why steel needed less of McDowell's coal`
+
+## 26. Bracket: share 65 and older (Social Security paragraph)
+**Replace** "[what percent of the people here are 65+? ...]" **with:**
+> A quarter of the people in the five tracts are 65 or older, compared with 17% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)).
+
+## 27. Closing header
+**Original:** McDowell is a case study on what happens to a purpose built town when America no longer needs it
+**Replacement:** What happens to a place built for one purpose when America no longer needs it
+
+## 28. Opinion note typo
+**Original:** Note: This section switches to my opinon.
+**Replacement:** Note: This section switches to my opinion.
+
+## 29. Typos and one logic word, "This post provides..." paragraph
+**Original:** ...a town that had one purpose... despite eeking out an impoverished existence largely through government support.
+**Replacement:** ...a county that had one purpose... while many eke out an impoverished existence largely through government support.
+
+## 30. Typos and facts, "Now the people of this town..." paragraph
+**Original:** Now the people of this town, whose ancestors were repsonsible for providing us with a key input to tyeh steel our ancestors needed decades ago, face a double whammy as the federal governmet tightens the clamps on Medicaid and the Social Security trust fund runs dry requiring cuts as soon as 2032.
+**Replacement:** Now the people of this county, whose ancestors provided a key input to the steel the country needed decades ago, face a double whammy. The federal government is tightening the rules on Medicaid, and the Social Security retirement trust fund is projected to run out in late 2032. At that point it could pay only 78% of scheduled benefits unless Congress acts ([Social Security Trustees Report, 2026](https://www.ssa.gov/oact/TR/2026/II_A_highlights.html)).
+
+## 31. Closing question: ancestors -> descendants
+**Original:** Is this how America should treat the ancestors of the people who built this country?
+**Replacement:** Is this how America should treat the descendants of the people who built this country?
+
+## 32. Restore a short factual work-rules paragraph before the opinion section
+The opinion now says the government is tightening Medicaid, but the facts behind it were cut. Add at the end of "Who pays for care":
+> A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work. In West Virginia, the rule starts Jan. 1, 2027: some adults ages 19 to 64 must complete 80 hours a month of work or approved activities unless they are exempt ([West Virginia Bureau for Medical Services](https://bms.wv.gov/new-medicaid-rules-are-coming)). Statewide, about 40,000 of the nearly 160,000 adults covered through the expansion, 25%, are at risk of losing coverage because state records do not show that they meet the rule or are exempt ([West Virginia Center on Budget & Policy, Nov. 10, 2026](https://wvpolicy.org/medicaid-changes-are-coming-hr-1-and-what-it-means-for-west-virginians/)). When Arkansas tried a similar rule in 2018, 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)).
