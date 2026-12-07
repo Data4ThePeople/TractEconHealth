@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: spotlight-mcdowell-county
-Step: 2a (Claude\'s story-first draft, no open brackets). Target publish Mon. Dec. 7. Step 1 closed by Eric 2026-12-06 after two independent tie-outs.
+Step: 2a (Claude's story-first draft, no open brackets). Target publish Mon. Dec. 7. Step 1 closed by Eric 2026-12-06 after two independent tie-outs.
 Since: 2026-12-06
 
 Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton, spotlight-west-baltimore, spotlight-north-birmingham and spotlight-el-segundo-barrio (step 3 done 2026-12-04); steps 3 and 4 for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
