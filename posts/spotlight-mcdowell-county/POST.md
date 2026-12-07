@@ -9,9 +9,9 @@ section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-mcdowell-county-hero-1680x1080.png
 hero_alt: "A row of two- and three-story brick storefronts on a quiet street in Northfork, West Virginia, in autumn, below a wooded hillside. The corner building's ground floor is boarded up, and faded lettering above it reads \"The Clark National Bank.\" Next door are the Dinner Bucket miners restaurant and a Family Dollar store. A few people stand on the sidewalk."
-meta_title:
-description:
-keywords:
+meta_title: "McDowell County, WV: Coal, Steel, Lost Jobs and Medicaid"
+description: "McDowell County mined coal for U.S. Steel. From 1980 to 1990, coal output fell 21% and mining jobs 78%. Now Medicaid covers half its working-age adults."
+keywords: McDowell County WV history, Gary West Virginia coal camps, U.S. Steel Gary WV, Pocahontas No. 3 coal seam, McDowell County poverty, McDowell County life expectancy, Northfork West Virginia, West Virginia Medicaid work requirements 2027
 drop_cap: false
 heading_spacer: 20px
 ---
