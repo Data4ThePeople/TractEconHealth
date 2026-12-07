@@ -21,8 +21,9 @@ city share employed 2015,18.933,19.0,jumps from 19% to 22%,True,True
 city share employed 2016,22.196,22.0,jumps from 19% to 22%,True,True
 US apparel drop,91.249,91.0,apparel jobs fell 91%,True,True
 US textile drop,83.327,83.0,textile mill jobs fell 83%,True,True
-US furniture peak year,2000.0,2000.0,Furniture jobs peaked in 2000,True,True
-US furniture drop from peak,50.331,50.0,then fell 50% by 2025,True,True
+US furniture peak year,2000.0,2000.0,from their peak in 2000,True,True
+US furniture drop from peak,50.331,50.0,50% from their peak in 2000,True,True
+US furniture drop 1990-2025,43.859,44.0,Furniture jobs fell 44% from 1990 to 2025,True,True
 US all mfg drop,28.607,29.0,fell 29% over the same years,True,True
 CES app 1990 (alt),902.8,902.8,902.8 thousand,True,True
 CES app 2025 (alt),79.0,79.0,79.0 thousand,True,True
@@ -75,7 +76,7 @@ tract unemp 2020-24 exact,3.598,3.6,The tract unemployment rate for 2020-2024 is
 US unemp 2020-24,5.231,5.0,below the U.S. rate of 5%,True,True
 16+ drop,13.128,13.0,people 16 and older fell 13%,True,True
 LF drop tracts,14.818,15.0,the labor force fell 15%,True,True
-employed change tracts (about the same),3.507,0.0,people working stayed about the same,True,True
+employed change tracts (about 3% down),3.507,3.0,"people working fell slightly, by about 3%",True,True
 LFPR tracts,51.337,51.0,about 51% of people 16 and older,True,True
 EPOP tracts,49.49,49.0,about 49% are working,True,True
 LFPR US,63.473,63.0,those shares are 63% and 60%,True,True
