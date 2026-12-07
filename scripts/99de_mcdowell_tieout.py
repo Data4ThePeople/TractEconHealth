@@ -119,6 +119,103 @@ check("fair or poor US", K.loc["Fair or poor health (%)", "us_value"], 20, "comp
 check("diabetes", K.loc["Diabetes (%)", "value"], 23, "23% have diabetes")
 check("diabetes US", K.loc["Diabetes (%)", "us_value"], 12, "compared with 12%")
 
+
+# ---- Steel driver, jobs outside mining, decade drops, pills (2026-12-06, second pass) ----
+# These numbers are proposed in analysis/spotlight/story_first/mcdowell_edits.md; text is checked there until applied.
+EDITS = (ROOT / "analysis/spotlight/story_first/mcdowell_edits.md").read_text()
+
+
+def check2(item, computed, shown, text, tol=0.5):
+    ok = abs(computed - shown) <= tol and (text in POST or text in EDITS)
+    rows.append(dict(item=item, computed=round(computed, 3), shown=shown, text=text, in_post=(text in POST or text in EDITS), ok=ok))
+
+
+# EIA MER table 6.2 via the csv module (separate parsing from 99dg's pandas pivot)
+eia = {}
+with open(RAW / "eia/MER_T06.02.csv", newline="") as fh:
+    for r in csv.DictReader(fh):
+        if r["YYYYMM"].endswith("13") and r["Value"] not in ("", "Not Available"):
+            eia[(r["MSN"], int(r["YYYYMM"][:4]))] = float(r["Value"])
+ck = lambda y: eia[("CLKCPUS", y)] / 1e3; ep = lambda y: eia[("CLEIPUS", y)] / 1e3
+check2("coke coal 1973 (M st)", ck(1973), 94, "from 94 million tons", 0.5)
+check2("coke coal 1982 (M st)", ck(1982), 41, "to 41 million", 0.5)
+check2("coke coal drop 1973-82 %", 100 * (1 - ck(1982) / ck(1973)), 57, "fell 57%")
+check2("coke coal drop 1973-2020 %", 100 * (1 - ck(2020) / ck(1973)), 85, "fell 85% from 1973 to 2020")
+for y, v in ((1950, 104), (2000, 29), (2020, 14)): check2(f"coke coal {y}", ck(y), v, f"{v} in {y}")
+check2("power coal 1950", ep(1950), 92, "92 in 1950")
+check2("power coal 1973", ep(1973), 389, "389 in 1973")
+check2("power coal 1982", ep(1982), 594, "594 in 1982")
+check2("power coal 2007", ep(2007), 1045, "1,045 in 2007")
+check2("power coal 2020", ep(2020), 436, "436 in 2020")
+peak = max((ep(y), y) for y in range(1949, 2025) if ("CLEIPUS", y) in eia)[1]
+check2("power coal peak year", peak, 2007, "kept rising until 2007", 0)
+
+# USGS DS140 via openpyxl: imports / apparent consumption
+wb2 = openpyxl.load_workbook(RAW / "usgs/ds140-iron-steel-2021.xlsx", read_only=True, data_only=True)
+st = {}
+hdr = None
+for r in wb2["Steel"].iter_rows(values_only=True):
+    if r and r[0] == "Year": hdr = list(r); continue
+    if hdr and isinstance(r[0], (int, float)): st[int(r[0])] = dict(zip(hdr, r))
+imp = lambda y: 100 * st[y]["Imports"] / st[y]["Apparent consumption"]
+check2("steel imports share 1973", imp(1973), 13, "13% of the steel the country used in 1973")
+check2("steel imports share 1982", imp(1982), 20, "to 20% in 1982")
+
+# BEA jobs outside mining (csv module)
+def bea_rows(zipname, member):
+    rr = list(csv.reader(io.StringIO(zipfile.ZipFile(RAW / "bea" / zipname).read(member).decode("latin1"))))
+    h = [c.strip() for c in rr[0]]; out = {}
+    for r in rr[1:]:
+        if len(r) >= len(h) and r[0].strip().strip('"') == "54047":
+            d = dict(zip(h, r)); out[int(d["LineCode"])] = d
+    return out
+S1 = bea_rows("CAEMP25S.zip", "CAEMP25S_WV_1969_2000.csv"); S2 = bea_rows("CAEMP25N.zip", "CAEMP25N_WV_2001_2022.csv")
+job = lambda src, line, y: float(src[line][str(y)])
+other = lambda src, y: job(src, 10, y) - job(src, 200, y)
+check2("other jobs 1969", other(S1, 1969), 7541, "7,541 in 1969", 0)
+check2("other jobs 1980", other(S1, 1980), 8203, "had 8,203 jobs outside mining", 0)
+check2("other jobs 1990", other(S1, 1990), 6296, "By 1990 it had 6,296", 0)
+check2("other jobs 2022", other(S2, 2022), 4071, "by 2022 it had 4,071", 0)
+check2("other jobs 2022 (closing)", other(S2, 2022), 4071, "4,071 jobs of any other kind", 0)
+check2("mining jobs 2022", job(S2, 200, 2022), 823, "823 mining jobs", 0)
+check2("other jobs peak year 1969-2000", max((other(S1, y), y) for y in range(1969, 2001))[1], 1980, "In 1980, the county had 8,203", 0)
+
+# decade drops, NBER county counts (csv module)
+with open(RAW / "county_pop/cencounts.csv", newline="") as fh:
+    cc = next(r for r in csv.DictReader(fh) if r.get("fips", "").zfill(5) == "54047")
+pop = lambda y: float(cc[f"pop{y}"])
+check2("drop 1980s %", 100 * (1 - pop(1990) / pop(1980)), 29, "lost 29% of its people", 0.5)
+check2("drop 1960s %", 100 * (1 - pop(1970) / pop(1960)), 29, "about the same share it lost in the 1960s", 0.5)
+
+# 2000-2010 population and housing units (Census API, SF1)
+def sf1(y, var):
+    r = requests.get(f"https://api.census.gov/data/{y}/dec/sf1", params={"get": var, "for": "county:047", "in": "state:54", "key": KEY}).json()
+    return float(r[1][0])
+check2("pop drop 2000-10 %", 100 * (1 - sf1(2010, "P001001") / sf1(2000, "P001001")), 19, "population fell 19%")
+check2("housing units drop 2000-10 %", 100 * (1 - sf1(2010, "H001001") / sf1(2000, "H001001")), 17, "housing units fell 17%")
+
+# pills, WaPo ARCOS county_annual14 + pop_counties_20062014, 2006-2012 (csv module)
+pills, popn = {}, {}
+with open(RAW / "arcos/county_annual14.csv", newline="") as fh:
+    for r in csv.DictReader(fh):
+        y = int(r["year"])
+        if 2006 <= y <= 2012 and r["countyfips"] not in ("", "NA"):
+            pills[(r["countyfips"].zfill(5), y)] = float(r["DOSAGE_UNIT"])
+with open(RAW / "arcos/pop_counties_20062014.csv", newline="") as fh:
+    for r in csv.DictReader(fh):
+        y = int(r["year"])
+        if 2006 <= y <= 2012: popn[(r["countyfips"].zfill(5), y)] = float(r["population"])
+tot = {}
+for k, v in pills.items():
+    if k in popn:
+        t = tot.setdefault(k[0], [0.0, 0.0]); t[0] += v; t[1] += popn[k]
+rate = {f: a / b for f, (a, b) in tot.items()}
+rk = 1 + sum(1 for v in rate.values() if v > rate["54047"])
+check2("pills 2006-12 (M)", tot["54047"][0] / 1e6, 15.2, "about 15.2 million opioid pills", 0.05)
+check2("pills per resident per year", rate["54047"], 96, "about 96 pills per resident each year")
+check2("pill rank", rk, 66, "66th highest rate", 0)
+check2("counties ranked", len(rate), 3034, "of 3,034 counties", 0)
+
 out = pd.DataFrame(rows); out.to_csv(A / "tieout_mcdowell.csv", index=False)
 print(out[~out.ok].to_string() if (~out.ok).any() else "")
 print(f"{out.ok.sum()} of {len(out)} pass")

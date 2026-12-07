@@ -1,0 +1,115 @@
+# McDowell County: proposed edits to POST_v2.md (steel driver, jobs, tie-out fixes)
+
+Dec. 6, 2026. None of these is applied yet. Eric accepts or rejects each one by number.
+
+Every number below is recomputed by `scripts/99de_mcdowell_tieout.py` (results in `analysis/spotlight/tieout_mcdowell.csv`). Every quote was checked against the page itself. New charts: `images/02b-coke-coal.png` and `images/02c-jobs-other.png`. Methods are in DATASETS.md under "McDowell County."
+
+**Eric's question: why did U.S. Steel stop needing McDowell's coal?** The sources we read give three reasons. None of them says one reason outweighed the others.
+1. **Steel shrank, and it used much less coke.** From 1973 to 1982, the coal used to make coke in the U.S. fell 57% (EIA). EIA says the 1980s drop in steel came as a fast-rising dollar, "among other factors, made imported steel more competitive." In 1983, one-third of U.S. steelworkers were on layoff (Cleveland Fed, 1985). U.S. Steel's payroll fell from 171,654 in 1979 to 53,000 in 1989 (Charleston Gazette review of Garay).
+2. **Steel began to be made without coke.** Minimills melt scrap in electric furnaces, "an alternative to expensive coke ovens and blast furnaces" (Cleveland Fed). They made about 15% of U.S. steel in 1981 and about 70% in 2025 (EIA).
+3. **The best coal at Gary was gone.** "By 1980, the best metallurgical coal in the Gary area had already been mined" (Gazette review of Garay). The state encyclopedia says the parent company "eventually decided that the operation was no longer profitable."
+
+Machines are the fourth thread, and the post already covers them: coal output fell much less than mining jobs.
+
+---
+
+## 1. Opening paragraph: built to supply coal for American steel
+
+**Original:**
+
+> McDowell was built for one thing: to mine coal for companies based somewhere else. This post follows what happened when the coal business needed fewer of its people. The coal kept coming out of the ground longer than the jobs did. Paychecks gave way to government payments. Today those payments are the largest part of the county's income, and Medicaid covers about half of working-age adults. Each step below has a link to its source.
+
+**Replacement:**
+
+> McDowell was built to supply coal for American steel. Its mines dug a coal that was ideal for making coke, the fuel steel mills burn to make iron. This post follows what happened when the steel industry needed far less of that coal, and the mines needed far fewer people to dig it. Paychecks gave way to government payments. Today those payments are the largest part of the county's income, and Medicaid covers about half of working-age adults. Each step below has a link to its source.
+
+## 2. "Built for coal": Pocahontas coal, and who built Gary
+
+**Original:**
+
+> In 1901, U.S. Steel began building a huge coal works at Gary on more than 50,000 acres. Fully built, Gary Hollow had 12 company towns, and nearly 15,000 people lived there by the 1940s ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025); [e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). For decades, Gary was West Virginia's most productive coal operation, and it fed U.S. Steel's mills ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)).
+
+**Replacement:**
+
+> McDowell sits on the Pocahontas No. 3 coal seam. Its low-sulfur, "smokeless" coal was perfect for making coke for steelmaking, and it was the U.S. Navy's chosen fuel in the age of steam ([e-WV, "Pocahontas No. 3 Coal Seam"](https://www.wvencyclopedia.org/entries/1821)). Steel mills burn coke in blast furnaces to turn iron ore into iron ([U.S. Energy Information Administration, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67385)). In the early 1900s, about half of the coke made from West Virginia coal was made in McDowell County ([West Virginia Coal Heritage, "King Coal"](https://coalheritage.wv.gov/coal_history/Pages/King-Coal.aspx)).
+>
+> In 1901, a company backed by J. P. Morgan began building a huge coal works at Gary on more than 50,000 acres. It became U.S. Coal & Coke, an affiliate of U.S. Steel. Fully built, Gary Hollow had 12 company towns, and nearly 15,000 people lived there by the 1940s ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025); [e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). For decades, Gary was West Virginia's most productive coal operation, supplying coal for U.S. Steel's mills ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). From 1942 to 1945, Gary's mines produced a quarter of all the coal U.S. Steel used ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
+
+**Why:** names the coal and ties it to steel, with sources read on the page. It also fixes a tie-out finding: e-WV says Morgan's company began building in 1901, and U.S. Coal & Coke was chartered in 1902 as a U.S. Steel affiliate. It does not say "U.S. Steel began building" in 1901.
+
+## 3. Coal chart alt text: where the series ends
+
+**Original:** "3.0 million in 2008, when the records end"
+
+**Replacement:** "3.0 million in 2008, when the state series we use ends"
+
+**Why:** the state also has a 2009-2021 file, but it counts mines differently, so we do not join it (tie-out finding). The chart title now says the same.
+
+## 4. The 1980s population drop: soften "largest"
+
+**Original:** "From 1980 to 1990, the county lost 29% of its people, its largest percentage drop of any decade"
+
+**Replacement:** "From 1980 to 1990, the county lost 29% of its people, about the same share it lost in the 1960s"
+
+**Why:** the 1980s drop (29.4%) is only 0.4 points larger than the 1960s drop (29.0%), so "largest" claims more than the data can carry.
+
+## 5. New passage after the Gary paragraph: why the steel industry needed less of this coal
+
+**Insert after the paragraph that ends "...the county lost 29% of its people, about the same share it lost in the 1960s ([U.S. Census Bureau county counts, via NBER](...))." and before "As the mining jobs went, the makeup of the county's income changed.":**
+
+> Why did U.S. Steel stop needing so much of this coal? The sources we read point to three changes.
+>
+> First, the country's steel industry shrank, and it used much less coke. From 1973 to 1982, the coal used to make coke in the United States fell 57%, from 94 million tons to 41 million ([U.S. Energy Information Administration, Monthly Energy Review](https://www.eia.gov/totalenergy/data/browser/?tbl=T06.02)). The Energy Information Administration says steel fell in the 1980s as a fast-rising dollar, "among other factors, made imported steel more competitive than steel produced in the United States" ([EIA, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67385)). Imports went from 13% of the steel the country used in 1973 to 20% in 1982 ([U.S. Geological Survey, iron and steel statistics](https://www.usgs.gov/media/files/iron-and-steel-historical-statistics-data-series-140)). In 1983, one-third of U.S. steelworkers were on layoff ([Federal Reserve Bank of Cleveland, 1985](https://www.clevelandfed.org/publications/economic-commentary/1985/ec-19850415-imports-and-domestic-steel)). U.S. Steel's own workforce fell from 171,654 in 1979 to 53,000 in 1989 ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
+>
+> Second, more steel came to be made without coke. Newer mills called minimills melt scrap steel in electric furnaces. The Cleveland Fed described the electric furnace as "an alternative to expensive coke ovens and blast furnaces" ([Federal Reserve Bank of Cleveland, 1985](https://www.clevelandfed.org/publications/economic-commentary/1985/ec-19850415-imports-and-domestic-steel)). Minimills made about 15% of U.S. steel in 1981 and about 70% in 2025 ([EIA, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67385)).
+>
+> Third, the best coal at Gary was running out. "By 1980, the best metallurgical coal in the Gary area had already been mined," according to a review of Ronald Garay's history of Gary ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The state encyclopedia says Gary's parent company "eventually decided that the operation was no longer profitable" ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025)).
+>
+> The country did not stop using coal. Coal burned for electricity kept rising until 2007. Coal used to make steel did not. The chart below shows both.
+>
+> ![Two-panel line chart titled "From 1973 to 1982, coal used for steel fell 57%. Coal for power kept rising until 2007." Top panel: U.S. coal used to make coke for steel, in millions of short tons: 104 in 1950, 94 in 1973, 41 in 1982, 29 in 2000 and 14 in 2020. Bottom panel: U.S. coal burned to make electricity: 92 in 1950, 389 in 1973, 594 in 1982, a peak of 1,045 in 2007 and 436 in 2020.](images/02b-coke-coal.png)
+> *U.S. totals, not McDowell County. Coke is made from metallurgical coal like McDowell's.*
+
+**Why:** this answers what drove the decline, with each reason tied to a source that states it. The wording keeps timing apart from cause: it reports what each source says and does not rank the reasons. The chart shows Eric's point that the country kept needing coal for power, but not for steel.
+
+**Note on the imports figure:** the Cleveland Fed, using steel industry (AISI) data, puts imports at 21.8% of U.S. use in 1982. The USGS series puts it at 20%. The text uses USGS because the chart and the other national numbers come from government series.
+
+## 6. New sentence and chart: nothing replaced the mining jobs
+
+**Insert right after edit 5's chart, before "As the mining jobs went, the makeup of the county's income changed.":**
+
+> In McDowell, other work did not grow to take the place of mining. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969 to 2022.
+>
+> ![Line chart titled "As mining jobs fell, other jobs in McDowell did not grow." Jobs located in McDowell County. Mining jobs: 6,465 in 1969, a peak of 9,523 in 1976, 1,676 in 1990 and 823 in 2022. All other jobs: 7,541 in 1969, 8,203 in 1980, 6,296 in 1990 and 4,071 in 2022. The lines break in 2001, when industry codes changed, and in years when the data is withheld.](images/02c-jobs-other.png)
+> *All other jobs means all jobs in the county minus mining jobs. Jobs include the self-employed.*
+
+**Why:** this shows the point behind "never had a chance to reinvent itself" without saying it. Jobs outside mining peaked in 1980 and fell in nearly every period after.
+
+## 7. Closing paragraph of "Still here"
+
+**Original:**
+
+> McDowell was built to mine coal. In 2022, the county had 823 mining jobs, down from 9,523 in 1976. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
+
+**Replacement:**
+
+> McDowell was built to supply coal for American steel. The country still makes steel, but most of it now comes from mills that do not use coke, and the coal the country uses to make coke fell 85% from 1973 to 2020. In 2022, McDowell had 823 mining jobs, down from 9,523 in 1976, and 4,071 jobs of any other kind. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
+
+## 8. "How we built this": the two western tracts
+
+**Original:**
+
+> We left out tract 54047954503, which holds the federal prison. That tract also holds downtown Welch and Kimball, so those towns are told with county data.
+
+**Replacement:**
+
+> We left out tract 54047954503, which holds the federal prison. That tract also holds downtown Welch and Kimball, so those towns are told with county data. Two tracts in the western part of the county are also not in the story. Tract 54047954000 was not in the bottom 20% on both measures. Tract 54047953900 was, but our screen grouped it with neighboring tracts in Mingo County, West Virginia, and in Kentucky and Virginia.
+
+**Why:** tie-out finding. The method named only the prison tract.
+
+## 9. "How we built this": new method bullets
+
+**Insert after the "Coal and mining jobs" bullet:**
+
+> - **Steel and coke, U.S.** Coal used at coke plants and coal used for electricity are from the [U.S. Energy Information Administration, Monthly Energy Review, table 6.2](https://www.eia.gov/totalenergy/data/browser/?tbl=T06.02), annual totals in short tons. Steel imports as a share of U.S. use are imports divided by apparent consumption from the [U.S. Geological Survey, iron and steel statistics (Data Series 140)](https://www.usgs.gov/media/files/iron-and-steel-historical-statistics-data-series-140). These are national figures, not county figures.
+> - **Jobs outside mining.** All jobs in the county minus mining jobs, from BEA tables CAEMP25S and CAEMP25N. Years when BEA withholds the mining count are left blank.

@@ -30,15 +30,15 @@ def lab(a, x, y, txt, dy=9, ha="center"):
 
 # 02: coal and mining jobs
 fig, (a1, a2) = plt.subplots(2, 1, figsize=(10, 8.4), sharex=True)
-fig.subplots_adjust(left=0.1, right=0.95, top=0.78, bottom=0.1, hspace=0.32)
+fig.subplots_adjust(left=0.1, right=0.95, top=0.75, bottom=0.1, hspace=0.32)
 t = C.coal_tons.loc[1950:2008] / 1e6
 a1.plot(t.index, t.values, color=YELLOW, lw=2)
 for y in (1950, 1980, 1990, 2008): lab(a1, y, t[y], f"{t[y]:.1f}M\n{y}")
 a1.set_ylim(0, 30); a1.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}M")); style(a1)
-a1.set_title("Coal mined, in tons (state records end in 2008)", loc="left", color=INK, fontsize=11.5, pad=8)
+a1.set_title("Coal mined, in tons (the state series we use ends in 2008)", loc="left", color=INK, fontsize=11.5, pad=8)
 for sysname in ("SIC", "NAICS"):
-    j = C[C.industry_system == sysname].mining_jobs.dropna()
-    a2.plot(j.index, j.values, color=BLUE, lw=2)
+    j = C[C.industry_system == sysname].mining_jobs  # keep NaN so withheld years show as gaps
+    a2.plot(j.index, j.values, color=BLUE, lw=2); a2.plot(j.index, j.values, "o", ms=2.5, color=BLUE)
 j = C.mining_jobs
 for y in (1969, 1976, 1980, 1990, 2022): lab(a2, y, j[y], f"{j[y]:,.0f}\n{y}")
 a2.annotate("Gap: industry codes changed in 2001,\nand some years are withheld", (2008, 2600), color=INK_DIM, fontsize=8.5, ha="center")
@@ -47,7 +47,8 @@ a2.set_title("Mining jobs in the county, counting the self-employed", loc="left"
 a2.set_xlim(1946, 2026)
 titleblock(fig, "From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%.",
            "McDowell County, West Virginia. Coal is the sum of mine-level state records, which miss some mines, so the\n"
-           "totals are a floor. Jobs are located in the county. Labels show selected years, including the 1976 job peak.")
+           "totals are a floor. A newer state file for 2009 on counts mines differently, so it is not joined.\n"
+           "Jobs are located in the county. Labels show selected years, including the 1976 job peak.")
 credit(fig, "Source: West Virginia Office of Miners' Health, Safety and Training, coal production 1883-2008;\n"
             "U.S. Bureau of Economic Analysis, tables CAEMP25S and CAEMP25N.")
 fig.savefig(OUT / "02-coal-jobs.png"); plt.close(fig)
