@@ -6,8 +6,8 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: spotlight-mcdowell-county
-Step: 2c (slice markup) next. Step 1 closed again 2026-12-07 after independent tie-out of new analyses (edits 38-42); 2a and 2b done. Open: Eric to check LOC rights lines (Hine, Northfork, Keystone).
-Since: 2026-12-06
+Step: 2c (slice markup) in progress. Importer convert-only run 2026-12-07: 4 photo captions carry links (importer blocks), locator alt 595 chars. Edits 43-48 proposed. Open: Eric to check LOC rights lines (Hine, Northfork, Keystone).
+Since: 2026-12-07
 
 Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton, spotlight-west-baltimore, spotlight-north-birmingham and spotlight-el-segundo-barrio (step 3 done 2026-12-04); steps 3 and 4 for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
 
@@ -139,3 +139,4 @@ None.
 - 2026-12-07: Eric accepted 36-37 (1950 jobs, pre-1970 job loss); applied.
 - 2026-12-07: Eric confirmed on the SSA 2026 Trustees highlights page: OASI depleted Q4 2032, 78% of scheduled benefits payable (pasted passage).
 - 2026-12-07: Eric accepted 38-42 and closed Step 1. 2b complete (Eric's pass + Claude look-over 24-42). Next 2c.
+- 2026-12-07 spotlight-mcdowell-county: 2c opened. Importer convert-only: 106 blocks; blocked by linked photo captions and 595-char locator alt. Edits 43-48 proposed.
