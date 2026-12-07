@@ -1,0 +1,56 @@
+area,measure,num,den,pct,moe_pts
+The 8 tracts,medicaid_19_64_pct,4278,12603,33.944,3.63
+The 8 tracts,medicaid_under19_pct,4133,6077,68.011,6.77
+The 8 tracts,medicaid_all_pct,9051,23382,38.709,2.8
+The 8 tracts,uninsured_19_64_pct,1681,12603,13.338,2.74
+The 8 tracts,employer_only_19_64_pct,4847,12603,38.459,4.47
+The 8 tracts,hh_earnings_pct,6774,10559,64.154,3.94
+The 8 tracts,hh_social_security_pct,4084,10559,38.678,3.04
+The 8 tracts,hh_retirement_pct,2460,10559,23.298,2.84
+The 8 tracts,hh_ssi_pct,968,10559,9.168,2.59
+The 8 tracts,hh_cash_assistance_pct,569,10559,5.389,1.82
+The 8 tracts,hh_snap_pct,2507,10559,23.743,3.2
+Martinsville city,medicaid_19_64_pct,2250,7373,30.517,4.55
+Martinsville city,medicaid_under19_pct,2451,3835,63.911,7.77
+Martinsville city,medicaid_all_pct,4995,13244,37.715,3.7
+Martinsville city,uninsured_19_64_pct,934,7373,12.668,2.82
+Martinsville city,employer_only_19_64_pct,3283,7373,44.527,5.47
+Martinsville city,hh_earnings_pct,4106,5711,71.896,3.32
+Martinsville city,hh_social_security_pct,2072,5711,36.281,3.9
+Martinsville city,hh_retirement_pct,1189,5711,20.819,3.11
+Martinsville city,hh_ssi_pct,415,5711,7.267,3.15
+Martinsville city,hh_cash_assistance_pct,295,5711,5.165,2.0
+Martinsville city,hh_snap_pct,1379,5711,24.146,4.16
+Henry County,medicaid_19_64_pct,7196,26527,27.127,2.45
+Henry County,medicaid_under19_pct,6315,10302,61.299,4.85
+Henry County,medicaid_all_pct,14873,48998,30.354,1.81
+Henry County,uninsured_19_64_pct,2853,26527,10.755,1.89
+Henry County,employer_only_19_64_pct,12661,26527,47.729,3.12
+Henry County,hh_earnings_pct,13187,21043,62.667,2.15
+Henry County,hh_social_security_pct,9218,21043,43.806,1.5
+Henry County,hh_retirement_pct,6253,21043,29.715,2.13
+Henry County,hh_ssi_pct,1492,21043,7.09,1.09
+Henry County,hh_cash_assistance_pct,937,21043,4.453,1.21
+Henry County,hh_snap_pct,3613,21043,17.17,1.72
+Virginia,medicaid_19_64_pct,628256,5043759,12.456,0.14
+Virginia,medicaid_under19_pct,598369,2010946,29.756,0.39
+Virginia,medicaid_all_pct,1353700,8476653,15.97,0.13
+Virginia,uninsured_19_64_pct,478917,5043759,9.495,0.16
+Virginia,employer_only_19_64_pct,3025244,5043759,59.98,0.24
+Virginia,hh_earnings_pct,2664693,3365732,79.171,0.16
+Virginia,hh_social_security_pct,1004846,3365732,29.855,0.11
+Virginia,hh_retirement_pct,903513,3365732,26.844,0.21
+Virginia,hh_ssi_pct,137954,3365732,4.099,0.09
+Virginia,hh_cash_assistance_pct,77034,3365732,2.289,0.06
+Virginia,hh_snap_pct,307649,3365732,9.141,0.11
+United States,medicaid_19_64_pct,31000039,195795742,15.833,0.05
+United States,medicaid_under19_pct,30004136,77945312,38.494,0.17
+United States,medicaid_all_pct,68918083,329980753,20.885,0.05
+United States,uninsured_19_64_pct,22998035,195795742,11.746,0.08
+United States,employer_only_19_64_pct,112154146,195795742,57.281,0.13
+United States,hh_earnings_pct,100097816,129227496,77.459,0.17
+United States,hh_social_security_pct,40438090,129227496,31.292,0.05
+United States,hh_retirement_pct,31325053,129227496,24.24,0.13
+United States,hh_ssi_pct,6541562,129227496,5.062,0.02
+United States,hh_cash_assistance_pct,3525449,129227496,2.728,0.01
+United States,hh_snap_pct,15572114,129227496,12.05,0.03
