@@ -232,3 +232,12 @@ The opinion now says the government is tightening Medicaid, but the facts behind
 **Original:** The Gary No. 2 mine reopened in 1987 under a new owner [is it still open today? ...] ([Charleston Gazette, 2013](...)).
 **Replacement:**
 > The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). It changed hands three more times and was sealed in 1999. In 2025, the closest coal operation still producing was a site recovering coal from old mine waste, with an average of 11 workers ([Mine Safety and Health Administration, mine data](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp)).
+
+## 36. Bracket: how 15,000 fits with nearly 100,000 (after "peaked at 98,887 in the 1950 census.")
+**Replace the bracket with:**
+> That year, 27,595 of the county's residents had jobs. About 18,000 of them, 65%, worked in mining. Stores and other trade employed 11%, and schools, health care and other professional work employed 6%. The average household had more than four people, so the county had about 3.6 residents for every job ([1950 census, West Virginia](https://www2.census.gov/library/publications/decennial/1950/population-volume-2/15191523v2p48ch2.pdf); [NHGIS (IPUMS)](https://www.nhgis.org/)).
+
+## 37. Bracket: the jobs chart (start of "In McDowell, other work did not grow...")
+**Original:** In McDowell, other work did not grow to take the place of mining [this chart is hard to square...]. In 1980, ... The chart below shows mining jobs and all other jobs from 1969 to 2022.
+**Replacement:**
+> Much of the job loss came before 1970. In 1950, 27,595 residents had jobs. By 1970, 10,779 did, and 44% of them worked in mining ([NHGIS (IPUMS)](https://www.nhgis.org/)). After that, other work did not grow to take the place of mining. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969, the first year of that series, to 2022.

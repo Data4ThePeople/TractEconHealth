@@ -1,0 +1,193 @@
+year,kind,item,value,share_of_employed,source
+1940,context,population,94354.0,,NHGIS
+1940,context,employed,26628.0,,NHGIS
+1940,context,persons_per_occupied_unit,4.7,,NHGIS
+1940,industry_group,agriculture_forestry,445.0,1.7,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,mining,18742.0,70.4,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,construction,317.0,1.2,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,manufacturing,937.0,3.5,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,railroads,492.0,1.8,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,transport_comm_utilities,324.0,1.2,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,trade,1968.0,7.4,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,finance,126.0,0.5,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,business_repair,157.0,0.6,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,personal_services,1350.0,5.1,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,entertainment,102.0,0.4,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,professional_education_health,1278.0,4.8,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,public_administration,275.0,1.0,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,not_reported,215.0,0.8,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,industry_group,unreconciled_transcription,-100.0,-0.4,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,ratio,residents_per_employed,3.54,,computed
+1940,ratio,residents_per_mining_job,5.03,,computed
+1950,context,population,98887.0,,NHGIS
+1950,context,employed,27595.0,,NHGIS
+1950,context,households,22302.0,,NHGIS
+1950,context,population_in_households,97044.0,,NHGIS
+1950,context,persons_per_household,4.35,,NHGIS
+1950,context,unemployed,1644.0,,NHGIS
+1950,industry_group,agriculture_forestry,328.0,1.2,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,mining,18016.0,65.3,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,construction,449.0,1.6,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,manufacturing,652.0,2.4,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,railroads,722.0,2.6,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,transport_comm_utilities,445.0,1.6,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,trade,3099.0,11.2,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,finance,166.0,0.6,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,business_repair,305.0,1.1,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,personal_services,1087.0,3.9,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,entertainment,137.0,0.5,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,professional_education_health,1538.0,5.6,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,public_administration,406.0,1.5,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,industry_group,not_reported,245.0,0.9,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,ratio,residents_per_employed,3.58,,computed
+1950,ratio,residents_per_mining_job,5.49,,computed
+1960,context,population,71359.0,,NHGIS
+1960,context,employed,15232.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,agriculture_forestry,57.0,0.4,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,mining,7488.0,49.2,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,construction,359.0,2.4,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,manufacturing,516.0,3.4,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,railroads,257.0,1.7,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,transport_comm_utilities,430.0,2.8,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,trade,2449.0,16.1,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,finance,233.0,1.5,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,business_repair,167.0,1.1,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,personal_services,661.0,4.3,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,entertainment,56.0,0.4,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,professional_education_health,1809.0,11.9,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,public_administration,407.0,2.7,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,industry_group,not_reported,343.0,2.3,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,ratio,residents_per_employed,4.68,,computed
+1960,ratio,residents_per_mining_job,9.53,,computed
+1970,context,population,50666.0,,NHGIS
+1970,context,employed,10779.0,,NHGIS
+1970,context,industry_table_total,10476.0,,NHGIS
+1970,context,unemployed,879.0,,NHGIS
+1970,industry_group,agriculture_forestry,47.0,0.4,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,mining,4611.0,44.0,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,construction,272.0,2.6,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,manufacturing,438.0,4.2,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,transport_comm_utilities,525.0,5.0,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,trade,1782.0,17.0,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,finance,148.0,1.4,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,business_repair,99.0,0.9,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,personal_services,276.0,2.6,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,entertainment,23.0,0.2,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,professional_education_health,1823.0,17.4,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,industry_group,public_administration,432.0,4.1,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,ratio,residents_per_employed,4.7,,computed
+1970,ratio,residents_per_mining_job,10.99,,computed
+1940,census_line,agriculture_forestry | Agriculture,440.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,agriculture_forestry | Forestry (except logging) and fishery,5.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,mining | Coal mining,18740.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,mining | Crude petroleum and natural gas production,1.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,mining | Other mines and quarries,1.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,construction | Construction,317.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Food and kindred products,197.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Textile-mill products,2.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Apparel and other fabricated textile products,5.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Logging,217.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Sawmills and planing mills,432.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"manufacturing | Furniture, store fixtures, misc. wooden goods",0.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Paper and allied products,0.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"manufacturing | Printing, publishing, and allied industries",43.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Chemicals and allied products,3.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Petroleum and coal products,10.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Leather and leather products,0.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"manufacturing | Stone, clay, and glass products",3.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Iron and steel and their products,1.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Nonferrous metals and their products,3.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Machinery,12.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Automobiles and automobile equipment,0.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"manufacturing | Transportation equipment, except auto",1.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,manufacturing | Other and not specified manufacturing,8.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,railroads | Railroads (incl. r.r. repair shops) and ry. express,492.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,transport_comm_utilities | Trucking service,44.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,transport_comm_utilities | Other transportation,67.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,transport_comm_utilities | Communication,35.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,transport_comm_utilities | Utilities,178.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,trade | Wholesale trade,113.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"trade | Food and dairy products stores, and milk retailing",500.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,trade | Eating and drinking places,229.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"trade | Motor vehicles & accessories retail, & filling stations",197.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,trade | Other retail trade,929.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"finance | Finance, insurance, and real estate",126.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"business_repair | Automobile storage, rental, and repair services",123.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"business_repair | Business and repair services, except automobile",34.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,personal_services | Domestic service,747.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,personal_services | Hotels and lodging places,286.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"personal_services | Laundering, cleaning, and dyeing services",133.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,personal_services | Miscellaneous personal services,184.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,"entertainment | Amusement, recreation, and related services",102.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,professional_education_health | Professional and related services,1278.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,public_administration | Government,275.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,not_reported | Industry not reported,215.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1940,census_line,unreconciled_transcription | Male lines add to 100 more than the printed total,-100.0,,"1940 Census Vol. II Pt. 7 WV, Table 23, p. 489"
+1950,census_line,agriculture_forestry | Agriculture,323.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,agriculture_forestry | Forestry and fisheries,5.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,mining | Mining,18016.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,construction | Construction,449.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,manufacturing | Manufacturing,652.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,railroads | Railroads and railway express service,722.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,transport_comm_utilities | Trucking service and warehousing,44.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,transport_comm_utilities | Other transportation,139.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,transport_comm_utilities | Telecommunications,49.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,transport_comm_utilities | Utilities and sanitary services,213.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,trade | Wholesale trade,205.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,"trade | Food and dairy prod. stores, and milk retailing",628.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,trade | Eating and drinking places,505.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,trade | Other retail trade,1761.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,"finance | Finance, insurance, and real estate",166.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,business_repair | Business services,31.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,business_repair | Repair services,274.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,personal_services | Private households,535.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,personal_services | Hotels and lodging places,100.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,personal_services | Other personal services,452.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,entertainment | Entertainment and recreation services,137.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,professional_education_health | Medical and other health services,391.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,"professional_education_health | Educational services, government",908.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,"professional_education_health | Educational services, private",51.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,professional_education_health | Other professional and related services,188.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,public_administration | Public administration,406.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1950,census_line,not_reported | Industry not reported,245.0,,"1950 Census Vol. II Pt. 48 WV, Table 43, p. 48-81"
+1960,census_line,agriculture_forestry | Agriculture,40.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,agriculture_forestry | Forestry and fisheries,17.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,mining | Mining,7488.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,construction | Construction,359.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,manufacturing | Manufacturing,516.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,railroads | Railroad and railway express service,257.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,transport_comm_utilities | Trucking service and warehousing,90.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,transport_comm_utilities | Other transportation,64.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,transport_comm_utilities | Communications,65.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,transport_comm_utilities | Utilities and sanitary service,211.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,trade | Wholesale trade,195.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,trade | Food and dairy products stores,639.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,trade | Eating and drinking places,302.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,trade | Other retail trade,1313.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,"finance | Finance, insurance, and real estate",233.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,business_repair | Business services,25.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,business_repair | Repair services,142.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,personal_services | Private households,353.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,personal_services | Other personal services,308.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,entertainment | Entertainment and recreation services,56.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,professional_education_health | Hospitals,377.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,professional_education_health | Educational services: government,1050.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,professional_education_health | Educational services: private,82.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,"professional_education_health | Welfare, religious, and nonprofit membership orgns",134.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,professional_education_health | Other professional and related services,166.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,public_administration | Public administration,407.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1960,census_line,not_reported | Industry not reported,343.0,,"1960 Census Vol. I Pt. 50 WV, Table 85, p. 50-167"
+1970,census_line,agriculture_forestry | C09001,47.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,mining | C09002,4611.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,construction | C09003,272.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,manufacturing | C09004,221.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,manufacturing | C09005,217.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,transport_comm_utilities | C09006,525.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,trade | C09007,218.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,trade | C09008,1564.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,finance | C09009,148.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,business_repair | C09010,99.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,personal_services | C09011,276.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,entertainment | C09012,23.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,professional_education_health | C09013,1823.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
+1970,census_line,public_administration | C09014,432.0,,NHGIS 1970_Cnt4Pa NT117 (C09)
