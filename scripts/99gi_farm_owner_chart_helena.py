@@ -27,5 +27,5 @@ ax.yaxis.set_major_formatter(lambda v, _: f"{v:.0f}%")
 titleblock(fig, "Few Black farmers in the Delta owned their land, 1900-1935",
            "Share of Black farm operators who owned all or part of the land they farmed. The rest rented or sharecropped.\n"
            "Six neighbors: Lee, Monroe, St. Francis, Crittenden, Desha and Chicot counties.")
-credit(fig, "Source: U.S. Census of Agriculture county tables via IPUMS NHGIS. Census counts \"colored\" or \"nonwhite\" operators.")
+credit(fig, "Source: U.S. Census of Agriculture county tables via IPUMS NHGIS. Some years also include other nonwhite operators.")
 fig.savefig(ROOT / "posts/spotlight-helena-elaine/images/06-farm-owners.png"); plt.close(fig)

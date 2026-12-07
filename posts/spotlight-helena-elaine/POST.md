@@ -58,7 +58,7 @@ In 1900, 79% of Phillips County's people were Black, and 83% of its farms were r
 That pattern was not unique to Phillips County. The chart below compares Phillips County with six neighboring Arkansas Delta counties, with Coahoma and Tunica counties across the river in Mississippi, and with Arkansas as a whole.
 
 ![Line chart titled "Few Black farmers in the Delta owned their land, 1900-1935." Share of Black farm operators who owned all or part of their land. Arkansas falls from 25% in 1900 to 16% in 1935. Phillips County and six neighboring Arkansas Delta counties track each other closely, from about 15% in 1900 to 12% and 11% in 1935. Coahoma and Tunica counties in Mississippi fall from 7% to 3%. A dotted line marks 1919, the Elaine massacre.](images/06-farm-owners.png)
-*Census of Agriculture county tables via IPUMS NHGIS. The census counted "colored" or "nonwhite" farmers; in these counties nearly all were Black.*
+*Census of Agriculture county tables via IPUMS NHGIS. In some years, the census heading for Black farmers also took in farmers of other races who were not white.*
 
 In Phillips County, Black ownership rose to 16% in 1920 and then fell to 11% by 1925. Its six Delta neighbors fell at the same time, from 15% to 11%. The census data cannot tell us why.
 

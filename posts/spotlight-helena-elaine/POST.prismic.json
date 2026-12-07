@@ -300,11 +300,11 @@
         "source_text": [
           {
             "type": "paragraph",
-            "text": "Census of Agriculture county tables via IPUMS NHGIS. The census counted \"colored\" or \"nonwhite\" farmers; in these counties nearly all were Black.",
+            "text": "Census of Agriculture county tables via IPUMS NHGIS. In some years, the census heading for Black farmers also took in farmers of other races who were not white.",
             "spans": [
               {
                 "start": 0,
-                "end": 145,
+                "end": 160,
                 "type": "em"
               }
             ],
