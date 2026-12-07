@@ -6,6 +6,8 @@ needs it. Rebuilt or merged sets:
   U062   Watts rebuilt from 8 tracts (Jordan Downs and Nickerson Gardens tracts left out)
   U062X  the same without tract 2431 (Imperial Courts is about a third of its homes), as a check
   R030   Helena-West Helena and Elaine: the four Phillips County, AR tracts for Helena-West Helena and Elaine (Lee County, Mississippi and 480201, half of 2010 tract 4802, dropped, 2026-12-07)
+  T05    Martinsville and Henry County, VA: screen cluster 768 as is, 4 Martinsville city and 4 Henry County tracts
+         (group quarters: nursing homes and the city jail, under 9% of any tract; textile check note research/T05.md, 2026-12-07)
   U027   North St. Louis, plus The Ville (1113) and Carr Square/Pruitt-Igoe (1275), which pass the screen on their own
   U039   West Baltimore, plus tract 1502 (Presbury St), which passes the screen on its own
   BOS_NUBIAN  Roxbury tracts 803 and 804.01 (Nubian Square), the tracts in Boston's life expectancy gap reporting
@@ -28,6 +30,7 @@ cand = pd.read_csv(OUT / "candidates.csv", dtype={"tracts": str}).set_index("can
 sets = {k: v["keep_tracts"] for k, v in deep.items()}
 sets["U062X"] = [t for t in sets["U062"] if t != "06037243100"]
 sets["R030"] = ["05107480300", "05107480400", "05107480500", "05107480600"]
+sets["T05"] = ["51089010100", "51089010800", "51089011000", "51089011200", "51690000100", "51690000200", "51690000300", "51690000400"]
 # redlining candidates: adjacent tracts that pass the screen on their own and hold the places the story is about
 sets["U027"] = sets["U027"] + ["29510111300", "29510127500"]   # The Ville and Homer G. Phillips; Carr Square and the Pruitt-Igoe site
 sets["U039"] = sets["U039"] + ["24510150200"]                  # Sandtown block of Presbury St (Freddie Gray arrest site)
@@ -45,7 +48,7 @@ exec("from common import RAW\n" + src[start:end], ns)
 rows = []
 for k, tr in sets.items():
     f20, stab, core = ns["stability"](tr)
-    rows.append(dict(cand_id=k, role="finalist" if k in deep or k in ("U062X", "BOS_NUBIAN") else "backup",
+    rows.append(dict(cand_id=k, role="finalist" if k in deep or k in ("U062X", "BOS_NUBIAN", "T05") else "backup",
                      tracts=";".join(tr), n_tracts=len(tr), match_2010_2020=round(f20, 3) if np.isfinite(f20) else np.nan,
                      stability_1990=round(stab, 3) if np.isfinite(stab) else np.nan))
 f = pd.DataFrame(rows)
