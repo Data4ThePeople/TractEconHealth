@@ -1,6 +1,6 @@
 ---
-title: "McDowell County Kept Mining Coal After the Jobs Left. Now Medicaid Covers Half Its Working-Age Adults."
-prismic_label: "McDowell County Kept Mining Coal After the Jobs Left. Now Medicaid Covers Half Its Working-Age Adults."
+title: "McDowell County: A Case Study in What Happens to a Purpose-Built County When American Industry No Longer Needs It"
+prismic_label: "McDowell County: A Case Study in What Happens to a Purpose-Built County When American Industry No Longer Needs It"
 subtitle: How the coal camps of McDowell County, West Virginia, went from the nation's leading coal-producing county to one of the poorest and least healthy places in the country.
 slug: spotlight-mcdowell-county
 date: 2026-12-07

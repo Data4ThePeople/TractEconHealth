@@ -143,3 +143,4 @@ None.
 - 2026-12-07 spotlight-mcdowell-county: Eric accepted 2c edits 43-48; 2c confirmed (Eric moved to 2d). 2d opened; hero check passes.
 - 2026-12-07 spotlight-mcdowell-county: 2d confirmed (Eric moved to 2e). 2e opened; SEO edits 49-51 proposed.
 - 2026-12-07 spotlight-mcdowell-county: 2e confirmed (edits 49-51). 2f: date/time set to 2026-12-07 07:30 CST; dry run clean (78 slices, 15 images); created draft axan6hEAACsAfGlh in the Migration Release, tags and author empty.
+- 2026-12-07 spotlight-mcdowell-county: Eric accepted edit 52 (new title: "McDowell County: A Case Study in What Happens to a Purpose-Built County When American Industry No Longer Needs It"). Title-only change; re-pushed to draft axan6hEAACsAfGlh, stayed at 2f (no 2b reopen).
