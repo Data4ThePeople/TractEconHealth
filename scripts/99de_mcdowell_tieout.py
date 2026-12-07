@@ -97,14 +97,14 @@ check("Medicaid 19-64 US", med(us), 16, "16% nationwide")
 uni = lambda d: 100 * (d.B27010_033E + d.B27010_050E) / (d.B27010_018E + d.B27010_034E)
 check("uninsured 19-64 tracts", uni(t), 15, "About 15% of adults in that age group")
 check("uninsured 19-64 US", uni(us), 12, "compared with 12% nationwide")
-check("ACS vacancy 2020-2024", 100 * t.B25002_003E / t.B25002_001E, 33, "puts the share at 33% for 2020-2024")
+check("ACS vacancy 2020-2024", 100 * t.B25002_003E / t.B25002_001E, 33, "puts the share of empty homes at 33% for 2020-2024")
 
 p = requests.get("https://api.census.gov/data/2020/dec/pl", params={"get": "H1_001N,H1_003N", "for": "tract:*", "in": "state:54 county:047", "key": KEY}).json()
 p = pd.DataFrame(p[1:], columns=p[0]); p = p[p.tract.isin(TR)]; assert len(p) == 5
-check("census vacancy 2020", 100 * p.H1_003N.astype(float).sum() / p.H1_001N.astype(float).sum(), 20, "20% of homes in the five tracts stood empty")
+check("census vacancy 2020", 100 * p.H1_003N.astype(float).sum() / p.H1_001N.astype(float).sum(), 20, "16% in 1990 and 20% in 2020")
 
 H = pd.read_csv(A / "history_final.csv"); H = H[H.cand_id == "R007"].set_index(["measure", "year"]).value
-check("census vacancy 1990", H[("vacancy_rate", "1990")], 16, "up from 16% in 1990")
+check("census vacancy 1990", H[("vacancy_rate", "1990")], 16, "follow the county closely: 16% in 1990")
 check("ACS vacancy 2008-2012", H[("vacancy_rate", "2008-2012")], 26, "put vacancy at 26%")
 check("census vacancy 2010", H[("vacancy_rate", "2010")], 18, "the 2010 census counted 18%")
 check("tract population 1990", H[("population", "1990")], 21885, "21,885 people in 1990", 1)
