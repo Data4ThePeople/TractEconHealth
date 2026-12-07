@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: spotlight-mcdowell-county
-Step: 2f (Prismic) pushed, awaiting Eric's check; 2e confirmed 2026-12-07. Draft axan6hEAACsAfGlh in the Migration Release, date 2026-12-07 07:30 CST (Claude's recommendation, Eric to confirm). Open: Eric to check LOC rights lines (Hine, Northfork, Keystone).
+Step: 3 (social posts) drafted, awaiting Eric. 2f confirmed 2026-12-07 (draft axan6hEAACsAfGlh, Migration Release); 2g skipped (one Friday email for all five rural posts). Open: Eric to check LOC rights lines (Hine, Northfork, Keystone).
 Since: 2026-12-07
 
 Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton, spotlight-west-baltimore, spotlight-north-birmingham and spotlight-el-segundo-barrio (step 3 done 2026-12-04); steps 3 and 4 for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
@@ -144,3 +144,4 @@ None.
 - 2026-12-07 spotlight-mcdowell-county: 2d confirmed (Eric moved to 2e). 2e opened; SEO edits 49-51 proposed.
 - 2026-12-07 spotlight-mcdowell-county: 2e confirmed (edits 49-51). 2f: date/time set to 2026-12-07 07:30 CST; dry run clean (78 slices, 15 images); created draft axan6hEAACsAfGlh in the Migration Release, tags and author empty.
 - 2026-12-07 spotlight-mcdowell-county: Eric accepted edit 52 (new title: "McDowell County: A Case Study in What Happens to a Purpose-Built County When American Industry No Longer Needs It"). Title-only change; re-pushed to draft axan6hEAACsAfGlh, stayed at 2f (no 2b reopen).
+- 2026-12-07 spotlight-mcdowell-county: 2f confirmed. 2g skipped (Eric: one email on all five rural posts Friday). Step 3 opened; SOCIAL.md drafted. Eric: no more social GIFs (low click rate); text and link only from now on.
