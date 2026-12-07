@@ -220,3 +220,15 @@ The opinion now says the government is tightening Medicaid, but the facts behind
 ## 33. Bracket: grocery stores that take SNAP (after the Walmart paragraph)
 **Replace** "[can you do a quick search of how many SNAP accessible full grocery stores...]" **with:**
 > Today, three supermarkets in McDowell County accept SNAP, the federal food aid program: two in Welch and one in War. Only the War store is inside the five tracts. Two smaller grocery stores, in Bradshaw and near Iaeger, also take SNAP. From the center of Iaeger, the nearest supermarket is about 11 miles away in a straight line, in neighboring Mingo County ([USDA SNAP Retailer Locator](https://www.fns.usda.gov/snap/retailer/historical-data)).
+
+## 34. Bracket: underground or surface mines
+**Intro, original:** Its mines [are these underground mines or surface mines?] dug a coal
+**Replacement:** Its mines, mostly underground, dug a coal
+
+**"Built for coal," add at the end of the first paragraph (after the "King Coal" citation):**
+> Most of it was dug in underground mines. Surface mining spread slowly in southern West Virginia, where rugged land made it hard to bring in equipment and ship the coal out ([e-WV, "Surface Mining"](https://www.wvencyclopedia.org/entries/612)). As late as 1983, 93% of the coal mined in McDowell came from underground mines ([U.S. Energy Information Administration, mine-level data from federal mine reports](https://www.eia.gov/coal/data.php)).
+
+## 35. Bracket: is Gary No. 2 still open?
+**Original:** The Gary No. 2 mine reopened in 1987 under a new owner [is it still open today? ...] ([Charleston Gazette, 2013](...)).
+**Replacement:**
+> The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). It changed hands three more times and was sealed in 1999. In 2025, the closest coal operation still producing was a site recovering coal from old mine waste, with an average of 11 workers ([Mine Safety and Health Administration, mine data](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp)).
