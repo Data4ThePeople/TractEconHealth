@@ -12,7 +12,7 @@ from common import RAW
 r = requests.get("https://dsl.richmond.edu/panorama/redlining/static/mappinginequality.json", timeout=600); r.raise_for_status()
 (RAW / "holc" / "mappinginequality.json").write_bytes(r.content); print("holc", len(r.content) // 1_000_000, "MB")
 
-COUNTIES = ["39113", "01073", "24510", "48141", "26049", "28027", "54047", "46102", "46007", "46071", "21189", "48387"]
+COUNTIES = ["39113", "01073", "24510", "48141", "26049", "28027", "54047", "46102", "46007", "46071", "05107", "48387"]
 (RAW / "tiger" / "roads").mkdir(parents=True, exist_ok=True)
 for c in COUNTIES:
     z = requests.get(f"https://www2.census.gov/geo/tiger/TIGER2024/ROADS/tl_2024_{c}_roads.zip", timeout=300); z.raise_for_status()

@@ -42,8 +42,8 @@ CFG = {
                  labels=[("Welch", 37.4329, -81.5848)]),
     "R046": dict(health4="LE", slug="spotlight-pine-ridge", name="Pine Ridge", county="46102", od_fips="46113", county_name="Oglala Lakota County",
                  labels=[("Pine Ridge", 43.0255, -102.5563)]),
-    "R004": dict(slug="spotlight-owsley-county", name="Owsley County", county="21189", county_name="Owsley County",
-                 labels=[("Booneville", 37.4762, -83.6749)]),
+    "R030": dict(health4="LE", slug="spotlight-helena-elaine", name="Helena and Elaine", county="05107", county_name="Phillips County",
+                 labels=[("Helena", 34.5293, -90.5918), ("Elaine", 34.3087, -90.8520)]),
     "M014": dict(health4="LE", slug="spotlight-clarksville-texas", name="Clarksville", county="48387", county_name="Red River County",
                  labels=[("Clarksville", 33.6107, -95.0527)]),
 }
@@ -306,7 +306,7 @@ def health_trend(cid, C, out, info):
     fig.savefig(out / "04-health-trend.png"); plt.close(fig)
 
 
-STATE = {"01": "Alabama", "48": "Texas", "28": "Mississippi", "46": "South Dakota", "54": "West Virginia", "21": "Kentucky"}
+STATE = {"01": "Alabama", "48": "Texas", "28": "Mississippi", "46": "South Dakota", "54": "West Virginia", "21": "Kentucky", "05": "Arkansas"}
 PNAME = {"COPD": ("COPD", "Adults who have ever been told they have COPD (chronic obstructive pulmonary disease)"),
          "DIABETES": ("diabetes", "Adults who have ever been told they have diabetes")}
 

@@ -32,7 +32,7 @@ from common import RAW, ROOT
 
 KEY = read_env_file(Path.home() / ".claude/d4tp-process/.env")["CENSUS_API_KEY"]
 OUT = ROOT / "analysis" / "spotlight"
-PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R004", "M014"]
+PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014"]
 sets = pd.read_csv(OUT / "final_sets.csv", dtype={"tracts": str}).set_index("cand_id").loc[PICKS]
 
 BINS = [f"B19001_{i:03d}E" for i in range(2, 18)]
