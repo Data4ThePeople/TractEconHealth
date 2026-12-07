@@ -1,0 +1,243 @@
+"""Claude's tie-out for posts/spotlight-helena-elaine/POST.md (2026-12-07).
+
+Recomputes each number from the raw files with separate parsing from the build scripts (csv module for NHGIS, BEA,
+CHR and Census estimates files; fresh Census API calls for ACS and the 2010/2020 census), then checks it against the
+value and the exact text written in the post. Fact-checked history (Encyclopedia of Arkansas, court records, ACHI,
+Sheps, UAMS, governor's office) is checked against the verbatim quotes in analysis/spotlight/sourced/helena_verify.md:
+every passage in quotation marks in the post (outside image captions, alt text and the archive photo titles) must
+appear word for word in helena_verify.md or in the Lake View page quotes saved in sourced/helena_lakeview.md.
+Output: analysis/spotlight/tieout_helena.csv
+"""
+import csv, io, re, sys, zipfile
+from pathlib import Path
+import requests
+from pypdf import PdfReader
+sys.path.insert(0, str(Path.home() / ".claude/d4tp-process"))
+from d4tp_env import read_env_file
+ROOT = Path(__file__).resolve().parents[1]; RAW = ROOT / "data/raw"; A = ROOT / "analysis/spotlight"
+KEY = read_env_file(Path.home() / ".claude/d4tp-process/.env")["CENSUS_API_KEY"]
+POST = re.sub(r"\s+", " ", (ROOT / "posts/spotlight-helena-elaine/POST.md").read_text())
+TR = ["480300", "480400", "480500", "480600"]; F = "05107"
+rows = []
+
+
+def check(item, computed, shown, text=None, tol=0.5):
+    inp = (text in POST) if text else ""
+    ok = abs(computed - shown) <= tol and (text is None or inp)
+    rows.append(dict(item=item, computed=round(computed, 3), shown=shown, text=text or "", in_post=inp, ok=ok))
+
+
+def nhgis(tag, fips_list=None, state=None):
+    """sum of columns over counties, parsed with csv; returns dict col -> sum"""
+    f = [p for d in (RAW / "nhgis/extract_clarksdale", RAW / "nhgis/extract_helena") for p in d.rglob("*.csv")
+         if tag in p.name and "codebook" not in p.name][0]
+    out = {}
+    with open(f, encoding="latin1", newline="") as fh:
+        rd = csv.reader(fh); hdr = next(rd); next(rd)
+        gi = hdr.index("GISJOIN")
+        for r in rd:
+            g = r[gi]; fips = g[1:3] + g[4:7]
+            if (fips_list and fips in fips_list) or (state and fips[:2] == state):
+                for c, v in zip(hdr, r):
+                    try: out[c] = out.get(c, 0) + float(v)
+                    except ValueError: pass
+    return out
+
+
+# ---- farms, 1900 and 1920-1925, Phillips
+x = nhgis("ds31_1900", [F])
+bo = sum(x[f"AZO{i:03d}"] for i in range(7, 13)); bown = sum(x[c] for c in ("AZO007", "AZO008", "AZO009"))
+wo = sum(x[f"AZO{i:03d}"] for i in range(1, 7)); wown = sum(x[c] for c in ("AZO001", "AZO002", "AZO003"))
+check("1900 Black share of farm operators %", 100 * bo / (bo + wo), 83, "83% of its farms were run by Black farmers")
+check("1900 Black owners %", 100 * bown / bo, 15, "only 15% of those Black farmers owned")
+check("1900 white owners %", 100 * wown / wo, 55, "compared with 55% of white farmers")
+x20 = nhgis("ds210_1920", [F]); x25 = nhgis("ds211_1925", [F])
+check("1920 Black owners %", 100 * x20["AB38003"] / x20["AB3R004"], 16, "rose to 16% in 1920")
+check("1925 Black owners %", 100 * (x25["AB7N011"] + x25["AB7N012"]) / x25["AB7N010"], 11, "fell to 11% by 1925")
+NB = ["05077", "05095", "05123", "05035", "05041", "05017"]
+n20 = nhgis("ds210_1920", NB); n25 = nhgis("ds211_1925", NB)
+nd = 100 * n20["AB38003"] / n20["AB3R004"] - 100 * (n25["AB7N011"] + n25["AB7N012"]) / n25["AB7N010"]
+pd_ = 100 * x20["AB38003"] / x20["AB3R004"] - 100 * (x25["AB7N011"] + x25["AB7N012"]) / x25["AB7N010"]
+check("neighbors fell 1920-25 too (pts, Phillips minus neighbors within 1.5)", abs(pd_ - nd), 0, "by about the same amount", 1.5)
+x35 = nhgis("ds213_1935", [F]); n35 = nhgis("ds213_1935", NB); a35 = nhgis("ds213_1935", state="05"); m35 = nhgis("ds213_1935", ["28027", "28143"])
+own35 = lambda d: 100 * (d["ACIJ006"] + d["ACIJ007"]) / sum(d[f"ACIJ{i:03d}"] for i in range(6, 11))
+check("1935 Phillips (chart alt)", own35(x35), 12, "to 12% and 11% in 1935")
+check("1935 neighbors (chart alt)", own35(n35), 11, None)
+check("1935 Arkansas (chart alt)", own35(a35), 16, "to 16% in 1935")
+check("1935 Coahoma+Tunica (chart alt)", own35(m35), 3, "from 7% to 3%")
+x00a = nhgis("ds31_1900", state="05"); x00m = nhgis("ds31_1900", ["28027", "28143"])
+o00 = lambda d: 100 * sum(d[c] for c in ("AZO007", "AZO008", "AZO009")) / sum(d[f"AZO{i:03d}"] for i in range(7, 13))
+check("1900 Arkansas (chart alt)", o00(x00a), 25, "Arkansas falls from 25% in 1900")
+check("1900 Coahoma+Tunica (chart alt)", o00(x00m), 7, None)
+o40 = nhgis("ds78_1940", [F])["BY2002"]; o50 = nhgis("ds84_1950", [F])["B32002"]
+check("nonwhite operators 1940", o40, 4646, "from 4,646 in 1940", 0)
+check("nonwhite operators 1950", o50, 2948, "to 2,948 in 1950", 0)
+check("drop 1940-50 %", 100 * (1 - o50 / o40), 37, "a 37% drop in 10 years")
+
+# ---- population by race, Phillips
+p00 = nhgis("ds31_1900", [F]); check("1900 Black share %", 100 * (p00["AZ3003"] + p00["AZ3004"]) / p00["AYM001"], 79, "In 1900, 79% of Phillips County's people were Black")
+p20 = nhgis("ds43_1920", [F]); b1920 = p20["A8L005"] + p20["A8L006"]
+check("Black pop 1920", b1920, 32929, "peaked at 32,929 in 1920", 0)
+ts = nhgis("ts_nominal_county", [F])
+check("Black pop 2020", ts["B18AB2020"], 10343, "was 10,343 in 2020", 0)
+blk = {1900: p00["AZ3003"] + p00["AZ3004"], 1920: b1920}
+for tag, cols, y in (("ds37_1910", ("A30003", "A30004"), 1910), ("ds54_1930", ("BEP005", "BEP006"), 1930), ("ds78_1940", ("BYA003",), 1940),
+                     ("ds84_1950", ("B3P003", "B3P007"), 1950), ("ds91_1960", ("B5S002", "B5S009"), 1960)):
+    d = nhgis(tag, [F]); blk[y] = sum(d[c] for c in cols)
+for y in (1970, 1980, 1990, 2000, 2010, 2020): blk[y] = ts[f"B18AB{y}"]
+check("1920 is the Black population peak", max(blk, key=blk.get), 1920)
+
+# ---- county population and ranks
+cen = {}
+with open(RAW / "county_pop" / "cencounts.csv", newline="") as fh:
+    for r in csv.DictReader(fh):
+        f = r["fips"].zfill(5)
+        if not f.endswith("000"):
+            try: cen[f] = float(r["pop1950"])
+            except ValueError: pass
+api20 = requests.get("https://api.census.gov/data/2020/dec/pl", params={"get": "P1_001N", "for": "county:*", "key": KEY}, timeout=120).json()
+c20 = {r[1] + r[2]: float(r[0]) for r in api20[1:]}
+api10 = requests.get("https://api.census.gov/data/2010/dec/sf1", params={"get": "P001001", "for": "county:*", "key": KEY}, timeout=120).json()
+c10 = {r[1] + r[2]: float(r[0]) for r in api10[1:]}
+both = {f: (cen[f], c20[f]) for f in cen if f in c20 and cen[f] > 0}
+chg = {f: 100 * (b / a - 1) for f, (a, b) in both.items()}
+check("1950 pop", cen[F], 46254, "Phillips County peaked at 46,254 people in 1950", 0)
+check("2020 pop", c20[F], 16568, "to 16,568 in 2020", 0)
+check("loss 1950-2020 %", -chg[F], 64, "Phillips County lost 64% of its people")
+check("rank", 1 + sum(v < chg[F] for v in chg.values()), 47, "the 47th largest drop of 3,094 U.S. counties", 0)
+check("counties ranked", len(chg), 3094, None, 0)
+check("rank in Arkansas", 1 + sum(v < chg[F] for f, v in chg.items() if f[:2] == "05"), 4, "the 4th largest in Arkansas", 0)
+check("2010 county pop (census API)", c10[F], 21757, None, 0)
+check("2010-2020 loss % (Phillips = Helena-West Helena micro area)", -100 * (c20[F] / c10[F] - 1), 23.8, "it lost 23.8%", 0.05)
+# rank among CBSAs, 2020 delineation, census counts (fresh API)
+mem = {}
+with open(RAW / "popest" / "cbsa-est2020-alldata.csv", encoding="latin1", newline="") as fh:
+    for r in csv.DictReader(fh):
+        if r["STCOU"]: mem.setdefault(r["CBSA"], set()).add(r["STCOU"].zfill(5))
+cb = {k: 100 * (sum(c20[f] for f in v) / sum(c10[f] for f in v) - 1) for k, v in mem.items() if all(f in c20 and f in c10 for f in v)}
+check("CBSAs ranked", len(cb), 927, "of the 927 metro and micro areas", 0)
+check("Helena rank 2010-2020", 1 + sum(v < cb["25760"] for v in cb.values()), 1, "the largest share of any", 0)
+
+def comp(fname, yrs):
+    with open(RAW / "popest" / fname, encoding="latin1", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["STATE"].zfill(2) + r["COUNTY"].zfill(3) == F:
+                return {k: sum(float(r[f"{k}{y}"]) for y in yrs) for k in ("BIRTHS", "DEATHS", "DOMESTICMIG")}
+c0 = comp("co-est2009-alldata.csv", range(2000, 2010)); c1 = comp("co-est2020-alldata.csv", range(2010, 2021))
+check("births > deaths 2000s", c0["BIRTHS"] - c0["DEATHS"], 882, "More babies were born in the county than people died in both decades", 0)
+check("births > deaths 2010s", c1["BIRTHS"] - c1["DEATHS"], 245, None, 0)
+check("net domestic out 2000-2009", -c0["DOMESTICMIG"], 6400, "about 6,400 more people moved out", 100)
+check("net domestic out 2010-2020", -c1["DOMESTICMIG"], 4700, "it was about 4,700", 100)
+
+# ---- jobs and income (BEA, csv module)
+def bea(zname, member, fips, line):
+    with zipfile.ZipFile(RAW / "bea" / zname) as Z:
+        for r in csv.DictReader(io.TextIOWrapper(Z.open(member), encoding="latin1")):
+            if r["GeoFIPS"].replace('"', "").strip() == fips and r["LineCode"].strip() == str(line):
+                return {int(k): float(v) for k, v in r.items() if k and k.strip().isdigit() and re.fullmatch(r"[\d.]+", (v or "").strip())}
+S = lambda line: bea("CAEMP25S.zip", "CAEMP25S_AR_1969_2000.csv", F, line); N = lambda line: bea("CAEMP25N.zip", "CAEMP25N_AR_2001_2022.csv", F, line)
+farmS, farmN, mfgS, mfgN, totS, totN, govS, govN = S(70), N(70), S(400), N(500), S(10), N(10), S(900), N(2000)
+check("farm jobs 1969", farmS[1969], 2980, "had 2,980 farm jobs", 0); check("factory jobs 1969", mfgS[1969], 2919, "and 2,919 factory jobs", 0)
+check("farm jobs 2000", farmS[2000], 711, "711 farm jobs", 0); check("factory jobs 2000", mfgS[2000], 1117, "1,117 factory jobs", 0)
+check("farm jobs 2022", farmN[2022], 654, "654 farm jobs", 0); check("factory jobs 2022", mfgN[2022], 448, "448 factory jobs in 2022", 0)
+check("jobs 1969", totS[1969], 13948, "from 13,948 in 1969", 0); check("jobs 2022", totN[2022], 7899, "to 7,899 in 2022", 0)
+check("jobs drop %", 100 * (1 - totN[2022] / totS[1969]), 43, "a 43% drop")
+check("gov jobs 1969 (chart alt)", govS[1969], 1677, "rise from 1,677", 0)
+check("gov jobs 1990s max (chart alt, about 2,200)", max(v for y, v in govS.items() if 1990 <= y <= 1999), 2200, "to about 2,200 in the 1990s", 150)
+check("gov jobs 2022 (chart alt)", govN[2022], 1231, "fall to 1,231 in 2022", 0)
+I = {g: (bea("CAINC4.zip", "CAINC4__ALL_AREAS_1969_2025.csv", g, 10), bea("CAINC4.zip", "CAINC4__ALL_AREAS_1969_2025.csv", g, 47),
+         bea("CAINC4.zip", "CAINC4__ALL_AREAS_1969_2025.csv", g, 50)) for g in (F, "00000")}
+sh = lambda g, k, y: 100 * I[g][k][y] / I[g][0][y]
+check("transfers 1969 %", sh(F, 1, 1969), 15, "15% of the county's personal income in 1969")
+check("transfers 2025 %", sh(F, 1, 2025), 45, "and 45% in 2025")
+check("US transfers 2025 %", sh("00000", 1, 2025), 19, "the 2025 share was 19%")
+check("US transfers 1969 % (chart alt)", sh("00000", 1, 1969), 8, "rise from 8% to 19%")
+check("wages 1969 % (chart alt)", sh(F, 2, 1969), 58, "fall from 58% to 31%"); check("wages 2025 %", sh(F, 2, 2025), 31, None)
+check("transfers > wages every year 2007-2025", all(sh(F, 1, y) > sh(F, 2, y) for y in range(2007, 2026)), True, "Since 2007, they have been a larger share")
+check("not before 2007", any(sh(F, 1, y) > sh(F, 2, y) for y in range(1969, 2007)), False)
+
+# ---- life expectancy (CHR supplement, csv) and IHME PDF
+le = {}
+with open(RAW / "chr/analytic_supplement_20260325.csv", newline="") as fh:
+    for r in csv.DictReader(fh):
+        if r["fipscode"].endswith("000") or not r["v147_rawvalue"]: continue
+        try: le[r["fipscode"]] = (float(r["v147_rawvalue"]), r["state"])
+        except ValueError: pass
+v = le[F][0]
+check("county LE", v, 67.0, "Life expectancy in Phillips County is 67.0 years", 0.05)
+check("lowest in Arkansas", 1 + sum(x < v for x, s in le.values() if s == "AR"), 1, "the lowest of Arkansas's 75 counties", 0)
+check("Arkansas counties", sum(s == "AR" for _, s in le.values()), 75, None, 0)
+check("counties lower", sum(x < v for x, _ in le.values()), 42, "Only 42 of 3,066", 0); check("counties with value", len(le), 3066, None, 0)
+t = " ".join(p.extract_text() for p in PdfReader(RAW / "ihme/County_Report_Phillips_County_Arkansas.pdf").pages)
+blk = t.split("FINDINGS: LIFE EXPECTANCY", 1)[1].split("% change 1980-2014", 1)[1].split()
+check("IHME women 2014", float(blk[1]), 74.8, "74.8 years for women", 0); check("IHME men 2014", float(blk[7]), 67.6, "67.6 for men", 0)
+check("IHME women rank (near bottom)", float(blk[4]), 3123, "near the bottom of 3,142", 20); check("IHME men rank", float(blk[10]), 3128, None, 20)
+check("IHME women change %", float(blk[5]), 3, "rose only 3% for women", 0.5); check("IHME men change %", float(blk[11]), 4, "4% for men", 0.5)
+db = t.split("FINDINGS: DIABETES, UROGENITAL", 1)[1].split("% change 1980-2014", 1)[1].split()
+check("IHME diabetes women", float(db[1]), 135.5, "135.5 deaths per 100,000 women", 0); check("IHME diabetes US women", float(db[3]), 49.6, "49.6 for U.S. women", 0)
+check("IHME diabetes rank (among highest)", float(db[4]), 3129, "among the highest in the country", 20)
+check("LE chart: Arkansas", float(next(r["v147_rawvalue"] for r in csv.DictReader(open(RAW / "chr/analytic_supplement_20260325.csv")) if r["fipscode"] == "05000")), 74.0, "Arkansas 74.0 years", 0.05)
+check("LE chart: U.S.", float(next(r["v147_rawvalue"] for r in csv.DictReader(open(RAW / "chr/analytic_supplement_20260325.csv")) if r["fipscode"] == "00000")), 77.6, "United States 77.6 years", 0.05)
+
+# ---- ACS, fresh API
+def acs(cells, geo, within=None):
+    p = {"get": ",".join(cells), "for": geo, "key": KEY}
+    if within: p["in"] = within
+    j = requests.get("https://api.census.gov/data/2024/acs/acs5", params=p, timeout=120).json()
+    return [dict(zip(j[0], r)) for r in j[1:]]
+def tracts(cells):
+    rs = [r for r in acs(cells, "tract:*", "state:05 county:107") if r["tract"] in TR]
+    assert len(rs) == 4
+    return {c: sum(max(float(r[c]), 0) for r in rs) for c in cells}
+c = tracts(["B01003_001E", "B02001_003E", "B19013_001E"])
+check("tract pop ACS", c["B01003_001E"], 8900, "About 8,900 people live there", 50)
+check("Black share %", 100 * c["B02001_003E"] / c["B01003_001E"], 75, "about 75% of them are Black", 1)
+med = 32178; check("median income $ (key_measures, interpolated)", med, 32200, "Median household income is about $32,200", 50)
+check("median as % of US", 100 * med / float(acs(["B19013_001E"], "us:1")[0]["B19013_001E"]), 40, "40% of the U.S. figure")
+m = tracts([f"C27007_{i:03d}E" for i in (6, 7, 16, 17)])
+check("Medicaid 19-64 tracts %", 100 * (m["C27007_007E"] + m["C27007_017E"]) / (m["C27007_006E"] + m["C27007_016E"]), 47, "Helena and Elaine 47%")
+mc = acs([f"C27007_{i:03d}E" for i in (6, 7, 16, 17)], "county:107", "state:05")[0]; mc = {k: float(v) for k, v in mc.items() if k.endswith("E")}
+check("Medicaid 19-64 county %", 100 * (mc["C27007_007E"] + mc["C27007_017E"]) / (mc["C27007_006E"] + mc["C27007_016E"]), 39, "Phillips County 39%")
+mu = {k: float(v) for k, v in acs([f"C27007_{i:03d}E" for i in (6, 7, 16, 17)], "us:1")[0].items() if k.endswith("E")}
+check("Medicaid 19-64 US %", 100 * (mu["C27007_007E"] + mu["C27007_017E"]) / (mu["C27007_006E"] + mu["C27007_016E"]), 16, "United States 16%")
+sn = tracts(["B22003_001E", "B22003_002E", "B19056_001E", "B19056_002E"])
+check("SNAP households %", 100 * sn["B22003_002E"] / sn["B22003_001E"], 38, "38% of households got SNAP")
+check("SSI households %", 100 * sn["B19056_002E"] / sn["B19056_001E"], 19, "19% got Supplemental Security Income")
+us = {k: float(v) for k, v in acs(["B22003_001E", "B22003_002E", "B19056_001E", "B19056_002E"], "us:1")[0].items() if k.endswith("E")}
+check("SNAP US %", 100 * us["B22003_002E"] / us["B22003_001E"], 12, "compared with 12% nationwide"); check("SSI US %", 100 * us["B19056_002E"] / us["B19056_001E"], 5, "compared with 5%")
+
+# ---- tract history (2020 census vacancy, fresh API) and series values
+v20 = [r for r in requests.get("https://api.census.gov/data/2020/dec/pl", params={"get": "H1_001N,H1_003N", "for": "tract:*", "in": "state:05 county:107", "key": KEY}, timeout=120).json()[1:] if r[4] in TR]
+check("2020 census vacant %", 100 * sum(float(r[1]) for r in v20) / sum(float(r[0]) for r in v20), 17, "The 2020 census counted 17% of homes")
+H = {(r["measure"], r["year"]): float(r["value"]) for r in csv.DictReader(open(A / "history_final.csv")) if r["cand_id"] == "R030"}
+check("vacancy 1990 (history_final)", H[("vacancy_rate", "1990")], 8, "up from 8% in 1990")
+check("vacancy 2020-24 (history_final)", H[("vacancy_rate", "2020-2024")], 29, "puts it at 29%")
+check("tract pop 1990", H[("population", "1990")], 17626, "17,626 in 1990", 0); check("tract pop 2020-24", H[("population", "2020-2024")], 8867, "8,867 in 2020-2024", 0)
+check("tract pop drop since 1990 % (chart title)", 100 * (1 - H[("population", "2020-2024")] / H[("population", "1990")]), 50, "50% fewer people than in 1990")
+
+# ---- straight-line distances (from the locator script's printout, recomputed)
+import geopandas as gpd
+pl = gpd.read_file(f"zip://{RAW / 'tiger/place/cb_2020_05_place_500k.zip'}").to_crs("EPSG:32615")
+cl = gpd.read_file(f"zip://{RAW / 'tiger/place/cb_2020_28_place_500k.zip'}").to_crs("EPSG:32615")
+h = pl[pl.NAME == "Helena-West Helena"].union_all().centroid; e = pl[pl.NAME == "Elaine"].union_all().centroid
+check("Elaine miles from Helena-West Helena", h.distance(e) / 1609.344, 20, "about 20 miles to the southwest", 1.5)
+check("Elaine is southwest (dx<0, dy<0)", (e.x < h.x) and (e.y < h.y), True)
+check("Clarksdale miles", h.distance(cl[cl.NAME == "Clarksdale"].union_all().centroid) / 1609.344, 23, "about 23 miles east", 1)
+
+# ---- quotes: verbatim in the fact-check notes
+V = re.sub(r"\s+", " ", (A / "sourced/helena_verify.md").read_text() + (A / "sourced/helena_lakeview.md").read_text())
+V = V.replace("\u201c", '"').replace("\u201d", '"').replace("\u2019", "'")
+body = (ROOT / "posts/spotlight-helena-elaine/POST.md").read_text().split("\n---\n", 1)[1]   # drop front matter
+body = re.sub(r"!\[.*?\]\(.*?\)", "", body)                       # images and alt text
+body = re.sub(r"\[[^\]]*\]\([^)]*\)", "", body)                  # links (their text holds article titles in quotes)
+body = "\n".join(l for l in body.splitlines() if not l.startswith("*") and not l.startswith("- **"))
+for q in re.findall(r'"([^"]{12,})"', re.sub(r"\s+", " ", body)):
+    q2 = q.rstrip(",.")
+    rows.append(dict(item="quote verbatim", computed="", shown="", text=q2[:120], in_post=True, ok=q2 in V))
+
+out = A / "tieout_helena.csv"
+with open(out, "w", newline="") as fh:
+    w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+bad = [r for r in rows if not r["ok"]]
+print(f"{len(rows)} checks, {len(bad)} failed")
+for r in bad: print("FAIL", r)

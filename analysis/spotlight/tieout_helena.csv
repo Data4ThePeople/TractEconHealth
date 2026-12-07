@@ -1,0 +1,99 @@
+item,computed,shown,text,in_post,ok
+1900 Black share of farm operators %,83.198,83,83% of its farms were run by Black farmers,True,True
+1900 Black owners %,14.856,15,only 15% of those Black farmers owned,True,True
+1900 white owners %,55.21,55,compared with 55% of white farmers,True,True
+1920 Black owners %,16.054,16,rose to 16% in 1920,True,True
+1925 Black owners %,11.208,11,fell to 11% by 1925,True,True
+"neighbors fell 1920-25 too (pts, Phillips minus neighbors within 1.5)",0.991,0,by about the same amount,True,True
+1935 Phillips (chart alt),11.521,12,to 12% and 11% in 1935,True,True
+1935 neighbors (chart alt),10.63,11,,,True
+1935 Arkansas (chart alt),15.909,16,to 16% in 1935,True,True
+1935 Coahoma+Tunica (chart alt),2.506,3,from 7% to 3%,True,True
+1900 Arkansas (chart alt),25.416,25,Arkansas falls from 25% in 1900,True,True
+1900 Coahoma+Tunica (chart alt),7.389,7,,,True
+nonwhite operators 1940,4646.0,4646,"from 4,646 in 1940",True,True
+nonwhite operators 1950,2948.0,2948,"to 2,948 in 1950",True,True
+drop 1940-50 %,36.548,37,a 37% drop in 10 years,True,True
+1900 Black share %,78.6,79,"In 1900, 79% of Phillips County's people were Black",True,True
+Black pop 1920,32929.0,32929,"peaked at 32,929 in 1920",True,True
+Black pop 2020,10343.0,10343,"was 10,343 in 2020",True,True
+1920 is the Black population peak,1920,1920,,,True
+1950 pop,46254.0,46254,"Phillips County peaked at 46,254 people in 1950",True,True
+2020 pop,16568.0,16568,"to 16,568 in 2020",True,True
+loss 1950-2020 %,64.18,64,Phillips County lost 64% of its people,True,True
+rank,47,47,"the 47th largest drop of 3,094 U.S. counties",True,True
+counties ranked,3094,3094,,,True
+rank in Arkansas,4,4,the 4th largest in Arkansas,True,True
+2010 county pop (census API),21757.0,21757,,,True
+2010-2020 loss % (Phillips = Helena-West Helena micro area),23.85,23.8,it lost 23.8%,True,True
+CBSAs ranked,927,927,of the 927 metro and micro areas,True,True
+Helena rank 2010-2020,1,1,the largest share of any,True,True
+births > deaths 2000s,882.0,882,More babies were born in the county than people died in both decades,True,True
+births > deaths 2010s,245.0,245,,,True
+net domestic out 2000-2009,6446.0,6400,"about 6,400 more people moved out",True,True
+net domestic out 2010-2020,4741.0,4700,"it was about 4,700",True,True
+farm jobs 1969,2980.0,2980,"had 2,980 farm jobs",True,True
+factory jobs 1969,2919.0,2919,"and 2,919 factory jobs",True,True
+farm jobs 2000,711.0,711,711 farm jobs,True,True
+factory jobs 2000,1117.0,1117,"1,117 factory jobs",True,True
+farm jobs 2022,654.0,654,654 farm jobs,True,True
+factory jobs 2022,448.0,448,448 factory jobs in 2022,True,True
+jobs 1969,13948.0,13948,"from 13,948 in 1969",True,True
+jobs 2022,7899.0,7899,"to 7,899 in 2022",True,True
+jobs drop %,43.368,43,a 43% drop,True,True
+gov jobs 1969 (chart alt),1677.0,1677,"rise from 1,677",True,True
+"gov jobs 1990s max (chart alt, about 2,200)",2298.0,2200,"to about 2,200 in the 1990s",True,True
+gov jobs 2022 (chart alt),1231.0,1231,"fall to 1,231 in 2022",True,True
+transfers 1969 %,15.111,15,15% of the county's personal income in 1969,True,True
+transfers 2025 %,44.604,45,and 45% in 2025,True,True
+US transfers 2025 %,18.665,19,the 2025 share was 19%,True,True
+US transfers 1969 % (chart alt),7.877,8,rise from 8% to 19%,True,True
+wages 1969 % (chart alt),58.243,58,fall from 58% to 31%,True,True
+wages 2025 %,31.058,31,,,True
+transfers > wages every year 2007-2025,1,True,"Since 2007, they have been a larger share",True,True
+not before 2007,0,False,,,True
+county LE,67.045,67.0,Life expectancy in Phillips County is 67.0 years,True,True
+lowest in Arkansas,1,1,the lowest of Arkansas's 75 counties,True,True
+Arkansas counties,75,75,,,True
+counties lower,42,42,"Only 42 of 3,066",True,True
+counties with value,3066,3066,,,True
+IHME women 2014,74.8,74.8,74.8 years for women,True,True
+IHME men 2014,67.6,67.6,67.6 for men,True,True
+IHME women rank (near bottom),3123.0,3123,"near the bottom of 3,142",True,True
+IHME men rank,3128.0,3128,,,True
+IHME women change %,2.9,3,rose only 3% for women,True,True
+IHME men change %,3.9,4,4% for men,True,True
+IHME diabetes women,135.5,135.5,"135.5 deaths per 100,000 women",True,True
+IHME diabetes US women,49.6,49.6,49.6 for U.S. women,True,True
+IHME diabetes rank (among highest),3129.0,3129,among the highest in the country,True,True
+LE chart: Arkansas,73.983,74.0,Arkansas 74.0 years,True,True
+LE chart: U.S.,77.551,77.6,United States 77.6 years,True,True
+tract pop ACS,8867.0,8900,"About 8,900 people live there",True,True
+Black share %,74.783,75,about 75% of them are Black,True,True
+"median income $ (key_measures, interpolated)",32178,32200,"Median household income is about $32,200",True,True
+median as % of US,39.857,40,40% of the U.S. figure,True,True
+Medicaid 19-64 tracts %,47.353,47,Helena and Elaine 47%,True,True
+Medicaid 19-64 county %,38.891,39,Phillips County 39%,True,True
+Medicaid 19-64 US %,15.833,16,United States 16%,True,True
+SNAP households %,38.431,38,38% of households got SNAP,True,True
+SSI households %,18.814,19,19% got Supplemental Security Income,True,True
+SNAP US %,12.05,12,compared with 12% nationwide,True,True
+SSI US %,5.062,5,compared with 5%,True,True
+2020 census vacant %,16.822,17,The 2020 census counted 17% of homes,True,True
+vacancy 1990 (history_final),8.12,8,up from 8% in 1990,True,True
+vacancy 2020-24 (history_final),28.57,29,puts it at 29%,True,True
+tract pop 1990,17626.0,17626,"17,626 in 1990",True,True
+tract pop 2020-24,8867.0,8867,"8,867 in 2020-2024",True,True
+tract pop drop since 1990 % (chart title),49.694,50,50% fewer people than in 1990,True,True
+Elaine miles from Helena-West Helena,20.335,20,about 20 miles to the southwest,True,True
+"Elaine is southwest (dx<0, dy<0)",1,True,,,True
+Clarksdale miles,23.49,23,about 23 miles east,True,True
+quote verbatim,,,mostly sharecroppers on the plantations of white landowners,True,True
+quote verbatim,,,to obtain better payments for their cotton crops from the white plantation owners who dominated the area,True,True
+quote verbatim,,,estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost thei,True,True
+quote verbatim,,,"counsel, jury and judge were swept to the fatal end by an irresistible wave of public passion",True,True
+quote verbatim,,,some owners chose to evict tenants rather than share payments,True,True
+quote verbatim,,,"until the 1960s, when the mechanization of farming operations, the decline of the timber industry, and union trouble in ",True,True
+quote verbatim,,,tightly clustered along the lower Mississippi River,True,True
+quote verbatim,,,rural emergency hospital,True,True
+quote verbatim,,,"more than 18,000 people",True,True

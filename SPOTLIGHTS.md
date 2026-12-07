@@ -328,39 +328,39 @@ There is no USALEEP estimate for these tracts.
 - Its population grew, which sets it apart from the other nine.
 - The story should be written with care and, ideally, with Oglala Lakota voices.
 
-### 9. Owsley County, Kentucky (R004)
+### 9. Helena-West Helena and Elaine, Arkansas (R030)
+
+Replaced Owsley County on Dec. 7, 2026 (Eric: Owsley is too small, and always was). It was backup H.
 
 **Tracts:**
-- Both of the county's tracts: 21189930100 and 21189930200.
-- Together they are the whole county, so tract and county data describe the same place.
+- Four tracts in Phillips County: 05107480300, 05107480400, 05107480500 and 05107480600. Three are in Helena-West Helena; 480600 covers Elaine and the rural south and east of the county.
+- The screen cluster's other four tracts were dropped: 05107480201 (half of a 2010 tract; with it, 1990 stability was 0.751), two Lee County tracts around Marianna and one Coahoma County, Mississippi, tract. Stability of the final set is 0.997.
 
-**Where it ranks today:** both tracts pass the screen using CDC PLACES 2024. The 2025 release left out Kentucky.
+**Sources:** 11 checked claims after the sourcing pass (`analysis/spotlight/sourced/helena_verify.md`): 6 rest on primary or scholarly sources, 5 on the Encyclopedia of Arkansas; none on Wikipedia alone.
 
-**Sources:** 13 of 15 timeline entries rest on primary or scholarly sources (10) or established reference and news (3); 2 rest only on Wikipedia or a weak source.
+**Summary.** This is the story of Black sharecroppers who organized and of the Elaine massacre (1919), followed by a cotton economy that needed far fewer workers.
+- In 1900, 83% of the county's farms were run by Black farmers, and 15% of them owned any of their land. Phillips tracked its Delta neighbors on ownership; the census data do not show a separate drop after 1919.
+- The county lost 64% of its people from 1950 to 2020. Its area lost the largest share of any U.S. metro or micro area from 2010 to 2020 (-23.8%) and the second largest from 2000 to 2010.
+- Government payments to people rose from 15% of personal income in 1969 to 45% in 2025.
+- Life expectancy (67.0) is the lowest in Arkansas. Births at the Helena hospital ended in 2020, and it became a rural emergency hospital in 2023.
+- 47% of working-age adults in the tracts are on Medicaid; Arkansas enforced the first Medicaid work requirement in 2018 and starts the federal one on Jan. 1, 2027.
 
-**Summary.** This is the tobacco story. Small burley tobacco farms and coal wages earned by commuting to nearby counties carried Owsley County for decades.
-- After 1940, the county lost 55% of its people.
-- In 2004, the federal tobacco quota program ended with a buyout. The county then reported no tobacco, 84 farms and farm income below zero.
-- Poverty has stayed above 30% for 35 years; it is 36% today.
-- Life expectancy differs by 11 years between the county's two tracts: 77.3 and 66.5.
-
-**Main causes:** the loss of a federal crop program; small farms; a long population drain.
+**Main causes:** a plantation economy built on sharecropping; violence against organizing; a cotton economy that needed fewer workers; a long population drain.
 
 | Measure | 1990 | 2000 | 2010 | 2020-2024 |
 |---|---:|---:|---:|---:|
-| People | 5,036 | 4,858 | 4,755 | 3,971 |
-| Black (%) | 0 | 0 | 0 | 0 |
-| In poverty (%) | 52 | 45 |  | 36 |
-| Unemployed (%) | 17 | 9 |  | 13 |
-| Homes vacant (%) | 14 | 16 | 18 | 24 |
-| Owner-occupied (%) | 75 | 78 | 73 | 70 |
+| People | 17,626 | 15,651 | 12,667 | 8,867 |
+| Black (%) | 57 | 65 | 74 | 75 |
+| In poverty (%) | 44 | 36 | 37 | 35 |
+| Unemployed (%) | 10 | 12 | 19 | 19 |
+| Homes vacant (%) | 8 | 12 | 18 | 29 |
+| Owner-occupied (%) | 48 | 49 | 48 | 46 |
 
-Life expectancy, 2010-2015 (USALEEP): 72.4 years (U.S. 78.7).
+The 2010 poverty, unemployment and owner-occupied values are from the 2008-2012 survey. Life expectancy, 2010-2015 (USALEEP): 70.6 years (U.S. 78.7).
 
 **Caveats:**
-- The decline started in the 1940s, not the 1980s. The 2004 buyout is the last cut, not the first.
-- Health numbers come from the 2024 PLACES release.
-- The long tobacco acreage series still needs to be pulled.
+- This is the series' second Delta story, next to Clarksdale. Helena is the story of organizing and the massacre; Clarksdale is the story of the machine.
+- The 1980 tract fit is 0.023, so tract history starts in 1990.
 
 ### 10. Clarksville, Texas (M014)
 
@@ -420,7 +420,6 @@ County life expectancy (Red River County): 70.6 years.
 
 **Rural**
 - **G. Rocky Ford, Colorado.** The clearest 1980s farm-town story, but weak sources.
-- **H. Helena-West Helena and Elaine, Arkansas Delta.** It would repeat the Delta story.
 - **I. Black Mesa, Navajo Nation.** It would repeat the tribal and coal stories.
 - **J. Uptown Butte, Montana.** It no longer passes the health screen when drawn to match its old tract.
 - **K. Harlan County, Kentucky.** McDowell is deeper and better documented.
@@ -451,7 +450,7 @@ Some Wikipedia entries reflect a shared web search limit the agents ran into, no
 | North Birmingham | 15 | 12 | 3 | 0 | after sourcing pass | 6 |
 | Milwaukee 53206 | 20 | 7 | 13 | 0 | after sourcing pass | 6 |
 | Flint | 16 | 16 | 0 | 0 | after sourcing pass | 1 |
-| Owsley County | 15 | 13 | 2 | 0 | after sourcing pass | 1 |
+| Helena-West Helena and Elaine | 11 | 6 | 5 | 0 | after sourcing pass (Dec. 7, 2026) | 0 |
 | Pine Ridge | 15 | 10 | 5 | 0 | after sourcing pass | 1 |
 | Clarksville | 15 | 9 | 6 | 0 | after sourcing pass | 0 |
 | North St. Louis | 16 | 13 | 3 | 0 | after sourcing pass | 5 |
@@ -462,7 +461,6 @@ Some Wikipedia entries reflect a shared web search limit the agents ran into, no
 | Black Mesa | 15 | 11 | 3 | 1 | first pass only |  |
 | Butte | 15 | 11 | 2 | 2 | first pass only |  |
 | Grove Hall | 15 | 9 | 3 | 3 | first pass only |  |
-| Helena-Elaine | 15 | 2 | 10 | 3 | first pass only |  |
 | Nubian Square | 15 | 6 | 6 | 3 | first pass only |  |
 | Central Cleveland | 19 | 14 | 1 | 4 | first pass only |  |
 | Clarksdale | 16 | 11 | 3 | 2 | after sourcing pass | 2 |

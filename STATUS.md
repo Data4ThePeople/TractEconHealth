@@ -5,14 +5,15 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; Coahoma MS tract to be dropped)
-Step: 1 (exploration and analysis) opened 2026-12-07. Replaces Owsley County (Eric: too small, always has been). Eric is fine with two Delta stories. Story-first read next.
+Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
+Step: 1 (exploration and analysis) opened 2026-12-07. Replaces Owsley County (Eric: too small, always has been). Eric wants it to go 2026-12-08 if it is in good shape. All 8 analyses built; POST.md drafted (opinion section left for Eric); Claude's tie-out 98/98; independent tie-out running. Waiting on Eric to review the draft and close Step 1.
+Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
 Since: 2026-12-07
 
 Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton, spotlight-west-baltimore, spotlight-north-birmingham and spotlight-el-segundo-barrio (step 3 done 2026-12-04); steps 3 and 4 for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
 
 
-Queued (Eric, 2026-11-26): after El Segundo Barrio, run the story-first method (~/.claude/d4tp-process/STORY_FIRST.md) on each remaining spotlight before its 2b: North Flint, Clarksdale, Clarksville (Texas), McDowell County, Owsley County, Pine Ridge. Each gets a locator map and a health-coverage check.
+Queued (Eric, 2026-11-26): after El Segundo Barrio, run the story-first method (~/.claude/d4tp-process/STORY_FIRST.md) on each remaining spotlight before its 2b: North Flint, Clarksdale, Clarksville (Texas), McDowell County, Owsley County (dropped 2026-12-07, replaced by Helena-West Helena and Elaine), Pine Ridge. Each gets a locator map and a health-coverage check.
 
 Also paused: income-health-viz at 4a (Eric resumes next week).
 
@@ -151,3 +152,5 @@ None.
 - 2026-12-07 spotlight-mcdowell-county: Step 4 confirmed by Eric (4 outreach emails). Post complete.
 - 2026-12-07 spotlight-mcdowell-county: LOC rights lines closed; Eric is fine with the photo credits as published.
 - 2026-12-07 Eric dropped Owsley County from the series (too small, always small) and swapped in backup H, Helena-West Helena and Elaine (R030). Step 1 opened for spotlight-helena-elaine. Eric asked whether any rural manufacturing towns are on the list.
+- 2026-12-07 spotlight-helena-elaine: 4-tract set (480201, Lee and Coahoma tracts dropped); analyses 1-8 built; metro/micro rank corrected to census counts (2nd in 2000-2010, 1st in 2010-2020). Textile check: notes T01-T05; Claude recommends Martinsville (T05).
+- 2026-12-07 Eric (leaving): work up Martinsville and write and validate Helena, which should go 2026-12-08 if in good shape. Helena POST.md drafted, tie-out 98/98, Owsley removed from DATASETS/TIEOUT/SPOTLIGHTS; independent tie-out started. Martinsville Step 1 running on a branch.
