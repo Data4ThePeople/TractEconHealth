@@ -1,0 +1,83 @@
+measure,area,store_type,n
+authorized_end2025_by_type,McDowell County,Combination Grocery/Other,9
+authorized_end2025_by_type,McDowell County,Convenience Store,19
+authorized_end2025_by_type,McDowell County,Farmers' Market,2
+authorized_end2025_by_type,McDowell County,Medium Grocery Store,1
+authorized_end2025_by_type,McDowell County,Super Store,1
+authorized_end2025_by_type,McDowell County,Supermarket,2
+authorized_live_2026_12_by_live_type,McDowell County,Convenience Store,11
+authorized_live_2026_12_by_live_type,McDowell County,Farmers and Markets,2
+authorized_live_2026_12_by_live_type,McDowell County,Grocery Store,2
+authorized_live_2026_12_by_live_type,McDowell County,Other,10
+authorized_live_2026_12_by_live_type,McDowell County,Super Store,1
+authorized_live_2026_12_by_live_type,McDowell County,Supermarket,2
+active_2005,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),7
+active_2005,McDowell County,Medium Grocery Store,2
+on_jul1_2005,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),5
+on_jul1_2005,McDowell County,Medium Grocery Store,2
+active_2010,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),5
+active_2010,McDowell County,Medium Grocery Store,2
+on_jul1_2010,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),5
+on_jul1_2010,McDowell County,Medium Grocery Store,2
+active_2015,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),5
+active_2015,McDowell County,Medium Grocery Store,2
+on_jul1_2015,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),5
+on_jul1_2015,McDowell County,Medium Grocery Store,2
+active_2016,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),5
+active_2016,McDowell County,Medium Grocery Store,2
+on_jul1_2016,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+on_jul1_2016,McDowell County,Medium Grocery Store,2
+active_2017,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+active_2017,McDowell County,Medium Grocery Store,2
+on_jul1_2017,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+on_jul1_2017,McDowell County,Medium Grocery Store,2
+active_2020,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+active_2020,McDowell County,Medium Grocery Store,2
+on_jul1_2020,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+on_jul1_2020,McDowell County,Medium Grocery Store,2
+active_2025,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+active_2025,McDowell County,Medium Grocery Store,2
+on_jul1_2025,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),4
+on_jul1_2025,McDowell County,Medium Grocery Store,2
+active_end2025,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery),3
+active_end2025,McDowell County,Medium Grocery Store,1
+live_2026_12,McDowell County,Full grocery (Supermarket/Super Store/Large Grocery; type from historical file),4
+live_2026_12,McDowell County,Medium Grocery Store (type from historical file),1
+authorized_end2025_by_type,Story tracts (R007),Combination Grocery/Other,4
+authorized_end2025_by_type,Story tracts (R007),Convenience Store,12
+authorized_end2025_by_type,Story tracts (R007),Farmers' Market,2
+authorized_end2025_by_type,Story tracts (R007),Supermarket,1
+authorized_live_2026_12_by_live_type,Story tracts (R007),Convenience Store,7
+authorized_live_2026_12_by_live_type,Story tracts (R007),Farmers and Markets,2
+authorized_live_2026_12_by_live_type,Story tracts (R007),Other,4
+authorized_live_2026_12_by_live_type,Story tracts (R007),Supermarket,1
+active_2005,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),3
+active_2005,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2005,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),2
+on_jul1_2005,Story tracts (R007),Medium Grocery Store,1
+active_2010,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+active_2010,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2010,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+on_jul1_2010,Story tracts (R007),Medium Grocery Store,1
+active_2015,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+active_2015,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2015,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+on_jul1_2015,Story tracts (R007),Medium Grocery Store,1
+active_2016,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+active_2016,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2016,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+on_jul1_2016,Story tracts (R007),Medium Grocery Store,1
+active_2017,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+active_2017,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2017,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+on_jul1_2017,Story tracts (R007),Medium Grocery Store,1
+active_2020,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+active_2020,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2020,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+on_jul1_2020,Story tracts (R007),Medium Grocery Store,1
+active_2025,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+active_2025,Story tracts (R007),Medium Grocery Store,1
+on_jul1_2025,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+on_jul1_2025,Story tracts (R007),Medium Grocery Store,1
+active_end2025,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery),1
+live_2026_12,Story tracts (R007),Full grocery (Supermarket/Super Store/Large Grocery; type from historical file),1
