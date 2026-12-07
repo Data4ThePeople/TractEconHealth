@@ -60,6 +60,6 @@ ins.plot([m.x], [m.y], marker="o", ms=7, color=MAGENTA, mec=SURFACE); ins.set_ax
 ins.annotate("Virginia", (0.5, -0.08), xycoords="axes fraction", color=INK_DIM, fontsize=9, ha="center")
 titleblock(fig, "The Martinsville area, on the Smith River",
            "The 8 census tracts in this story (pink): most of the city of Martinsville and the Henry County land west of it,\n"
-           "including Collinsville and Fieldale. Dashed lines are town limits. Solid lines are U.S. 220 and U.S. 58.")
+           "including Fieldale and part of Collinsville. Dashed lines are town limits. Solid lines are U.S. 220 and U.S. 58.")
 credit(fig, "Source: Census Bureau 2020 tracts and places, TIGER/Line roads and water.")
 fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/00b-locator.png"); plt.close(fig)

@@ -1,0 +1,1868 @@
+{
+  "page_title": "Martinsville and Henry County: A Case Study in What the Unemployment Rate Leaves Out",
+  "page_subtitle": "How a Virginia town that made sweatshirts, nylon and furniture lost most of its factory jobs, and why its low unemployment rate today does not mean the jobs came back.",
+  "published_date": "2026-12-14",
+  "updated_date": "2026-12-14",
+  "meta_title": "Martinsville, VA: Lost Factory Jobs and a Misleading Unemployment Rate",
+  "meta_description": "Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work.",
+  "meta_keywords": "Martinsville VA history, Henry County Virginia, sweatshirt capital of the world, Tultex Martinsville, Martinsville unemployment rate, labor force participation, Virginia furniture industry, Virginia Medicaid work requirements 2027",
+  "make_this_main_post": false,
+  "slices": [
+    {
+      "slice_type": "highlited_page_blurb",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "title": "Stories of a Forgotten American Community",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The connection between a community's economy and its health seems logical, and our recent work shows the two are closely linked. Yet, in the policy world, we tend to treat a community's economy and its physical and mental health as separate goals.",
+            "spans": [
+              {
+                "start": 83,
+                "end": 94,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/income-health-viz",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Maybe we do this because we rarely learn how communities end up in this position. This series tries to fill that gap. We selected 10 communities, out of thousands across the country with low incomes and poor health, five in cities and five in rural areas. And we have gone back over the past century to tell the story of how they got here.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "What we have found challenges the way you may think about America. If you tend to believe that people's circumstances are mostly the result of their own choices, this series may challenge that view. What you will see is that decisions made decades ago, some of them openly racist, set these communities on a path that has been very hard to leave. Just like a good investment can compound wealth over many years, a decision, like redlining a neighborhood or tying a county's jobs to a single industry, can compound the other way.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "When you read this series, try to put yourself in the shoes of people in these communities. If you don't live here, or in an area like this, you may not live in the shadow of past decisions. But people in these communities do.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ask yourself one question: What would your life be like if you had grown up here?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask a second: Is it fair to ignore what this community faces now? Or should we do something about decisions made decades ago that held this community back?",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Here is how the Martinsville area compares with the country today.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Table comparing the Martinsville area with the United States. Economy: median household income $43,100 vs. $80,700; people in poverty 24% vs. 12%; unemployment 4% vs. 5%; households on SNAP 24% vs. 12%; homes vacant 19% vs. 10%. Health: life expectancy 73.0 vs. 78.7 years; adults in fair or poor health 33% vs. 20%; diabetes 21% vs. 12%; high blood pressure 48% vs. 34%; frequent mental distress 20% vs. 17%.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Life expectancy is a 2010-2015 tract estimate; the county figures in the health section are lower. Unemployment is from the Census Bureau's 2020-2024 survey. It is below the U.S. rate, and this post explains why that number is misleading.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 324,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "drop_cap",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "drop_cap_text": [
+          {
+            "type": "paragraph",
+            "text": "Martinsville is a small city in southern Virginia, on the Smith River, a few miles north of the North Carolina line. Henry County surrounds it. This story covers eight census tracts: most of the city of Martinsville and the Henry County land just north, south and west of it, including Fieldale and part of Collinsville. About 23,800 people live there. Median household income is about $43,100, 53% of the U.S. figure.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "For most of the 1900s, this area made knit sweatshirts, nylon and wood furniture. This post follows what happened as those industries shrank across the country and lost work to imports. The factory jobs went away and did not come back. Today, the area's unemployment rate is close to the national rate. But that rate leaves out the people who stopped looking for work or left. Fewer people in Martinsville and Henry County work now than in 2009, and far fewer than in 1990. Each step below has a link to its source.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The map below shows where the eight tracts sit.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Map titled \"The Martinsville area, on the Smith River.\" Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded pink cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A blue line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Tract, place, road and water lines from the Census Bureau.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 58,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Sweatshirts, nylon and furniture",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Pannill Knitting Company started in Martinsville in 1925. Bassett Knitting Corporation, later Bassett-Walker, started in 1936 in Bassett, a town in Henry County (Stokes, Virginia Tech dissertation, 2015). In 1987, Martinsville was labeled \"the sweatshirt capital of the world.\" L. Dudley Walker, a retired president and chairman of Bassett-Walker, was quoted as saying: \"We [Pannill Knitting Co. and Bassett-Walker, Inc.] made 80 to 85 percent of the sweatshirts made in the world\" (same source).",
+            "spans": [
+              {
+                "start": 162,
+                "end": 202,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/edf4fb36-f679-49a2-bc19-12cf3488eba4/content",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city. The plant started making nylon in 1941 and stopped in June 1998 (U.S. Environmental Protection Agency, statement of basis). Furniture makers, including Bassett, Hooker and Stanley, ran plants in and around Martinsville, Bassett and Stanleytown (Federal Register, 2001; 2002; 2010).",
+            "spans": [
+              {
+                "start": 167,
+                "end": 223,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-11/documents/dupontmartinsville_sb.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 347,
+                "end": 369,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2001/06/27/01-16072/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 371,
+                "end": 375,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2002/01/11/02-719/notice-of-determination-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 377,
+                "end": 381,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2010/05/28/2010-12889/stanley-furniture-company-inc-including-on-site-leased-workers-from-ameristaff-employment-and",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The chart below shows the area's population over the past century.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"Martinsville and Henry County peaked at 75,803 people in 1980.\" People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Martinsville city and Henry County together, not just the eight tracts in this story.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 85,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Martinsville and Henry County together had 19,265 people in 1900, 48,470 in 1950 and 75,803 in 1980, the peak. By 2020, the count was 64,433, 15% below the peak (Census Bureau county counts, via NBER; Census API).",
+            "spans": [
+              {
+                "start": 162,
+                "end": 199,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 201,
+                "end": 211,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2020/dec/pl",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "The factory jobs left",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In 1987, 28,994 jobs in Henry County and Martinsville were in manufacturing, the most in any year on record. By 2000 there were 15,438, and by 2022 there were 5,395, 81% fewer than in 1987 (U.S. Bureau of Economic Analysis, county jobs by industry). All jobs in the area fell from 49,408 in 1990 to 33,334 in 2022, a drop of 33%. The chart below shows factory jobs and all other jobs.",
+            "spans": [
+              {
+                "start": 190,
+                "end": 247,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"Factory jobs fell 81% from 1987 to 2022.\" Jobs located in Henry County and Martinsville together. Manufacturing jobs: 23,136 in 1969, a peak of 28,994 in 1987, 24,880 in 1990, 15,438 in 2000 and 5,395 in 2022. All other jobs: 16,170 in 1969 and 27,939 in 2022. All jobs: 49,408 in 1990 and 33,334 in 2022. The lines break in 2001, when industry codes changed.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Jobs located in the area, including the self-employed. Industry codes changed in 2001, so the years before and after are not an exact match.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 140,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "The federal government tied many of these losses to trade. Under the Trade Act, the Labor Department certifies groups of workers for help with retraining when their jobs are lost to imports or when production moves to another country. It certified these Martinsville-area workers, among others:",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Sara Lee Knit Products on Cleveland Avenue in Martinsville and other Sara Lee sites in Martinsville, for workers who lost their jobs on or after June 27, 1993. Sara Lee had taken over the Pannill knitting business (Stokes, 2015; Federal Register, 1994).",
+            "spans": [
+              {
+                "start": 215,
+                "end": 227,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/edf4fb36-f679-49a2-bc19-12cf3488eba4/content",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 229,
+                "end": 251,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/1994/10/04/94-24497/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Tultex, in Martinsville, in 1995 and again in 1998 (Federal Register, 1995; 1998).",
+            "spans": [
+              {
+                "start": 52,
+                "end": 74,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/1995/02/14/95-3645/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 76,
+                "end": 80,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/1998/12/16/98-33312/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-of-nafta",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "VF Knitwear in Martinsville, whose workers were found \"adversely affected by increased imports\" (Federal Register, 2002).",
+            "spans": [
+              {
+                "start": 97,
+                "end": 119,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2002/01/02/01-32210/vf-imagewear-east-formerly-vf-knitwear-martinsville-virginia-including-employees-of-vf-imagewear",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Bassett Furniture in Bassett, in 2001 and 2007, and Hooker Furniture in Martinsville, in 2002 and 2006 (Federal Register, 2001; 2002; 2006; 2007).",
+            "spans": [
+              {
+                "start": 104,
+                "end": 126,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2001/06/27/01-16072/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 128,
+                "end": 132,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2002/01/11/02-719/notice-of-determination-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 134,
+                "end": 138,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2006/10/31/E6-18226/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 140,
+                "end": 144,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2007/04/06/E7-6430/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Stanley Furniture in Stanleytown, in 2010 (Federal Register, 2010).",
+            "spans": [
+              {
+                "start": 43,
+                "end": 65,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/documents/2010/05/28/2010-12889/stanley-furniture-company-inc-including-on-site-leased-workers-from-ameristaff-employment-and",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "That year, Stanley said it would lay off 530 workers at its Henry County plant. Sen. Mark Warner called it \"devastating news for more than 500 families in Southside Virginia\" (Office of Sen. Mark Warner, May 13, 2010).",
+            "spans": [
+              {
+                "start": 176,
+                "end": 216,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.warner.senate.gov/newsroom/in-the-news/statement-on-stanley-furniture-lay-off-announcement/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Martinsville was not alone. Across the country, the same industries shrank. The chart below shows U.S. jobs in each one.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"U.S. apparel jobs fell 91% from 1990 to 2025.\" U.S. jobs in thousands, yearly averages. Apparel: 902.8 thousand in 1990 and 79.0 thousand in 2025. Textile mills: 491.8 thousand in 1990 and 82.0 thousand in 2025. Furniture: 601.7 thousand in 1990, a peak of 680.1 thousand in 2000, and 337.8 thousand in 2025.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "U.S. totals, not Martinsville.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 30,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "From 1990 to 2025, U.S. apparel jobs fell 91% and textile mill jobs fell 83%. Furniture jobs peaked in 2000 and then fell 50% by 2025. All U.S. manufacturing jobs fell 29% over the same years (U.S. Bureau of Labor Statistics, Current Employment Statistics).",
+            "spans": [
+              {
+                "start": 193,
+                "end": 255,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.bls.gov/ces/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "The unemployment rate tells only part of the story",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Unemployment was high in the years the plants were cutting jobs. In 2009, during a national recession, the unemployment rate in Martinsville and Henry County together was 15.0%, compared with 9.3% for the country. In the city of Martinsville alone, it was 19.5% (U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics).",
+            "spans": [
+              {
+                "start": 263,
+                "end": 330,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.bls.gov/timeseries/LAUCN516900000000003",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "By 2025, the rate for the two together was 4.9%, close to the U.S. rate of 4.3%. That looks like a recovery. But the unemployment rate counts only people who are working or looking for work. Together, those people are called the labor force. A person who stops looking, retires early or moves away is no longer counted as unemployed.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The chart below shows the unemployment rate on top, and the number of people working and in the labor force below it.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Two-panel line chart titled \"Unemployment fell after 2009, but fewer people were working.\" Top panel: unemployment rate, Martinsville and Henry County together, 8.1% in 1990, a peak of 15.0% in 2009 and 4.9% in 2025; U.S. rate dashed, 9.3% in 2009 and 4.3% in 2025. Bottom panel: labor force, 40,340 in 1990, 32,367 in 2009 and 26,423 in 2025; people working, 37,091 in 1990, 27,525 in 2009 and 25,118 in 2025.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Yearly averages for people who live in Martinsville and Henry County, wherever they work.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 89,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "From 2009 to 2025, the number of unemployed people fell by 3,537. But the number of people working did not go up. It fell by 2,407, or 9%. The labor force fell by 5,944, or 18%. The drop in the unemployment rate came from a smaller labor force, not from more people working. Compared with 1990, 32% fewer people in Martinsville and Henry County were working in 2025 (U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics).",
+            "spans": [
+              {
+                "start": 367,
+                "end": 434,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.bls.gov/timeseries/LAUCN510890000000003",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2012, the survey put unemployment at 15%. In 2020-2024, it put the rate at 4%, below the U.S. rate of 5%. Over those years, the number of people 16 and older fell 13%, and the labor force fell 15%. The number of people working stayed about the same. Today, about 51% of people 16 and older in the tracts are in the labor force, and about 49% are working. For the country, those shares are 63% and 60% (Census Bureau, American Community Survey, table B23025).",
+            "spans": [
+              {
+                "start": 481,
+                "end": 535,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "These numbers cannot tell us what happened to each person who left the labor force. Some moved away. Some retired, went on disability or stopped looking. The data does not follow people, so it cannot say how many did each.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Census Bureau's population estimates show part of it. In the 2000s, about 4,700 more people moved out of Martinsville and Henry County to other parts of the U.S. than moved in. In the 2010s, the number was about 2,400. In both decades, more people died than were born, and in the 2010s, deaths outnumbered births by 3,182 (Census Bureau, county population estimates).",
+            "spans": [
+              {
+                "start": 327,
+                "end": 369,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Paychecks give way to government payments",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "As the factory jobs left, the makeup of the area's income changed. The chart below shows the share of personal income from wages and from government payments.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"Wages fell as a share of income, and government payments rose.\" Share of personal income in Henry County and Martinsville. Wages and salaries from jobs in the area: 87.0% in 1969, 64.9% in 1990, 40.4% in 2010 and 37.5% in 2025. Government payments to people: 5.7% in 1969, 14.2% in 1990, 33.4% in 2010 and 40.0% in 2025. The lines cross in 2020 and stay close after that.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, SSI, SNAP and unemployment benefits.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 139,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In 1969, wages and salaries from jobs in Henry County and Martinsville made up 87% of personal income. Government payments to people made up 6%. In 2020, government payments passed wages for the first time. Since then the two have been close, and wages were slightly higher in 2024. In 2025, government payments made up 40% of the area's income, compared with 19% for the country. Income per person was 70% of the U.S. figure (U.S. Bureau of Economic Analysis, personal income by major component).",
+            "spans": [
+              {
+                "start": 427,
+                "end": 495,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In the eight tracts, 64% of households have income from work, compared with 77% nationwide. And 39% get Social Security, compared with 31%. About 9% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5%. And 24% get SNAP food aid, compared with 12% (Census Bureau, American Community Survey).",
+            "spans": [
+              {
+                "start": 332,
+                "end": 372,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Fewer people, more with low incomes",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "The eight tracts have lost people too. The chart below shows how many people lived there in each census since 1980.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"The Martinsville area tracts have 27% fewer people than in 1980.\" People living in the eight census tracts, on today's tract lines: 32,700 in 1980, 29,949 in 1990, 29,543 in 2000, 26,358 in 2010 and 23,837 in 2020-2024.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Census counts from 1980 to 2010; the last point is the Census Bureau's 2020-2024 survey estimate.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 97,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "As the population fell, the share of people with low incomes rose. The chart below shows the share of people living below 200% of the poverty line, and the share of homes standing empty.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"More people with low incomes, more homes empty.\" The eight tracts. People below 200% of the poverty line: 40% in 1990, 44% in 2000, 55% in 2008-2012 and 56% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024. Homes vacant: 7% in 1990, 9% in 2000, 15% in 2010 and 19% in 2020-2024.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Income for 2010 is from the 2008-2012 survey. Vacancy for 2010 is from the census, and for 2020-2024 from the survey. The 2020 census count was 16%.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 148,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In 1990, 40% of people in the tracts lived below 200% of the poverty line. By 2020-2024, it was 56%. For the country, the share went from 31% to 28% (NHGIS (IPUMS); Census Bureau, American Community Survey).",
+            "spans": [
+              {
+                "start": 150,
+                "end": 163,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nhgis.org/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 165,
+                "end": 205,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Health",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In the eight tracts, 33% of adults say their health is fair or poor, compared with 20% nationwide. And 48% have high blood pressure, compared with 34% (CDC PLACES). The chart below compares diabetes rates.",
+            "spans": [
+              {
+                "start": 152,
+                "end": 162,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/places/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart titled \"Diabetes is far more common in Martinsville, Collinsville and Fieldale.\" Adults who have ever been told they have diabetes, CDC model estimates for 2023: the eight tracts 21%, Henry County 18%, Virginia 12%, United States 12%.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "CDC model estimates for adults, averaged across census tracts and weighted by adult population.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 95,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "For 2021 to 2023, County Health Rankings put life expectancy in the city of Martinsville at 66.6 years. That is the third lowest of Virginia's 133 counties and cities, after Petersburg and Norton. Only about 1% of U.S. counties were lower. In Henry County, life expectancy was 71.2 years. Virginia's figure was 77.8, and the country's was 77.6 (County Health Rankings & Roadmaps).",
+            "spans": [
+              {
+                "start": 345,
+                "end": 378,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Who pays for care",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Virginia expanded Medicaid to more low-income adults in January 2019 (Inquiry, 2022). The chart below shows the share of working-age adults with Medicaid.",
+            "spans": [
+              {
+                "start": 70,
+                "end": 83,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9134455/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart titled \"About 34% of working-age adults here have Medicaid.\" People ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the eight tracts 34%, Martinsville city 31%, Henry County 27%, Virginia 12%, United States 16%.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "The eight tracts' figure has a margin of error of about 4 points.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 65,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In the eight tracts, 38% of people ages 19 to 64 have health coverage only through an employer, compared with 57% nationwide. Another 13% have no health insurance at all (Census Bureau, American Community Survey).",
+            "spans": [
+              {
+                "start": 171,
+                "end": 211,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work. In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older (Virginia Department of Medical Assistance Services).",
+            "spans": [
+              {
+                "start": 687,
+                "end": 737,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.dmas.virginia.gov/media/cyvdt2wd/hr1-work-requirement-faqs-09-15-26.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "[Eric's opinion section heading]",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Note: This section switches to my opinion.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Eric's opinion section]",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "divider_dots",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {}
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "How we built this",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "list-item",
+            "text": "The neighborhood. The story covers eight 2020 census tracts: 51690000100, 51690000200, 51690000300 and 51690000400 in the city of Martinsville, and 51089010100, 51089010800, 51089011000 and 51089011200 in Henry County. All eight are in the bottom 20% of U.S. tracts on both median household income and our health index. The tract codes have not changed since 2010. The four city tracts cover about three-quarters of the city's land. Bassett and Stanleytown are outside the eight tracts, so their plants are told with county data.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 17,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Martinsville and Henry County together. Martinsville is an independent city, counted apart from Henry County since the 1930 census. Before then it was inside the county's count, so we add the two together for every year. The Bureau of Economic Analysis also reports them as one area.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 39,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Then and now. Tract counts from 1980 to 2010 come from NHGIS (IPUMS) and are fitted to today's tract lines. County counts are from the census, 1900-1990 (NBER copy of the Census Bureau file) and 2000-2020 (Census API). 2020-2024 numbers are from the Census Bureau's American Community Survey five-year estimates. Births, deaths and migration are from the Census Bureau's county population estimates, vintage 2009 for 2000-2009 and vintage 2020 for 2010-2020. The estimates include a small leftover that is not assigned to births, deaths or migration.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 13,
+                "type": "strong"
+              },
+              {
+                "start": 55,
+                "end": 68,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nhgis.org/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 154,
+                "end": 189,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 206,
+                "end": 216,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2020/dec/pl",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 266,
+                "end": 291,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.census.gov/programs-surveys/acs",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "The table at the top. Rates are computed from counts summed across the eight tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are CDC PLACES model estimates for adults, weighted by each tract's adult population. Life expectancy in the table is the 2010-2015 tract estimate from USALEEP, weighted by population; estimates exist for tracts holding 87% of the 2010 population. It is higher than both county figures for 2021-2023 in the text, which come from County Health Rankings & Roadmaps. The two cover different years and different areas, so they should not be compared directly.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 21,
+                "type": "strong"
+              },
+              {
+                "start": 209,
+                "end": 219,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/places/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 357,
+                "end": 364,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 534,
+                "end": 567,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Unemployment. Yearly averages from the Bureau of Labor Statistics' Local Area Unemployment Statistics, 1990-2025, for Martinsville city and Henry County, added together. These count people where they live. We do not show the city alone over time: from 2015 to 2016 the city's share of the two places' working residents jumps from 19% to 22% while their total moves smoothly, so the yearly split between them is not consistent. The rate is our sum of unemployed people divided by our sum of the labor force. The U.S. rate is series LNU04000000. The tract figures are from the American Community Survey, table B23025, 2008-2012 and 2020-2024, with margins of error from the Census Bureau's formulas. The tract unemployment rate for 2020-2024 is 3.6%, plus or minus 1.8 points.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 13,
+                "type": "strong"
+              },
+              {
+                "start": 67,
+                "end": 101,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.bls.gov/lau/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Jobs. Jobs located in Henry County and Martinsville, including the self-employed, from the Bureau of Economic Analysis tables CAEMP25S (1969-2000, SIC industry codes) and CAEMP25N (2001-2022, NAICS codes). The two code systems define manufacturing a little differently, so we do not join them into one line. The 81% drop compares 1987 (SIC) with 2022 (NAICS).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 5,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "U.S. jobs by industry. Bureau of Labor Statistics, Current Employment Statistics, national series CEU3231500001 (apparel), CEU3231300001 (textile mills), CEU3133700001 (furniture) and CEU3000000001 (all manufacturing), yearly averages, 1990-2025.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 22,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Trade certifications. Notices from the U.S. Department of Labor published in the Federal Register, linked in the text. A certification means the department found that imports or a move of production abroad contributed to the job losses at that plant. It does not give the number of jobs lost.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 21,
+                "type": "strong"
+              },
+              {
+                "start": 81,
+                "end": 97,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalregister.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Income. Shares of personal income are from the Bureau of Economic Analysis table CAINC4, 1969-2025: wages and salaries (counted where the jobs are) and personal current transfer receipts, each divided by personal income.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 7,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Care and income support. Census Bureau, American Community Survey 2020-2024: tables C27007 (Medicaid or other means-tested coverage), B27010 (no health insurance, and employer coverage alone), B19051 (earnings), B19055 (Social Security), B19056 (Supplemental Security Income) and B22003 (SNAP), summed across the eight tracts.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 24,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Life expectancy ranks. County Health Rankings & Roadmaps 2026 data, measure v147 (2021-2023), counting Virginia's independent cities as counties. The ranks are our own count of the 3,066 U.S. counties and the 133 Virginia counties and cities with a value.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 22,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "History. Company dates and the Walker quote are from Stokes's 2015 Virginia Tech dissertation, which cites local news reports. DuPont's dates are from the EPA's statement of basis for the plant site.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 8,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "What the data cannot show. The labor numbers count people, not paths. They cannot say how many people who left the labor force moved away, retired, went on disability or gave up looking.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 26,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    }
+  ],
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Martinsville and Henry County: A Case Study in What the Unemployment Rate Leaves Out\",\n  \"description\": \"Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work.\",\n  \"datePublished\": \"2026-12-14T07:30:00-06:00\",\n  \"dateModified\": \"2026-12-14T07:30:00-06:00\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"Martinsville VA history\",\n    \"Henry County Virginia\",\n    \"sweatshirt capital of the world\",\n    \"Tultex Martinsville\",\n    \"Martinsville unemployment rate\",\n    \"labor force participation\",\n    \"Virginia furniture industry\",\n    \"Virginia Medicaid work requirements 2027\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-martinsville-henry\"\n  }\n}"
+}
