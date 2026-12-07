@@ -231,6 +231,41 @@ wv = sorted((v, f) for f, (v, s) in le.items() if s == "WV")
 check2("LE rank in WV", 1 + sum(1 for v, f in wv if v < mc), 1, "the lowest in West Virginia", 0)
 check2("Mingo LE", le["54059"][0], 65.7, "Mingo County close behind", 0.05)
 
+# Empty homes over time (edits 16-17): NHGIS extract 26, parsed with the csv module (separate from 99di's pandas code)
+VX = next((RAW / "nhgis/extract_vacancy_mcdowell").rglob("nhgis0026_csv"))
+def rows_of(name):
+    with open(VX / name, newline="", encoding="latin-1") as fh:
+        rd = csv.reader(fh); head = next(rd); next(rd)
+        for r in rd: yield dict(zip(head, r))
+cty = next(r for r in rows_of("nhgis0026_ts_nominal_county.csv") if r["STATEFP"] == "54" and r["COUNTYFP"] == "047")
+usr = next(rows_of("nhgis0026_ts_nominal_nation.csv"))
+vp = lambda r, y: 100 * float(r[f"A43AB{y}"]) / (float(r[f"A43AA{y}"]) + float(r[f"A43AB{y}"]))
+c40 = next(r for r in rows_of("nhgis0026_ds78_1940_county.csv") if r["STATEA"] == "540" and r["COUNTYA"] == "0470")
+check2("vacant 1940 county", 100 * (float(c40["BXR001"]) - float(c40["BXS001"])) / float(c40["BXR001"]), 1, "In 1940, the census counted 1% of the county's homes as vacant")
+check2("vacant 1980 county", vp(cty, 1980), 7, "In 1980 it was 7%")
+check2("vacant 1970 county", vp(cty, 1970), 7, "7% in 1970 and 1980")
+check2("vacant 1980 U.S.", vp(usr, 1980), 9, "close to the U.S. share of 9%")
+check2("vacant 1990 county", vp(cty, 1990), 16, "By 1990 it was 16%")
+check2("vacant 2020 county", vp(cty, 2020), 20, "by 2020 it was 20%")
+check2("vacant 2020 U.S.", vp(usr, 2020), 10, "compared with 10% nationwide")
+check2("vacant 1970 U.S.", vp(usr, 1970), 8, "8% in 1970 and 10% in 2020")
+rel = {}
+with open(ROOT / "data/raw/xwalk/tab20_tract20_tract10_natl.txt", newline="", encoding="utf-8-sig") as fh:
+    for r in csv.DictReader(fh, delimiter="|"):
+        if r["GEOID_TRACT_20"][:5] == "54047" and r["GEOID_TRACT_20"][5:] in TR:
+            t = rel.setdefault(r["GEOID_TRACT_10"], [0.0, float(r["AREALAND_TRACT_10"])]); t[0] += float(r["AREALAND_PART"])
+s10 = {k for k, (a, b) in rel.items() if a / b >= 0.5}
+trs = [r for r in rows_of("nhgis0026_ts_geog2010_tract.csv") if r["STATEA"] + r["COUNTYA"] + r["TRACTA"] in s10]
+assert len(trs) == len(s10)
+tv = lambda y: 100 * sum(float(r[f"CM9AB{y}"]) for r in trs) / sum(float(r[f"CM9AA{y}"]) + float(r[f"CM9AB{y}"]) for r in trs)
+check2("vacant 1990 tracts", tv(1990), 16, "16% in 1990 and 20% in 2020")
+check2("vacant 2020 tracts", tv(2020), 20, "16% in 1990 and 20% in 2020")
+check2("vacant 2010 tracts", tv(2010), 18, "when the 2010 census counted 18%")
+vac = sum(float(r[f"CN0{k}2020"]) for r in trs for k in ("AA", "AB", "AC", "AD", "AE", "AF"))
+check2("other vacant share 2020", 100 * sum(float(r["CN0AF2020"]) for r in trs) / vac, 57, "57% of the empty homes in the five tracts")
+check2("seasonal share 2020", 100 * sum(float(r["CN0AD2020"]) for r in trs) / vac, 14, "Another 14% were seasonal homes")
+check2("1980s rise title", vp(cty, 1990), 16, "rose from 7% to 16% in the 1980s")
+
 out = pd.DataFrame(rows); out.to_csv(A / "tieout_mcdowell.csv", index=False)
 print(out[~out.ok].to_string() if (~out.ok).any() else "")
 print(f"{out.ok.sum()} of {len(out)} pass")

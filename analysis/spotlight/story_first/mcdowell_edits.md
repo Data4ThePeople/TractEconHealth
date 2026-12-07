@@ -113,3 +113,30 @@ Machines are the fourth thread, and the post already covers them: coal output fe
 
 > - **Steel and coke, U.S.** Coal used at coke plants and coal used for electricity are from the [U.S. Energy Information Administration, Monthly Energy Review, table 6.2](https://www.eia.gov/totalenergy/data/browser/?tbl=T06.02), annual totals in short tons. Steel imports as a share of U.S. use are imports divided by apparent consumption from the [U.S. Geological Survey, iron and steel statistics (Data Series 140)](https://www.usgs.gov/media/files/iron-and-steel-historical-statistics-data-series-140). These are national figures, not county figures.
 > - **Jobs outside mining.** All jobs in the county minus mining jobs, from BEA tables CAEMP25S and CAEMP25N. Years when BEA withholds the mining count are left blank.
+
+## 16. "Fewer people, emptier towns": empty homes over time, with a chart
+
+Eric asked for a chart of the share of empty homes over time. All lines are census counts. The survey figures are shown as separate points and stay in the text, which explains why they run higher.
+
+**Original:**
+
+> In the 2020 census, 20% of homes in the five tracts stood empty, up from 16% in 1990 ([Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl); [NHGIS (IPUMS)](https://www.nhgis.org/)). The Census Bureau's survey puts the share at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the survey figure may overstate how many homes stand empty.
+
+**Replacement:**
+
+> Homes emptied out too. In 1940, the census counted 1% of the county's homes as vacant. In 1980 it was 7%, close to the U.S. share of 9%. By 1990 it was 16%, and by 2020 it was 20%, compared with 10% nationwide. The five tracts in this story follow the county closely: 16% in 1990 and 20% in 2020 ([census counts via NHGIS (IPUMS)](https://www.nhgis.org/); [Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl)). The chart below shows the share of empty homes from 1940 to 2020.
+>
+> ![Line chart titled "The share of empty homes in McDowell rose from 7% to 16% in the 1980s." Share of homes vacant, by census count. McDowell County: 1% in 1940, 7% in 1970 and 1980, 16% in 1990 and 20% in 2020, with no county counts for 1950 or 1960. The five tracts: 16% in 1990 and 20% in 2020. United States, dashed: 8% in 1970 and 10% in 2020. Open circles show the Census Bureau's survey for the five tracts: 26% for 2008-2012 and 33% for 2020-2024.](images/05-vacancy.png)
+> *Census counts of all homes, occupied or not. The 1940 census counted "dwelling units," an earlier term for homes. The survey figures are estimates and have run higher than the census count here.*
+>
+> Most of the empty homes are not on the market. In the 2020 census, 57% of the empty homes in the five tracts were "other vacant." That is the census term for empty homes that are not for rent or for sale, not waiting for a new owner or renter to move in, and not used for part of the year. Another 14% were seasonal homes ([census counts via NHGIS (IPUMS)](https://www.nhgis.org/)).
+>
+> The Census Bureau's survey puts the share of empty homes at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the survey figure may overstate how many homes stand empty.
+
+**Why:** Eric's request. The chart shows that the county's homes were nearly all occupied in 1940, stayed close to the U.S. share through 1980, and then the empty share more than doubled in one decade (7% to 16%) and kept rising. The wording reports the timing and does not say why homes emptied. "Other vacant" answers the obvious question of whether these are vacation homes or homes for sale: most are neither.
+
+## 17. "How we built this": method bullet for empty homes
+
+**Insert after the "Jobs outside mining" bullet:**
+
+> - **Empty homes over time.** Census counts of vacant homes divided by all homes. McDowell County, West Virginia and the U.S., 1970-2020, are from NHGIS time series A43. The five tracts, 1990-2020, are NHGIS counts fitted to 2010 tract lines (time series CM9), the same tracts used for the rest of the tract history. 1940 is from the 1940 census county tables (dwelling units and occupied dwelling units). NHGIS has no county housing counts for 1950 or 1960. The reasons homes stood empty in 2020 are from NHGIS time series CN0.
