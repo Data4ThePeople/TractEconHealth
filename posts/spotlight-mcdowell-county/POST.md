@@ -1,7 +1,7 @@
 ---
-title: "McDowell County: Coal, U.S. Steel, Floods and the Pills That Came After"
-prismic_label: "McDowell County: Coal, U.S. Steel, Floods and the Pills That Came After"
-subtitle: How the coal camps of McDowell County, West Virginia, went from the nation's leading coal-producing county to one of the poorest and least healthy places in the country, one cut at a time.
+title: "McDowell County Kept Mining Coal After the Jobs Left. Now Medicaid Covers Half Its Working-Age Adults."
+prismic_label: "McDowell County Kept Mining Coal After the Jobs Left. Now Medicaid Covers Half Its Working-Age Adults."
+subtitle: How the coal camps of McDowell County, West Virginia, went from the nation's leading coal-producing county to one of the poorest and least healthy places in the country.
 slug: spotlight-mcdowell-county
 date:
 time:
@@ -40,90 +40,129 @@ Here is how McDowell County's coal camps compare with the country today.
 ::: spacer 20px
 
 ::: dropcap
-McDowell County sits at the southern tip of West Virginia. This story covers five of its census tracts, the coal camps along Elkhorn Creek, the Tug Fork and Dry Fork: Northfork, Davy, War, Gary, Iaeger, Bradshaw and the towns around them. About 9,700 people live there. Median household income is about $33,300, 41% of the U.S. figure. A third of all homes stand empty.
+McDowell County sits at the southern tip of West Virginia. This story covers five of its census tracts, the coal camps along Elkhorn Creek, the Tug Fork and Dry Fork: Northfork, Davy, War, Gary, Iaeger, Bradshaw and the towns around them. About 9,700 people live there. Median household income is about $33,300, 41% of the U.S. figure.
 
-McDowell took a long series of hits over more than a century. This post walks through them in order, with a link to the source for each one. Our census numbers for these tracts start in 1990, so the early chapters come from county records and historical sources.
+McDowell was built largely to supply coal for American steel. Its mines dug a coal that was ideal for making coke, the fuel steel mills burn to make iron. This post follows what happened when the steel industry needed far less of that coal, and the mines needed far fewer people to dig it. Paychecks gave way to government payments. Today those payments are the largest part of the county's income, and Medicaid covers about half of working-age adults. Each step below has a link to its source.
 
-The map below shows the five tracts inside McDowell County.
+The map below shows where the five tracts sit in McDowell County.
 
-![Map of McDowell County, West Virginia, with the five census tracts in this story shaded blue and outlined in white. They cover most of the county. The tracts around Welch, the county seat, and the far western part of the county are not shaded. Main roads are drawn in gray.](images/01-map.png)
-*Tract and road lines from the Census Bureau. The tract with the federal prison near Welch is left out.*
+![Map titled "McDowell County's coal camps." It shows McDowell County, West Virginia, between Kentucky to the west and Virginia to the south and east. Five census tracts are shaded pink and cover most of the county, including War, Davy, Northfork and most of Gary. A dashed line marks the tract that holds Welch, Kimball and the federal prison, which is left out of this story. The far western part of the county is also not shaded. Blue lines show the Tug Fork, Dry Fork and Elkhorn Creek, and gray lines show U.S. and state routes. An inset shows the county at the southern tip of West Virginia.](images/00b-locator.png)
+*Tract, place, road and water lines from the Census Bureau.*
 
 ## Built for coal
 
 ::: spacer 5px
 
-In 1901, U.S. Steel began building a huge coal works at Gary on more than 50,000 acres. Fully built, Gary Hollow had 12 company towns, and nearly 15,000 people lived there by the 1940s ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025); [e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). For decades, Gary was West Virginia's most productive coal operation, and it fed U.S. Steel's mills ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)).
+McDowell sits on the Pocahontas No. 3 coal seam. Its low-sulfur, "smokeless" coal was perfect for making coke for steelmaking, and it was the U.S. Navy's chosen fuel in the age of steam ([e-WV, "Pocahontas No. 3 Coal Seam"](https://www.wvencyclopedia.org/entries/1821)). Steel mills burn coke in blast furnaces to turn iron ore into iron ([U.S. Energy Information Administration, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67385)). In the early 1900s, about half of the coke made from West Virginia coal was made in McDowell County ([West Virginia Coal Heritage, "King Coal"](https://coalheritage.wv.gov/coal_history/Pages/King-Coal.aspx)).
+
+In 1901, J. P. Morgan's U.S. Steel began building a huge coal works at Gary on more than 50,000 acres. It ran the works through U.S. Coal & Coke, an affiliate chartered in 1902. Fully built, Gary Hollow had 12 company towns, and nearly 15,000 people lived there by the 1940s ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025); [e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). For decades, Gary was West Virginia's most productive coal operation, supplying coal for U.S. Steel's mills ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). From 1942 to 1945, Gary's mines produced a quarter of all the coal U.S. Steel used ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
 
 McDowell was the leading coal-producing county in the nation until neighboring Logan County passed it in 1955 ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). The county's population peaked at 98,887 in the 1950 census. About a fourth of residents were Black ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv); [e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)).
 
-## Machines replace miners
+That was the high point. From then on, the county's coal business needed fewer of its people.
+
+## The coal kept coming. The jobs did not.
 
 ::: spacer 5px
 
-After 1950, the state encyclopedia says, machines in the mines led to widespread job losses ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). State mine records show McDowell's coal output fell 28% in one year, from 20.24 million tons in 1957 to 14.57 million tons in 1958 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx)). [Eric: a magazine puts the county's miners at 15,812 in 1950 and 7,118 in 1960 but names no source. The state mine reports for those years would confirm it. I left the counts out.]
+After 1950, the state encyclopedia says, machines in the mines led to widespread job losses ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). Coal output fell too. State mine records show McDowell's output fell 28% in one year, from 20.24 million tons in 1957 to 14.57 million tons in 1958 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx)). The county lost people in every census after 1950. From 1950 to 1970, its population fell by about half, to 50,666 ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
 
-The county lost people in every census after 1950. From 1950 to 1970, its population fell by about half, to 50,666 ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
-
-![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in nearly every census after, to 19,111 in 2020.](images/01b-county-population.png)
+![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.](images/01b-county-population.png)
 *Whole county, not just the five tracts in this story.*
 
-## U.S. Steel leaves Gary
+In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). Then the jobs fell much faster than the coal. From 1980 to 1990, the coal mined in the county fell 21%, from 9.2 million tons to 7.3 million. Mining jobs fell 78%, from 7,601 to 1,676 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx); [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows coal mined and mining jobs over time.
+
+![Two-panel line chart titled "From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%." Top panel: coal mined in McDowell County, from state records, 20.8 million tons in 1950, 9.2 million in 1980, 7.3 million in 1990 and 3.0 million in 2008, when the state series we use ends. Bottom panel: mining jobs in the county, 6,465 in 1969, a peak of 9,523 in 1976, 7,601 in 1980, 1,676 in 1990 and 823 in 2022, with a gap where industry codes changed and some years are withheld.](images/02-coal-jobs.png)
+*State coal records miss some mines, so the tons are a floor. Jobs are located in the county and include the self-employed.*
+
+The largest single loss came at Gary. In March 1982, U.S. Steel laid off about 550 miners there. By the end of that year, it had closed all of its mines in McDowell County, and Gary's unemployment rate neared 90% in March 1983 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). From 1980 to 1990, the county lost 29% of its people, about the same share it lost in the 1960s ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)).
+
+Why did U.S. Steel stop needing so much of this coal? The sources we read point to three changes.
+
+First, the country's steel industry shrank, and it used much less coke. From 1973 to 1982, the coal used to make coke in the United States fell 57%, from 94 million tons to 41 million ([U.S. Energy Information Administration, Monthly Energy Review](https://www.eia.gov/totalenergy/data/browser/?tbl=T06.02)). The Energy Information Administration says the drop in U.S. steelmaking in the 1980s came at the same time as a fast-rising dollar, which, "among other factors, made imported steel more competitive than steel produced in the United States" ([EIA, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67385)). Imports made up 13% of the steel the country used in 1973, 23% in 1979 and 28% in 1984 ([U.S. Geological Survey, iron and steel statistics](https://www.usgs.gov/media/files/iron-and-steel-historical-statistics-data-series-140)). In 1983, one-third of U.S. steelworkers were on layoff ([Federal Reserve Bank of Cleveland, 1985](https://www.clevelandfed.org/publications/economic-commentary/1985/ec-19850415-imports-and-domestic-steel)). U.S. Steel's own workforce fell from 171,654 in 1979 to 53,000 in 1989 ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
+
+Second, more steel came to be made without coke. Newer mills called minimills melt scrap steel in electric furnaces. The Cleveland Fed described the electric furnace as "an alternative to expensive coke ovens and blast furnaces" ([Federal Reserve Bank of Cleveland, 1985](https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/publications/economic-commentary/1985/ec-19850415-imports-and-domestic-steel-pdf.pdf)). Minimills made about 15% of U.S. steel in 1981 and about 70% in 2025 ([EIA, 2026](https://www.eia.gov/todayinenergy/detail.php?id=67385)).
+
+Third, the best coal at Gary was running out. "By 1980, the best metallurgical coal in the Gary area had already been mined," according to a review of Ronald Garay's history of Gary ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The state encyclopedia says Gary's parent company "eventually decided that the operation was no longer profitable" ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025)).
+
+The country did not stop using coal. Coal burned for electricity kept rising, with some dips, until it peaked in 2007. Coal used to make steel did not. The chart below shows both.
+
+![Two-panel line chart titled "From 1973 to 1982, coal used for steel fell 57%. Coal for power kept rising until 2007." Top panel: U.S. coal used to make coke for steel, in millions of short tons: 104 in 1950, 94 in 1973, 41 in 1982, 29 in 2000 and 14 in 2020. Bottom panel: U.S. coal burned to make electricity: 92 in 1950, 389 in 1973, 594 in 1982, a peak of 1,045 in 2007 and 436 in 2020.](images/02b-coke-coal.png)
+*U.S. totals, not McDowell County. Coke is made from metallurgical coal like McDowell's.*
+
+In McDowell, other work did not grow to take the place of mining. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969 to 2022.
+
+![Line chart titled "As mining jobs fell, other jobs in McDowell did not grow." Jobs located in McDowell County. Mining jobs: 6,465 in 1969, a peak of 9,523 in 1976, 1,676 in 1990 and 823 in 2022. All other jobs: 7,541 in 1969, 8,203 in 1980, 6,296 in 1990 and 4,071 in 2022. The lines break in 2001, when industry codes changed, and in years when the data is withheld.](images/02c-jobs-other.png)
+*All other jobs means all jobs in the county minus mining jobs. Jobs include the self-employed.*
+
+As the mining jobs went, the makeup of the county's income changed.
+
+## Paychecks give way to government payments
 
 ::: spacer 5px
 
-In March 1982, U.S. Steel laid off about 550 miners at Gary. By the end of that year, it had closed all of its mines in McDowell County. Gary's unemployment rate neared 90% in March 1983. County mining jobs fell from 5,814 in 1980 to 3,755 in 1982 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
+In 1981, wages and salaries from jobs in the county made up 64% of all personal income in McDowell. By 1989, they made up 39%. Over the same years, government payments to people, such as Social Security, Medicare, Medicaid, disability and food aid, rose from 31% of income to 40% ([U.S. Bureau of Economic Analysis, personal income by major component](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows both shares from 1969 to 2025.
 
-From 1980 to 1990, the county lost 29% of its people, its largest percentage drop of any decade ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)).
+![Line chart titled "In the 1980s, government payments passed wages in McDowell's income." Share of personal income in McDowell County. Wages and salaries from jobs in the county: 74% in 1969, 64% in 1981, 39% in 1989 and 35% in 2025. Government payments to people: 19% in 1969, 31% in 1981, 40% in 1989 and 55% in 2025. A dashed line shows the U.S. share of income from government payments, 19% in 2025.](images/03-income.png)
+*Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, disability, food aid and other benefits.*
 
-## Floods
+In 2025, government payments made up 55% of the county's personal income, compared with 19% for the country ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). In the five tracts, 54% of households get Social Security, compared with 31% nationwide. And 18% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The share of people with low incomes, meaning below 200% of the poverty line, has stayed near two in three since 1990.
 
-::: spacer 5px
+The jobs that were left kept thinning out, and so did the towns.
 
-On July 8, 2001, the Tug Fork reached 19.77 feet. On May 2, 2002, it crested at a record 22.10 feet. The 2002 floods and related weather killed four people ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). McDowell was named in federal disaster declarations both years ([FEMA, DR-1378](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%201378%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54'); [FEMA, DR-1410](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%201410%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54')). The e-WV encyclopedia names the loss of mining jobs and the floods among the problems of Welch, the county seat ([e-WV, "Welch"](https://www.wvencyclopedia.org/entries/938)).
-
-From 2000 to 2010, the county's population fell 19% and its housing units fell 17% ([Census API](https://api.census.gov/data/2010/dec/sf1)). No source we read ties that drop to the floods.
-
-The chart below counts the people living inside today's five tract lines in each census since 1990.
-
-![Line chart of the number of people living in the five McDowell County census tracts in this story: 21,885 in 1990, 16,824 in 2000, 13,613 in 2010 and 9,675 in 2020-2024.](images/02-population.png)
-*Earlier counts are fitted to today's tract lines. 2020-2024 is a five-year survey estimate.*
-
-Over the same years, the share of homes standing empty rose from 16% to 33%. The share of people with low incomes, meaning below 200% of the poverty line, stayed near two in three. The chart below shows both shares.
-
-![Line chart of three shares for McDowell County tracts. People below 200% of the poverty line: 65% in 1990, 65% in 2000, 65% in 2008-2012 and 67% in 2020-2024. Homes vacant: 16% in 1990, 18% in 2000, 18% in 2010 and 33% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024.](images/03-low-income-vacancy.png)
-*Low income here means below 200% of the federal poverty line. Income for 2010 is from the 2008-2012 survey.*
-
-## Pills, a prison and a store
+## Fewer people, emptier towns
 
 ::: spacer 5px
 
-From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to McDowell County, about 96 pills per resident each year. By our count of federal shipping data, that was the 66th highest rate of 3,034 counties ([DEA ARCOS data, as released by The Washington Post](https://github.com/wpinvestigative/arcos-api/tree/master/data)).
+From 2000 to 2010, the county's population fell 19% and its housing units fell 17% ([Census API](https://api.census.gov/data/2010/dec/sf1)).
 
-In September 2010, a $232 million federal prison near Welch took its first inmates ([Bluefield Daily Telegraph, 2010](http://web.archive.org/web/20100920230905/http://bdtonline.com:80/local/x842118014/First-inmates-arrive-at-McDowell-s-new-federal-prison)). The tract that holds it is left out of this story, so prisoners do not change our numbers.
+Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2020, 52% fewer ([NHGIS (IPUMS)](https://www.nhgis.org/)). In the 2020 census, 20% of homes in the five tracts stood empty, up from 16% in 1990 ([Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl); [NHGIS (IPUMS)](https://www.nhgis.org/)). The Census Bureau's survey puts the share at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the survey figure may overstate how many homes stand empty.
 
-In January 2016, Walmart closed its store in Kimball as part of 269 closings across the company. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)). That same year, the county averaged 799 coal miners, its lowest since at least 2000. By 2024, it was back to 1,059 ([Mine Safety and Health Administration](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp)).
+In 2016, Walmart closed its store in Kimball. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)).
+
+The people who stayed are among the least healthy in the country.
 
 ## Health
 
 ::: spacer 5px
 
-The health numbers in the table at the top are today's. We do not have tract health data from earlier decades, so we cannot show how health here changed over time.
+In the five tracts, 39% of adults say their health is fair or poor, compared with 20% nationwide, and 23% have diabetes, compared with 12% ([CDC PLACES](https://www.cdc.gov/places/)). For 2021 to 2023, County Health Rankings put life expectancy at 65.5 years for the county, against 77.6 for the U.S. ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)). An earlier study put it at 67.0 years for men and 73.8 for women in 2014, among the lowest of 3,142 U.S. counties ([Institute for Health Metrics and Evaluation, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_McDowell_County_West_Virginia.pdf)).
 
-Life expectancy is where the sources disagree. For the five tracts, federal estimates for 2010 to 2015 put it at 76.7 years, two years below the U.S. Those tract estimates are noisy: one tract's figure carries a margin of several years. A different study, for the whole county in 2014, put life expectancy at 67.0 years for men and 73.8 for women. Those were among the lowest of 3,142 U.S. counties ([Institute for Health Metrics and Evaluation, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_McDowell_County_West_Virginia.pdf)). For 2021 to 2023, County Health Rankings put it at 65.5 years for the county, against 77.6 for the U.S. ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)). The table at the top uses that county figure.
-
-The chart below compares McDowell County's drug overdose death rate with the middle U.S. county.
+From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to McDowell County, about 96 pills per resident each year. By our count of federal shipping data, that was the 66th highest rate of 3,034 counties ([DEA ARCOS data, as released by The Washington Post](https://github.com/wpinvestigative/arcos-api/tree/master/data)). The chart below compares McDowell County's drug overdose death rate with the middle U.S. county.
 
 ![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. McDowell County rises from 45 in 2003 to 165 in 2021. The middle U.S. county rises from about 7 to 25.](images/04-overdose.png)
 *These are CDC model estimates for the whole county.*
 
-The heavy pill shipments and the county's short life spans came after decades of job loss. The timing lines up, but no source we read connects them directly.
+That leads to the question of who pays for their care.
+
+## Who pays for care
+
+::: spacer 5px
+
+West Virginia expanded Medicaid to low-income adults in 2014 ([KFF State Health Facts, Medicaid expansion status](https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/)). In the five tracts, 53% of people ages 19 to 64 have Medicaid or other public coverage based on income, compared with 24% in West Virginia and 16% nationwide. About 15% of adults in that age group have no health insurance, compared with 12% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The chart below compares the Medicaid shares.
+
+![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
+*The five tracts' figure has a margin of error of about 8 points.*
 
 ## Still here
 
 ::: spacer 5px
 
-The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak. On Feb. 15, 2025, the Tug Fork again crested at 22.10 feet, and three people in McDowell County died ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577); [FEMA, DR-4861](https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?$filter=disasterNumber%20eq%204861%20and%20fipsCountyCode%20eq%20'047'%20and%20fipsStateCode%20eq%20'54')).
+The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak.
+
+McDowell was built largely to supply coal for American steel. The country still makes steel, but most of it now comes from mills that do not use coke, and the coal the country uses to make coke fell 85% from 1973 to 2020. In 2022, McDowell had 823 mining jobs, down from 9,523 in 1976, and 4,071 jobs of any other kind. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
+
+## What the 2027 work rules could mean here
+
+::: spacer 5px
+
+A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work ([KFF, 2025](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)). In West Virginia, the rule starts Jan. 1, 2027. Some Medicaid members ages 19 to 64 must complete at least 80 hours a month of work or approved community activities, unless they are exempt. People already on Medicaid face the rule at their next renewal, starting with renewals due in March 2027 ([West Virginia Bureau for Medical Services](https://bms.wv.gov/new-medicaid-rules-are-coming)). The state will also check eligibility every six months instead of once a year. People who are exempt include parents caring for children 13 and under, people who are pregnant, disabled or medically frail, and people with a substance use disorder ([Mountain State Spotlight, Aug. 27, 2025](https://mountainstatespotlight.org/2025/08/27/medicaid-cuts-timeline/)).
+
+Statewide, nearly 160,000 adults are covered through the expansion. Based on estimates from the state's Department of Human Services, about 40,000 of them, 25%, are at risk of losing coverage because state records do not show that they already meet the rule or have an exemption ([West Virginia Center on Budget & Policy, Nov. 10, 2026](https://wvpolicy.org/medicaid-changes-are-coming-hr-1-and-what-it-means-for-west-virginians/)). KFF estimated that nearly 55,000 West Virginians will lose Medicaid over the next decade ([Mountain State Spotlight, Aug. 27, 2025](https://mountainstatespotlight.org/2025/08/27/medicaid-cuts-timeline/)).
+
+Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)). A Harvard study found that more than 95% of the people the rule targeted appeared to meet it or qualify for an exemption, and found no significant change in employment. The authors wrote that lack of awareness and confusion about reporting were common and may explain why thousands lost coverage anyway ([Sommers et al., New England Journal of Medicine, 2019](https://www.nejm.org/doi/full/10.1056/NEJMsr1901772)).
+
+Census data cannot tell us how many adults in the five tracts are covered through the expansion, or how many already work or would be exempt. But 53% of working-age adults here have Medicaid or other public coverage based on income, compared with 24% across West Virginia. That means any coverage losses from the new rule could reach a larger share of this community than of the state as a whole.
 
 ::: divider
 
@@ -131,9 +170,13 @@ The 2020 census counted 19,111 people in McDowell County, its lowest count since
 
 ::: spacer 5px
 
-- **The neighborhood.** The story covers five 2020 census tracts in McDowell County, West Virginia: 54047953600, 54047953800, 54047954200, 54047954501 and 54047954504. All five are in the bottom 20% of U.S. tracts on both median household income and our health index. We left out tract 54047954503, which holds the federal prison. That tract also holds downtown Welch and Kimball, so those towns are told with county data.
-- **Then and now.** Tract counts from 1990 to 2010 come from [NHGIS (IPUMS)](https://www.nhgis.org/) and are fitted to today's tract lines. Earlier tracts do not line up well enough to compare, so the long view uses county counts from the census, 1900-1990 ([NBER copy of the Census Bureau file](https://data.nber.org/census/population/cencounts/cencounts.csv)) and 2000-2020 ([Census API](https://api.census.gov/data/2020/dec/pl)). 2020-2024 numbers are from the Census Bureau's [American Community Survey](https://www.census.gov/programs-surveys/acs) five-year estimates.
-- **The table at the top.** Rates are computed from counts summed across the five tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are [CDC PLACES](https://www.cdc.gov/places/) model estimates for adults, weighted by each tract's adult population. Life expectancy is the county figure from [County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation), 2021-2023, because the tract estimates from the [U.S. Small-Area Life Expectancy Estimates Project](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html) (76.7 years, 2010-2015) are far above every county figure we found.
-- **Coal.** Output is our sum of mine-level records from the [West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx). Recent miner counts are our sum of [MSHA](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp) county data.
+- **The neighborhood.** The story covers five 2020 census tracts in McDowell County, West Virginia: 54047953600, 54047953800, 54047954200, 54047954501 and 54047954504. All five are in the bottom 20% of U.S. tracts on both median household income and our health index. We left out tract 54047954503, which holds the federal prison. That tract also holds downtown Welch and Kimball, so those towns are told with county data. Two tracts in the western part of the county are also not in the story. Tract 54047954000 was not in the bottom 20% on both measures. Tract 54047953900 was, but our screen grouped it with neighboring tracts in Mingo County, West Virginia, and in Kentucky and Virginia.
+- **Then and now.** Tract counts from 1990 to 2020 come from [NHGIS (IPUMS)](https://www.nhgis.org/) and are fitted to today's tract lines. County counts are from the census, 1900-1990 ([NBER copy of the Census Bureau file](https://data.nber.org/census/population/cencounts/cencounts.csv)) and 2000-2020 ([Census API](https://api.census.gov/data/2020/dec/pl)). 2020-2024 numbers are from the Census Bureau's [American Community Survey](https://www.census.gov/programs-surveys/acs) five-year estimates.
+- **The table at the top.** Rates are computed from counts summed across the five tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Homes vacant in the table is from the survey; the 2020 census count is in the text. Health measures are [CDC PLACES](https://www.cdc.gov/places/) model estimates for adults, weighted by each tract's adult population. Life expectancy is the county figure from [County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation), 2021-2023, because the tract estimates from the [U.S. Small-Area Life Expectancy Estimates Project](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html) (76.7 years, 2010-2015) are far above every county figure we found.
+- **Coal and mining jobs.** Coal output is our sum of mine-level records from the [West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx), 1883-2008 sheet. Those records run below federal totals for the state, so the county figures are a floor. We did not join the 2009-2021 sheet, which counts mines differently. Mining jobs are from the [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm), tables CAEMP25S (1969-2000) and CAEMP25N (2001-2022), jobs located in the county, including the self-employed. The industry codes changed in 2001, so we do not join the two series.
+- **Steel and coke, U.S.** Coal used at coke plants and coal used for electricity are from the [U.S. Energy Information Administration, Monthly Energy Review, table 6.2](https://www.eia.gov/totalenergy/data/browser/?tbl=T06.02), annual totals in short tons. Steel imports as a share of U.S. use are imports divided by apparent consumption from the [U.S. Geological Survey, iron and steel statistics (Data Series 140)](https://www.usgs.gov/media/files/iron-and-steel-historical-statistics-data-series-140). These are national figures, not county figures.
+- **Jobs outside mining.** All jobs in the county minus mining jobs, from BEA tables CAEMP25S and CAEMP25N. Years when BEA withholds the mining count are left blank.
+- **Income.** Shares of personal income are from the BEA's table CAINC4, 1969-2025: wages and salaries (counted where the jobs are) and personal current transfer receipts, each divided by personal income.
+- **Care and income support.** Census Bureau, American Community Survey 2020-2024: tables C27007 (Medicaid or other means-tested coverage), B27010 (no health insurance), B19055 (Social Security) and B19056 (Supplemental Security Income), summed across the five tracts.
 - **Pills.** Dosage units per resident per year, 2006-2012, from the DEA ARCOS files [published by The Washington Post](https://github.com/wpinvestigative/arcos-api/tree/master/data). The rank is our own calculation.
 - **Overdose deaths.** CDC National Center for Health Statistics, [Drug Poisoning Mortality by County](https://data.cdc.gov/resource/rpvx-m2md.json?fips=54047). The middle U.S. county is the median of all county rates each year.

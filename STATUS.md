@@ -5,9 +5,9 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-north-flint
-Step: 2g (one email for all five city posts). 2b-2f done 2026-11-27; draft awl9PxEAACkAZv2F, publish 2026-11-27 7:30 a.m. CST. Eric is off the week of Nov. 30; the rural posts start the week of Dec. 7. Step 1 closed by Eric 2026-11-27; 2a is Claude's story-first draft. El Segundo Barrio published 2026-11-26 9 a.m. CST (draft awhAohEAAC4ANVK7).
-Since: 2026-11-27
+Post: spotlight-mcdowell-county
+Step: 2a (Claude\'s story-first draft, no open brackets). Target publish Mon. Dec. 7. Step 1 closed by Eric 2026-12-06 after two independent tie-outs.
+Since: 2026-12-06
 
 Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton, spotlight-west-baltimore, spotlight-north-birmingham and spotlight-el-segundo-barrio (step 3 done 2026-12-04); steps 3 and 4 for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
 
@@ -130,3 +130,4 @@ None.
 - 2026-12-06 Eric: Clarksdale reads as assembled pieces; build all five rural posts story-first and show him the most connected one for Monday. Done: analyses, locator maps and one-spine rewrites in posts/<slug>/POST_v2.md for all five (Claude's tie-outs: Clarksdale 65/65, Clarksville 61/61, McDowell 50/50, Owsley 58/58 with NASS tobacco, Pine Ridge 40/40). Blind reader ranked Owsley first (readiness 8/10), then Pine Ridge, Clarksdale, McDowell, Clarksville. Owsley reader fixes applied; independent tie-out on Owsley running. All five stay in Step 1.
 - 2026-12-06 Eric picked McDowell County for Monday (POST_v2). Accepted title/subtitle edits 1-2, flood passages cut, closing work-rules section (Eric's ask), and McDowell edits 1-9 (Pocahontas coal and steel; why U.S. Steel needed less of it: steel and coke decline, imports, minimills, best Gary coal mined out; jobs outside mining fell; method notes). Independent tie-out #1 all values match, text fixes applied; tie-out #2 on the steel material running. Step 1 still open.
 - 2026-12-06 NEJM Sommers 2019 verified from Eric's PDF (kept local, git-excluded). Flint edit 1 accepted: 95% wording matched to the article; Flint re-pushed to its Prismic draft (Migration Release, updated 2026-12-07 08:00 EST). Same sentence added to Owsley and McDowell. Owsley independent tie-out fixes applied (ad60526).
+- 2026-12-06 spotlight-mcdowell-county: Eric accepted tie-out wording edits 10-14 and closed Step 1 ("much better shape now"). POST_v2 became POST.md. Step 2a opened.
