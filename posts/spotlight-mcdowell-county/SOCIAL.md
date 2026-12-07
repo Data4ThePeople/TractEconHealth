@@ -3,10 +3,10 @@
 Post: https://www.data4thepeople.com/p/spotlight-mcdowell-county
 Publishing Dec. 7, 2026, sixth in the series and the first of the five rural stories. Every number below is in the post.
 
-## X (274 characters, link counted as 23)
+## X (239 characters, counting the full link)
 
 ```
-McDowell County, W.Va., was built to mine coal for American steel. From 1980 to 1990, its coal output fell 21%. Mining jobs fell 78%. Today government payments make up 55% of the county's income, and Medicaid covers about half of working-age adults.
+McDowell County, W.Va., was built to mine coal for American steel. From 1980 to 1990, coal output fell 21% and mining jobs fell 78%. Now government payments are 55% of its income.
 
 https://www.data4thepeople.com/p/spotlight-mcdowell-county
 ```
