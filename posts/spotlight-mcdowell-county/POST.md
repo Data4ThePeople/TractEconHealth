@@ -181,7 +181,7 @@ Note: This section switches to my opinion.
 
 McDowell was built largely to supply coal for American steel. The country still makes steel, but most of it now comes from mills that do not use coke, and the coal the country uses to make coke fell 85% from 1973 to 2020. 
 
-This post provides the referenced record of what happened to a county that had one purpose that was no longer needed. Mines closed, jobs were eliminated, the people who could leave did so, and the people left have truly been forgotten. Their health is among the worst in the country, while many eke out an impoverished existence largely through government support.
+This post provides the referenced record of what happened to a county that had one purpose that was no longer needed. Mines closed, jobs were eliminated, the people who could leave did so, and the people that remain have truly been forgotten. Their health is among the worst in the country, while many eke out an impoverished existence largely through government support.
 
 Now the people of this county, whose ancestors provided a key input to the steel the country needed decades ago, face a double whammy. The federal government is tightening the rules on Medicaid, and the Social Security retirement trust fund is projected to run out in late 2032. At that point it could pay only 78% of scheduled benefits unless Congress acts ([Social Security Trustees Report, 2026](https://www.ssa.gov/oact/TR/2026/II_A_highlights.html)).
 
