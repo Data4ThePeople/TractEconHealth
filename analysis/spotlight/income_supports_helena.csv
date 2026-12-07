@@ -1,0 +1,25 @@
+area,measure,num,den,pct,moe_pts
+Helena and Elaine,social_security_pct,1214,3492,34.765,5.09
+Helena and Elaine,ssi_pct,657,3492,18.814,5.07
+Helena and Elaine,cash_public_assistance_pct,62,3492,1.775,1.15
+Helena and Elaine,snap_pct,1342,3492,38.431,5.33
+Helena and Elaine,retirement_income_pct,1119,3492,32.045,4.84
+Helena and Elaine,earnings_pct,2001,3492,57.302,6.33
+Phillips County,social_security_pct,2284,6023,37.921,2.88
+Phillips County,ssi_pct,933,6023,15.491,3.36
+Phillips County,cash_public_assistance_pct,101,6023,1.677,0.83
+Phillips County,snap_pct,1934,6023,32.11,3.75
+Phillips County,retirement_income_pct,1847,6023,30.666,3.05
+Phillips County,earnings_pct,3734,6023,61.996,4.17
+Arkansas,social_security_pct,421516,1205987,34.952,0.19
+Arkansas,ssi_pct,75900,1205987,6.294,0.17
+Arkansas,cash_public_assistance_pct,20933,1205987,1.736,0.1
+Arkansas,snap_pct,122592,1205987,10.165,0.2
+Arkansas,retirement_income_pct,280472,1205987,23.257,0.31
+Arkansas,earnings_pct,874964,1205987,72.552,0.32
+United States,social_security_pct,40438090,129227496,31.292,0.05
+United States,ssi_pct,6541562,129227496,5.062,0.02
+United States,cash_public_assistance_pct,3525449,129227496,2.728,0.01
+United States,snap_pct,15572114,129227496,12.05,0.03
+United States,retirement_income_pct,31325053,129227496,24.24,0.13
+United States,earnings_pct,100097816,129227496,77.459,0.17

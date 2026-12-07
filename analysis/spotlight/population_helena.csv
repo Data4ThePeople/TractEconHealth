@@ -1,0 +1,29 @@
+measure,value,note
+phillips_pop_1950,46254,
+phillips_pop_2020,16568,
+phillips_chg_1950_2020_pct,-64.2,
+phillips_rank_loss_1950_2020,47,of 3094 counties in both files (1 = largest percent loss)
+counties_lost_half_or_more_1950_2020,177,
+phillips_rank_loss_in_arkansas,4,of 75 Arkansas counties
+components_2000s_births,3776,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2000s_deaths,2894,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2000s_natural,882,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2000s_domestic,-6446,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2000s_international,46,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2000s_residual,-6,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2000s_change,-5524,"co-est2009-alldata.csv, sum of yearly columns 2000-2009"
+components_2010s_births,2989,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+components_2010s_deaths,2744,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+components_2010s_natural,245,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+components_2010s_domestic,-4741,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+components_2010s_international,-14,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+components_2010s_residual,54,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+components_2010s_change,-4456,"co-est2020-alldata.csv, sum of yearly columns 2010-2020"
+cbsa_2000_2009_name,"Helena-West Helena, AR",
+cbsa_2000_2009_chg_pct,-20.89,
+cbsa_2000_2009_rank,1,"of 946 metro and micro areas (1 = largest percent loss); cbsa-est2009-alldata.csv, CENSUS2000POP to POPESTIMATE2009"
+cbsa_2000_2009_next,"Tallulah, LA -17.07%",
+cbsa_2010_2020_name,"Helena-West Helena, AR",
+cbsa_2010_2020_chg_pct,-20.49,
+cbsa_2010_2020_rank,1,"of 927 metro and micro areas (1 = largest percent loss); cbsa-est2020-alldata.csv, CENSUS2010POP to POPESTIMATE2020"
+cbsa_2010_2020_next,"Selma, AL -17.62%",

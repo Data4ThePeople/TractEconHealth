@@ -1,0 +1,12 @@
+measure,value,note
+phillips_le,67.0,CI 65.4-68.7
+counties_lower,42,of 3066 counties with a value
+pct_at_or_below,1.4,
+rank_in_arkansas_lowest_first,1,of 75 Arkansas counties
+arkansas_lowest_five,Phillips County 67.0; Arkansas County 68.7; Crittenden County 68.9; Poinsett County 69.0; Monroe County 69.3,
+phillips_le_black,65.4,CI 63.3-67.5
+phillips_le_white,69.1,CI 66.2-71.9
+ihme_le_2014_female,74.8,"Arkansas 78.9, U.S. 81.5; national rank 3123 of 3,142 (1 = highest); change 1980-2014 +2.9%"
+ihme_le_2014_male,67.6,"Arkansas 73.5, U.S. 76.7; national rank 3128 of 3,142 (1 = highest); change 1980-2014 +3.9%"
+ihme_diabetes_mort_2014_female,135.5,"per 100,000, age-standardized; Arkansas 60.9, U.S. 49.6; rank 3129 of 3,142; change 1980-2014 +70.4%"
+ihme_diabetes_mort_2014_male,150.6,"per 100,000, age-standardized; Arkansas 73.7, U.S. 63.8; rank 3129 of 3,142; change 1980-2014 +58.3%"

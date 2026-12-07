@@ -1,0 +1,37 @@
+area,measure,num,den,pct,moe_pts
+Helena and Elaine,medicaid_under19_pct,2295,2874,79.854,7.51
+Helena and Elaine,medicaid_19_64_pct,2093,4420,47.353,5.47
+Helena and Elaine,medicaid_65plus_pct,529,1496,35.361,9.39
+Helena and Elaine,medicaid_all_pct,4917,8790,55.939,3.89
+Helena and Elaine,uninsured_under19_pct,111,2874,3.862,3.92
+Helena and Elaine,uninsured_19_64_pct,509,4420,11.516,3.95
+Helena and Elaine,uninsured_65plus_pct,0,1496,0.0,1.74
+Helena and Elaine,uninsured_all_pct,620,8790,7.053,2.39
+Helena and Elaine,employer_only_19_64_pct,1256,4420,28.416,5.24
+Phillips County,medicaid_under19_pct,3362,4348,77.323,4.77
+Phillips County,medicaid_19_64_pct,3037,7809,38.891,3.66
+Phillips County,medicaid_65plus_pct,858,3129,27.421,5.11
+Phillips County,medicaid_all_pct,7257,15286,47.475,2.74
+Phillips County,uninsured_under19_pct,177,4348,4.071,2.87
+Phillips County,uninsured_19_64_pct,982,7809,12.575,3.43
+Phillips County,uninsured_65plus_pct,0,3129,0.0,0.67
+Phillips County,uninsured_all_pct,1159,15286,7.582,1.95
+Phillips County,employer_only_19_64_pct,2637,7809,33.769,4.31
+Arkansas,medicaid_under19_pct,373060,745958,50.011,0.55
+Arkansas,medicaid_19_64_pct,346995,1729058,20.068,0.25
+Arkansas,medicaid_65plus_pct,70816,520481,13.606,0.37
+Arkansas,medicaid_all_pct,790871,2995497,26.402,0.21
+Arkansas,uninsured_under19_pct,45094,745958,6.045,0.32
+Arkansas,uninsured_19_64_pct,222176,1729058,12.85,0.26
+Arkansas,uninsured_65plus_pct,2581,520481,0.496,0.1
+Arkansas,uninsured_all_pct,269851,2995497,9.009,0.17
+Arkansas,employer_only_19_64_pct,883548,1729058,51.1,0.38
+United States,medicaid_under19_pct,30004136,77945312,38.494,0.17
+United States,medicaid_19_64_pct,31000039,195795742,15.833,0.05
+United States,medicaid_65plus_pct,7913908,56239699,14.072,0.04
+United States,medicaid_all_pct,68918083,329980753,20.885,0.05
+United States,uninsured_under19_pct,4261298,77945312,5.467,0.05
+United States,uninsured_19_64_pct,22998035,195795742,11.746,0.08
+United States,uninsured_65plus_pct,475578,56239699,0.846,0.02
+United States,uninsured_all_pct,27734911,329980753,8.405,0.05
+United States,employer_only_19_64_pct,112154146,195795742,57.281,0.13
