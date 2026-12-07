@@ -5,7 +5,8 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-mcdowell-county COMPLETE 2026-12-07 (steps 1-4b confirmed; 2g skipped for the Friday email). Next post not yet chosen: remaining rural spotlights are Clarksdale, Clarksville (Texas), Owsley County and Pine Ridge.
+Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; Coahoma MS tract to be dropped)
+Step: 1 (exploration and analysis) opened 2026-12-07. Replaces Owsley County (Eric: too small, always has been). Eric is fine with two Delta stories. Story-first read next.
 Since: 2026-12-07
 
 Deferred to mid-December (Eric's call 2026-11-25): step 4 for spotlight-west-dayton, spotlight-west-baltimore, spotlight-north-birmingham and spotlight-el-segundo-barrio (step 3 done 2026-12-04); steps 3 and 4 for each city post published before then. Through Dec. 4, only take posts through publishing. West Baltimore 2f done (draft awWE2hEAACcAiv_U, Migration Release); 2g skipped (Friday summary email).
@@ -149,3 +150,4 @@ None.
 - 2026-12-07 spotlight-mcdowell-county: 4a confirmed (1-4: Young, Culvyhouse, Allen, Kersey). 4b: 4 Gmail drafts saved, not sent; Kersey draft has no recipient.
 - 2026-12-07 spotlight-mcdowell-county: Step 4 confirmed by Eric (4 outreach emails). Post complete.
 - 2026-12-07 spotlight-mcdowell-county: LOC rights lines closed; Eric is fine with the photo credits as published.
+- 2026-12-07 Eric dropped Owsley County from the series (too small, always small) and swapped in backup H, Helena-West Helena and Elaine (R030). Step 1 opened for spotlight-helena-elaine. Eric asked whether any rural manufacturing towns are on the list.
