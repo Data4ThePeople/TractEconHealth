@@ -42,7 +42,7 @@ Here is how McDowell County's coal camps compare with the country today.
 ::: dropcap
 McDowell County sits at the southern tip of West Virginia. This story covers five of its census tracts, the coal camps along Elkhorn Creek, the Tug Fork and Dry Fork: Northfork, Davy, War, Gary, Iaeger, Bradshaw and the towns around them. About 9,700 people live there. Median household income is about $33,300, 41% of the U.S. figure.
 
-McDowell was built largely to supply coal for American steel. Its mines dug a coal that was ideal for making coke, the fuel steel mills burn to make iron. This post follows what happened when the steel industry needed far less of that coal, and the mines needed far fewer people to dig it. Paychecks gave way to government payments. Today those payments are the largest part of the county's income, and Medicaid covers about half of working-age adults. Each step below has a link to its source.
+McDowell was built largely to supply coal for American steel. Its mines [are these underground mines or surface mines?] dug a coal that was ideal for making coke, the fuel steel mills burn to make iron. This post follows what happened when the steel industry needed far less of that coal, and the mines needed far fewer people to dig it. Paychecks gave way to government payments. Today those payments are the largest part of the county's income, and Medicaid covers about half of working-age adults. Each step below has a link to its source.
 
 The map below shows where the five tracts sit in McDowell County.
 
@@ -57,11 +57,11 @@ McDowell sits on the Pocahontas No. 3 coal seam. Its low-sulfur, "smokeless" coa
 
 In 1901, J. P. Morgan's U.S. Steel began building a huge coal works at Gary on more than 50,000 acres. It ran the works through U.S. Coal & Coke, an affiliate chartered in 1902. Fully built, Gary Hollow had 12 company towns, and nearly 15,000 people lived there by the 1940s ([e-WV, "Gary"](https://www.wvencyclopedia.org/entries/2025); [e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). For decades, Gary was West Virginia's most productive coal operation, supplying coal for U.S. Steel's mills ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). From 1942 to 1945, Gary's mines produced a quarter of all the coal U.S. Steel used ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)).
 
-McDowell was the leading coal-producing county in the nation until neighboring Logan County passed it in 1955 ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). The county's population peaked at 98,887 in the 1950 census. About a fourth of residents were Black ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv); [e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)).
+McDowell was the leading coal-producing county in the nation until neighboring Logan County passed it in 1955 ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). The county's population peaked at 98,887 in the 1950 census. [this is interesting.. this tells me that 15,000 people worked in these mines, but that this fueled a town of nearly 100,000! That suggests that lots of other busioness grew around this mining town, which makes logical sense . I think its worth investigating that and if true, stating it plainly. this number is shockingly large after you talk about teh 15,000 number]. 
 
 That was the high point. From then on, the county's coal business needed fewer of its people.
 
-## The coal kept coming. The jobs did not.
+## Coal production declined. Jobs declined more.
 
 ::: spacer 5px
 
@@ -75,7 +75,9 @@ In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 (
 ![Two-panel line chart titled "From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%." Top panel: coal mined in McDowell County, from state records, 20.8 million tons in 1950, 9.2 million in 1980, 7.3 million in 1990 and 3.0 million in 2008, when the state series we use ends. Bottom panel: mining jobs in the county, 6,465 in 1969, a peak of 9,523 in 1976, 7,601 in 1980, 1,676 in 1990 and 823 in 2022, with a gap where industry codes changed and some years are withheld.](images/02-coal-jobs.png)
 *State coal records miss some mines, so the tons are a floor. Jobs are located in the county and include the self-employed.*
 
-The largest single loss came at Gary. In March 1982, U.S. Steel laid off about 550 miners there. By the end of that year, it had closed all of its mines in McDowell County, and Gary's unemployment rate neared 90% in March 1983 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). From 1980 to 1990, the county lost 29% of its people, about the same share it lost in the 1960s ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)).
+The largest single loss came at Gary. In March 1982, U.S. Steel laid off about 550 miners there. By the end of that year, it had closed all of its mines in McDowell County, and Gary's unemployment rate neared 90% in March 1983 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner [is it still open today?  if so state that, but tell us how many miners work there... "it now runs on a fraction of the labor it used to" something like that with data] ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). 
+
+[add a section header here]
 
 Why did U.S. Steel stop needing so much of this coal? The sources we read point to three changes.
 
@@ -90,7 +92,7 @@ The country did not stop using coal. Coal burned for electricity kept rising, wi
 ![Two-panel line chart titled "From 1973 to 1982, coal used for steel fell 57%. Coal for power kept rising until 2007." Top panel: U.S. coal used to make coke for steel, in millions of short tons: 104 in 1950, 94 in 1973, 41 in 1982, 29 in 2000 and 14 in 2020. Bottom panel: U.S. coal burned to make electricity: 92 in 1950, 389 in 1973, 594 in 1982, a peak of 1,045 in 2007 and 436 in 2020.](images/02b-coke-coal.png)
 *U.S. totals, not McDowell County. Coke is made from metallurgical coal like McDowell's.*
 
-In McDowell, other work did not grow to take the place of mining. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969 to 2022.
+In McDowell, other work did not grow to take the place of mining [this chart is hard to square. i like it, but how do we get to neartly 100,000 people in this areas heyday? explain this to me first and then we can figure out how to fix this]. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969 to 2022.
 
 ![Line chart titled "As mining jobs fell, other jobs in McDowell did not grow." Jobs located in McDowell County. Mining jobs: 6,465 in 1969, a peak of 9,523 in 1976, 1,676 in 1990 and 823 in 2022. All other jobs: 7,541 in 1969, 8,203 in 1980, 6,296 in 1990 and 4,071 in 2022. The lines break in 2001, when industry codes changed, and in years when the data is withheld.](images/02c-jobs-other.png)
 *All other jobs means all jobs in the county minus mining jobs. Jobs include the self-employed.*
@@ -106,7 +108,7 @@ In 1981, wages and salaries from jobs in the county made up 64% of all personal 
 ![Line chart titled "In the 1980s, government payments passed wages in McDowell's income." Share of personal income in McDowell County. Wages and salaries from jobs in the county: 74% in 1969, 64% in 1981, 39% in 1989 and 35% in 2025. Government payments to people: 19% in 1969, 31% in 1981, 40% in 1989 and 55% in 2025. A dashed line shows the U.S. share of income from government payments, 19% in 2025.](images/03-income.png)
 *Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, disability, food aid and other benefits.*
 
-In 2025, government payments made up 55% of the county's personal income, compared with 19% for the country ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). In the five tracts, 54% of households get Social Security, compared with 31% nationwide. And 18% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The share of people with low incomes, meaning below 200% of the poverty line, has stayed near two in three since 1990.
+In 2025, government payments made up 55% of the county's personal income, compared with 19% for the country ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). In the five tracts, 54% of households get Social Security, compared with 31% nationwide. And 18% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The share of people with low incomes, meaning below 200% of the poverty line, has stayed near two in three since 1990. [what percent of the people here are 65+? tghere is a story about the social security cuts here as well which we can work into the end]
 
 The jobs that were left kept thinning out, and so did the towns.
 
@@ -129,11 +131,13 @@ The Census Bureau's survey puts the share of empty homes at 33% for 2020-2024, a
 
 In 2016, Walmart closed its store in Kimball. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)).
 
-The people who stayed are among the least healthy in the country.
+[can you do a quick search of how many SNAP accessible full grocery stores are left in the county / 5 census tracts? this is a natural transition here to discuss foodf access before health especially as you brought up walmart]
 
 ## Health
 
 ::: spacer 5px
+
+The people left today in McDowell are among the least healthy in the country.
 
 In the five tracts, 39% of adults say their health is fair or poor, compared with 20% nationwide, and 23% have diabetes, compared with 12% ([CDC PLACES](https://www.cdc.gov/places/)). For 2021 to 2023, County Health Rankings put life expectancy at 65.5 years for the county, against 77.6 for the U.S. ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)). That is among the lowest 1% of U.S. counties and the lowest in West Virginia, with neighboring Mingo County close behind. An earlier study put it at 67.0 years for men and 73.8 for women in 2014, among the lowest of 3,142 U.S. counties ([Institute for Health Metrics and Evaluation, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_McDowell_County_West_Virginia.pdf)).
 
@@ -141,8 +145,6 @@ From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to 
 
 ![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. McDowell County rises from 45 in 2003 to 165 in 2021. The middle U.S. county rises from about 7 to 25.](images/04-overdose.png)
 *These are CDC model estimates for the whole county.*
-
-That leads to the question of who pays for their care.
 
 ## Who pays for care
 
@@ -153,25 +155,21 @@ West Virginia expanded Medicaid to low-income adults in 2014 ([KFF State Health 
 ![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
 *The five tracts' figure has a margin of error of about 8 points.*
 
-## Still here
+## McDowell is a case study on what happens to a purpose built town when America no longer needs it
 
 ::: spacer 5px
 
-The 2020 census counted 19,111 people in McDowell County, its lowest count since 1900 and 81% below its 1950 peak.
+Note: This section switches to my opinon.
 
-McDowell was built largely to supply coal for American steel. The country still makes steel, but most of it now comes from mills that do not use coke, and the coal the country uses to make coke fell 85% from 1973 to 2020. In 2022, McDowell had 823 mining jobs, down from 9,523 in 1976, and 4,071 jobs of any other kind. Government payments to people now make up 55% of its income, and Medicaid covers about half of working-age adults in the five tracts.
+McDowell was built largely to supply coal for American steel. The country still makes steel, but most of it now comes from mills that do not use coke, and the coal the country uses to make coke fell 85% from 1973 to 2020. 
 
-## What the 2027 work rules could mean here
+This post provides the referenced record of what happened to a town that had one purpose that was no longer needed. Mines closed, jobs were eliminated, the people who could leave did so, and the people left have truly been forgotten. Their health is among the worst in the country, despite eeking out an impoverished existence largely through government support.
 
-::: spacer 5px
+Now the people of this town, whose ancestors were repsonsible for providing us with a key input to tyeh steel our ancestors needed decades ago, face a double whammy as the federal governmet tightens the clamps on Medicaid and the Social Security trust fund runs dry requiring cuts as soon as 2032.
 
-A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work ([KFF, 2025](https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/)). In West Virginia, the rule starts Jan. 1, 2027. Some Medicaid members ages 19 to 64 must complete at least 80 hours a month of work or approved community activities, unless they are exempt. People already on Medicaid face the rule at their next renewal, starting with renewals due in March 2027 ([West Virginia Bureau for Medical Services](https://bms.wv.gov/new-medicaid-rules-are-coming)). The state will also check eligibility every six months instead of once a year. People who are exempt include parents caring for children 13 and under, people who are pregnant, disabled or medically frail, and people with a substance use disorder ([Mountain State Spotlight, Aug. 27, 2025](https://mountainstatespotlight.org/2025/08/27/medicaid-cuts-timeline/)).
+So, I'll leave you with one question:
 
-Statewide, nearly 160,000 adults are covered through the expansion. Based on estimates from the state's Department of Human Services, about 40,000 of them, 25%, are at risk of losing coverage because state records do not show that they already meet the rule or have an exemption ([West Virginia Center on Budget & Policy, Nov. 10, 2026](https://wvpolicy.org/medicaid-changes-are-coming-hr-1-and-what-it-means-for-west-virginians/)). KFF estimated that nearly 55,000 West Virginians will lose Medicaid over the next decade ([Mountain State Spotlight, Aug. 27, 2025](https://mountainstatespotlight.org/2025/08/27/medicaid-cuts-timeline/)).
-
-Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)). A Harvard study found that more than 95% of the people the rule targeted appeared to meet it or qualify for an exemption, and found no significant change in employment. The authors wrote that lack of awareness and confusion about reporting were common and may explain why thousands lost coverage anyway ([Sommers et al., New England Journal of Medicine, 2019](https://www.nejm.org/doi/full/10.1056/NEJMsr1901772)).
-
-Census data cannot tell us how many adults in the five tracts are covered through the expansion, or how many already work or would be exempt. But 53% of working-age adults here have Medicaid or other public coverage based on income, compared with 24% across West Virginia. That means any coverage losses from the new rule could reach a larger share of this community than of the state as a whole.
+Is this how America should treat the ancestors of the people who built this country?
 
 ::: divider
 
