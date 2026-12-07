@@ -204,3 +204,12 @@ Best picks:
 - (c) Elaine: #4 (troops' tents on Main Street, 1919). No Highsmith photo of Elaine was found.
 
 Caution: The 1919 titles say "race riot" and some FSA titles use "Negro." These are the archive's own titles. Quote them as titles, and use "massacre" in Eric's text, as the EoA does. The Highsmith search also returned "Fordyce Bathhouse ... Helena, Arkansas," which is a cataloging error (the Fordyce Bathhouse is in Hot Springs). Do not use it.
+
+## Schools and police (added 2026-12-07; fetched 2026-12-07)
+
+- Encyclopedia of Arkansas, "Lake View School District No. 25 v. Huckabee" (Laura Choate; last updated April 23, 2026), https://encyclopediaofarkansas.net/entries/Lake-View-School-District-No-25-v-Huckabee-4167 :
+  "In 1992, the school district of Lake View (Phillips County) first brought its case against the State of Arkansas" (the suit claimed school funding was inequitable and inadequate under the state and U.S. constitutions).
+  "Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District"
+- Wikipedia, "Lake View School District": "On July 1, 2004, the district was consolidated into the Barton-Lexa School District."
+- WREG Memphis (Mike Suriani), Feb. 7, 2024, via Yahoo: "Four Helena-West Helena police patrolmen were fired Tuesday in an action stemming from an arrest in December"; "This takes the Helena-West Helena Police Department down to seven patrol officers."
+- Arkansas State Police, Feb. 16, 2024: "The Helena-West Helena Police Department (HWHPD) has requested" an investigation into "an alleged use of force incident on December 19, 2023", tied to "the recent termination of four officers".

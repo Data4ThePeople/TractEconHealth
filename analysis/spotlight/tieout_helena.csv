@@ -86,6 +86,39 @@ vacancy 2020-24 (history_final),28.57,29,puts it at 29%,True,True
 tract pop 1990,17626.0,17626,"17,626 in 1990",True,True
 tract pop 2020-24,8867.0,8867,"8,867 in 2020-2024",True,True
 tract pop drop since 1990 % (chart title),49.694,50,50% fewer people than in 1990,True,True
+students 1986,7641,7641,"In the fall of 1986, 7,641 students",True,True
+students 2023,2698,2698,"In the fall of 2023, 2,698 did",True,True
+students drop 1986-2023 %,64.69,65,65% fewer,True,True
+students drop 1990-2020 %,55.134,55,school enrollment fell 55%,True,True
+county pop drop 1990-2020 %,42.548,43,the county's population fell 43%,True,True
+HWH district students 1986,4759,4759,"4,759 students in nine schools",True,True
+HWH district schools 1986,9,9,in nine schools,True,True
+HWH district students 2023,977,977,977 students in two,True,True
+HWH district schools 2023,2,2,977 students in two,True,True
+KIPP students 2023,869,869,had 869 students in 2023,True,True
+KIPP first year 2002,2002,2002,opened in Helena in 2002,True,True
+KIPP 2002 students (alt text),69,69,from 69 students in 2002,True,True
+Elaine High last year 2005,2005,2005,Elaine High School is last listed,True,True
+Elaine elementary last year 2008,2008,2008,elementary school for 2008-09,True,True
+Marvell-Elaine schools all in Marvell 2009-2023,1,True,,,True
+Helena 2000 FBI pop = census Helena 2000,6323,6323,,,True
+West Helena 2000 FBI pop = census West Helena 2000,8689,8689,,,True
+HWH 2010 FBI pop = census 2010,12282,12282,,,True
+1990s officers min,28,28,28 to 39 full-time officers,True,True
+1990s officers max,39,39,28 to 39 full-time officers,True,True
+officers 2009,40,40,,,True
+officers 2015,14,14,,,True
+officers 2023,11,11,,,True
+officers 2024,11,11,,,True
+officers 1985,30,30,,,True
+officers 1995,39,39,,,True
+officers 2005,22,22,,,True
+officers 2006,29,29,,,True
+officers 2012,32,32,,,True
+officers 2019,13,13,,,True
+"officers per 1,000 2024",1.309,1.3,"1.3 officers for every 1,000 residents",True,True
+"officers per 1,000 1990s range low",1.629,1.63,about 2 in the 1990s,True,True
+"officers per 1,000 1990s range high",2.294,2.29,about 2 in the 1990s,True,True
 Elaine miles from Helena-West Helena,20.335,20,about 20 miles to the southwest,True,True
 "Elaine is southwest (dx<0, dy<0)",1,True,,,True
 Clarksdale miles,23.49,23,about 23 miles east,True,True
@@ -96,5 +129,6 @@ quote verbatim,,,"counsel, jury and judge were swept to the fatal end by an irre
 quote verbatim,,,some owners chose to evict tenants rather than share payments,True,True
 quote verbatim,,,"until the 1960s, when the mechanization of farming operations, the decline of the timber industry, and union trouble in ",True,True
 quote verbatim,,,tightly clustered along the lower Mississippi River,True,True
+quote verbatim,,,"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District",True,True
 quote verbatim,,,rural emergency hospital,True,True
 quote verbatim,,,"more than 18,000 people",True,True

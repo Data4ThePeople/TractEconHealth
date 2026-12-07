@@ -216,6 +216,51 @@ check("vacancy 2020-24 (history_final)", H[("vacancy_rate", "2020-2024")], 29, "
 check("tract pop 1990", H[("population", "1990")], 17626, "17,626 in 1990", 0); check("tract pop 2020-24", H[("population", "2020-2024")], 8867, "8,867 in 2020-2024", 0)
 check("tract pop drop since 1990 % (chart title)", 100 * (1 - H[("population", "2020-2024")] / H[("population", "1990")]), 50, "50% fewer people than in 1990")
 
+
+# ---- schools (NCES CCD via Urban Institute, raw JSON) and police (FBI CDE, raw JSON), recomputed from the raw files
+import json as _json
+import pandas as pd
+PRE = {"0502730", "0505740", "0507680", "0507650", "0509510"}
+def ccd(y):
+    out = []
+    for r in _json.loads((RAW / f"ccd/schools_ar_{y}.json").read_text()):
+        cc = r.get("county_code"); e = r.get("enrollment") or 0
+        if e > 0 and (str(cc) == "5107" or (cc is None and y < 2002 and r["leaid"] in PRE)): out.append(r)
+    return out
+c86, c90, c20, c23 = ccd(1986), ccd(1990), ccd(2020), ccd(2023)
+tot = lambda rs, lea=None: sum(r["enrollment"] for r in rs if lea is None or r["leaid"] == lea)
+check("students 1986", tot(c86), 7641, "In the fall of 1986, 7,641 students", 0)
+check("students 2023", tot(c23), 2698, "In the fall of 2023, 2,698 did", 0)
+check("students drop 1986-2023 %", 100 * (1 - tot(c23) / tot(c86)), 65, "65% fewer")
+check("students drop 1990-2020 %", 100 * (1 - tot(c20) / tot(c90)), 55, "school enrollment fell 55%")
+rc = pd.read_csv(A / "race_county_helena.csv").set_index("year").total
+check("county pop drop 1990-2020 %", 100 * (1 - rc[2020] / rc[1990]), 43, "the county's population fell 43%")
+check("HWH district students 1986", tot(c86, "0507680"), 4759, "4,759 students in nine schools", 0)
+check("HWH district schools 1986", sum(r["leaid"] == "0507680" for r in c86), 9, "in nine schools", 0)
+check("HWH district students 2023", tot(c23, "0507680"), 977, "977 students in two", 0)
+check("HWH district schools 2023", sum(r["leaid"] == "0507680" for r in c23), 2, "977 students in two", 0)
+check("KIPP students 2023", tot(c23, "0500062"), 869, "had 869 students in 2023", 0)
+check("KIPP first year 2002", min(y for y in range(1986, 2024) if any(r["leaid"] == "0500062" for r in ccd(y))), 2002, "opened in Helena in 2002", 0)
+check("KIPP 2002 students (alt text)", tot(ccd(2002), "0500062"), 69, "from 69 students in 2002", 0)
+el = {y: [r for r in ccd(y) if str(r.get("city_location") or "").upper() == "ELAINE"] for y in range(2002, 2024)}
+check("Elaine High last year 2005", max(y for y, rs in el.items() if any("HIGH" in r["school_name"].upper() for r in rs)), 2005, "Elaine High School is last listed", 0)
+check("Elaine elementary last year 2008", max(y for y, rs in el.items() if rs), 2008, "elementary school for 2008-09", 0)
+check("Marvell-Elaine schools all in Marvell 2009-2023", all(str(r.get("city_location")).upper() == "MARVELL" for y in range(2009, 2024) for r in ccd(y) if r["leaid"] == "0509510"), True)
+FB = {o: _json.loads((RAW / f"fbi_pe/{o}.json").read_text()) for o in ("AR0540100", "AR0540200")}
+def off(y):
+    k = str(y); return sum((FB[o]["actuals"][s].get(k) or 0) for o in FB for s in ("Male Officers", "Female Officers"))
+def popf(y): return sum((FB[o]["populations"]["Participated Population"].get(str(y)) or 0) for o in FB)
+check("Helena 2000 FBI pop = census Helena 2000", FB["AR0540100"]["populations"]["Participated Population"]["2000"], 6323, None, 0)
+check("West Helena 2000 FBI pop = census West Helena 2000", FB["AR0540200"]["populations"]["Participated Population"]["2000"], 8689, None, 0)
+check("HWH 2010 FBI pop = census 2010", FB["AR0540100"]["populations"]["Participated Population"]["2010"], 12282, None, 0)
+check("1990s officers min", min(off(y) for y in range(1990, 2000)), 28, "28 to 39 full-time officers", 0)
+check("1990s officers max", max(off(y) for y in range(1990, 2000)), 39, "28 to 39 full-time officers", 0)
+for y, v in ((2009, 40), (2015, 14), (2023, 11), (2024, 11), (1985, 30), (1995, 39), (2005, 22), (2006, 29), (2012, 32), (2019, 13)):
+    check(f"officers {y}", off(y), v, None, 0)
+check("officers per 1,000 2024", 1000 * off(2024) / popf(2024), 1.3, "1.3 officers for every 1,000 residents", 0.05)
+check("officers per 1,000 1990s range low", min(1000 * off(y) / popf(y) for y in range(1990, 2000)), 1.63, "about 2 in the 1990s", 0.4)
+check("officers per 1,000 1990s range high", max(1000 * off(y) / popf(y) for y in range(1990, 2000)), 2.29, "about 2 in the 1990s", 0.4)
+
 # ---- straight-line distances (from the locator script's printout, recomputed)
 import geopandas as gpd
 pl = gpd.read_file(f"zip://{RAW / 'tiger/place/cb_2020_05_place_500k.zip'}").to_crs("EPSG:32615")

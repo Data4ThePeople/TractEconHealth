@@ -1261,6 +1261,33 @@
       "primary": {
         "paragraph_text": [
           {
+            "type": "heading2",
+            "text": "Fewer schools and fewer police officers",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
             "type": "paragraph",
             "text": "In 2006, Elaine's schools were merged with the Marvell schools (Encyclopedia of Arkansas, \"Elaine\"). That same year, Helena and West Helena combined into one city, after voters approved it in 2005 (Encyclopedia of Arkansas, \"Helena-West Helena\").",
             "spans": [
@@ -1281,6 +1308,217 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://encyclopediaofarkansas.net/entries/helena-west-helena-phillips-county-950/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Elaine High School is last listed in federal school records for the 2005-06 school year, and Elaine's elementary school for 2008-09. Since then, the district's only schools have been in Marvell (U.S. Department of Education, Common Core of Data, via the Urban Institute Education Data Portal).",
+            "spans": [
+              {
+                "start": 195,
+                "end": 244,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://nces.ed.gov/ccd/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 254,
+                "end": 291,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://educationdata.urban.org/documentation/schools.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. The case led the state to change how it funds schools. \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\").",
+            "spans": [
+              {
+                "start": 364,
+                "end": 436,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://encyclopediaofarkansas.net/entries/Lake-View-School-District-No-25-v-Huckabee-4167",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 473,
+                "end": 511,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://en.wikipedia.org/wiki/Lake_View_School_District",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In the fall of 1986, 7,641 students went to public schools in Phillips County. In the fall of 2023, 2,698 did, 65% fewer. From 1990 to 2020, school enrollment fell 55% while the county's population fell 43%. The Helena-West Helena school district went from 4,759 students in nine schools to 977 students in two. KIPP Delta, a group of public charter schools, opened in Helena in 2002 and had 869 students in 2023 (Common Core of Data). The chart below shows the change.",
+            "spans": [
+              {
+                "start": 414,
+                "end": 433,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://nces.ed.gov/ccd/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"Public school students in Phillips County fell 65% from 1986 to 2023.\" Students enrolled each fall. All public schools in the county fall from 7,641 in 1986 to 2,698 in 2023. The Helena-West Helena school district falls from 4,759 to 977. KIPP Delta charter schools in Helena grow from 69 students in 2002 to about 1,000 in the mid-2010s and have 869 in 2023.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "U.S. Department of Education, Common Core of Data, via the Urban Institute Education Data Portal.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 97,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "The police department has also shrunk. In the 1990s, the Helena and West Helena police departments together reported 28 to 39 full-time officers to the FBI each year. The merged department reported 40 officers in 2009, 14 in 2015 and 11 in both 2023 and 2024. That was 1.3 officers for every 1,000 residents in 2024, compared with about 2 in the 1990s (FBI Crime Data Explorer, police employee data). The chart below shows each year.",
+            "spans": [
+              {
+                "start": 353,
+                "end": 398,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://cde.ucr.cjis.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart titled \"Police officers fell from 40 in 2009 to 11 in 2024.\" Full-time sworn officers reported to the FBI each year. Helena and West Helena added together: 30 in 1985, 39 in 1995 and 22 in 2005. Helena-West Helena after the 2006 merger: 29 in 2006, 40 in 2009, 32 in 2012, 14 in 2015, 13 in 2019 and 11 in 2023 and 2024.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "FBI Uniform Crime Reporting Program, police employee data, via the Crime Data Explorer.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 87,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In February 2024, the police chief fired four patrol officers over an arrest made in December 2023. A local TV station reported that the firings left the department with seven patrol officers (WREG Memphis, Feb. 7, 2024). The department asked the Arkansas State Police to investigate the use of force in that arrest (Arkansas State Police, Feb. 16, 2024).",
+            "spans": [
+              {
+                "start": 193,
+                "end": 219,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.yahoo.com/news/four-helena-west-helena-police-204609263.html",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 317,
+                "end": 353,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://dps.arkansas.gov/news/asp-investigating-improper-use-of-force-in-separate-helena-west-helena-and-johnson-county-incidents/",
                   "target": "_blank"
                 }
               }
@@ -1541,33 +1779,6 @@
                   "url": "https://news.uams.edu/2026/06/25/uams-helena-hospital-to-sign-co-management-agreement/",
                   "target": "_blank"
                 }
-              }
-            ],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "blog_body_content_image",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "image": {
-          "alt": "Color photo from 2016 looking up at a long gray steel truss highway bridge against a clear blue sky. Tall concrete piers hold up the bridge, which carries traffic over the Mississippi River between Helena, Arkansas, and Mississippi.",
-          "copyright": null
-        },
-        "source_text": [
-          {
-            "type": "paragraph",
-            "text": "\"Highway truss bridge over the Mississippi River, connecting rural Tunica County, Mississippi, with the towns of Helena and West Helena, Arkansas,\" Nov. 4, 2016, by Carol M. Highsmith. Gift; The Ben May Charitable Trust; 2017. Library of Congress.",
-            "spans": [
-              {
-                "start": 0,
-                "end": 247,
-                "type": "em"
               }
             ],
             "direction": "ltr"
@@ -2096,7 +2307,61 @@
           },
           {
             "type": "list-item",
-            "text": "Photos. All from the Library of Congress, with no known restrictions on publication, as each item's record states: Elaine, 1919; Lakeview, 1938; Helena flood, 1927; Helena bridge, 2016. The bridge photo is from the Carol M. Highsmith Archive, which asks for the credit line shown.",
+            "text": "Schools. Students enrolled each fall and schools open, from the U.S. Department of Education's Common Core of Data school directory, 1986-87 to 2023-24, through the Urban Institute Education Data Portal. A school is counted in Phillips County if the directory places it there. Before 2002, when the directory has no county field, we counted the schools of the five districts that had schools in the county in 2002. A school that is no longer listed with students is counted as closed; a school that was reorganized can show up under a new ID.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 8,
+                "type": "strong"
+              },
+              {
+                "start": 95,
+                "end": 114,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://nces.ed.gov/ccd/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 165,
+                "end": 202,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://educationdata.urban.org/documentation/schools.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Police. Full-time sworn officers each department reported to the FBI as of October 31, 1985-2024, from the Crime Data Explorer. The FBI files list agencies by code, not name. We matched the codes for Helena and West Helena to their cities because the population the FBI lists with each code equals the census count for that city in 2000 and 2010. Before the 2006 merger, the two departments are added together. Rates per 1,000 residents use the population the FBI lists for the department.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 7,
+                "type": "strong"
+              },
+              {
+                "start": 107,
+                "end": 126,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://cde.ucr.cjis.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Photos. All from the Library of Congress, with no known restrictions on publication, as each item's record states: Elaine, 1919; Lakeview, 1938; and Helena flood, 1927.",
             "spans": [
               {
                 "start": 0,
@@ -2124,22 +2389,12 @@
                 }
               },
               {
-                "start": 145,
-                "end": 163,
+                "start": 149,
+                "end": 167,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.loc.gov/pictures/item/2002709290/",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 165,
-                "end": 184,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.loc.gov/pictures/item/2017879371/",
                   "target": "_blank"
                 }
               }
