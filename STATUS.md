@@ -137,3 +137,4 @@ None.
 - 2026-12-07: Eric accepted 24-33 (look-over, 65+, SNAP stores, work-rules paragraph restored); applied; tie-out 97/97.
 - 2026-12-07: Eric accepted 34-35 (mostly underground; Gary No. 2 sealed 1999); applied.
 - 2026-12-07: Eric accepted 36-37 (1950 jobs, pre-1970 job loss); applied.
+- 2026-12-07: Eric confirmed on the SSA 2026 Trustees highlights page: OASI depleted Q4 2032, 78% of scheduled benefits payable (pasted passage).
