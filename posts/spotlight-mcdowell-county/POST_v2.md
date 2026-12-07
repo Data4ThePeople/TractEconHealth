@@ -46,7 +46,7 @@ McDowell was built for one thing: to mine coal for companies based somewhere els
 
 The map below shows where the five tracts sit in McDowell County.
 
-![Map titled "McDowell County's coal camps." It shows McDowell County, West Virginia, between Kentucky to the west and Virginia to the south and east. Five census tracts are shaded pink and cover most of the county, including Gary, War, Davy, Iaeger, Bradshaw, Northfork and Keystone. A dashed line marks the tract that holds Welch, Kimball and the federal prison, which is left out of this story. The far western part of the county is also not shaded. Blue lines show the Tug Fork, Dry Fork and Elkhorn Creek, and gray lines show U.S. and state routes. An inset shows the county at the southern tip of West Virginia.](images/00b-locator.png)
+![Map titled "McDowell County's coal camps." It shows McDowell County, West Virginia, between Kentucky to the west and Virginia to the south and east. Five census tracts are shaded pink and cover most of the county, including War, Davy, Northfork and most of Gary. A dashed line marks the tract that holds Welch, Kimball and the federal prison, which is left out of this story. The far western part of the county is also not shaded. Blue lines show the Tug Fork, Dry Fork and Elkhorn Creek, and gray lines show U.S. and state routes. An inset shows the county at the southern tip of West Virginia.](images/00b-locator.png)
 *Tract, place, road and water lines from the Census Bureau.*
 
 ## Built for coal
@@ -65,7 +65,7 @@ That was the high point. From then on, the county's coal business needed fewer o
 
 After 1950, the state encyclopedia says, machines in the mines led to widespread job losses ([e-WV, "McDowell County"](https://www.wvencyclopedia.org/entries/1577)). Coal output fell too. State mine records show McDowell's output fell 28% in one year, from 20.24 million tons in 1957 to 14.57 million tons in 1958 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx)). The county lost people in every census after 1950. From 1950 to 1970, its population fell by about half, to 50,666 ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
 
-![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in nearly every census after, to 19,111 in 2020.](images/01b-county-population.png)
+![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.](images/01b-county-population.png)
 *Whole county, not just the five tracts in this story.*
 
 In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). Then the jobs fell much faster than the coal. From 1980 to 1990, the coal mined in the county fell 21%, from 9.2 million tons to 7.3 million. Mining jobs fell 78%, from 7,601 to 1,676 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx); [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows coal mined and mining jobs over time.
@@ -98,7 +98,7 @@ From 2000 to 2010, the county's population fell 19% and its housing units fell 1
 
 Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2020, 52% fewer ([NHGIS (IPUMS)](https://www.nhgis.org/)). In the 2020 census, 20% of homes in the five tracts stood empty, up from 16% in 1990 ([Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl); [NHGIS (IPUMS)](https://www.nhgis.org/)). The Census Bureau's survey puts the share at 33% for 2020-2024, and that is the figure in the table at the top. The survey has run well above the census count here before: for 2008-2012 it put vacancy at 26%, when the 2010 census counted 18%. So the survey figure may overstate how many homes stand empty.
 
-In January 2016, Walmart closed its store in Kimball as part of 269 closings across the company. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)).
+In 2016, Walmart closed its store in Kimball. About 140 people lost their jobs, and many residents lost their main grocery store. The local food pantry had relied on donations from that Walmart to help feed 11,000 people the year before ([WV Public Broadcasting, 2016](https://www.wvpublic.org/post/what-happens-when-walmart-closes-one-coal-community)).
 
 The people who stayed are among the least healthy in the country.
 
@@ -119,7 +119,7 @@ That leads to the question of who pays for their care.
 
 ::: spacer 5px
 
-West Virginia expanded Medicaid to low-income adults in 2014 ([KFF, Status of State Medicaid Expansion Decisions](https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/)). In the five tracts, 53% of people ages 19 to 64 have Medicaid or other public coverage based on income, compared with 24% in West Virginia and 16% nationwide. About 15% of adults in that age group have no health insurance, compared with 12% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The chart below compares the Medicaid shares.
+West Virginia expanded Medicaid to low-income adults in 2014 ([KFF State Health Facts, Medicaid expansion status](https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/)). In the five tracts, 53% of people ages 19 to 64 have Medicaid or other public coverage based on income, compared with 24% in West Virginia and 16% nationwide. About 15% of adults in that age group have no health insurance, compared with 12% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The chart below compares the Medicaid shares.
 
 ![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
 *The five tracts' figure has a margin of error of about 8 points.*
