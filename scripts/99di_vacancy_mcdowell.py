@@ -137,7 +137,7 @@ ax.text(2025, t[2020] - 1.6, "Five tracts in\nthis story", color=MAGENTA, fontsi
 ax.text(2025, u[2020], "United States", color=INK_DIM, fontsize=10, va="center")
 ax.set_xlim(1935, 2024); ax.set_ylim(0, 40); ax.set_xticks([1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020])
 ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%"))
-ax.annotate("No county\nhousing counts\nfor 1950 or 1960", (1955, 4), color=INK_DIM, fontsize=8.5, ha="center")
+ax.annotate("No NHGIS county\nhousing counts\nfor 1950 or 1960", (1955, 4), color=INK_DIM, fontsize=8.5, ha="center")
 titleblock(fig, f"The share of empty homes in McDowell rose from {c[1980]:.0f}% to {c[1990]:.0f}% in the 1980s",
            "Share of all homes that stood vacant, by census count. Lines join census years. Open circles are the\n"
            "Census Bureau's survey, which has run higher than the census count here. 1940 counts dwelling units.")

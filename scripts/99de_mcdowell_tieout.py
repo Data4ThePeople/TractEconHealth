@@ -244,7 +244,7 @@ c40 = next(r for r in rows_of("nhgis0026_ds78_1940_county.csv") if r["STATEA"] =
 check2("vacant 1940 county", 100 * (float(c40["BXR001"]) - float(c40["BXS001"])) / float(c40["BXR001"]), 1, "In 1940, the census counted 1% of the county's homes as vacant")
 check2("vacant 1980 county", vp(cty, 1980), 7, "In 1980 it was 7%")
 check2("vacant 1970 county", vp(cty, 1970), 7, "7% in 1970 and 1980")
-check2("vacant 1980 U.S.", vp(usr, 1980), 9, "close to the U.S. share of 9%")
+check2("vacant 1980 U.S.", vp(usr, 1980), 9, "below the U.S. share of 9%")
 check2("vacant 1990 county", vp(cty, 1990), 16, "By 1990 it was 16%")
 check2("vacant 2020 county", vp(cty, 2020), 20, "by 2020 it was 20%")
 check2("vacant 2020 U.S.", vp(usr, 2020), 10, "compared with 10% nationwide")
