@@ -1,0 +1,85 @@
+"""Claude's tie-out for the Owsley County story-first numbers (2026-12-06).
+
+Recomputes every new number in posts/spotlight-owsley-county/POST_v2.md and its chart labels from the raw files, with
+separate parsing from scripts 99ea-99ee: BEA zips read with pandas (data/raw/bea), NASS JSON responses
+(data/raw/nass/owsley_*.json), and the ACS pulled again from the Census API with its own cell sums.
+Output: analysis/spotlight/tieout_owsley.csv (claim, expected as written, computed, pass)
+"""
+import json, sys, zipfile
+from pathlib import Path
+import numpy as np, pandas as pd, requests
+sys.path.insert(0, str(Path.home() / ".claude/d4tp-process"))
+from d4tp_env import read_env_file
+ROOT = Path(__file__).resolve().parents[1]; BEA = ROOT / "data/raw/bea"
+
+
+def bea(table, fips, line):
+    z = zipfile.ZipFile(BEA / f"{table}.zip")
+    name = [n for n in z.namelist() if n.startswith(f"{table}_{'US' if fips == '00000' else 'KY'}_") and n.endswith(".csv")][0]
+    d = pd.read_csv(z.open(name), encoding="latin-1", dtype=str)
+    d["GeoFIPS"] = d.GeoFIPS.str.replace('"', "").str.strip()
+    r = d[(d.GeoFIPS == fips) & (d.LineCode.str.strip() == str(line))].iloc[0]
+    return {int(c): float(r[c]) for c in d.columns if c.strip().isdigit() and r[c].strip() not in ("(NA)", "(D)", "(NM)", "(L)")}
+
+
+rows = []
+def chk(claim, expected, computed, tol):
+    rows.append(dict(claim=claim, expected=expected, computed=round(computed, 3), pass_=abs(computed - expected) <= tol))
+
+PI = {f: bea("CAINC30", f, 10) for f in ("21189", "21000", "00000")}
+TR = {f: bea("CAINC30", f, 50) for f in ("21189", "21000", "00000")}
+share = lambda f, y: 100 * TR[f][y] / PI[f][y]
+for y, e in ((1969, 34), (1990, 48), (2004, 50), (2014, 59), (2025, 64)): chk(f"Owsley transfers share {y} (%)", e, share("21189", y), 0.5)
+for f, nm, pairs in (("21000", "Kentucky", ((1969, 10), (2025, 27))), ("00000", "U.S.", ((1969, 8), (2025, 19)))):
+    for y, e in pairs: chk(f"{nm} transfers share {y} (%)", e, share(f, y), 0.5)
+CR = bea("CAINC45", "21189", 60)
+for y, e in ((1969, 14), (1990, 6), (2000, 3)): chk(f"Crop sales share of personal income {y} (%)", e, 100 * CR[y] / PI["21189"][y], 0.5)
+chk("Crop sales share 2005 under 1% (value)", 1, 1.0 if 100 * CR[2005] / PI["21189"][2005] < 1 else 0, 0)
+MED = bea("CAINC35", "21189", 2220); EPW = bea("CAINC30", "21189", 180)
+for y, e in ((1990, 4.4), (2013, 22.3), (2014, 32.4), (2022, 56.5)): chk(f"Medicaid payments {y} ($M)", e, MED[y] / 1000, 0.05)
+for y, e in ((1990, 12.8), (2014, 30.1), (2022, 39.8)): chk(f"Earnings by place of work {y} ($M)", e, EPW[y] / 1000, 0.05)
+first = min(y for y in MED if MED[y] > EPW[y]); chk("First year Medicaid > earnings at work in county", 2014, first, 0)
+chk("Medicaid > earnings every year 2014-2022 (1 = yes)", 1, float(all(MED[y] > EPW[y] for y in range(2014, 2023))), 0)
+chk("Medicaid share of personal income 2022 (%)", 30, 100 * MED[2022] / PI["21189"][2022], 0.5)
+chk("Government share of transfer receipts 2022 (%)", 98, 100 * bea("CAINC35", "21189", 2000)[2022] / bea("CAINC35", "21189", 1000)[2022], 0.5)
+
+# NASS
+def nass(name):
+    return [x for x in json.loads((ROOT / f"data/raw/nass/owsley_{name}.json").read_text())["data"] if x["domain_desc"] == "TOTAL"]
+num = lambda v: float(v.replace(",", ""))
+lb = {int(x["year"]): num(x["Value"]) for x in nass("tobacco") if x["short_desc"] == "TOBACCO, AIR-CURED LIGHT BURLEY (TYPE 31) - PRODUCTION, MEASURED IN LB"}
+for y, e in ((1972, 2.0), (1982, 2.6), (1999, 1.6), (2000, 0.9)): chk(f"Burley pounds {y} (millions)", e, lb[y] / 1e6, 0.05)
+for y, e in ((2005, 205), (2014, 215)): chk(f"Burley pounds {y} (thousands)", e, lb[y] / 1e3, 0.5)
+chk("Burley peak year 1972-2014", 1982, max(lb, key=lb.get), 0)
+chk("Burley low 1972-1999 (millions)", 1.2, min(v for y, v in lb.items() if y <= 1999) / 1e6, 0.05)
+chk("Burley high 1972-1999 (millions)", 2.6, max(v for y, v in lb.items() if y <= 1999) / 1e6, 0.05)
+chk("Burley first year in Quick Stats", 1972, min(lb), 0); chk("Burley last year in Quick Stats", 2014, max(lb), 0)
+farms = {int(x["year"]): num(x["Value"]) for x in nass("farms") if x["source_desc"] == "CENSUS"}
+tob = {int(x["year"]): num(x["Value"]) for x in nass("tobacco") if x["source_desc"] == "CENSUS" and x["short_desc"] == "TOBACCO - OPERATIONS WITH AREA HARVESTED"}
+for y, e in ((1997, 260), (2002, 227), (2007, 195), (2012, 163), (2017, 153), (2022, 84)): chk(f"All farms {y}", e, farms[y], 0)
+for y, e in ((1997, 222), (2002, 163), (2007, 26), (2012, 15)): chk(f"Farms growing tobacco {y}", e, tob[y], 0)
+chk("Share of farms growing tobacco 1997 (%)", 85, 100 * tob[1997] / farms[1997], 0.5)
+chk("No census tobacco rows 2017 or 2022 (count)", 0, sum(1 for x in nass("tobacco") if x["year"] in ("2017", "2022")), 0)
+ts = {int(x["year"]): num(x["Value"]) for x in nass("tobacco") if x["short_desc"] == "TOBACCO - SALES, MEASURED IN $"}
+chk("Tobacco sales 1997 ($M)", 2.4, ts[1997] / 1e6, 0.05)
+chk("Tobacco sales share of personal income 1997 (%)", 3, 100 * (ts[1997] / 1000) / PI["21189"][1997], 0.5)
+
+# ACS, pulled again
+K = read_env_file(Path.home() / ".claude/d4tp-process/.env")["CENSUS_API_KEY"]
+def acs(vars_, geo, within=None):
+    p = {"get": ",".join(vars_), "for": geo, "key": K}
+    if within: p["in"] = within
+    j = requests.get("https://api.census.gov/data/2024/acs/acs5", params=p, timeout=120).json()
+    return {k: float(v) for k, v in zip(j[0], j[1]) if k in vars_}
+med_n, med_d = ["C27007_007E", "C27007_017E"], ["C27007_006E", "C27007_016E"]
+uni_n, uni_d = ["B27010_033E", "B27010_050E"], ["B27010_018E", "B27010_034E"]
+grp = [24, 31, 38, 45, 110, 117, 124, 131]
+job_d = [f"B23001_{g:03d}E" for g in grp]; job_n = [f"B23001_{g + k:03d}E" for g in grp for k in (2, 4)]
+for nm, geo, w, exp in (("Owsley", "county:189", "state:21", (57, 8, 57)), ("Kentucky", "state:21", None, (24, 8, 76)), ("U.S.", "us:1", None, (16, 12, 79))):
+    a = acs(med_n + med_d + uni_n + uni_d, geo, w); b = acs(job_n + job_d, geo, w)
+    chk(f"{nm} Medicaid 19-64 (%)", exp[0], 100 * sum(a[v] for v in med_n) / sum(a[v] for v in med_d), 0.5)
+    chk(f"{nm} uninsured 19-64 (%)", exp[1], 100 * sum(a[v] for v in uni_n) / sum(a[v] for v in uni_d), 0.5)
+    chk(f"{nm} employed 25-54 (%)", exp[2], 100 * sum(b[v] for v in job_n) / sum(b[v] for v in job_d), 0.5)
+
+out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
+print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")

@@ -1,0 +1,1666 @@
+area,year,measure,value
+Kentucky,1969,personal_income,9711706.0
+Kentucky,1970,personal_income,10534849.0
+Kentucky,1971,personal_income,11466051.0
+Kentucky,1972,personal_income,12679771.0
+Kentucky,1973,personal_income,14252540.0
+Kentucky,1974,personal_income,16052187.0
+Kentucky,1975,personal_income,17479191.0
+Kentucky,1976,personal_income,19544359.0
+Kentucky,1977,personal_income,21933925.0
+Kentucky,1978,personal_income,24444005.0
+Kentucky,1979,personal_income,27454302.0
+Kentucky,1980,personal_income,29879523.0
+Kentucky,1981,personal_income,33220541.0
+Kentucky,1982,personal_income,35387079.0
+Kentucky,1983,personal_income,36765030.0
+Kentucky,1984,personal_income,41024190.0
+Kentucky,1985,personal_income,42799341.0
+Kentucky,1986,personal_income,44002089.0
+Kentucky,1987,personal_income,46347070.0
+Kentucky,1988,personal_income,50536886.0
+Kentucky,1989,personal_income,54313733.0
+Kentucky,1990,personal_income,57664576.0
+Kentucky,1991,personal_income,60894857.0
+Kentucky,1992,personal_income,65508425.0
+Kentucky,1993,personal_income,68068630.0
+Kentucky,1994,personal_income,71532496.0
+Kentucky,1995,personal_income,74960257.0
+Kentucky,1996,personal_income,79482505.0
+Kentucky,1997,personal_income,84466334.0
+Kentucky,1998,personal_income,89403051.0
+Kentucky,1999,personal_income,93174966.0
+Kentucky,2000,personal_income,100475073.0
+Kentucky,2001,personal_income,103997797.0
+Kentucky,2002,personal_income,106551862.0
+Kentucky,2003,personal_income,109765865.0
+Kentucky,2004,personal_income,116214070.0
+Kentucky,2005,personal_income,121734486.0
+Kentucky,2006,personal_income,128584095.0
+Kentucky,2007,personal_income,134209937.0
+Kentucky,2008,personal_income,140837674.0
+Kentucky,2009,personal_income,139023470.0
+Kentucky,2010,personal_income,144389548.0
+Kentucky,2011,personal_income,151420983.0
+Kentucky,2012,personal_income,156589693.0
+Kentucky,2013,personal_income,157923561.0
+Kentucky,2014,personal_income,164866404.0
+Kentucky,2015,personal_income,172275298.0
+Kentucky,2016,personal_income,175275142.0
+Kentucky,2017,personal_income,180821613.0
+Kentucky,2018,personal_income,186914542.0
+Kentucky,2019,personal_income,195507121.0
+Kentucky,2020,personal_income,212269670.0
+Kentucky,2021,personal_income,234168510.0
+Kentucky,2022,personal_income,237813458.0
+Kentucky,2023,personal_income,253059722.0
+Kentucky,2024,personal_income,267111955.0
+Kentucky,2025,personal_income,280257519.0
+Kentucky,1969,net_earnings_residence,7574919.0
+Kentucky,1970,net_earnings_residence,8057044.0
+Kentucky,1971,net_earnings_residence,8662296.0
+Kentucky,1972,net_earnings_residence,9591435.0
+Kentucky,1973,net_earnings_residence,10670150.0
+Kentucky,1974,net_earnings_residence,11824919.0
+Kentucky,1975,net_earnings_residence,12477559.0
+Kentucky,1976,net_earnings_residence,14063249.0
+Kentucky,1977,net_earnings_residence,15984561.0
+Kentucky,1978,net_earnings_residence,17889457.0
+Kentucky,1979,net_earnings_residence,19915691.0
+Kentucky,1980,net_earnings_residence,20742486.0
+Kentucky,1981,net_earnings_residence,22482680.0
+Kentucky,1982,net_earnings_residence,23173006.0
+Kentucky,1983,net_earnings_residence,23673535.0
+Kentucky,1984,net_earnings_residence,26865602.0
+Kentucky,1985,net_earnings_residence,27902539.0
+Kentucky,1986,net_earnings_residence,28445318.0
+Kentucky,1987,net_earnings_residence,30529103.0
+Kentucky,1988,net_earnings_residence,33500427.0
+Kentucky,1989,net_earnings_residence,35632152.0
+Kentucky,1990,net_earnings_residence,37539597.0
+Kentucky,1991,net_earnings_residence,39156922.0
+Kentucky,1992,net_earnings_residence,42495910.0
+Kentucky,1993,net_earnings_residence,44255349.0
+Kentucky,1994,net_earnings_residence,46451549.0
+Kentucky,1995,net_earnings_residence,47962537.0
+Kentucky,1996,net_earnings_residence,50795594.0
+Kentucky,1997,net_earnings_residence,54072737.0
+Kentucky,1998,net_earnings_residence,57490098.0
+Kentucky,1999,net_earnings_residence,60930058.0
+Kentucky,2000,net_earnings_residence,65532655.0
+Kentucky,2001,net_earnings_residence,67266736.0
+Kentucky,2002,net_earnings_residence,69010513.0
+Kentucky,2003,net_earnings_residence,71593655.0
+Kentucky,2004,net_earnings_residence,76235139.0
+Kentucky,2005,net_earnings_residence,79777340.0
+Kentucky,2006,net_earnings_residence,82871592.0
+Kentucky,2007,net_earnings_residence,85046070.0
+Kentucky,2008,net_earnings_residence,86351211.0
+Kentucky,2009,net_earnings_residence,83135989.0
+Kentucky,2010,net_earnings_residence,86680441.0
+Kentucky,2011,net_earnings_residence,91648664.0
+Kentucky,2012,net_earnings_residence,94647323.0
+Kentucky,2013,net_earnings_residence,96334846.0
+Kentucky,2014,net_earnings_residence,98487749.0
+Kentucky,2015,net_earnings_residence,102366395.0
+Kentucky,2016,net_earnings_residence,103624949.0
+Kentucky,2017,net_earnings_residence,106765760.0
+Kentucky,2018,net_earnings_residence,110220545.0
+Kentucky,2019,net_earnings_residence,115420579.0
+Kentucky,2020,net_earnings_residence,116963340.0
+Kentucky,2021,net_earnings_residence,127993518.0
+Kentucky,2022,net_earnings_residence,136619463.0
+Kentucky,2023,net_earnings_residence,143877870.0
+Kentucky,2024,net_earnings_residence,149929912.0
+Kentucky,2025,net_earnings_residence,155355890.0
+Kentucky,1969,transfers,944038.0
+Kentucky,1970,transfers,1104788.0
+Kentucky,1971,transfers,1298263.0
+Kentucky,1972,transfers,1441136.0
+Kentucky,1973,transfers,1719542.0
+Kentucky,1974,transfers,2051383.0
+Kentucky,1975,transfers,2583638.0
+Kentucky,1976,transfers,2831327.0
+Kentucky,1977,transfers,2967641.0
+Kentucky,1978,transfers,3177704.0
+Kentucky,1979,transfers,3703673.0
+Kentucky,1980,transfers,4468451.0
+Kentucky,1981,transfers,5038977.0
+Kentucky,1982,transfers,5499198.0
+Kentucky,1983,transfers,5953152.0
+Kentucky,1984,transfers,6228497.0
+Kentucky,1985,transfers,6516943.0
+Kentucky,1986,transfers,6824194.0
+Kentucky,1987,transfers,7057145.0
+Kentucky,1988,transfers,7494501.0
+Kentucky,1989,transfers,8234712.0
+Kentucky,1990,transfers,9010238.0
+Kentucky,1991,transfers,10245268.0
+Kentucky,1992,transfers,11248255.0
+Kentucky,1993,transfers,11702430.0
+Kentucky,1994,transfers,12273881.0
+Kentucky,1995,transfers,13202199.0
+Kentucky,1996,transfers,13981986.0
+Kentucky,1997,transfers,14776770.0
+Kentucky,1998,transfers,15170992.0
+Kentucky,1999,transfers,15736372.0
+Kentucky,2000,transfers,16908164.0
+Kentucky,2001,transfers,18426621.0
+Kentucky,2002,transfers,19733257.0
+Kentucky,2003,transfers,20346833.0
+Kentucky,2004,transfers,21900329.0
+Kentucky,2005,transfers,23207024.0
+Kentucky,2006,transfers,25001037.0
+Kentucky,2007,transfers,26897248.0
+Kentucky,2008,transfers,30328775.0
+Kentucky,2009,transfers,33489943.0
+Kentucky,2010,transfers,35508405.0
+Kentucky,2011,transfers,35971319.0
+Kentucky,2012,transfers,36000270.0
+Kentucky,2013,transfers,36863898.0
+Kentucky,2014,transfers,40214290.0
+Kentucky,2015,transfers,42332272.0
+Kentucky,2016,transfers,42662837.0
+Kentucky,2017,transfers,44077048.0
+Kentucky,2018,transfers,45361213.0
+Kentucky,2019,transfers,47394641.0
+Kentucky,2020,transfers,62453529.0
+Kentucky,2021,transfers,69536700.0
+Kentucky,2022,transfers,62459477.0
+Kentucky,2023,transfers,64198864.0
+Kentucky,2024,transfers,69498328.0
+Kentucky,2025,transfers,75181062.0
+Kentucky,1969,div_int_rent,1192749.0
+Kentucky,1970,div_int_rent,1373017.0
+Kentucky,1971,div_int_rent,1505492.0
+Kentucky,1972,div_int_rent,1647200.0
+Kentucky,1973,div_int_rent,1862848.0
+Kentucky,1974,div_int_rent,2175885.0
+Kentucky,1975,div_int_rent,2417994.0
+Kentucky,1976,div_int_rent,2649783.0
+Kentucky,1977,div_int_rent,2981723.0
+Kentucky,1978,div_int_rent,3376844.0
+Kentucky,1979,div_int_rent,3834938.0
+Kentucky,1980,div_int_rent,4668586.0
+Kentucky,1981,div_int_rent,5698884.0
+Kentucky,1982,div_int_rent,6714875.0
+Kentucky,1983,div_int_rent,7138343.0
+Kentucky,1984,div_int_rent,7930091.0
+Kentucky,1985,div_int_rent,8379859.0
+Kentucky,1986,div_int_rent,8732577.0
+Kentucky,1987,div_int_rent,8760822.0
+Kentucky,1988,div_int_rent,9541958.0
+Kentucky,1989,div_int_rent,10446869.0
+Kentucky,1990,div_int_rent,11114741.0
+Kentucky,1991,div_int_rent,11492667.0
+Kentucky,1992,div_int_rent,11764260.0
+Kentucky,1993,div_int_rent,12110851.0
+Kentucky,1994,div_int_rent,12807066.0
+Kentucky,1995,div_int_rent,13795521.0
+Kentucky,1996,div_int_rent,14704925.0
+Kentucky,1997,div_int_rent,15616827.0
+Kentucky,1998,div_int_rent,16741961.0
+Kentucky,1999,div_int_rent,16508536.0
+Kentucky,2000,div_int_rent,18034254.0
+Kentucky,2001,div_int_rent,18304440.0
+Kentucky,2002,div_int_rent,17808092.0
+Kentucky,2003,div_int_rent,17825377.0
+Kentucky,2004,div_int_rent,18078602.0
+Kentucky,2005,div_int_rent,18750122.0
+Kentucky,2006,div_int_rent,20711466.0
+Kentucky,2007,div_int_rent,22266619.0
+Kentucky,2008,div_int_rent,24157688.0
+Kentucky,2009,div_int_rent,22397538.0
+Kentucky,2010,div_int_rent,22200702.0
+Kentucky,2011,div_int_rent,23801000.0
+Kentucky,2012,div_int_rent,25942100.0
+Kentucky,2013,div_int_rent,24724817.0
+Kentucky,2014,div_int_rent,26164365.0
+Kentucky,2015,div_int_rent,27576631.0
+Kentucky,2016,div_int_rent,28987356.0
+Kentucky,2017,div_int_rent,29978805.0
+Kentucky,2018,div_int_rent,31332784.0
+Kentucky,2019,div_int_rent,32691901.0
+Kentucky,2020,div_int_rent,32852801.0
+Kentucky,2021,div_int_rent,36638292.0
+Kentucky,2022,div_int_rent,38734518.0
+Kentucky,2023,div_int_rent,44982988.0
+Kentucky,2024,div_int_rent,47683715.0
+Kentucky,2025,div_int_rent,49720567.0
+Kentucky,1969,earnings_place_of_work,7921774.0
+Kentucky,1970,earnings_place_of_work,8450879.0
+Kentucky,1971,earnings_place_of_work,9180222.0
+Kentucky,1972,earnings_place_of_work,10214500.0
+Kentucky,1973,earnings_place_of_work,11544541.0
+Kentucky,1974,earnings_place_of_work,12867920.0
+Kentucky,1975,earnings_place_of_work,13589288.0
+Kentucky,1976,earnings_place_of_work,15371828.0
+Kentucky,1977,earnings_place_of_work,17430475.0
+Kentucky,1978,earnings_place_of_work,19546990.0
+Kentucky,1979,earnings_place_of_work,21839279.0
+Kentucky,1980,earnings_place_of_work,22749629.0
+Kentucky,1981,earnings_place_of_work,24858226.0
+Kentucky,1982,earnings_place_of_work,25688514.0
+Kentucky,1983,earnings_place_of_work,26293695.0
+Kentucky,1984,earnings_place_of_work,29863190.0
+Kentucky,1985,earnings_place_of_work,31124849.0
+Kentucky,1986,earnings_place_of_work,31876688.0
+Kentucky,1987,earnings_place_of_work,34206540.0
+Kentucky,1988,earnings_place_of_work,37605240.0
+Kentucky,1989,earnings_place_of_work,40081811.0
+Kentucky,1990,earnings_place_of_work,42389611.0
+Kentucky,1991,earnings_place_of_work,44288348.0
+Kentucky,1992,earnings_place_of_work,48270644.0
+Kentucky,1993,earnings_place_of_work,50386137.0
+Kentucky,1994,earnings_place_of_work,53110657.0
+Kentucky,1995,earnings_place_of_work,54927398.0
+Kentucky,1996,earnings_place_of_work,58007891.0
+Kentucky,1997,earnings_place_of_work,61686584.0
+Kentucky,1998,earnings_place_of_work,65425209.0
+Kentucky,1999,earnings_place_of_work,69459277.0
+Kentucky,2000,earnings_place_of_work,74352005.0
+Kentucky,2001,earnings_place_of_work,76453440.0
+Kentucky,2002,earnings_place_of_work,78523102.0
+Kentucky,2003,earnings_place_of_work,81581615.0
+Kentucky,2004,earnings_place_of_work,86805994.0
+Kentucky,2005,earnings_place_of_work,91211944.0
+Kentucky,2006,earnings_place_of_work,94922796.0
+Kentucky,2007,earnings_place_of_work,97722892.0
+Kentucky,2008,earnings_place_of_work,99794612.0
+Kentucky,2009,earnings_place_of_work,96512103.0
+Kentucky,2010,earnings_place_of_work,100659621.0
+Kentucky,2011,earnings_place_of_work,104936592.0
+Kentucky,2012,earnings_place_of_work,108328484.0
+Kentucky,2013,earnings_place_of_work,111269107.0
+Kentucky,2014,earnings_place_of_work,113919189.0
+Kentucky,2015,earnings_place_of_work,118463724.0
+Kentucky,2016,earnings_place_of_work,120008736.0
+Kentucky,2017,earnings_place_of_work,123663315.0
+Kentucky,2018,earnings_place_of_work,127921897.0
+Kentucky,2019,earnings_place_of_work,133886682.0
+Kentucky,2020,earnings_place_of_work,136230692.0
+Kentucky,2021,earnings_place_of_work,149098336.0
+Kentucky,2022,earnings_place_of_work,159283438.0
+Kentucky,2023,earnings_place_of_work,167764740.0
+Kentucky,2024,earnings_place_of_work,174380620.0
+Kentucky,2025,earnings_place_of_work,180560932.0
+Owsley County,1969,personal_income,6531.0
+Owsley County,1970,personal_income,7967.0
+Owsley County,1971,personal_income,8632.0
+Owsley County,1972,personal_income,9940.0
+Owsley County,1973,personal_income,10431.0
+Owsley County,1974,personal_income,11879.0
+Owsley County,1975,personal_income,13886.0
+Owsley County,1976,personal_income,15547.0
+Owsley County,1977,personal_income,16791.0
+Owsley County,1978,personal_income,18623.0
+Owsley County,1979,personal_income,20217.0
+Owsley County,1980,personal_income,23160.0
+Owsley County,1981,personal_income,27409.0
+Owsley County,1982,personal_income,28919.0
+Owsley County,1983,personal_income,28385.0
+Owsley County,1984,personal_income,33025.0
+Owsley County,1985,personal_income,34214.0
+Owsley County,1986,personal_income,33645.0
+Owsley County,1987,personal_income,34734.0
+Owsley County,1988,personal_income,36655.0
+Owsley County,1989,personal_income,38614.0
+Owsley County,1990,personal_income,42139.0
+Owsley County,1991,personal_income,47159.0
+Owsley County,1992,personal_income,51966.0
+Owsley County,1993,personal_income,54511.0
+Owsley County,1994,personal_income,58427.0
+Owsley County,1995,personal_income,61091.0
+Owsley County,1996,personal_income,65115.0
+Owsley County,1997,personal_income,70118.0
+Owsley County,1998,personal_income,73263.0
+Owsley County,1999,personal_income,78681.0
+Owsley County,2000,personal_income,83270.0
+Owsley County,2001,personal_income,84038.0
+Owsley County,2002,personal_income,83768.0
+Owsley County,2003,personal_income,84466.0
+Owsley County,2004,personal_income,89475.0
+Owsley County,2005,personal_income,90129.0
+Owsley County,2006,personal_income,90892.0
+Owsley County,2007,personal_income,94173.0
+Owsley County,2008,personal_income,102461.0
+Owsley County,2009,personal_income,111397.0
+Owsley County,2010,personal_income,115343.0
+Owsley County,2011,personal_income,118366.0
+Owsley County,2012,personal_income,118932.0
+Owsley County,2013,personal_income,120722.0
+Owsley County,2014,personal_income,126828.0
+Owsley County,2015,personal_income,133946.0
+Owsley County,2016,personal_income,133580.0
+Owsley County,2017,personal_income,134991.0
+Owsley County,2018,personal_income,139917.0
+Owsley County,2019,personal_income,142428.0
+Owsley County,2020,personal_income,162774.0
+Owsley County,2021,personal_income,184315.0
+Owsley County,2022,personal_income,186266.0
+Owsley County,2023,personal_income,196978.0
+Owsley County,2024,personal_income,209766.0
+Owsley County,2025,personal_income,218568.0
+Owsley County,1969,net_earnings_residence,3833.0
+Owsley County,1970,net_earnings_residence,4625.0
+Owsley County,1971,net_earnings_residence,4982.0
+Owsley County,1972,net_earnings_residence,5891.0
+Owsley County,1973,net_earnings_residence,5821.0
+Owsley County,1974,net_earnings_residence,6207.0
+Owsley County,1975,net_earnings_residence,7017.0
+Owsley County,1976,net_earnings_residence,7446.0
+Owsley County,1977,net_earnings_residence,8195.0
+Owsley County,1978,net_earnings_residence,9807.0
+Owsley County,1979,net_earnings_residence,10136.0
+Owsley County,1980,net_earnings_residence,10994.0
+Owsley County,1981,net_earnings_residence,13507.0
+Owsley County,1982,net_earnings_residence,13270.0
+Owsley County,1983,net_earnings_residence,11304.0
+Owsley County,1984,net_earnings_residence,14062.0
+Owsley County,1985,net_earnings_residence,14101.0
+Owsley County,1986,net_earnings_residence,12681.0
+Owsley County,1987,net_earnings_residence,13657.0
+Owsley County,1988,net_earnings_residence,14776.0
+Owsley County,1989,net_earnings_residence,14671.0
+Owsley County,1990,net_earnings_residence,15529.0
+Owsley County,1991,net_earnings_residence,17289.0
+Owsley County,1992,net_earnings_residence,19392.0
+Owsley County,1993,net_earnings_residence,20876.0
+Owsley County,1994,net_earnings_residence,22563.0
+Owsley County,1995,net_earnings_residence,23088.0
+Owsley County,1996,net_earnings_residence,25477.0
+Owsley County,1997,net_earnings_residence,29163.0
+Owsley County,1998,net_earnings_residence,31434.0
+Owsley County,1999,net_earnings_residence,34947.0
+Owsley County,2000,net_earnings_residence,36382.0
+Owsley County,2001,net_earnings_residence,34027.0
+Owsley County,2002,net_earnings_residence,34345.0
+Owsley County,2003,net_earnings_residence,34209.0
+Owsley County,2004,net_earnings_residence,37212.0
+Owsley County,2005,net_earnings_residence,37057.0
+Owsley County,2006,net_earnings_residence,34866.0
+Owsley County,2007,net_earnings_residence,34776.0
+Owsley County,2008,net_earnings_residence,37683.0
+Owsley County,2009,net_earnings_residence,38973.0
+Owsley County,2010,net_earnings_residence,40825.0
+Owsley County,2011,net_earnings_residence,40155.0
+Owsley County,2012,net_earnings_residence,40063.0
+Owsley County,2013,net_earnings_residence,42038.0
+Owsley County,2014,net_earnings_residence,40208.0
+Owsley County,2015,net_earnings_residence,41602.0
+Owsley County,2016,net_earnings_residence,42132.0
+Owsley County,2017,net_earnings_residence,43208.0
+Owsley County,2018,net_earnings_residence,46437.0
+Owsley County,2019,net_earnings_residence,46608.0
+Owsley County,2020,net_earnings_residence,46120.0
+Owsley County,2021,net_earnings_residence,51141.0
+Owsley County,2022,net_earnings_residence,54942.0
+Owsley County,2023,net_earnings_residence,59209.0
+Owsley County,2024,net_earnings_residence,60316.0
+Owsley County,2025,net_earnings_residence,61599.0
+Owsley County,1969,transfers,2236.0
+Owsley County,1970,transfers,2783.0
+Owsley County,1971,transfers,3049.0
+Owsley County,1972,transfers,3368.0
+Owsley County,1973,transfers,3810.0
+Owsley County,1974,transfers,4731.0
+Owsley County,1975,transfers,5799.0
+Owsley County,1976,transfers,6845.0
+Owsley County,1977,transfers,7083.0
+Owsley County,1978,transfers,7030.0
+Owsley County,1979,transfers,8087.0
+Owsley County,1980,transfers,9664.0
+Owsley County,1981,transfers,10856.0
+Owsley County,1982,transfers,12032.0
+Owsley County,1983,transfers,13036.0
+Owsley County,1984,transfers,14106.0
+Owsley County,1985,transfers,14799.0
+Owsley County,1986,transfers,15177.0
+Owsley County,1987,transfers,15468.0
+Owsley County,1988,transfers,16007.0
+Owsley County,1989,transfers,17642.0
+Owsley County,1990,transfers,20170.0
+Owsley County,1991,transfers,23015.0
+Owsley County,1992,transfers,25793.0
+Owsley County,1993,transfers,26991.0
+Owsley County,1994,transfers,29129.0
+Owsley County,1995,transfers,31266.0
+Owsley County,1996,transfers,32591.0
+Owsley County,1997,transfers,33281.0
+Owsley County,1998,transfers,34439.0
+Owsley County,1999,transfers,36149.0
+Owsley County,2000,transfers,39287.0
+Owsley County,2001,transfers,41096.0
+Owsley County,2002,transfers,41598.0
+Owsley County,2003,transfers,42140.0
+Owsley County,2004,transfers,44651.0
+Owsley County,2005,transfers,45681.0
+Owsley County,2006,transfers,48770.0
+Owsley County,2007,transfers,51457.0
+Owsley County,2008,transfers,55676.0
+Owsley County,2009,transfers,61518.0
+Owsley County,2010,transfers,64073.0
+Owsley County,2011,transfers,66169.0
+Owsley County,2012,transfers,65602.0
+Owsley County,2013,transfers,65662.0
+Owsley County,2014,transfers,74543.0
+Owsley County,2015,transfers,79813.0
+Owsley County,2016,transfers,78151.0
+Owsley County,2017,transfers,78998.0
+Owsley County,2018,transfers,80229.0
+Owsley County,2019,transfers,83849.0
+Owsley County,2020,transfers,105159.0
+Owsley County,2021,transfers,120547.0
+Owsley County,2022,transfers,119895.0
+Owsley County,2023,transfers,125053.0
+Owsley County,2024,transfers,134254.0
+Owsley County,2025,transfers,140588.0
+Owsley County,1969,div_int_rent,462.0
+Owsley County,1970,div_int_rent,559.0
+Owsley County,1971,div_int_rent,601.0
+Owsley County,1972,div_int_rent,681.0
+Owsley County,1973,div_int_rent,800.0
+Owsley County,1974,div_int_rent,941.0
+Owsley County,1975,div_int_rent,1070.0
+Owsley County,1976,div_int_rent,1256.0
+Owsley County,1977,div_int_rent,1513.0
+Owsley County,1978,div_int_rent,1786.0
+Owsley County,1979,div_int_rent,1994.0
+Owsley County,1980,div_int_rent,2502.0
+Owsley County,1981,div_int_rent,3046.0
+Owsley County,1982,div_int_rent,3617.0
+Owsley County,1983,div_int_rent,4045.0
+Owsley County,1984,div_int_rent,4857.0
+Owsley County,1985,div_int_rent,5314.0
+Owsley County,1986,div_int_rent,5787.0
+Owsley County,1987,div_int_rent,5609.0
+Owsley County,1988,div_int_rent,5872.0
+Owsley County,1989,div_int_rent,6301.0
+Owsley County,1990,div_int_rent,6440.0
+Owsley County,1991,div_int_rent,6855.0
+Owsley County,1992,div_int_rent,6781.0
+Owsley County,1993,div_int_rent,6644.0
+Owsley County,1994,div_int_rent,6735.0
+Owsley County,1995,div_int_rent,6737.0
+Owsley County,1996,div_int_rent,7047.0
+Owsley County,1997,div_int_rent,7674.0
+Owsley County,1998,div_int_rent,7390.0
+Owsley County,1999,div_int_rent,7585.0
+Owsley County,2000,div_int_rent,7601.0
+Owsley County,2001,div_int_rent,8915.0
+Owsley County,2002,div_int_rent,7825.0
+Owsley County,2003,div_int_rent,8117.0
+Owsley County,2004,div_int_rent,7612.0
+Owsley County,2005,div_int_rent,7391.0
+Owsley County,2006,div_int_rent,7256.0
+Owsley County,2007,div_int_rent,7940.0
+Owsley County,2008,div_int_rent,9102.0
+Owsley County,2009,div_int_rent,10906.0
+Owsley County,2010,div_int_rent,10445.0
+Owsley County,2011,div_int_rent,12042.0
+Owsley County,2012,div_int_rent,13267.0
+Owsley County,2013,div_int_rent,13022.0
+Owsley County,2014,div_int_rent,12077.0
+Owsley County,2015,div_int_rent,12531.0
+Owsley County,2016,div_int_rent,13297.0
+Owsley County,2017,div_int_rent,12785.0
+Owsley County,2018,div_int_rent,13251.0
+Owsley County,2019,div_int_rent,11971.0
+Owsley County,2020,div_int_rent,11495.0
+Owsley County,2021,div_int_rent,12627.0
+Owsley County,2022,div_int_rent,11429.0
+Owsley County,2023,div_int_rent,12716.0
+Owsley County,2024,div_int_rent,15196.0
+Owsley County,2025,div_int_rent,16381.0
+Owsley County,1969,earnings_place_of_work,2986.0
+Owsley County,1970,earnings_place_of_work,3702.0
+Owsley County,1971,earnings_place_of_work,3936.0
+Owsley County,1972,earnings_place_of_work,4760.0
+Owsley County,1973,earnings_place_of_work,4728.0
+Owsley County,1974,earnings_place_of_work,5083.0
+Owsley County,1975,earnings_place_of_work,5992.0
+Owsley County,1976,earnings_place_of_work,6515.0
+Owsley County,1977,earnings_place_of_work,7382.0
+Owsley County,1978,earnings_place_of_work,9125.0
+Owsley County,1979,earnings_place_of_work,8997.0
+Owsley County,1980,earnings_place_of_work,8361.0
+Owsley County,1981,earnings_place_of_work,12272.0
+Owsley County,1982,earnings_place_of_work,10907.0
+Owsley County,1983,earnings_place_of_work,8689.0
+Owsley County,1984,earnings_place_of_work,11332.0
+Owsley County,1985,earnings_place_of_work,11849.0
+Owsley County,1986,earnings_place_of_work,10718.0
+Owsley County,1987,earnings_place_of_work,12004.0
+Owsley County,1988,earnings_place_of_work,12849.0
+Owsley County,1989,earnings_place_of_work,12445.0
+Owsley County,1990,earnings_place_of_work,12814.0
+Owsley County,1991,earnings_place_of_work,14196.0
+Owsley County,1992,earnings_place_of_work,15652.0
+Owsley County,1993,earnings_place_of_work,16204.0
+Owsley County,1994,earnings_place_of_work,17272.0
+Owsley County,1995,earnings_place_of_work,17266.0
+Owsley County,1996,earnings_place_of_work,19005.0
+Owsley County,1997,earnings_place_of_work,21792.0
+Owsley County,1998,earnings_place_of_work,23112.0
+Owsley County,1999,earnings_place_of_work,25867.0
+Owsley County,2000,earnings_place_of_work,25729.0
+Owsley County,2001,earnings_place_of_work,24075.0
+Owsley County,2002,earnings_place_of_work,24729.0
+Owsley County,2003,earnings_place_of_work,25124.0
+Owsley County,2004,earnings_place_of_work,27509.0
+Owsley County,2005,earnings_place_of_work,27523.0
+Owsley County,2006,earnings_place_of_work,27196.0
+Owsley County,2007,earnings_place_of_work,27740.0
+Owsley County,2008,earnings_place_of_work,30081.0
+Owsley County,2009,earnings_place_of_work,30643.0
+Owsley County,2010,earnings_place_of_work,32652.0
+Owsley County,2011,earnings_place_of_work,31897.0
+Owsley County,2012,earnings_place_of_work,30799.0
+Owsley County,2013,earnings_place_of_work,30312.0
+Owsley County,2014,earnings_place_of_work,30066.0
+Owsley County,2015,earnings_place_of_work,32790.0
+Owsley County,2016,earnings_place_of_work,31986.0
+Owsley County,2017,earnings_place_of_work,31965.0
+Owsley County,2018,earnings_place_of_work,32522.0
+Owsley County,2019,earnings_place_of_work,33800.0
+Owsley County,2020,earnings_place_of_work,34654.0
+Owsley County,2021,earnings_place_of_work,40283.0
+Owsley County,2022,earnings_place_of_work,39831.0
+Owsley County,2023,earnings_place_of_work,43733.0
+Owsley County,2024,earnings_place_of_work,46592.0
+Owsley County,2025,earnings_place_of_work,46636.0
+United States,1969,personal_income,791229000.0
+United States,1970,personal_income,855525000.0
+United States,1971,personal_income,924613000.0
+United States,1972,personal_income,1016408000.0
+United States,1973,personal_income,1133468000.0
+United States,1974,personal_income,1244912000.0
+United States,1975,personal_income,1362505000.0
+United States,1976,personal_income,1495704000.0
+United States,1977,personal_income,1651632000.0
+United States,1978,personal_income,1855849000.0
+United States,1979,personal_income,2073296000.0
+United States,1980,personal_income,2313972000.0
+United States,1981,personal_income,2590995000.0
+United States,1982,personal_income,2777640000.0
+United States,1983,personal_income,2969333000.0
+United States,1984,personal_income,3275415000.0
+United States,1985,personal_income,3508482000.0
+United States,1986,personal_income,3717756000.0
+United States,1987,personal_income,3931800000.0
+United States,1988,personal_income,4264433000.0
+United States,1989,personal_income,4605107000.0
+United States,1990,personal_income,4897332000.0
+United States,1991,personal_income,5072291000.0
+United States,1992,personal_income,5406546000.0
+United States,1993,personal_income,5643648000.0
+United States,1994,personal_income,5933938000.0
+United States,1995,personal_income,6278125000.0
+United States,1996,personal_income,6660854000.0
+United States,1997,personal_income,7068422000.0
+United States,1998,personal_income,7584003000.0
+United States,1999,personal_income,7978449000.0
+United States,2000,personal_income,8620234000.0
+United States,2001,personal_income,8990104000.0
+United States,2002,personal_income,9146700000.0
+United States,2003,personal_income,9474684000.0
+United States,2004,personal_income,10008929000.0
+United States,2005,personal_income,10540800000.0
+United States,2006,personal_income,11291446000.0
+United States,2007,personal_income,11925044000.0
+United States,2008,personal_income,12423410000.0
+United States,2009,personal_income,12058253000.0
+United States,2010,personal_income,12547501000.0
+United States,2011,personal_income,13299818000.0
+United States,2012,personal_income,13905749000.0
+United States,2013,personal_income,14063283000.0
+United States,2014,personal_income,14778160000.0
+United States,2015,personal_income,15467113000.0
+United States,2016,personal_income,15884741000.0
+United States,2017,personal_income,16658962000.0
+United States,2018,personal_income,17514402000.0
+United States,2019,personal_income,18349584000.0
+United States,2020,personal_income,19613059000.0
+United States,2021,personal_income,21492833000.0
+United States,2022,personal_income,22149262000.0
+United States,2023,personal_income,23637147000.0
+United States,2024,personal_income,25035751000.0
+United States,2025,personal_income,26326993000.0
+United States,1969,net_earnings_residence,609767000.0
+United States,1970,net_earnings_residence,647228000.0
+United States,1971,net_earnings_residence,691113000.0
+United States,1972,net_earnings_residence,760604000.0
+United States,1973,net_earnings_residence,843628000.0
+United States,1974,net_earnings_residence,908874000.0
+United States,1975,net_earnings_residence,970319000.0
+United States,1976,net_earnings_residence,1072073000.0
+United States,1977,net_earnings_residence,1190833000.0
+United States,1978,net_earnings_residence,1344996000.0
+United States,1979,net_earnings_residence,1495859000.0
+United States,1980,net_earnings_residence,1618672000.0
+United States,1981,net_earnings_residence,1765899000.0
+United States,1982,net_earnings_residence,1845301000.0
+United States,1983,net_earnings_residence,1962663000.0
+United States,1984,net_earnings_residence,2175598000.0
+United States,1985,net_earnings_residence,2335155000.0
+United States,1986,net_earnings_residence,2484740000.0
+United States,1987,net_earnings_residence,2674253000.0
+United States,1988,net_earnings_residence,2899920000.0
+United States,1989,net_earnings_residence,3083262000.0
+United States,1990,net_earnings_residence,3271097000.0
+United States,1991,net_earnings_residence,3361240000.0
+United States,1992,net_earnings_residence,3605733000.0
+United States,1993,net_earnings_residence,3761599000.0
+United States,1994,net_earnings_residence,3950293000.0
+United States,1995,net_earnings_residence,4143678000.0
+United States,1996,net_earnings_residence,4402705000.0
+United States,1997,net_earnings_residence,4702424000.0
+United States,1998,net_earnings_residence,5084084000.0
+United States,1999,net_earnings_residence,5440247000.0
+United States,2000,net_earnings_residence,5896481000.0
+United States,2001,net_earnings_residence,6135866000.0
+United States,2002,net_earnings_residence,6253321000.0
+United States,2003,net_earnings_residence,6468150000.0
+United States,2004,net_earnings_residence,6849624000.0
+United States,2005,net_earnings_residence,7169911000.0
+United States,2006,net_earnings_residence,7600843000.0
+United States,2007,net_earnings_residence,7908846000.0
+United States,2008,net_earnings_residence,8029850000.0
+United States,2009,net_earnings_residence,7729106000.0
+United States,2010,net_earnings_residence,8044939000.0
+United States,2011,net_earnings_residence,8532526000.0
+United States,2012,net_earnings_residence,8909292000.0
+United States,2013,net_earnings_residence,9081761000.0
+United States,2014,net_earnings_residence,9465614000.0
+United States,2015,net_earnings_residence,9840315000.0
+United States,2016,net_earnings_residence,10077316000.0
+United States,2017,net_earnings_residence,10553893000.0
+United States,2018,net_earnings_residence,11082597000.0
+United States,2019,net_earnings_residence,11569524000.0
+United States,2020,net_earnings_residence,11734532000.0
+United States,2021,net_earnings_residence,12813028000.0
+United States,2022,net_earnings_residence,13608770000.0
+United States,2023,net_earnings_residence,14277876000.0
+United States,2024,net_earnings_residence,15051014000.0
+United States,2025,net_earnings_residence,15738024000.0
+United States,1969,transfers,62322000.0
+United States,1970,transfers,74733000.0
+United States,1971,transfers,88248000.0
+United States,1972,transfers,98130000.0
+United States,1973,transfers,112848000.0
+United States,1974,transfers,133639000.0
+United States,1975,transfers,170424000.0
+United States,1976,transfers,184845000.0
+United States,1977,transfers,195111000.0
+United States,1978,transfers,210561000.0
+United States,1979,transfers,236376000.0
+United States,1980,transfers,280874000.0
+United States,1981,transfers,319762000.0
+United States,1982,transfers,356141000.0
+United States,1983,transfers,384671000.0
+United States,1984,transfers,401232000.0
+United States,1985,transfers,425761000.0
+United States,1986,transfers,451711000.0
+United States,1987,transfers,468094000.0
+United States,1988,transfers,497410000.0
+United States,1989,transfers,544186000.0
+United States,1990,transfers,597231000.0
+United States,1991,transfers,668048000.0
+United States,1992,transfers,747939000.0
+United States,1993,transfers,792906000.0
+United States,1994,transfers,828880000.0
+United States,1995,transfers,883374000.0
+United States,1996,transfers,929128000.0
+United States,1997,transfers,954797000.0
+United States,1998,transfers,983878000.0
+United States,1999,transfers,1026144000.0
+United States,2000,transfers,1087280000.0
+United States,2001,transfers,1192565000.0
+United States,2002,transfers,1285190000.0
+United States,2003,transfers,1347228000.0
+United States,2004,transfers,1421206000.0
+United States,2005,transfers,1516711000.0
+United States,2006,transfers,1613814000.0
+United States,2007,transfers,1728065000.0
+United States,2008,transfers,1955082000.0
+United States,2009,transfers,2146693000.0
+United States,2010,transfers,2325117000.0
+United States,2011,transfers,2358654000.0
+United States,2012,transfers,2362988000.0
+United States,2013,transfers,2424317000.0
+United States,2014,transfers,2541516000.0
+United States,2015,transfers,2685370000.0
+United States,2016,transfers,2776983000.0
+United States,2017,transfers,2855645000.0
+United States,2018,transfers,2976239000.0
+United States,2019,transfers,3147059000.0
+United States,2020,transfers,4235144000.0
+United States,2021,transfers,4660429000.0
+United States,2022,transfers,4141866000.0
+United States,2023,transfers,4251242000.0
+United States,2024,transfers,4546371000.0
+United States,2025,transfers,4913979000.0
+United States,1969,div_int_rent,119140000.0
+United States,1970,div_int_rent,133564000.0
+United States,1971,div_int_rent,145252000.0
+United States,1972,div_int_rent,157674000.0
+United States,1973,div_int_rent,176992000.0
+United States,1974,div_int_rent,202399000.0
+United States,1975,div_int_rent,221762000.0
+United States,1976,div_int_rent,238786000.0
+United States,1977,div_int_rent,265688000.0
+United States,1978,div_int_rent,300292000.0
+United States,1979,div_int_rent,341061000.0
+United States,1980,div_int_rent,414426000.0
+United States,1981,div_int_rent,505334000.0
+United States,1982,div_int_rent,576198000.0
+United States,1983,div_int_rent,621999000.0
+United States,1984,div_int_rent,698585000.0
+United States,1985,div_int_rent,747566000.0
+United States,1986,div_int_rent,781305000.0
+United States,1987,div_int_rent,789453000.0
+United States,1988,div_int_rent,867103000.0
+United States,1989,div_int_rent,977659000.0
+United States,1990,div_int_rent,1029004000.0
+United States,1991,div_int_rent,1043003000.0
+United States,1992,div_int_rent,1052874000.0
+United States,1993,div_int_rent,1089143000.0
+United States,1994,div_int_rent,1154765000.0
+United States,1995,div_int_rent,1251073000.0
+United States,1996,div_int_rent,1329021000.0
+United States,1997,div_int_rent,1411201000.0
+United States,1998,div_int_rent,1516041000.0
+United States,1999,div_int_rent,1512058000.0
+United States,2000,div_int_rent,1636473000.0
+United States,2001,div_int_rent,1661673000.0
+United States,2002,div_int_rent,1608189000.0
+United States,2003,div_int_rent,1659306000.0
+United States,2004,div_int_rent,1738099000.0
+United States,2005,div_int_rent,1854178000.0
+United States,2006,div_int_rent,2076789000.0
+United States,2007,div_int_rent,2288133000.0
+United States,2008,div_int_rent,2438478000.0
+United States,2009,div_int_rent,2182454000.0
+United States,2010,div_int_rent,2177445000.0
+United States,2011,div_int_rent,2408638000.0
+United States,2012,div_int_rent,2633469000.0
+United States,2013,div_int_rent,2557205000.0
+United States,2014,div_int_rent,2771030000.0
+United States,2015,div_int_rent,2941428000.0
+United States,2016,div_int_rent,3030442000.0
+United States,2017,div_int_rent,3249424000.0
+United States,2018,div_int_rent,3455566000.0
+United States,2019,div_int_rent,3633001000.0
+United States,2020,div_int_rent,3643383000.0
+United States,2021,div_int_rent,4019376000.0
+United States,2022,div_int_rent,4398626000.0
+United States,2023,div_int_rent,5108029000.0
+United States,2024,div_int_rent,5438366000.0
+United States,2025,div_int_rent,5674990000.0
+United States,1969,earnings_place_of_work,653665000.0
+United States,1970,earnings_place_of_work,693352000.0
+United States,1971,earnings_place_of_work,742094000.0
+United States,1972,earnings_place_of_work,819646000.0
+United States,1973,earnings_place_of_work,918964000.0
+United States,1974,earnings_place_of_work,993909000.0
+United States,1975,earnings_place_of_work,1059492000.0
+United States,1976,earnings_place_of_work,1173271000.0
+United States,1977,earnings_place_of_work,1303767000.0
+United States,1978,earnings_place_of_work,1476080000.0
+United States,1979,earnings_place_of_work,1648363000.0
+United States,1980,earnings_place_of_work,1784597000.0
+United States,1981,earnings_place_of_work,1961173000.0
+United States,1982,earnings_place_of_work,2053729000.0
+United States,1983,earnings_place_of_work,2188018000.0
+United States,1984,earnings_place_of_work,2432402000.0
+United States,1985,earnings_place_of_work,2615791000.0
+United States,1986,earnings_place_of_work,2786901000.0
+United States,1987,earnings_place_of_work,2996000000.0
+United States,1988,earnings_place_of_work,3259979000.0
+United States,1989,earnings_place_of_work,3467027000.0
+United States,1990,earnings_place_of_work,3679460000.0
+United States,1991,earnings_place_of_work,3789428000.0
+United States,1992,earnings_place_of_work,4059023000.0
+United States,1993,earnings_place_of_work,4237437000.0
+United States,1994,earnings_place_of_work,4456948000.0
+United States,1995,earnings_place_of_work,4674849000.0
+United States,1996,earnings_place_of_work,4956180000.0
+United States,1997,earnings_place_of_work,5288047000.0
+United States,1998,earnings_place_of_work,5707014000.0
+United States,1999,earnings_place_of_work,6098042000.0
+United States,2000,earnings_place_of_work,6598743000.0
+United States,2001,earnings_place_of_work,6865291000.0
+United States,2002,earnings_place_of_work,7001002000.0
+United States,2003,earnings_place_of_work,7243377000.0
+United States,2004,earnings_place_of_work,7674785000.0
+United States,2005,earnings_place_of_work,8039238000.0
+United States,2006,earnings_place_of_work,8519349000.0
+United States,2007,earnings_place_of_work,8866261000.0
+United States,2008,earnings_place_of_work,9014085000.0
+United States,2009,earnings_place_of_work,8688913000.0
+United States,2010,earnings_place_of_work,9023916000.0
+United States,2011,earnings_place_of_work,9444387000.0
+United States,2012,earnings_place_of_work,9854834000.0
+United States,2013,earnings_place_of_work,10180570000.0
+United States,2014,earnings_place_of_work,10613874000.0
+United States,2015,earnings_place_of_work,11039821000.0
+United States,2016,earnings_place_of_work,11311477000.0
+United States,2017,earnings_place_of_work,11848205000.0
+United States,2018,earnings_place_of_work,12438590000.0
+United States,2019,earnings_place_of_work,12988477000.0
+United States,2020,earnings_place_of_work,13177632000.0
+United States,2021,earnings_place_of_work,14365046000.0
+United States,2022,earnings_place_of_work,15306611000.0
+United States,2023,earnings_place_of_work,16069312000.0
+United States,2024,earnings_place_of_work,16946828000.0
+United States,2025,earnings_place_of_work,17709517000.0
+Kentucky,1969,social_security,406875.0
+Kentucky,1970,social_security,481532.0
+Kentucky,1971,social_security,556834.0
+Kentucky,1972,social_security,625842.0
+Kentucky,1973,social_security,773467.0
+Kentucky,1974,social_security,892566.0
+Kentucky,1975,social_security,1004276.0
+Kentucky,1976,social_security,1139007.0
+Kentucky,1977,social_security,1264520.0
+Kentucky,1978,social_security,1380625.0
+Kentucky,1979,social_security,1559951.0
+Kentucky,1980,social_security,1804501.0
+Kentucky,1981,social_security,2087962.0
+Kentucky,1982,social_security,2318992.0
+Kentucky,1983,social_security,2492416.0
+Kentucky,1984,social_security,2624940.0
+Kentucky,1985,social_security,2774437.0
+Kentucky,1986,social_security,2926857.0
+Kentucky,1987,social_security,3040568.0
+Kentucky,1988,social_security,3191788.0
+Kentucky,1989,social_security,3405826.0
+Kentucky,1990,social_security,3657844.0
+Kentucky,1991,social_security,3945090.0
+Kentucky,1992,social_security,4219381.0
+Kentucky,1993,social_security,4481776.0
+Kentucky,1994,social_security,4715437.0
+Kentucky,1995,social_security,5028605.0
+Kentucky,1996,social_security,5278443.0
+Kentucky,1997,social_security,5493405.0
+Kentucky,1998,social_security,5707356.0
+Kentucky,1999,social_security,5892222.0
+Kentucky,2000,social_security,6207781.0
+Kentucky,2001,social_security,6581515.0
+Kentucky,2002,social_security,6939290.0
+Kentucky,2003,social_security,7250654.0
+Kentucky,2004,social_security,7662482.0
+Kentucky,2005,social_security,8138111.0
+Kentucky,2006,social_security,8660702.0
+Kentucky,2007,social_security,9193671.0
+Kentucky,2008,social_security,9694522.0
+Kentucky,2009,social_security,10647926.0
+Kentucky,2010,social_security,11052652.0
+Kentucky,2011,social_security,11384643.0
+Kentucky,2012,social_security,12090216.0
+Kentucky,2013,social_security,12586133.0
+Kentucky,2014,social_security,13058788.0
+Kentucky,2015,social_security,13556807.0
+Kentucky,2016,social_security,13863842.0
+Kentucky,2017,social_security,14233240.0
+Kentucky,2018,social_security,14830410.0
+Kentucky,2019,social_security,15598561.0
+Kentucky,2020,social_security,16193134.0
+Kentucky,2021,social_security,16632601.0
+Kentucky,2022,social_security,17945225.0
+Kentucky,1969,medicare,87752.0
+Kentucky,1970,medicare,91069.0
+Kentucky,1971,medicare,100287.0
+Kentucky,1972,medicare,103066.0
+Kentucky,1973,medicare,123437.0
+Kentucky,1974,medicare,152744.0
+Kentucky,1975,medicare,183882.0
+Kentucky,1976,medicare,226749.0
+Kentucky,1977,medicare,260961.0
+Kentucky,1978,medicare,293852.0
+Kentucky,1979,medicare,354335.0
+Kentucky,1980,medicare,443340.0
+Kentucky,1981,medicare,554666.0
+Kentucky,1982,medicare,631928.0
+Kentucky,1983,medicare,712268.0
+Kentucky,1984,medicare,802001.0
+Kentucky,1985,medicare,892051.0
+Kentucky,1986,medicare,993741.0
+Kentucky,1987,medicare,1110395.0
+Kentucky,1988,medicare,1209635.0
+Kentucky,1989,medicare,1385314.0
+Kentucky,1990,medicare,1542741.0
+Kentucky,1991,medicare,1712002.0
+Kentucky,1992,medicare,1924294.0
+Kentucky,1993,medicare,2104901.0
+Kentucky,1994,medicare,2350179.0
+Kentucky,1995,medicare,2560242.0
+Kentucky,1996,medicare,2757338.0
+Kentucky,1997,medicare,2980088.0
+Kentucky,1998,medicare,2950039.0
+Kentucky,1999,medicare,2974128.0
+Kentucky,2000,medicare,3164133.0
+Kentucky,2001,medicare,3587208.0
+Kentucky,2002,medicare,3861483.0
+Kentucky,2003,medicare,4114658.0
+Kentucky,2004,medicare,4551523.0
+Kentucky,2005,medicare,5024025.0
+Kentucky,2006,medicare,6129174.0
+Kentucky,2007,medicare,6617302.0
+Kentucky,2008,medicare,7131998.0
+Kentucky,2009,medicare,7517424.0
+Kentucky,2010,medicare,7927396.0
+Kentucky,2011,medicare,8267742.0
+Kentucky,2012,medicare,8502893.0
+Kentucky,2013,medicare,8699079.0
+Kentucky,2014,medicare,9173950.0
+Kentucky,2015,medicare,9521963.0
+Kentucky,2016,medicare,9958872.0
+Kentucky,2017,medicare,10467815.0
+Kentucky,2018,medicare,10974278.0
+Kentucky,2019,medicare,11691212.0
+Kentucky,2020,medicare,12015923.0
+Kentucky,2021,medicare,12781470.0
+Kentucky,2022,medicare,13484355.0
+Kentucky,1969,medicaid,56658.0
+Kentucky,1970,medicaid,62453.0
+Kentucky,1971,medicaid,73990.0
+Kentucky,1972,medicaid,87101.0
+Kentucky,1973,medicaid,84721.0
+Kentucky,1974,medicaid,96306.0
+Kentucky,1975,medicaid,136539.0
+Kentucky,1976,medicaid,172164.0
+Kentucky,1977,medicaid,188294.0
+Kentucky,1978,medicaid,215193.0
+Kentucky,1979,medicaid,262476.0
+Kentucky,1980,medicaid,314100.0
+Kentucky,1981,medicaid,364924.0
+Kentucky,1982,medicaid,390344.0
+Kentucky,1983,medicaid,430274.0
+Kentucky,1984,medicaid,533767.0
+Kentucky,1985,medicaid,565739.0
+Kentucky,1986,medicaid,578075.0
+Kentucky,1987,medicaid,657148.0
+Kentucky,1988,medicaid,746405.0
+Kentucky,1989,medicaid,880355.0
+Kentucky,1990,medicaid,1076484.0
+Kentucky,1991,medicaid,1637322.0
+Kentucky,1992,medicaid,1870052.0
+Kentucky,1993,medicaid,1827256.0
+Kentucky,1994,medicaid,1940484.0
+Kentucky,1995,medicaid,2124190.0
+Kentucky,1996,medicaid,2241618.0
+Kentucky,1997,medicaid,2607019.0
+Kentucky,1998,medicaid,2631543.0
+Kentucky,1999,medicaid,2794717.0
+Kentucky,2000,medicaid,3308846.0
+Kentucky,2001,medicaid,3513981.0
+Kentucky,2002,medicaid,3855981.0
+Kentucky,2003,medicaid,3694845.0
+Kentucky,2004,medicaid,4390718.0
+Kentucky,2005,medicaid,4390051.0
+Kentucky,2006,medicaid,4367770.0
+Kentucky,2007,medicaid,4730446.0
+Kentucky,2008,medicaid,4874470.0
+Kentucky,2009,medicaid,5708553.0
+Kentucky,2010,medicaid,5667377.0
+Kentucky,2011,medicaid,5788626.0
+Kentucky,2012,medicaid,5719285.0
+Kentucky,2013,medicaid,6052476.0
+Kentucky,2014,medicaid,8734503.0
+Kentucky,2015,medicaid,9902953.0
+Kentucky,2016,medicaid,9385598.0
+Kentucky,2017,medicaid,9971034.0
+Kentucky,2018,medicaid,10090281.0
+Kentucky,2019,medicaid,10155302.0
+Kentucky,2020,medicaid,12368162.0
+Kentucky,2021,medicaid,14915027.0
+Kentucky,2022,medicaid,15272174.0
+Owsley County,1969,social_security,674.0
+Owsley County,1970,social_security,816.0
+Owsley County,1971,social_security,892.0
+Owsley County,1972,social_security,1028.0
+Owsley County,1973,social_security,1243.0
+Owsley County,1974,social_security,1381.0
+Owsley County,1975,social_security,1574.0
+Owsley County,1976,social_security,1775.0
+Owsley County,1977,social_security,1949.0
+Owsley County,1978,social_security,2102.0
+Owsley County,1979,social_security,2271.0
+Owsley County,1980,social_security,2628.0
+Owsley County,1981,social_security,3002.0
+Owsley County,1982,social_security,3282.0
+Owsley County,1983,social_security,3416.0
+Owsley County,1984,social_security,3642.0
+Owsley County,1985,social_security,3654.0
+Owsley County,1986,social_security,3749.0
+Owsley County,1987,social_security,3791.0
+Owsley County,1988,social_security,3747.0
+Owsley County,1989,social_security,4318.0
+Owsley County,1990,social_security,4571.0
+Owsley County,1991,social_security,4867.0
+Owsley County,1992,social_security,5149.0
+Owsley County,1993,social_security,5414.0
+Owsley County,1994,social_security,5646.0
+Owsley County,1995,social_security,6022.0
+Owsley County,1996,social_security,6352.0
+Owsley County,1997,social_security,6518.0
+Owsley County,1998,social_security,6740.0
+Owsley County,1999,social_security,6937.0
+Owsley County,2000,social_security,7372.0
+Owsley County,2001,social_security,7494.0
+Owsley County,2002,social_security,8056.0
+Owsley County,2003,social_security,8438.0
+Owsley County,2004,social_security,8664.0
+Owsley County,2005,social_security,9068.0
+Owsley County,2006,social_security,9452.0
+Owsley County,2007,social_security,9902.0
+Owsley County,2008,social_security,10279.0
+Owsley County,2009,social_security,10992.0
+Owsley County,2010,social_security,11540.0
+Owsley County,2011,social_security,11861.0
+Owsley County,2012,social_security,12044.0
+Owsley County,2013,social_security,12294.0
+Owsley County,2014,social_security,12372.0
+Owsley County,2015,social_security,12686.0
+Owsley County,2016,social_security,12770.0
+Owsley County,2017,social_security,13067.0
+Owsley County,2018,social_security,13545.0
+Owsley County,2019,social_security,13751.0
+Owsley County,2020,social_security,13949.0
+Owsley County,2021,social_security,14058.0
+Owsley County,2022,social_security,15168.0
+Owsley County,1969,medicare,172.0
+Owsley County,1970,medicare,174.0
+Owsley County,1971,medicare,179.0
+Owsley County,1972,medicare,185.0
+Owsley County,1973,medicare,226.0
+Owsley County,1974,medicare,339.0
+Owsley County,1975,medicare,293.0
+Owsley County,1976,medicare,361.0
+Owsley County,1977,medicare,419.0
+Owsley County,1978,medicare,404.0
+Owsley County,1979,medicare,424.0
+Owsley County,1980,medicare,668.0
+Owsley County,1981,medicare,778.0
+Owsley County,1982,medicare,867.0
+Owsley County,1983,medicare,1054.0
+Owsley County,1984,medicare,1150.0
+Owsley County,1985,medicare,1333.0
+Owsley County,1986,medicare,1531.0
+Owsley County,1987,medicare,1753.0
+Owsley County,1988,medicare,1948.0
+Owsley County,1989,medicare,2106.0
+Owsley County,1990,medicare,2816.0
+Owsley County,1991,medicare,2739.0
+Owsley County,1992,medicare,3494.0
+Owsley County,1993,medicare,3663.0
+Owsley County,1994,medicare,4103.0
+Owsley County,1995,medicare,4374.0
+Owsley County,1996,medicare,4742.0
+Owsley County,1997,medicare,5016.0
+Owsley County,1998,medicare,5542.0
+Owsley County,1999,medicare,5435.0
+Owsley County,2000,medicare,5562.0
+Owsley County,2001,medicare,6435.0
+Owsley County,2002,medicare,6807.0
+Owsley County,2003,medicare,7466.0
+Owsley County,2004,medicare,7756.0
+Owsley County,2005,medicare,8313.0
+Owsley County,2006,medicare,10806.0
+Owsley County,2007,medicare,11151.0
+Owsley County,2008,medicare,12133.0
+Owsley County,2009,medicare,12592.0
+Owsley County,2010,medicare,12575.0
+Owsley County,2011,medicare,13802.0
+Owsley County,2012,medicare,13859.0
+Owsley County,2013,medicare,12824.0
+Owsley County,2014,medicare,12422.0
+Owsley County,2015,medicare,13438.0
+Owsley County,2016,medicare,13873.0
+Owsley County,2017,medicare,12684.0
+Owsley County,2018,medicare,13022.0
+Owsley County,2019,medicare,15838.0
+Owsley County,2020,medicare,18073.0
+Owsley County,2021,medicare,18368.0
+Owsley County,2022,medicare,19592.0
+Owsley County,1969,medicaid,144.0
+Owsley County,1970,medicaid,159.0
+Owsley County,1971,medicaid,194.0
+Owsley County,1972,medicaid,245.0
+Owsley County,1973,medicaid,252.0
+Owsley County,1974,medicaid,314.0
+Owsley County,1975,medicaid,578.0
+Owsley County,1976,medicaid,931.0
+Owsley County,1977,medicaid,917.0
+Owsley County,1978,medicaid,805.0
+Owsley County,1979,medicaid,983.0
+Owsley County,1980,medicaid,1138.0
+Owsley County,1981,medicaid,1228.0
+Owsley County,1982,medicaid,1422.0
+Owsley County,1983,medicaid,1499.0
+Owsley County,1984,medicaid,1982.0
+Owsley County,1985,medicaid,2101.0
+Owsley County,1986,medicaid,2192.0
+Owsley County,1987,medicaid,2605.0
+Owsley County,1988,medicaid,2978.0
+Owsley County,1989,medicaid,3463.0
+Owsley County,1990,medicaid,4370.0
+Owsley County,1991,medicaid,6662.0
+Owsley County,1992,medicaid,7519.0
+Owsley County,1993,medicaid,8128.0
+Owsley County,1994,medicaid,8972.0
+Owsley County,1995,medicaid,9916.0
+Owsley County,1996,medicaid,10427.0
+Owsley County,1997,medicaid,10962.0
+Owsley County,1998,medicaid,11017.0
+Owsley County,1999,medicaid,12301.0
+Owsley County,2000,medicaid,14950.0
+Owsley County,2001,medicaid,15197.0
+Owsley County,2002,medicaid,14305.0
+Owsley County,2003,medicaid,13718.0
+Owsley County,2004,medicaid,16275.0
+Owsley County,2005,medicaid,16269.0
+Owsley County,2006,medicaid,16172.0
+Owsley County,2007,medicaid,17523.0
+Owsley County,2008,medicaid,18034.0
+Owsley County,2009,medicaid,21121.0
+Owsley County,2010,medicaid,20949.0
+Owsley County,2011,medicaid,21379.0
+Owsley County,2012,medicaid,21108.0
+Owsley County,2013,medicaid,22340.0
+Owsley County,2014,medicaid,32424.0
+Owsley County,2015,medicaid,36707.0
+Owsley County,2016,medicaid,34802.0
+Owsley County,2017,medicaid,36996.0
+Owsley County,2018,medicaid,37449.0
+Owsley County,2019,medicaid,37660.0
+Owsley County,2020,medicaid,45906.0
+Owsley County,2021,medicaid,55254.0
+Owsley County,2022,medicaid,56492.0
+United States,1969,social_security,26382000.0
+United States,1970,social_security,31380000.0
+United States,1971,social_security,36617000.0
+United States,1972,social_security,40948000.0
+United States,1973,social_security,50665000.0
+United States,1974,social_security,57607000.0
+United States,1975,social_security,65895000.0
+United States,1976,social_security,74501000.0
+United States,1977,social_security,83239000.0
+United States,1978,social_security,91380000.0
+United States,1979,social_security,102581000.0
+United States,1980,social_security,118586000.0
+United States,1981,social_security,138644000.0
+United States,1982,social_security,153708000.0
+United States,1983,social_security,164426000.0
+United States,1984,social_security,173027000.0
+United States,1985,social_security,183275000.0
+United States,1986,social_security,193631000.0
+United States,1987,social_security,200995000.0
+United States,1988,social_security,213916000.0
+United States,1989,social_security,227380000.0
+United States,1990,social_security,244135000.0
+United States,1991,social_security,264204000.0
+United States,1992,social_security,281776000.0
+United States,1993,social_security,297935000.0
+United States,1994,social_security,312161000.0
+United States,1995,social_security,327675000.0
+United States,1996,social_security,342005000.0
+United States,1997,social_security,356592000.0
+United States,1998,social_security,369182000.0
+United States,1999,social_security,379864000.0
+United States,2000,social_security,401393000.0
+United States,2001,social_security,425084000.0
+United States,2002,social_security,446909000.0
+United States,2003,social_security,463531000.0
+United States,2004,social_security,485512000.0
+United States,2005,social_security,512728000.0
+United States,2006,social_security,544096000.0
+United States,2007,social_security,575653000.0
+United States,2008,social_security,605542000.0
+United States,2009,social_security,664470000.0
+United States,2010,social_security,690174000.0
+United States,2011,social_security,713261000.0
+United States,2012,social_security,762139000.0
+United States,2013,social_security,799044000.0
+United States,2014,social_security,834640000.0
+United States,2015,social_security,871793000.0
+United States,2016,social_security,896472000.0
+United States,2017,social_security,926072000.0
+United States,2018,social_security,972412000.0
+United States,2019,social_security,1030743000.0
+United States,2020,social_security,1077928000.0
+United States,2021,social_security,1114600000.0
+United States,2022,social_security,1211508000.0
+United States,1969,medicare,6695000.0
+United States,1970,medicare,7254000.0
+United States,1971,medicare,8049000.0
+United States,1972,medicare,8836000.0
+United States,1973,medicare,10244000.0
+United States,1974,medicare,12726000.0
+United States,1975,medicare,15633000.0
+United States,1976,medicare,18795000.0
+United States,1977,medicare,22101000.0
+United States,1978,medicare,25543000.0
+United States,1979,medicare,29936000.0
+United States,1980,medicare,36201000.0
+United States,1981,medicare,43499000.0
+United States,1982,medicare,50927000.0
+United States,1983,medicare,57797000.0
+United States,1984,medicare,64748000.0
+United States,1985,medicare,69720000.0
+United States,1986,medicare,75269000.0
+United States,1987,medicare,81585000.0
+United States,1988,medicare,86289000.0
+United States,1989,medicare,98175000.0
+United States,1990,medicare,107638000.0
+United States,1991,medicare,117487000.0
+United States,1992,medicare,132596000.0
+United States,1993,medicare,146785000.0
+United States,1994,medicare,164423000.0
+United States,1995,medicare,181220000.0
+United States,1996,medicare,194868000.0
+United States,1997,medicare,206917000.0
+United States,1998,medicare,205558000.0
+United States,1999,medicare,208736000.0
+United States,2000,medicare,219117000.0
+United States,2001,medicare,242580000.0
+United States,2002,medicare,259736000.0
+United States,2003,medicare,276708000.0
+United States,2004,medicare,304359000.0
+United States,2005,medicare,332127000.0
+United States,2006,medicare,399107000.0
+United States,2007,medicare,428201000.0
+United States,2008,medicare,461613000.0
+United States,2009,medicare,492951000.0
+United States,2010,medicare,513390000.0
+United States,2011,medicare,535609000.0
+United States,2012,medicare,554746000.0
+United States,2013,medicare,572844000.0
+United States,2014,medicare,600007000.0
+United States,2015,medicare,634938000.0
+United States,2016,medicare,662109000.0
+United States,2017,medicare,691829000.0
+United States,2018,medicare,733569000.0
+United States,2019,medicare,787237000.0
+United States,2020,medicare,816782000.0
+United States,2021,medicare,874460000.0
+United States,2022,medicare,926088000.0
+United States,1969,medicaid,4634000.0
+United States,1970,medicaid,5600000.0
+United States,1971,medicaid,6969000.0
+United States,1972,medicaid,8514000.0
+United States,1973,medicaid,9999000.0
+United States,1974,medicaid,11827000.0
+United States,1975,medicaid,14686000.0
+United States,1976,medicaid,16362000.0
+United States,1977,medicaid,17874000.0
+United States,1978,medicaid,19979000.0
+United States,1979,medicaid,22581000.0
+United States,1980,medicaid,25659000.0
+United States,1981,medicaid,29980000.0
+United States,1982,medicaid,32592000.0
+United States,1983,medicaid,36514000.0
+United States,1984,medicaid,39438000.0
+United States,1985,medicaid,42859000.0
+United States,1986,medicaid,47062000.0
+United States,1987,medicaid,51388000.0
+United States,1988,medicaid,56769000.0
+United States,1989,medicaid,64976000.0
+United States,1990,medicaid,78176000.0
+United States,1991,medicaid,102116000.0
+United States,1992,medicaid,121786000.0
+United States,1993,medicaid,135145000.0
+United States,1994,medicaid,144886000.0
+United States,1995,medicaid,155007000.0
+United States,1996,medicaid,163602000.0
+United States,1997,medicaid,168291000.0
+United States,1998,medicaid,175278000.0
+United States,1999,medicaid,189252000.0
+United States,2000,medicaid,205021000.0
+United States,2001,medicaid,234643000.0
+United States,2002,medicaid,258543000.0
+United States,2003,medicaid,274017000.0
+United States,2004,medicaid,300137000.0
+United States,2005,medicaid,315189000.0
+United States,2006,medicaid,311162000.0
+United States,2007,medicaid,336816000.0
+United States,2008,medicaid,351731000.0
+United States,2009,medicaid,383831000.0
+United States,2010,medicaid,410957000.0
+United States,2011,medicaid,419794000.0
+United States,2012,medicaid,431433000.0
+United States,2013,medicaid,453637000.0
+United States,2014,medicaid,503083000.0
+United States,2015,medicaid,547528000.0
+United States,2016,medicaid,574219000.0
+United States,2017,medicaid,585321000.0
+United States,2018,medicaid,602041000.0
+United States,2019,medicaid,626832000.0
+United States,2020,medicaid,671054000.0
+United States,2021,medicaid,749686000.0
+United States,2022,medicaid,827323000.0
+Kentucky,1969,crop_receipts,397648.0
+Kentucky,1970,crop_receipts,412993.0
+Kentucky,1971,crop_receipts,394016.0
+Kentucky,1972,crop_receipts,486766.0
+Kentucky,1973,crop_receipts,585703.0
+Kentucky,1974,crop_receipts,884308.0
+Kentucky,1975,crop_receipts,765258.0
+Kentucky,1976,crop_receipts,914531.0
+Kentucky,1977,crop_receipts,986526.0
+Kentucky,1978,crop_receipts,1060282.0
+Kentucky,1979,crop_receipts,1101195.0
+Kentucky,1980,crop_receipts,1382101.0
+Kentucky,1981,crop_receipts,1432909.0
+Kentucky,1982,crop_receipts,1593211.0
+Kentucky,1983,crop_receipts,1181240.0
+Kentucky,1984,crop_receipts,1288529.0
+Kentucky,1985,crop_receipts,1469561.0
+Kentucky,1986,crop_receipts,1063471.0
+Kentucky,1987,crop_receipts,984439.0
+Kentucky,1988,crop_receipts,1047226.0
+Kentucky,1989,crop_receipts,1274805.0
+Kentucky,1990,crop_receipts,1402701.0
+Kentucky,1991,crop_receipts,1490442.0
+Kentucky,1992,crop_receipts,1547904.0
+Kentucky,1993,crop_receipts,1684034.0
+Kentucky,1994,crop_receipts,1531410.0
+Kentucky,1995,crop_receipts,1486921.0
+Kentucky,1996,crop_receipts,1808604.0
+Kentucky,1997,crop_receipts,1560212.0
+Kentucky,1998,crop_receipts,1596831.0
+Kentucky,1999,crop_receipts,1312214.0
+Kentucky,2000,crop_receipts,1275301.0
+Kentucky,2001,crop_receipts,1267550.0
+Kentucky,2002,crop_receipts,1192654.0
+Kentucky,2003,crop_receipts,1227994.0
+Kentucky,2004,crop_receipts,1405722.0
+Kentucky,2005,crop_receipts,1267953.0
+Kentucky,2006,crop_receipts,1367670.0
+Kentucky,2007,crop_receipts,1537398.0
+Kentucky,2008,crop_receipts,1705476.0
+Kentucky,2009,crop_receipts,1955223.0
+Kentucky,2010,crop_receipts,1901351.0
+Kentucky,2011,crop_receipts,2159563.0
+Kentucky,2012,crop_receipts,2432544.0
+Kentucky,2013,crop_receipts,2809597.0
+Kentucky,2014,crop_receipts,2837040.0
+Kentucky,2015,crop_receipts,2450676.0
+Kentucky,2016,crop_receipts,2498453.0
+Kentucky,2017,crop_receipts,2377055.0
+Kentucky,2018,crop_receipts,2499970.0
+Kentucky,2019,crop_receipts,2369626.0
+Kentucky,2020,crop_receipts,2448866.0
+Kentucky,2021,crop_receipts,3376102.0
+Kentucky,2022,crop_receipts,3950903.0
+Kentucky,1969,farm_earnings,427790.0
+Kentucky,1970,farm_earnings,393147.0
+Kentucky,1971,farm_earnings,407691.0
+Kentucky,1972,farm_earnings,506973.0
+Kentucky,1973,farm_earnings,579026.0
+Kentucky,1974,farm_earnings,665167.0
+Kentucky,1975,farm_earnings,482420.0
+Kentucky,1976,farm_earnings,557011.0
+Kentucky,1977,farm_earnings,682815.0
+Kentucky,1978,farm_earnings,604641.0
+Kentucky,1979,farm_earnings,678533.0
+Kentucky,1980,farm_earnings,560806.0
+Kentucky,1981,farm_earnings,938604.0
+Kentucky,1982,farm_earnings,902278.0
+Kentucky,1983,farm_earnings,231995.0
+Kentucky,1984,farm_earnings,1121264.0
+Kentucky,1985,farm_earnings,876321.0
+Kentucky,1986,farm_earnings,647983.0
+Kentucky,1987,farm_earnings,731456.0
+Kentucky,1988,farm_earnings,778473.0
+Kentucky,1989,farm_earnings,1141629.0
+Kentucky,1990,farm_earnings,1122759.0
+Kentucky,1991,farm_earnings,1123411.0
+Kentucky,1992,farm_earnings,1308617.0
+Kentucky,1993,farm_earnings,1114710.0
+Kentucky,1994,farm_earnings,1166405.0
+Kentucky,1995,farm_earnings,708446.0
+Kentucky,1996,farm_earnings,1137604.0
+Kentucky,1997,farm_earnings,1139193.0
+Kentucky,1998,farm_earnings,1011397.0
+Kentucky,1999,farm_earnings,783974.0
+Kentucky,2000,farm_earnings,1492633.0
+Kentucky,2001,farm_earnings,1082426.0
+Kentucky,2002,farm_earnings,677817.0
+Kentucky,2003,farm_earnings,704939.0
+Kentucky,2004,farm_earnings,1249041.0
+Kentucky,2005,farm_earnings,1550957.0
+Kentucky,2006,farm_earnings,1266653.0
+Kentucky,2007,farm_earnings,817336.0
+Kentucky,2008,farm_earnings,352434.0
+Kentucky,2009,farm_earnings,676663.0
+Kentucky,2010,farm_earnings,349408.0
+Kentucky,2011,farm_earnings,847580.0
+Kentucky,2012,farm_earnings,928041.0
+Kentucky,2013,farm_earnings,2671304.0
+Kentucky,2014,farm_earnings,1713430.0
+Kentucky,2015,farm_earnings,1402085.0
+Kentucky,2016,farm_earnings,878007.0
+Kentucky,2017,farm_earnings,1366331.0
+Kentucky,2018,farm_earnings,974785.0
+Kentucky,2019,farm_earnings,1299464.0
+Kentucky,2020,farm_earnings,1051163.0
+Kentucky,2021,farm_earnings,2010402.0
+Kentucky,2022,farm_earnings,2005095.0
+Owsley County,1969,crop_receipts,892.0
+Owsley County,1970,crop_receipts,1487.0
+Owsley County,1971,crop_receipts,1262.0
+Owsley County,1972,crop_receipts,1674.0
+Owsley County,1973,crop_receipts,1700.0
+Owsley County,1974,crop_receipts,1312.0
+Owsley County,1975,crop_receipts,1276.0
+Owsley County,1976,crop_receipts,1495.0
+Owsley County,1977,crop_receipts,1618.0
+Owsley County,1978,crop_receipts,1849.0
+Owsley County,1979,crop_receipts,2028.0
+Owsley County,1980,crop_receipts,2139.0
+Owsley County,1981,crop_receipts,2487.0
+Owsley County,1982,crop_receipts,3240.0
+Owsley County,1983,crop_receipts,2886.0
+Owsley County,1984,crop_receipts,2476.0
+Owsley County,1985,crop_receipts,2497.0
+Owsley County,1986,crop_receipts,1859.0
+Owsley County,1987,crop_receipts,1604.0
+Owsley County,1988,crop_receipts,1633.0
+Owsley County,1989,crop_receipts,1923.0
+Owsley County,1990,crop_receipts,2501.0
+Owsley County,1991,crop_receipts,2902.0
+Owsley County,1992,crop_receipts,3209.0
+Owsley County,1993,crop_receipts,3771.0
+Owsley County,1994,crop_receipts,3106.0
+Owsley County,1995,crop_receipts,2671.0
+Owsley County,1996,crop_receipts,3345.0
+Owsley County,1997,crop_receipts,2474.0
+Owsley County,1998,crop_receipts,3567.0
+Owsley County,1999,crop_receipts,2830.0
+Owsley County,2000,crop_receipts,2348.0
+Owsley County,2001,crop_receipts,1902.0
+Owsley County,2002,crop_receipts,1544.0
+Owsley County,2003,crop_receipts,1541.0
+Owsley County,2004,crop_receipts,1338.0
+Owsley County,2005,crop_receipts,817.0
+Owsley County,2006,crop_receipts,636.0
+Owsley County,2007,crop_receipts,886.0
+Owsley County,2008,crop_receipts,1294.0
+Owsley County,2009,crop_receipts,1496.0
+Owsley County,2010,crop_receipts,1122.0
+Owsley County,2011,crop_receipts,1063.0
+Owsley County,2012,crop_receipts,1202.0
+Owsley County,2013,crop_receipts,1332.0
+Owsley County,2014,crop_receipts,1246.0
+Owsley County,2015,crop_receipts,1177.0
+Owsley County,2016,crop_receipts,1105.0
+Owsley County,2017,crop_receipts,1028.0
+Owsley County,2018,crop_receipts,1075.0
+Owsley County,2019,crop_receipts,970.0
+Owsley County,2020,crop_receipts,1041.0
+Owsley County,2021,crop_receipts,1359.0
+Owsley County,2022,crop_receipts,1484.0
+Owsley County,1969,farm_earnings,656.0
+Owsley County,1970,farm_earnings,1285.0
+Owsley County,1971,farm_earnings,1239.0
+Owsley County,1972,farm_earnings,1776.0
+Owsley County,1973,farm_earnings,1478.0
+Owsley County,1974,farm_earnings,1327.0
+Owsley County,1975,farm_earnings,1247.0
+Owsley County,1976,farm_earnings,821.0
+Owsley County,1977,farm_earnings,671.0
+Owsley County,1978,farm_earnings,952.0
+Owsley County,1979,farm_earnings,1112.0
+Owsley County,1980,farm_earnings,1070.0
+Owsley County,1981,farm_earnings,2066.0
+Owsley County,1982,farm_earnings,2778.0
+Owsley County,1983,farm_earnings,702.0
+Owsley County,1984,farm_earnings,2064.0
+Owsley County,1985,farm_earnings,956.0
+Owsley County,1986,farm_earnings,118.0
+Owsley County,1987,farm_earnings,193.0
+Owsley County,1988,farm_earnings,360.0
+Owsley County,1989,farm_earnings,48.0
+Owsley County,1990,farm_earnings,689.0
+Owsley County,1991,farm_earnings,904.0
+Owsley County,1992,farm_earnings,1220.0
+Owsley County,1993,farm_earnings,1155.0
+Owsley County,1994,farm_earnings,1214.0
+Owsley County,1995,farm_earnings,171.0
+Owsley County,1996,farm_earnings,1208.0
+Owsley County,1997,farm_earnings,1257.0
+Owsley County,1998,farm_earnings,1014.0
+Owsley County,1999,farm_earnings,456.0
+Owsley County,2000,farm_earnings,1407.0
+Owsley County,2001,farm_earnings,316.0
+Owsley County,2002,farm_earnings,308.0
+Owsley County,2003,farm_earnings,-69.0
+Owsley County,2004,farm_earnings,154.0
+Owsley County,2005,farm_earnings,-492.0
+Owsley County,2006,farm_earnings,-712.0
+Owsley County,2007,farm_earnings,-1030.0
+Owsley County,2008,farm_earnings,-167.0
+Owsley County,2009,farm_earnings,100.0
+Owsley County,2010,farm_earnings,-337.0
+Owsley County,2011,farm_earnings,-377.0
+Owsley County,2012,farm_earnings,-161.0
+Owsley County,2013,farm_earnings,60.0
+Owsley County,2014,farm_earnings,-223.0
+Owsley County,2015,farm_earnings,-114.0
+Owsley County,2016,farm_earnings,-259.0
+Owsley County,2017,farm_earnings,-239.0
+Owsley County,2018,farm_earnings,-315.0
+Owsley County,2019,farm_earnings,-329.0
+Owsley County,2020,farm_earnings,-175.0
+Owsley County,2021,farm_earnings,70.0
+Owsley County,2022,farm_earnings,-277.0
+United States,1969,crop_receipts,19626073.0
+United States,1970,crop_receipts,21778599.0
+United States,1971,crop_receipts,21962511.0
+United States,1972,crop_receipts,26008792.0
+United States,1973,crop_receipts,42139498.0
+United States,1974,crop_receipts,51449694.0
+United States,1975,crop_receipts,45809652.0
+United States,1976,crop_receipts,48372701.0
+United States,1977,crop_receipts,45042407.0
+United States,1978,crop_receipts,53381037.0
+United States,1979,crop_receipts,63252519.0
+United States,1980,crop_receipts,71300536.0
+United States,1981,crop_receipts,69415061.0
+United States,1982,crop_receipts,63937933.0
+United States,1983,crop_receipts,67909783.0
+United States,1984,crop_receipts,70704853.0
+United States,1985,crop_receipts,64151236.0
+United States,1986,crop_receipts,63132542.0
+United States,1987,crop_receipts,68990986.0
+United States,1988,crop_receipts,78717034.0
+United States,1989,crop_receipts,80986237.0
+United States,1990,crop_receipts,81004809.0
+United States,1991,crop_receipts,82971436.0
+United States,1992,crop_receipts,84758957.0
+United States,1993,crop_receipts,89393326.0
+United States,1994,crop_receipts,90233955.0
+United States,1995,crop_receipts,104304704.0
+United States,1996,crop_receipts,105955479.0
+United States,1997,crop_receipts,109412866.0
+United States,1998,crop_receipts,100826053.0
+United States,1999,crop_receipts,93370577.0
+United States,2000,crop_receipts,96545499.0
+United States,2001,crop_receipts,93837604.0
+United States,2002,crop_receipts,100868700.0
+United States,2003,crop_receipts,108974805.0
+United States,2004,crop_receipts,115667330.0
+United States,2005,crop_receipts,115550182.0
+United States,2006,crop_receipts,122454592.0
+United States,2007,crop_receipts,150316081.0
+United States,2008,crop_receipts,174219101.0
+United States,2009,crop_receipts,171887143.0
+United States,2010,crop_receipts,180747202.0
+United States,2011,crop_receipts,201206318.0
+United States,2012,crop_receipts,231666042.0
+United States,2013,crop_receipts,220948381.0
+United States,2014,crop_receipts,211680561.0
+United States,2015,crop_receipts,187916477.0
+United States,2016,crop_receipts,195751270.0
+United States,2017,crop_receipts,194867589.0
+United States,2018,crop_receipts,194853083.0
+United States,2019,crop_receipts,191654369.0
+United States,2020,crop_receipts,199056690.0
+United States,2021,crop_receipts,240970081.0
+United States,2022,crop_receipts,285730689.0
+United States,1969,farm_earnings,17430000.0
+United States,1970,farm_earnings,17660000.0
+United States,1971,farm_earnings,18142000.0
+United States,1972,farm_earnings,21947000.0
+United States,1973,farm_earnings,34875000.0
+United States,1974,farm_earnings,30097000.0
+United States,1975,farm_earnings,29132000.0
+United States,1976,farm_earnings,25218000.0
+United States,1977,farm_earnings,24491000.0
+United States,1978,farm_earnings,28384000.0
+United States,1979,farm_earnings,30221000.0
+United States,1980,farm_earnings,20738000.0
+United States,1981,farm_earnings,27476000.0
+United States,1982,farm_earnings,24766000.0
+United States,1983,farm_earnings,17450000.0
+United States,1984,farm_earnings,32159000.0
+United States,1985,farm_earnings,32255000.0
+United States,1986,farm_earnings,33394000.0
+United States,1987,farm_earnings,39588000.0
+United States,1988,farm_earnings,39231000.0
+United States,1989,farm_earnings,46169000.0
+United States,1990,farm_earnings,47615000.0
+United States,1991,farm_earnings,42481000.0
+United States,1992,farm_earnings,50716000.0
+United States,1993,farm_earnings,47600000.0
+United States,1994,farm_earnings,51008000.0
+United States,1995,farm_earnings,39809000.0
+United States,1996,farm_earnings,55361000.0
+United States,1997,farm_earnings,51311000.0
+United States,1998,farm_earnings,48972000.0
+United States,1999,farm_earnings,49561000.0
+United States,2000,farm_earnings,52640000.0
+United States,2001,farm_earnings,55165000.0
+United States,2002,farm_earnings,43253000.0
+United States,2003,farm_earnings,59012000.0
+United States,2004,farm_earnings,75958000.0
+United States,2005,farm_earnings,71929000.0
+United States,2006,farm_earnings,55387000.0
+United States,2007,farm_earnings,67790000.0
+United States,2008,farm_earnings,70357000.0
+United States,2009,farm_earnings,58460000.0
+United States,2010,farm_earnings,68577000.0
+United States,2011,farm_earnings,94376000.0
+United States,2012,farm_earnings,93777000.0
+United States,2013,farm_earnings,125971000.0
+United States,2014,farm_earnings,106679000.0
+United States,2015,farm_earnings,89646000.0
+United States,2016,farm_earnings,71466000.0
+United States,2017,farm_earnings,77644000.0
+United States,2018,farm_earnings,66241000.0
+United States,2019,farm_earnings,68228000.0
+United States,2020,farm_earnings,80314000.0
+United States,2021,farm_earnings,108304000.0
+United States,2022,farm_earnings,114272000.0
