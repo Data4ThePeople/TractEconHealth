@@ -1,0 +1,21 @@
+source,area,measure,num,den,pct,moe_pts
+ACS 2020-2024,Pine Ridge (five tracts),uninsured_19_64_pct,5164.0,9276.0,55.671,5.16
+ACS 2020-2024,Pine Ridge (five tracts),medicaid_19_64_pct,1825.0,9276.0,19.674,3.62
+ACS 2020-2024,Pine Ridge (five tracts),uninsured_under19_pct,1777.0,6324.0,28.099,7.06
+ACS 2020-2024,Oglala Lakota County,uninsured_19_64_pct,4255.0,7293.0,58.344,4.7
+ACS 2020-2024,Oglala Lakota County,medicaid_19_64_pct,1433.0,7293.0,19.649,4.04
+ACS 2020-2024,Oglala Lakota County,uninsured_under19_pct,1595.0,4923.0,32.399,8.25
+ACS 2020-2024,South Dakota,uninsured_19_64_pct,62552.0,501032.0,12.485,0.39
+ACS 2020-2024,South Dakota,medicaid_19_64_pct,40059.0,501032.0,7.995,0.31
+ACS 2020-2024,South Dakota,uninsured_under19_pct,16821.0,230933.0,7.284,0.53
+ACS 2020-2024,United States,uninsured_19_64_pct,22998035.0,195795742.0,11.746,0.08
+ACS 2020-2024,United States,medicaid_19_64_pct,31000039.0,195795742.0,15.833,0.05
+ACS 2020-2024,United States,uninsured_under19_pct,4261298.0,77945312.0,5.467,0.05
+SD DSS Medicaid Report SFY 2024,Oglala Lakota County,medicaid_enrolled_all_ages_pct,7409.0,13434.0,55.2,
+SD DSS Medicaid Report SFY 2024,Bennett County,medicaid_enrolled_all_ages_pct,1339.0,3305.0,40.5,
+SD DSS Medicaid Report SFY 2024,Jackson County,medicaid_enrolled_all_ages_pct,964.0,2776.0,34.7,
+SD DSS Medicaid Report SFY 2024,South Dakota,medicaid_enrolled_all_ages_pct,,,14.0,
+SD DSS Medicaid Report SFY 2025,Oglala Lakota County,medicaid_enrolled_all_ages_pct,7998.0,13360.0,59.9,
+SD DSS Medicaid Report SFY 2025,Bennett County,medicaid_enrolled_all_ages_pct,1499.0,3289.0,45.6,
+SD DSS Medicaid Report SFY 2025,Jackson County,medicaid_enrolled_all_ages_pct,1045.0,2737.0,38.2,
+SD DSS Medicaid Report SFY 2025,South Dakota,medicaid_enrolled_all_ages_pct,,,16.0,
