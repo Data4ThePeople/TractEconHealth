@@ -135,3 +135,4 @@ None.
 - 2026-12-07: Eric accepted McDowell edits 16-17 (vacancy over time chart and method bullet); applied, tie-out 97/97; Step 1 closed.
 - 2026-12-07: Eric accepted photo edits 18-23 (not yet applied; he is mid-edit in POST.md). 2a confirmed by moving to 2b.
 - 2026-12-07: Eric accepted 24-33 (look-over, 65+, SNAP stores, work-rules paragraph restored); applied; tie-out 97/97.
+- 2026-12-07: Eric accepted 34-35 (mostly underground; Gary No. 2 sealed 1999); applied.
