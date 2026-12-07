@@ -43,7 +43,7 @@ Here is how Owsley County compares with the country today.
 ::: dropcap
 Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $23,900, 30% of the U.S. figure. Life expectancy is 72.4 years, 6.3 years shorter than for the country as a whole. In 2000, Owsley's median household income was the third lowest of 3,141 U.S. counties ([Census 2000, via the Census API](https://api.census.gov/data/2000/dec/sf3?get=NAME,P053001&for=county:*)).
 
-Owsley never had a big plant or a company town to lose. The county's agriculture council says it has no large manufacturing plants, and many people who live here drive 25 minutes or more to work ([Owsley County Agriculture Development Council, 2025, p. 1](https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf)). What shaped the money here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.
+Owsley never had a big plant or a company town to lose. The county's agriculture council says it has no large manufacturing plants, and many people who live here drive 25 minutes or more to work ([Owsley County Agriculture Development Council, 2025, p. 1](https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf)). What shaped the money here, for most of a century, were federal rules. first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.
 
 The map below shows the county and its neighbors. Its two census tracts make up the whole county.
 
@@ -76,7 +76,7 @@ Tobacco was on most farms, but farming was never most of the county's income. In
 
 So where did the rest of the money come from? A growing part of it came from federal payments to people.
 
-## A county paid from outside
+## Payments to people grow
 
 ::: spacer 5px
 
@@ -108,8 +108,6 @@ Kentucky expanded Medicaid in 2014 ([KFF](https://www.kff.org/medicaid/issue-bri
 ![Line chart titled "Since 2014, Medicaid has paid more than all work located in Owsley earns." Owsley County, in dollars of each year. Earnings from all work located in the county: $12.8 million in 1990, $30.1 million in 2014 and $39.8 million in 2022. Medicaid payments for residents' care: $4.4 million in 1990, $32.4 million in 2014 and $56.5 million in 2022. A dotted line marks 2014, when Medicaid expanded.](images/06-medicaid-earnings.png)
 *Dollars are not adjusted for inflation. Earnings include wages, benefits and business owners' income from work located in the county, wherever the worker lives.*
 
-Health in Owsley is poor by several measures, as the table at the top shows. From 1980 to 2014, Owsley's death rate from lung cancer rose 99.7%, the largest increase of any U.S. county. In 2014, Owsley had the highest lung cancer death rate for women of any county ([Mokdad et al., JAMA, 2017](https://jamanetwork.com/journals/jama/fullarticle/2598772)). The National Cancer Institute notes that rates in small counties are unstable ([NCI Cancer Currents, 2017](https://www.cancer.gov/news-events/cancer-currents-blog/2017/cancer-death-disparities)).
-
 Today, 57% of Owsley adults ages 19 to 64 are on Medicaid or other public coverage based on income. In Kentucky the figure is 24%, and in the U.S. 16%. Only 8% of Owsley adults in that age range have no health insurance, about the same as Kentucky ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The chart below shows those shares, along with the share of adults ages 25 to 54 who have a job.
 
 ![Bar chart titled "More than half of Owsley's working-age adults are on Medicaid." 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.](images/07-coverage.png)
@@ -131,7 +129,7 @@ A federal law passed in 2025 requires states to tie Medicaid expansion coverage 
 
 In Owsley, 57% of adults ages 25 to 54 had a job in 2020-2024, compared with 76% in Kentucky ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). We do not know how many adults here without a job would qualify for an exemption.
 
-Past rounds show that people can lose coverage even when they qualify. In 2018, Arkansas required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)). A study found that more than 95% of the people the rule targeted already met it or should have been exempt ([Sommers et al., New England Journal of Medicine, 2019](https://www.nejm.org/doi/full/10.1056/NEJMsr1901772)).
+Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)). A study found that more than 95% of the people the rule targeted already met it or should have been exempt ([Sommers et al., New England Journal of Medicine, 2019](https://www.nejm.org/doi/full/10.1056/NEJMsr1901772)).
 
 For most of a century, a federal rule set what Owsley's farms could grow. Today, the largest single source of money for residents' care is Medicaid, and its rules change on Jan. 1, 2027.
 
