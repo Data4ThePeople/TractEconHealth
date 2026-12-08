@@ -121,7 +121,7 @@ chk("ICT 2025 not accepted", "have informed the United States since 1980" in vf,
 import geopandas as gpd
 ai = gpd.read_file(f"zip://{R / 'tl_2024_us_aiannh.zip'}"); pl = gpd.read_file(f"zip://{R / 'cb_2020_46_place_500k.zip'}").to_crs(5070)
 d = pl[pl.NAME == "Pine Ridge"].geometry.iloc[0].centroid.distance(pl[pl.NAME == "Rapid City"].geometry.iloc[0].centroid) / 1609.344
-chk("Pine Ridge to Rapid City miles", d, "about 80 miles from the village of Pine Ridge")
+chk("Pine Ridge to Rapid City miles", d, "about 80 miles to the northwest")
 
 import pandas as pd
 out = pd.DataFrame(rows); out.to_csv(ROOT / "analysis/spotlight/tieout_pineridge.csv", index=False)
