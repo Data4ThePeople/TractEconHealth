@@ -51,7 +51,7 @@ The map below shows where the four tracts sit in Phillips County.
 
 ::: spacer 5px
 
-Like most Delta counties, Phillips County grew cotton. After the Civil War, many freed slaves became tenant farmers and sharecroppers ([Encyclopedia of Arkansas, "Phillips County"](https://encyclopediaofarkansas.net/entries/phillips-county-797/)). A sharecropper farmed a landowner's land and paid with a share of the crop.
+Like most Delta counties, Phillips County grew cotton. After the Civil War, many freed slaves became tenant farmers and sharecroppers ([Encyclopedia of Arkansas, "Phillips County"](https://encyclopediaofarkansas.net/entries/phillips-county-797/)). A sharecropper did the work on a landowner's land, and the landowner supplied the equipment and supplies. At harvest, the sharecropper usually got half the crop and the landowner kept the rest ([Encyclopedia of Arkansas, "Sharecropping and Tenant Farming"](https://encyclopediaofarkansas.net/entries/sharecropping-and-tenant-farming-2103/)).
 
 In 1900, 79% of Phillips County's people were Black, and 83% of its farms were run by Black farmers. But only 15% of those Black farmers owned any of the land they worked, compared with 55% of white farmers ([U.S. Census of Agriculture, via IPUMS NHGIS](https://www.nhgis.org/)).
 
