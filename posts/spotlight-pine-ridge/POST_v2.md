@@ -78,7 +78,7 @@ On May 27, 1910, Congress opened unallotted Pine Ridge land in Bennett County to
 
 Starting in 1942, the military took 341,726 acres of the reservation for an aerial gunnery range, and 125 families were moved off their farms and ranches ([National Park Service](https://www.nps.gov/articles/000/aerial-gunnery-range.htm)). In 1968 Congress returned 202,357 acres to the Oglala Lakota Nation and placed 136,882 acres in Badlands National Monument ([Meadows, American Indian magazine, Smithsonian, 2023](https://www.americanindianmagazine.org/story/Badlands-bombing-range); [16 U.S.C. 441m](https://www.law.cornell.edu/uscode/text/16/441m)). Those two figures add up to less than the land taken, and the sources we read do not explain the gap. Part of Badlands National Park lies inside the reservation today, as the first map shows.
 
-In 1980, the U.S. Supreme Court held that the 1877 act was a taking of tribal property that required payment. It upheld an award of $17.1 million plus 5% yearly interest from 1877 ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)).
+In 1980, the U.S. Supreme Court held that the 1877 act was a taking of tribal property that required payment. It upheld an award of $17.1 million plus 5% yearly interest from 1877 ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)). The Sioux nations have not taken the money. "The Sioux never wanted the money because the land was never for sale," PBS NewsHour reported in 2011, when the fund was worth more than $1 billion ([PBS NewsHour, 2011](https://www.pbs.org/newshour/show/why-the-sioux-are-refusing-1-3-billion); [ICT, 2025](https://ictnews.org/news/black-hills-still-not-for-sale-oglala-sioux-tribe-rejects-foia-request-to-unseal-value)).
 
 That leaves a question the record above does not answer: what does the land that is left do for the people who live on it?
 
@@ -95,7 +95,7 @@ Native-run farms held 85% of the reservation acres in farms. But they made 39% o
 
 Part of the gap comes from where the farms are. Native-run farms had 84% of their land on the reservation. Other farms had 38% of theirs on it, so much of their land, and some of their sales, are off the reservation. Even so, other farms sold about $94 for every acre they farmed, on and off the reservation, while Native-run farms sold about $24 ([USDA, 2022 Census of Agriculture](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv)). The census does not say who holds the leases on tribal and individual trust land, or how much lease money reaches Lakota landowners.
 
-Native-run farms paid $1.2 million for hired farm labor in 2022. In a place of about 17,300 people, the land that is left provides little paid work. That shapes who stays.
+Native-run farms paid $1.2 million for hired farm labor in 2022, in a place of about 17,300 people.
 
 ## People stay, and people leave
 
@@ -128,7 +128,7 @@ Medicaid fills part of the gap. South Dakota's Medicaid agency says, "While Indi
 ![Two bar charts titled "The survey counts most adults here as uninsured. State records show most residents on Medicaid." Left: adults 19 to 64 the Census Bureau's survey counts as uninsured, 2020-2024: Pine Ridge 56%, South Dakota 12%, United States 12%. Right: people of all ages enrolled in South Dakota Medicaid in an average month: Oglala Lakota County 55% in July 2023 to June 2024 and 60% in July 2024 to June 2025; South Dakota 14% and 16%.](images/06-coverage.png)
 *The two measures cover different people and years. The survey counts people with only Indian Health Service care as uninsured.*
 
-The 2025 federal law that adds work requirements for some adults on Medicaid does not apply to people who are Indians under federal health law. It lists them among those excluded from the requirement ([Public Law 119-21, section 71119](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). The same law exempts them from new food stamp work rules (section 10102). So the work requirement the [Flint post](https://www.data4thepeople.com/p/spotlight-north-flint) describes does not apply to adults here who are Indians under federal law.
+The 2025 federal law that adds work requirements for some adults on Medicaid does not apply to people who are Indians under federal health law. It lists them among those excluded from the requirement ([Public Law 119-21, section 71119](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). The same law exempts them from new SNAP work rules (section 10102). So the work requirement the [Flint post](https://www.data4thepeople.com/p/spotlight-north-flint) describes does not apply to adults here who are Indians under federal law.
 
 Coverage on paper is not the same as health. The last part of the record is the one the treaty's second promise was meant to change.
 
@@ -147,7 +147,7 @@ The timing of low funding lines up with the gap in life expectancy, but neither 
 
 ::: spacer 5px
 
-Parts of the record have been contested and partly answered. The Supreme Court found in 1980 that the Black Hills taking required payment. Congress returned most of the gunnery range land in 1968. South Dakota expanded Medicaid in 2023, and most people in the county are now enrolled. The land base is still a fraction of what the 1868 treaty set apart, and the gap in life expectancy has not closed.
+Parts of the record have been contested and partly answered. The Supreme Court found in 1980 that the Black Hills taking required payment, and the tribes have not taken the money. Congress returned most of the gunnery range land in 1968. South Dakota expanded Medicaid in 2023, and most people in the county are now enrolled. The land base is still a fraction of what the 1868 treaty set apart, and the gap in life expectancy has not closed.
 
 ::: divider
 

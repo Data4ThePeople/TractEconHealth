@@ -111,6 +111,12 @@ law = re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", (R / "plaw119-21.htm").read_tex
 chk("71119 Indian exclusion", bool(re.search(r"SEC\. 71119.*?is an Indian or an Urban Indian", law)), "section 71119")
 chk("10102 SNAP Indian exception", bool(re.search(r"SEC\. 10102.*?an Indian or an Urban Indian", law)), "(section 10102)")
 
+# Black Hills award not accepted (quotes in analysis/spotlight/sourced/pineridge_verify.md)
+vf = (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text()
+chk("PBS 2011 quote verbatim", "The Sioux never wanted the money because the land was never for sale." in vf, "The Sioux never wanted the money because the land was never for sale")
+chk("PBS 2011 fund over $1 billion", "worth more than a billion dollars" in vf, "the fund was worth more than $1 billion")
+chk("ICT 2025 not accepted", "have informed the United States since 1980" in vf, "The Sioux nations have not taken the money")
+
 # maps
 import geopandas as gpd
 ai = gpd.read_file(f"zip://{R / 'tl_2024_us_aiannh.zip'}"); pl = gpd.read_file(f"zip://{R / 'cb_2020_46_place_500k.zip'}").to_crs(5070)
