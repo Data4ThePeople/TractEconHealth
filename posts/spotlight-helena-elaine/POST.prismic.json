@@ -414,11 +414,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Violence followed over the next days. On October 1, Phillips County officials sent three telegrams to Gov. Charles Brough asking for U.S. troops. Brough got permission from the U.S. Department of War to send more than 500 soldiers from Camp Pike, near Little Rock. They arrived on the morning of October 2. In the words of the Encyclopedia of Arkansas, \"estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost their lives\" (Encyclopedia of Arkansas).",
+            "text": "Violence followed over the next days. On October 1, Phillips County officials sent three telegrams to Gov. Charles Brough asking for U.S. troops. Brough got permission from the U.S. War Department to send more than 500 soldiers from Camp Pike, near Little Rock. They arrived on the morning of October 2. In the words of the Encyclopedia of Arkansas, \"estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost their lives\" (Encyclopedia of Arkansas).",
             "spans": [
               {
-                "start": 484,
-                "end": 508,
+                "start": 481,
+                "end": 505,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -687,33 +687,6 @@
       "primary": {
         "paragraph_text": [
           {
-            "type": "paragraph",
-            "text": "After World War II, cotton farming changed in ways that needed far fewer workers.",
-            "spans": [],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "spacer",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "spacer_value": "20px"
-      }
-    },
-    {
-      "slice_type": "paragarph_text",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "paragraph_text": [
-          {
             "type": "heading2",
             "text": "Cotton needed fewer hands",
             "spans": [],
@@ -742,11 +715,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "After World War II, demand for cotton fell as synthetic fabrics spread, and soybeans replaced cotton in many fields (Encyclopedia of Arkansas, \"Phillips County\"). Machines also took over the cotton harvest. The first mechanical cotton pickers were made for sale in 1949, and by the late 1960s machines harvested nearly the whole crop. Historian Donald Holley found that farm workers left first, pulled by higher wages in factories, and machines followed. In his study, machines accounted for less than 40% of the drop in hand picking (Donald Holley, \"Mechanical Cotton Picker,\" EH.Net Encyclopedia).",
+            "text": "After World War II, cotton farming changed in ways that needed far fewer workers. Demand for cotton fell as synthetic fabrics spread, and soybeans replaced cotton in many fields (Encyclopedia of Arkansas, \"Phillips County\"). Machines also took over the cotton harvest. The first mechanical cotton pickers were made for sale in 1949, and by the late 1960s machines harvested nearly the whole crop. Historian Donald Holley found that farm workers left first, pulled by higher wages in factories, and machines followed. In his study, machines accounted for less than 40% of the drop in hand picking (Donald Holley, \"Mechanical Cotton Picker,\" EH.Net Encyclopedia).",
             "spans": [
               {
-                "start": 117,
-                "end": 160,
+                "start": 179,
+                "end": 222,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -755,8 +728,8 @@
                 }
               },
               {
-                "start": 535,
-                "end": 597,
+                "start": 597,
+                "end": 659,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1420,7 +1393,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. In 2002, the Arkansas Supreme Court ruled that the state's school funding system was unconstitutional. In response, lawmakers passed a law that made districts with fewer than 350 students merge with others (Encyclopedia of Arkansas, \"School Consolidation\"), and later gave schools more money (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). Lake View had 164 students in the fall of 2003 (Common Core of Data). \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\").",
+            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. In 2002, the Arkansas Supreme Court ruled that the state's school funding system was unconstitutional. In response, lawmakers passed a law that made districts with fewer than 350 students merge with others (Encyclopedia of Arkansas, \"School Consolidation\"), and later gave schools more money (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). Lake View had 164 students in the fall of 2003 (Common Core of Data). \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\"). Lake View's two schools were listed under Barton-Lexa for one more school year and then dropped out of federal school records. Today the district's schools are in Barton, about 11 miles by road from Lake View (Common Core of Data; OpenStreetMap route).",
             "spans": [
               {
                 "start": 394,
@@ -1469,6 +1442,26 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://en.wikipedia.org/wiki/Lake_View_School_District",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1107,
+                "end": 1126,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://nces.ed.gov/ccd/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1128,
+                "end": 1147,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.4152%2C-90.8022%3B34.5523%2C-90.7674",
                   "target": "_blank"
                 }
               }
@@ -2106,7 +2099,7 @@
           },
           {
             "type": "paragraph",
-            "text": "The state says this time will be different. In 2018, people could report their hours only online, and many did not get or understand the notices (Georgetown University Center for Children and Families, 2018; KFF, 2018). This time, the Arkansas Department of Human Services says it will first check wage records, SNAP records and other data. People it cannot confirm get a notice and a call. They can report online, by phone or in person, and can mail or drop off proof at a local DHS office (Arkansas DHS, ARHOME FAQ; Arkansas DHS, ARHOME requirement). In September, during the trial run, state records listed nearly 68,500 people as not meeting the rule, which KATV reported was not a final decision (KATV, Nov. 10, 2026). Arkansas Advocates for Children and Families, a nonprofit, says most of the people who lost coverage in 2018 were still eligible (AACF, May 19, 2026). The state held five town halls on the new rule, in Little Rock, Jonesboro, Fort Smith, Crossett and Hope. None was in Phillips County (Arkansas DHS). [look for any evidence or articles on how they are preparing to help Medicaid recipients navigate the new recertification challenges. how will they not repeat the same mistake from just a few years ago? i you cannt find anything, say it.]",
+            "text": "The state says this time will be different. In 2018, people could report their hours only online, and many did not get or understand the notices (Georgetown University Center for Children and Families, 2018; KFF, 2018). This time, the Arkansas Department of Human Services says it will first check wage records, SNAP records and other data. People it cannot confirm get a notice and a call. They can report online, by phone or in person, and can mail or drop off proof at a local DHS office (Arkansas DHS, ARHOME FAQ; Arkansas DHS, ARHOME requirement). In September, during the trial run, state records listed nearly 68,500 people as not meeting the rule, which KATV reported was not a final decision (KATV, Nov. 10, 2026). Arkansas Advocates for Children and Families, a nonprofit, says most of the people who lost coverage in 2018 were still eligible (AACF, May 19, 2026). The state held five town halls on the new rule, in Little Rock, Jonesboro, Fort Smith, Crossett and Hope. None were in Phillips County (Arkansas DHS).",
             "spans": [
               {
                 "start": 146,
@@ -2169,8 +2162,8 @@
                 }
               },
               {
-                "start": 1010,
-                "end": 1022,
+                "start": 1011,
+                "end": 1023,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",

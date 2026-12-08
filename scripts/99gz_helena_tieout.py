@@ -292,6 +292,11 @@ with _zf.ZipFile(RAW / "snap/snap-zip-fy69tocurrent-11.zip") as z:
 check("Arkansas SNAP Jul 2025 to Aug 2026 drop %", 100 * (1 - a26 / a25), 10, "fell another 10% from July 2025 to August 2026")
 rt = json.loads((RAW / "access_helena/osrm_route.json").read_text())["routes"][0]
 check("road miles Elaine to Marvell", rt["distance"] / 1609.344, 25, "about 25 miles by road from Elaine", 1)
+check("road miles Lake View to Barton", json.loads((RAW / "access_helena/osrm_route_lakeview_barton.json").read_text())["routes"][0]["distance"] / 1609.344, 11, "about 11 miles by road from Lake View", 1)
+lvs = {y: [(s["leaid"], (s.get("enrollment") or 0) > 0, s.get("school_status")) for s in json.loads((RAW / f"ccd/schools_ar_{y}.json").read_text()) if s["ncessch"][-4:] in ("1360", "1361") and s["leaid"] in ("0507650", "0502730")] for y in (2004, 2005, 2006)}
+check("Lake View schools: students under Barton-Lexa fall 2004, closed (status 2) 2005, gone 2006",
+      lvs[2004] == [("0502730", True, 5)] * 2 and lvs[2005] == [("0502730", False, 2)] * 2 and lvs[2006] == [], True, "reported students under Barton-Lexa for one more school year, 2004-05, and were listed as closed the next year")
+check("Barton-Lexa schools in Barton 2023", sorted({s.get("city_location") for s in json.loads((RAW / "ccd/schools_ar_2023.json").read_text()) if s["leaid"] == "0502730"}) == ["BARTON"], True, "the district's schools are in Barton")
 def b25044(geo):
     j = requests.get("https://api.census.gov/data/2024/acs/acs5", params={"get": "NAME,B25044_001E,B25044_003E,B25044_010E", **geo, "key": KEY}, timeout=60).json()
     r = j[1]; return 100 * (int(r[2]) + int(r[3])) / int(r[1])

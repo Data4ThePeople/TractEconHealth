@@ -4,7 +4,10 @@ schools, and the share of households with no vehicle.
 1. Road distance: OSRM car route on OpenStreetMap data (router.project-osrm.org), from the former Lucilia Wood Elementary
    School in Elaine (CCD 2008 location, 34.3029, -90.8535) to Marvell-Elaine High School (CCD 2023 location, 34.561539,
    -90.915938). The same route can be opened at openstreetmap.org/directions (engine fossgis_osrm_car). Straight-line
-   distance printed for comparison.
+   distance printed for comparison. Same method for Lake View: from the Lake View schools (CCD 2003 location, 34.415211,
+   -90.80224, about 0.7 miles from the Census place centroid of Lake View) to Barton Elementary and High School (CCD 2023
+   location, 34.552303, -90.76741), the Barton-Lexa district's schools today (district 0502730, now named Barton School
+   District). Lake View's two schools report students under Barton-Lexa in fall 2004 and are listed as closed in 2005.
 2. No vehicle: ACS 2020-2024 5-year table B25044 (tenure by vehicles available): owner households with no vehicle
    (B25044_003) plus renter households with no vehicle (B25044_010), over all occupied households (B25044_001), for
    tract 05107480600 (the tract around Elaine), Elaine city, Phillips County and the U.S. Margin of error for the share
@@ -30,6 +33,11 @@ if not f.exists():
     import subprocess; subprocess.run(["curl", "-sS", "-o", str(f), u], check=True)  # requests fails the TLS handshake here (LibreSSL)
 rt = json.loads(f.read_text())["routes"][0]
 add("road_miles_elaine_marvell", round(rt["distance"] / 1609.344, 1), note="OSRM car route, OpenStreetMap")
+f2 = D / "osrm_route_lakeview_barton.json"
+if not f2.exists():
+    u = "https://router.project-osrm.org/route/v1/driving/-90.80224,34.415211;-90.76741,34.552303?overview=false"
+    import subprocess; subprocess.run(["curl", "-sS", "-o", str(f2), u], check=True)
+add("road_miles_lakeview_barton", round(json.loads(f2.read_text())["routes"][0]["distance"] / 1609.344, 1), note="OSRM car route, OpenStreetMap")
 a, b, c, d = map(math.radians, (*ELAINE, *MARVELL))
 add("straight_miles_elaine_marvell", round(3958.8 * 2 * math.asin(math.sqrt(math.sin((c - a) / 2) ** 2 + math.cos(a) * math.cos(c) * math.sin((d - b) / 2) ** 2)), 1))
 
