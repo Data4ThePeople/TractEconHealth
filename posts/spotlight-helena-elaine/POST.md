@@ -198,14 +198,6 @@ Arkansas has tried a Medicaid work requirement before. In June 2018, it became t
 
 Now a federal law, the One Big Beautiful Bill Act, requires states that expanded Medicaid to set up work requirements by January 1, 2027. Arkansas began a trial run on July 1, 2026. Starting January 1, 2027, adults ages 19 to 64 in the state's Medicaid expansion who are not exempt must work, volunteer or go to school at least 80 hours a month. Those who do not will have 30 days to show they meet the rule before their coverage is suspended ([Office of the Governor of Arkansas, June 26, 2026](https://governor.arkansas.gov/news_post/welfare-to-work-requirement-rollout-begins-july-1/)).
 
-## [Eric's opinion section: heading]
-
-::: spacer 5px
-
-Note: This section switches to my opinion.
-
-[Eric's opinion section]
-
 ::: divider
 
 ## How we built this
