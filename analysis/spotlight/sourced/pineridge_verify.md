@@ -24,3 +24,17 @@
 - "The Commission determined that the fair market value of the Black Hills as of February 28, 1877, was $17.1 million. In addition, the United States was held liable for gold removed by trespassing prospectors prior to that date, with a fair market value in the ground of $450,000."
 - "the court held that the Sioux were entitled to an award of interest on the principal sum of $17.1 million (the fair market value of the Black Hills as of 1877), dating from 1877."
 - "The court thus held that the Sioux were entitled to an award of interest, at the annual rate of 5%, on the principal sum of $17.1 million, dating from 1877."
+
+## Why the tribes have not taken the award (read 2026-12-08)
+
+PBS NewsHour, Aug. 24, 2011 (https://www.pbs.org/newshour/show/why-the-sioux-are-refusing-1-3-billion):
+- "The Black Hills are very important to the Sioux Indian tribes because they are the spiritual center of the Sioux people." (Mario Gonzalez, attorney)
+- "the tribes must have some of their ancestral lands returned to them." (Gonzalez; sentence continues)
+- "We accept the money, then we don't have the treaty obligations that the federal government has with us" (Theresa Two Bulls; sentence continues)
+- "some of the poorest people in the country have thus far remained steadfast in their opposition to taking it." (narration)
+
+ICT, April 30, 2025 (https://ictnews.org/news/black-hills-still-not-for-sale-oglala-sioux-tribe-rejects-foia-request-to-unseal-value):
+- "We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation." (Oglala Sioux Tribe President Frank Star Comes Out)
+- "the Oglala Nation never agreed to any settlement of the Black Hills Claim" (narration; sentence continues)
+- "to find innovative ways to resolve the Sioux land claims without having to sell out our homelands" (Star Comes Out)
+- Neither page says as a legal finding that accepting the award would end the land claim.
