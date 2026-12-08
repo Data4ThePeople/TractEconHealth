@@ -8,7 +8,7 @@ time:
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-pine-ridge-hero-1680x1080.png
-hero_alt:
+hero_alt: "Black-and-white photo from November 1940 of the Pine Ridge area in southwestern South Dakota. Snow covers rolling grassland. Rows of pine trees run along the hills in the distance, and a line of bare trees follows a creek in the foreground, under a wide sky with thin clouds. Photo by John Vachon for the Farm Security Administration."
 meta_title:
 description:
 keywords:
@@ -46,7 +46,7 @@ Most other places in this series lost something they once had: a plant, a payrol
 
 The map below shows where the five tracts sit on the reservation.
 
-![Map titled "The five tracts cover most of the Pine Ridge Reservation." It shows the reservation in southwestern South Dakota, outlined with a dashed line, along the Nebraska border. The five census tracts in this story are shaded pink and fill nearly all of it; one small tract near Allen is left out. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park sits along the northern edge, and part of it lies inside the reservation. Rapid City is to the northwest, about 80 miles from the village of Pine Ridge. An inset shows the reservation's place in South Dakota.](images/00b-locator.png)
+![Map titled "The five tracts cover most of the Pine Ridge Reservation." The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded pink, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City is about 80 miles to the northwest.](images/00b-locator.png)
 *Census Bureau 2020 tracts and places, 2024 reservation boundary, roads and landmarks.*
 
 ## Two promises in 1868
@@ -69,7 +69,7 @@ On Feb. 28, 1877, Congress took the Black Hills, about 7.5 million acres. The ag
 
 On March 2, 1889, another act of Congress returned about half of the remaining reservation to the public domain and carved six separate reservations out of the rest. Pine Ridge was one of them ([Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html)). The maps below show the 1868 reservation, what the 1877 and 1889 acts took and opened, and the Pine Ridge Reservation today.
 
-![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation, shaded blue, covering what is now western South Dakota from the Missouri River to the Wyoming line, and reaching into North Dakota. Middle: the Black Hills and land to the west, taken in 1877, and a wide band through the middle opened to settlement in 1889, both in yellow; six separate reservations made in 1889 in blue. Right: the Pine Ridge Reservation today, in pink, a small part of the original area along the Nebraska border.](images/01c-land-base.png)
+![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in yellow; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in pink, a small part of the original area.](images/01c-land-base.png)
 *Royce, Indian Land Cessions in the United States (1899), digitized by the U.S. Forest Service; Census Bureau 2024 boundary.*
 
 On Dec. 29, 1890, soldiers of the Seventh Cavalry killed Lakota people camped at Wounded Knee Creek, inside one of today's tracts in this story. More than 250 Lakota were killed, and possibly up to 300. Twenty-five soldiers died ([Encyclopedia of the Great Plains, University of Nebraska-Lincoln](http://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056)).
@@ -100,6 +100,9 @@ Native-run farms paid $1.2 million for hired farm labor in 2022, in a place of a
 ## People stay, and people leave
 
 ::: spacer 5px
+
+![Black-and-white photo from November 1940 of a wooden boardwalk in the village of Pine Ridge, South Dakota. The boards run past a fence, bare shrubs and an old frame building with snow on its roof. At the far end, two people stand near a parked car, under an arched sign for "The Evans Store," with a Standard Service gas station sign and a Coca-Cola sign beyond.](images/03b-boardwalk-1940.jpg)
+*The village of Pine Ridge, November 1940. John Vachon, Farm Security Administration, Library of Congress.*
 
 From 1952 to 1973, under the federal relocation program, an estimated 100,000 Native Americans moved from reservations to cities such as Chicago, Los Angeles, Denver and Seattle. By the late 1990s, Rapid City had 10,000 to 12,000 Native residents, mainly Lakota ([Fixico, Encyclopedia of the Great Plains](https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.122.html)).
 
@@ -160,4 +163,5 @@ Parts of the record have been contested and partly answered. The Supreme Court f
 - **Farms.** [USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv). "Native-run" means farms with at least one American Indian or Alaska Native producer. Sales and total acres cover each farm's whole operation; "reservation acres in farms" is the part on the reservation. Sales per acre divide sales by all land in farms.
 - **People.** County census counts from 1920 to 1990 are from the [Census Bureau's county file, as copied by NBER](https://data.nber.org/census/population/cencounts/cencounts.csv), and 2000 to 2020 from the Census API. Births, deaths and moves are from the Census Bureau's county population estimates, Vintages 2009 (2001-2009), 2020 (2011-2020) and 2024 (2021-2024), for Shannon County (FIPS 46113) and Oglala Lakota County (46102). Each year runs July to June. Each set of estimates is reported as published; they are not adjusted to each other.
 - **Coverage.** Uninsured adults ages 19 to 64 are from the [American Community Survey](https://www.census.gov/programs-surveys/acs) 2020-2024, table B27010, with counts summed across the five tracts. Medicaid enrollment is the average monthly count by county in South Dakota's [Medicaid Reports](https://dss.sd.gov/docs/medicaid/reports/2025_Medicaid_Report.pdf) for the state fiscal years ending June 2024 and June 2025, over the Census Bureau's county estimate.
+- **Photos.** Both by John Vachon for the Farm Security Administration, November 1940, from the Library of Congress, with no known restrictions on publication, as each item's record states: the hero, ["The Pine Ridge area. Southwest South Dakota"](https://www.loc.gov/pictures/item/2017811356/), and ["Boardwalk. Pine Ridge, South Dakota"](https://www.loc.gov/pictures/item/2017746443/). Both cropped.
 - **The table at the top.** Rates are computed from counts summed across the five tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are [CDC PLACES](https://www.cdc.gov/places/) model estimates for adults, weighted by each tract's adult population. Life expectancy is for all of Oglala Lakota County, 2021-2023, from [County Health Rankings](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation), with the U.S. figure from the same source. Tract estimates from the [U.S. Small-Area Life Expectancy Estimates Project](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html) cover only about 21% of the people here, so we do not use them. Survey estimates for small areas here carry wide margins of error; the uninsured share for the five tracts is 56%, plus or minus about 5 points.
