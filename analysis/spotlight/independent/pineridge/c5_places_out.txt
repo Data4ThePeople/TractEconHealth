@@ -1,0 +1,33 @@
+tract year(s): ['2022', '2023'] release cwsq-ngmh 2025
+GHLTH: five tracts crude weighted 39.62% (n=5) {'46007941200': '39.9', '46071941200': '35.7', '46102941000': '34.0', '46102941100': '45.8', '46102941200': '42.8'} | all counties CrdPrv weighted 19.45% (n=2958)
+GHLTH: five tracts crude weighted 39.62% (n=5) {'46007941200': '39.9', '46071941200': '35.7', '46102941000': '34.0', '46102941100': '45.8', '46102941200': '42.8'} | all counties AgeAdjPrv weighted 18.65% (n=2958)
+DIABETES: five tracts crude weighted 21.57% (n=5) {'46007941200': '22.7', '46071941200': '20.1', '46102941000': '19.3', '46102941100': '23.6', '46102941200': '23.0'} | all counties CrdPrv weighted 12.02% (n=2958)
+DIABETES: five tracts crude weighted 21.57% (n=5) {'46007941200': '22.7', '46071941200': '20.1', '46102941000': '19.3', '46102941100': '23.6', '46102941200': '23.0'} | all counties AgeAdjPrv weighted 10.46% (n=2958)
+BPHIGH: five tracts crude weighted 39.51% (n=5) {'46007941200': '43.1', '46071941200': '39.6', '46102941000': '36.8', '46102941100': '40.8', '46102941200': '40.5'} | all counties CrdPrv weighted 34.38% (n=2958)
+BPHIGH: five tracts crude weighted 39.51% (n=5) {'46007941200': '43.1', '46071941200': '39.6', '46102941000': '36.8', '46102941100': '40.8', '46102941200': '40.5'} | all counties AgeAdjPrv weighted 31.04% (n=2958)
+MHLTH: five tracts crude weighted 25.27% (n=5) {'46007941200': '23.6', '46071941200': '23.4', '46102941000': '23.6', '46102941100': '27.7', '46102941200': '27.0'} | all counties CrdPrv weighted 16.01% (n=2958)
+MHLTH: five tracts crude weighted 25.27% (n=5) {'46007941200': '23.6', '46071941200': '23.4', '46102941000': '23.6', '46102941100': '27.7', '46102941200': '27.0'} | all counties AgeAdjPrv weighted 16.75% (n=2958)
+BPHIGH CrdPrv 34.4 None 2023
+BPHIGH AgeAdjPrv 30.7 None 2023
+DIABETES AgeAdjPrv 10.3 None 2023
+DIABETES CrdPrv 12.0 None 2023
+GHLTH CrdPrv 19.2 None 2023
+GHLTH AgeAdjPrv 18.3 None 2023
+MHLTH AgeAdjPrv 16.3 None 2023
+MHLTH CrdPrv 15.6 None 2023
+2024 release GHLTH CrdPrv 17.9 2022
+2024 release MHLTH AgeAdjPrv 16.4 2022
+2024 release BPHIGH CrdPrv 32.7 2021
+2024 release MHLTH CrdPrv 15.8 2022
+2024 release DIABETES AgeAdjPrv 10.4 2022
+2024 release DIABETES CrdPrv 12.0 2022
+2024 release BPHIGH AgeAdjPrv 29.6 2021
+2024 release GHLTH AgeAdjPrv 17.0 2022
+GHLTH ['2023']
+DIABETES ['2023']
+BPHIGH ['2023']
+MHLTH ['2023']
+[{"measureid":"BPHIGH","wavg":"34.0611636945066831","n":"78815"}
+,{"measureid":"DIABETES","wavg":"11.9911285755414640","n":"78815"}
+,{"measureid":"GHLTH","wavg":"20.1500376361538371","n":"78815"}
+,{"measureid":"MHLTH","wavg":"16.8031733770653786","n":"78815"}]

@@ -1,0 +1,17 @@
+farms all: 271.0
+farms native: 158.0
+native share farms %: 58.30258302583026
+native share reservation acres %: 84.67507710797153
+native share sales %: 38.645478312049164
+native sales $M: 28.234
+all sales $M: 73.059
+native share crop sales %: 8.454238883224845
+native share livestock sales %: 45.0281052579217
+livestock share of all sales %: 82.5483513324847
+cropland share of land in farms %: 10.127167143831358
+native % land on reservation: 83.92276115008664
+other % land on reservation: 37.967680548400324
+other sales per acre $: 94.25630565748111
+native sales per acre $: 23.75039956930635
+native hired labor $M: 1.22
+check All=Native+Non sales: 0.0

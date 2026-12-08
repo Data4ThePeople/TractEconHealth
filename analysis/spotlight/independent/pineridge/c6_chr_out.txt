@@ -1,0 +1,4 @@
+['v147_rawvalue', 'v147_cilow', 'v147_cihigh', 'v147_race_white', 'v147_race_white_cilow', 'v147_race_white_cihigh', 'v147_race_black', 'v147_race_black_cilow', 'v147_race_black_cihigh', 'v147_race_hispanic', 'v147_race_hispanic_cilow', 'v147_race_hispanic_cihigh', 'v147_race_asian', 'v147_race_asian_cilow', 'v147_race_asian_cihigh', 'v147_race_aian', 'v147_race_aian_cilow', 'v147_race_aian_cihigh', 'v147_race_nhopi', 'v147_race_nhopi_cilow', 'v147_race_nhopi_cihigh', 'v147_race_tom', 'v147_race_tom_cilow', 'v147_race_tom_cihigh']
+00000 United States 2026-03-25 {'v147_rawvalue': '77.55068689793733', 'v147_cilow': '77.54080209821109', 'v147_cihigh': '77.56057169766356'}
+46000 South Dakota 2026-03-25 {'v147_rawvalue': '77.42421051444308', 'v147_cilow': '77.22676028802191', 'v147_cihigh': '77.62166074086424'}
+46102 Oglala Lakota County 2026-03-25 {'v147_rawvalue': '58.37232128493918', 'v147_cilow': '56.58217367647036', 'v147_cihigh': '60.162468893408004'}

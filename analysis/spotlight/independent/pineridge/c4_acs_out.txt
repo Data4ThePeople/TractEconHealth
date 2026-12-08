@@ -1,0 +1,52 @@
+tracts included: ['Census Tract 9410; Oglala Lakota County; South Dakota', 'Census Tract 9411; Oglala Lakota County; South Dakota', 'Census Tract 9412; Oglala Lakota County; South Dakota', 'Census Tract 9412; Jackson County; South Dakota', 'Census Tract 9412; Bennett County; South Dakota']
+uninsured 19-64 (B27010 033+050 / 018+034)       five tracts         55.67% +/- 5.16  (5164/9276)
+uninsured 19-64 (B27010 033+050 / 018+034)       Oglala Lakota Co    58.34% +/- 4.70  (4255/7293)
+uninsured 19-64 (B27010 033+050 / 018+034)       SD                  12.48% +/- 0.39  (62552/501032)
+uninsured 19-64 (B27010 033+050 / 018+034)       US                  11.75% +/- 0.08  (22998035/195795742)
+uninsured under 19 (B27010 017/002)              five tracts         28.10% +/- 7.06  (1777/6324)
+uninsured under 19 (B27010 017/002)              Oglala Lakota Co    32.40% +/- 8.25  (1595/4923)
+uninsured under 19 (B27010 017/002)              SD                   7.28% +/- 0.53  (16821/230933)
+uninsured under 19 (B27010 017/002)              US                   5.47% +/- 0.05  (4261298/77945312)
+poverty (B17001 002/001)                         five tracts         54.73% +/- 7.21  (9297/16987)
+poverty (B17001 002/001)                         Oglala Lakota Co    57.57% +/- 7.72  (7579/13165)
+poverty (B17001 002/001)                         SD                  11.93% +/- 0.42  (104798/878427)
+poverty (B17001 002/001)                         US                  12.45% +/- 0.08  (40735661/327079188)
+poverty alt (C17002 002+003 /001)                five tracts         54.73% +/- 8.56  (9297/16987)
+poverty alt (C17002 002+003 /001)                Oglala Lakota Co    57.57% +/-10.34  (7579/13165)
+poverty alt (C17002 002+003 /001)                SD                  11.93% +/- 0.47  (104798/878427)
+poverty alt (C17002 002+003 /001)                US                  12.45% +/- 0.06  (40735661/327079188)
+unemployment (B23025 005/003)                    five tracts         15.39% +/- 5.08  (639/4152)
+unemployment (B23025 005/003)                    Oglala Lakota Co    16.38% +/- 6.33  (508/3101)
+unemployment (B23025 005/003)                    SD                   2.93% +/- 0.22  (13933/475223)
+unemployment (B23025 005/003)                    US                   5.23% +/- 0.02  (8902365/170199520)
+SNAP households (B22003 002/001)                 five tracts         42.15% +/- 6.60  (1635/3879)
+SNAP households (B22003 002/001)                 Oglala Lakota Co    49.47% +/- 8.79  (1446/2923)
+SNAP households (B22003 002/001)                 SD                   7.88% +/- 0.32  (28788/365544)
+SNAP households (B22003 002/001)                 US                  12.05% +/- 0.03  (15572114/129227496)
+SNAP households (B22010 002/001)                 five tracts         42.15% +/- 6.60  (1635/3879)
+SNAP households (B22010 002/001)                 Oglala Lakota Co    49.47% +/- 8.79  (1446/2923)
+SNAP households (B22010 002/001)                 SD                   7.88% +/- 0.32  (28788/365544)
+SNAP households (B22010 002/001)                 US                  12.05% +/- 0.03  (15572114/129227496)
+vacant (B25002 003/001)                          five tracts         16.13% +/- 3.82  (746/4625)
+vacant (B25002 003/001)                          Oglala Lakota Co    15.76% +/- 5.08  (547/3470)
+vacant (B25002 003/001)                          SD                  10.53% +/- 0.38  (43040/408584)
+vacant (B25002 003/001)                          US                  10.12% +/- 0.14  (14547859/143775355)
+population B01003 five tracts 17335.0
+population B01003 Oglala Lakota Co 13491.0
+population B01003 SD 907428.0
+population B01003 US 334922499.0
+B19001 five-tract counts [667.0, 334.0, 189.0, 301.0, 231.0, 141.0, 104.0, 101.0, 66.0, 437.0, 295.0, 545.0, 249.0, 24.0, 83.0, 112.0]
+median HH income five tracts linear 38,678  pareto 38,586  households 3879
+tract Census Tract 9410; Oglala Lakota County; South Dakota households 1273
+tract Census Tract 9411; Oglala Lakota County; South Dakota households 1257
+tract Census Tract 9412; Oglala Lakota County; South Dakota households 393
+tract Census Tract 9412; Jackson County; South Dakota households 486
+tract Census Tract 9412; Bennett County; South Dakota households 470
+B19013 published median Oglala Lakota Co 41417
+B19013 published median SD 75081
+B19013 published median US 80734
+tract B19013 Census Tract 9410; Oglala Lakota County; South Dakota 52397 17782
+tract B19013 Census Tract 9411; Oglala Lakota County; South Dakota 23659 4759
+tract B19013 Census Tract 9412; Oglala Lakota County; South Dakota 82031 38147
+tract B19013 Census Tract 9412; Jackson County; South Dakota 23676 12608
+tract B19013 Census Tract 9412; Bennett County; South Dakota 43971 30829
