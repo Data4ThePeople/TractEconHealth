@@ -1,0 +1,18 @@
+claim,status,independent_value,post_value,source
+Natural increase 2000-2009 (births minus deaths),PASS,882 (3776 births - 2894 deaths; BIRTHS2000..BIRTHS2009),about 880,https://www2.census.gov/programs-surveys/popest/datasets/2000-2009/counties/totals/co-est2009-alldata.csv
+Natural increase 2010-2020,PASS,245 (2989 - 2744; 2010..2020 columns),about 250,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv
+Net domestic migration 2000-2009,PASS,-6446 (net migration incl. international -6400),about 6400 out,https://www2.census.gov/programs-surveys/popest/datasets/2000-2009/counties/totals/co-est2009-alldata.csv
+Net domestic migration 2010-2020,PASS,-4741 (net incl. international -4755),about 4700 out,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv
+Phillips County SNAP persons Jan 2012,PASS,8398,8398,https://www.fns.usda.gov/sites/default/files/resource-files/snap-zip-fns388a-2.zip
+Phillips County SNAP persons Jul 2025,PASS,3840,3840,https://www.fns.usda.gov/sites/default/files/resource-files/snap-zip-fns388a-2.zip
+Change Jan 2012 to Jul 2025,PASS,-54.3%,54% fewer,computed
+Jul 2025 is latest county period,PASS,FNS page: 'FY 89 through July 2025'; zip ends JUL 2025,latest county count,https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap
+Jan 2012 is county high since 2010,PASS,8398 is max of Jan 2010-Jul 2025 (next: 8384 Jul 2010),(DATASETS: county high since 2010),fns388a zip
+Arkansas SNAP persons Jul 2025 to Aug 2026,PASS,240934 -> 215950 = -10.4%,fell 10%,https://www.fns.usda.gov/sites/default/files/resource-files/snap-zip-fy69tocurrent-11.zip (FY25.xlsx/FY26.xlsx SWRO)
+Road distance Elaine to Marvell schools,PASS,24.5 mi (Elaine city center) / 24.9 mi (former Lucilia Wood Elem.) to Marvell-Elaine HS; OSRM fastest route,about 25 miles,https://router.project-osrm.org
+Tract containing Elaine,PASS,05107480600 (tract 4806; block group 1),tract around Elaine,https://geocoding.geo.census.gov/geocoder/
+No-vehicle households tract 4806,PASS,30.0% +/- 9.9 pts (159 +/- 63 of 530 +/- 116),30%,ACS 2020-2024 5-yr B25044 https://api.census.gov/data/2024/acs/acs5
+No-vehicle households U.S.,PASS,8.4% +/- 0.0 pts,8%,ACS 2020-2024 5-yr B25044
+Lake View enrollment fall 2003,PASS,164 (district; schools 72 + 92),164,https://educationdata.urban.org/api/v1/school-districts/ccd/enrollment/2003/grade-99/?fips=5
+Marvell-Elaine district schools 2023 all in Marvell,PASS,2 schools (HS 100; Elem 142) both MARVELL 1018B Hwy 49,only schools in Marvell,https://educationdata.urban.org/api/v1/schools/ccd/directory/2023/?fips=5
+Elaine HS last year 2005-06; Elaine elementary last 2008-09 (extra),PASS,Elaine HS enr 145 in 2005 then closed 2006; Lucilia Wood enr 93 in 2008 then closed 2009,same,schools/ccd/directory/{2005;2006;2008;2009}
