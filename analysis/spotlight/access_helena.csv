@@ -1,0 +1,7 @@
+measure,value,moe,note
+road_miles_elaine_marvell,24.9,,"OSRM car route, OpenStreetMap"
+straight_miles_elaine_marvell,18.2,,
+no_vehicle_pct_tract_480600,30.0,9.9,"159 of 530 households, Census Tract 4806; Phillips County; Arkansas"
+no_vehicle_pct_elaine_city,38.4,15.3,"91 of 237 households, Elaine city, Arkansas"
+no_vehicle_pct_phillips_county,17.0,2.9,"1022 of 6023 households, Phillips County, Arkansas"
+no_vehicle_pct_us,8.4,0.0,"10793323 of 129227496 households, United States"

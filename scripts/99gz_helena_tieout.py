@@ -8,7 +8,7 @@ every passage in quotation marks in the post (outside image captions, alt text a
 appear word for word in helena_verify.md or in the Lake View page quotes saved in sourced/helena_lakeview.md.
 Output: analysis/spotlight/tieout_helena.csv
 """
-import csv, io, re, sys, zipfile
+import csv, io, json, re, sys, zipfile
 from pathlib import Path
 import requests
 from pypdf import PdfReader
@@ -48,7 +48,7 @@ def nhgis(tag, fips_list=None, state=None):
 x = nhgis("ds31_1900", [F])
 bo = sum(x[f"AZO{i:03d}"] for i in range(7, 13)); bown = sum(x[c] for c in ("AZO007", "AZO008", "AZO009"))
 wo = sum(x[f"AZO{i:03d}"] for i in range(1, 7)); wown = sum(x[c] for c in ("AZO001", "AZO002", "AZO003"))
-check("1900 Black share of farm operators %", 100 * bo / (bo + wo), 83, "83% of its farms were run by Black farmers")
+check("1900 Black share of farm operators %", 100 * bo / (bo + wo), 83, "worked 83% of its farms")
 check("1900 Black owners %", 100 * bown / bo, 15, "only 15% of those Black farmers owned")
 check("1900 white owners %", 100 * wown / wo, 55, "compared with 55% of white farmers")
 x20 = nhgis("ds210_1920", [F]); x25 = nhgis("ds211_1925", [F])
@@ -262,6 +262,42 @@ for y, v in ((2009, 40), (2015, 14), (2023, 11), (2024, 11), (1985, 30), (1995, 
 check("officers per 1,000 2024", 1000 * off(2024) / popf(2024), 1.3, "1.3 officers for every 1,000 residents", 0.05)
 check("officers per 1,000 1990s range low", min(1000 * off(y) / popf(y) for y in range(1990, 2000)), 1.63, "about 2 in the 1990s", 0.4)
 check("officers per 1,000 1990s range high", max(1000 * off(y) / popf(y) for y in range(1990, 2000)), 2.29, "about 2 in the 1990s", 0.4)
+
+
+# ---- natural increase (popest, csv module), SNAP (FNS raw files), Elaine access (OSRM JSON, ACS fresh API), Lake View 2003
+def popsum(fn, ks, yrs):
+    with open(RAW / "popest" / fn, encoding="latin1") as fh:
+        r = [x for x in csv.DictReader(fh) if x["STATE"].zfill(2) + x["COUNTY"].zfill(3) == "05107"][0]
+    return sum(int(r[f"{k}{y}"]) for k in ks for y in yrs)
+check("natural increase 2000s", popsum("co-est2009-alldata.csv", ["BIRTHS"], range(2000, 2010)) - popsum("co-est2009-alldata.csv", ["DEATHS"], range(2000, 2010)), 880, "about 880 more from 2000 to 2009", 10)
+check("natural increase 2010s", popsum("co-est2020-alldata.csv", ["BIRTHS"], range(2010, 2021)) - popsum("co-est2020-alldata.csv", ["DEATHS"], range(2010, 2021)), 250, "about 250 more from 2010 to 2020", 10)
+import io as _io, zipfile as _zf
+def fns(period):
+    with _zf.ZipFile(RAW / "snap/snap-zip-fns388a-2.zip") as z:
+        n = [n for n in z.namelist() if Path(n).name.upper().startswith(period.upper())][0]
+        x = pd.read_excel(_io.BytesIO(z.read(n)), header=None)
+    r = x[x[0].astype(str).str.startswith("0510701")].iloc[0]
+    return int(r[5])
+s12, s25 = fns("JAN 2012"), fns("JUL 2025")
+check("SNAP persons Jan 2012", s12, 8398, "In January 2012, 8,398 people in Phillips County got SNAP", 0)
+check("SNAP persons Jul 2025", s25, 3840, "3,840 did, 54% fewer", 0)
+check("SNAP change %", 100 * (1 - s25 / s12), 54, "54% fewer")
+with _zf.ZipFile(RAW / "snap/snap-zip-fy69tocurrent-11.zip") as z:
+    def arm(fy, mon):
+        x = pd.read_excel(_io.BytesIO(z.read([n for n in z.namelist() if Path(n).name.upper() == fy][0])), sheet_name="SWRO", header=None)
+        i = x.index[x[0].astype(str).str.strip() == "Arkansas"][0]
+        return int(x[(x.index > i) & (x[0].astype(str).str.strip() == mon)].iloc[0, 2])
+    a25, a26 = arm("FY25.XLSX", "Jul 2025"), arm("FY26.XLSX", "Aug 2026")
+check("Arkansas SNAP Jul 2025 to Aug 2026 drop %", 100 * (1 - a26 / a25), 10, "fell another 10% from July 2025 to August 2026")
+rt = json.loads((RAW / "access_helena/osrm_route.json").read_text())["routes"][0]
+check("road miles Elaine to Marvell", rt["distance"] / 1609.344, 25, "about 25 miles by road from Elaine", 1)
+def b25044(geo):
+    j = requests.get("https://api.census.gov/data/2024/acs/acs5", params={"get": "NAME,B25044_001E,B25044_003E,B25044_010E", **geo, "key": KEY}, timeout=60).json()
+    r = j[1]; return 100 * (int(r[2]) + int(r[3])) / int(r[1])
+check("no vehicle % tract 480600", b25044({"for": "tract:480600", "in": "state:05 county:107"}), 30, "30% of households had no car, truck or van")
+check("no vehicle % U.S.", b25044({"for": "us:1"}), 8, "compared with 8% of U.S. households")
+lv = sum(s.get("enrollment") or 0 for s in json.loads((RAW / "ccd/schools_ar_2003.json").read_text()) if s["leaid"] == "0507650" and (s.get("enrollment") or 0) > 0)
+check("Lake View students fall 2003", lv, 164, "Lake View had 164 students in the fall of 2003", 0)
 
 # ---- straight-line distances (from the locator script's printout, recomputed)
 import geopandas as gpd
