@@ -114,6 +114,8 @@ The growth came from American Indian residents. In 1920 the census counted 1,799
 ![Line chart titled "The county's growth came from American Indian residents." People counted in each census in Oglala Lakota County, 1920 to 2020. American Indian residents rise from 1,799 in 1920 to about 10,600 in 1980, dip to about 9,400 in 1990, and reach 12,822 in 2020. Everyone else stays between about 200 and 1,200 the whole time, and is 850 in 2020.](images/01d-race.png)
 *Before 1960, the census did not count American Indians separately; here they are people counted as neither white nor Black. From 2000, American Indian alone.*
 
+Of the 10 places in this series, Pine Ridge is the only one where the population grew. It stayed poor as it grew. In the five tracts, 59% of people lived below the poverty line in 1990, 51% in 2000 and 55% in 2020 to 2024 ([Census Bureau, via IPUMS NHGIS](https://www.nhgis.org/); [American Community Survey](https://www.census.gov/programs-surveys/acs)).
+
 Since at least 2001, the growth has come from births, not from people moving in. The Census Bureau's yearly estimates show more people moving away than arriving in all but two of the years with estimates since 2001. From 2001 to 2009, the county averaged about 376 births, 123 deaths and 116 more people moving out than in each year. From 2021 to 2024, it averaged about 243 births, 203 deaths and 112 more people moving out than in ([Census Bureau, county population estimates, Vintages 2009, 2020 and 2024](https://www2.census.gov/programs-surveys/popest/datasets/)). Births fell 35%, and deaths rose 66%. The estimate for the county fell from 13,671 in April 2020 to 13,360 in July 2024. The chart below shows each year.
 
 ![Chart titled "Fewer births, more deaths, and more people moving away than arriving." Oglala Lakota County, 2001 to 2024. Births: 335 in 2001, about 410 in 2006 and 2007, falling to 250 in 2024. Deaths: 114 in 2001, rising to about 220 in 2021 and 193 in 2024. Bars for people moving in minus people moving out are below zero in all but two years.](images/02b-births-deaths.png)
@@ -148,6 +150,21 @@ Life expectancy in this county has been far below the U.S. figure for as long as
 *Life expectancy from County Health Rankings & Roadmaps, based on death records, for the whole county.*
 
 The timing of low funding lines up with the gap in life expectancy, but neither source shows that one caused the other.
+
+## Liver disease took more lives here than in any other county
+
+::: spacer 5px
+
+Researchers at the University of Washington's Institute for Health Metrics and Evaluation estimate death rates for every U.S. county. In 2014, Oglala Lakota County had the highest death rate from cirrhosis and other chronic liver disease of all 3,142 counties, for both women and men. For women, the rate was 158.0 deaths per 100,000 people, compared with 11.8 for the U.S. For men, it was 231.0, compared with 22.2. From 1980 to 2014, the rate rose 26% for women and 32% for men ([IHME, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf)). The chart below compares the county with South Dakota and the U.S.
+
+![Bar chart titled "In 2014, deaths from liver disease were the highest of any U.S. county." Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014. Women: Oglala Lakota County 158.0, South Dakota 14.8, United States 11.8. Men: Oglala Lakota County 231.0, South Dakota 21.6, United States 22.2.](images/07-liver.png)
+*Rates are age-standardized, so places with older and younger populations can be compared.*
+
+In 2012, 26.8% of men in the county drank heavily, compared with 9.9% for the U.S. For women, it was 8.6%, compared with 6.7% ([IHME, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf)). From 2019 to 2023, 20 of the 30 driving deaths in the county involved alcohol, 67%, compared with 26% for the U.S. ([County Health Rankings](https://www.countyhealthrankings.org/)).
+
+Drug overdose deaths are lower here than in the country as a whole. From 2021 to 2023, the county had 11 overdose deaths, a rate of 27.1 per 100,000 people. The U.S. rate was 32.0 and South Dakota's was 10.8. With so few deaths, the county's rate is uncertain. County Health Rankings gives a range of 13.5 to 48.6 ([County Health Rankings](https://www.countyhealthrankings.org/)).
+
+The tribe has asked the federal government for help with drugs and crime more than once. In January 2020, Oglala Sioux Tribe President Julian Bear Runner declared a state of emergency over methamphetamine. He wrote that several recent homicides were related to meth use ([AP, via Hub City Radio](https://hubcityradio.com/?p=21947)). In 2022 the tribe sued the federal government over funding for police. In May 2023, Chief U.S. District Judge Roberto Lange ruled that treaties from 1825, 1851 and 1868 put some responsibility on the U.S. to provide law enforcement. "The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless," he said ([SDPB, 2023](https://listen.sdpb.org/crime-courts/2023-06-02/court-rules-in-favor-of-oglala-sioux-tribe-for-law-enforcement-funding)). The tribe declared states of emergency over crime again in November 2023 and January 2025 ([SDPB, 2023](https://sdpb.org/politics/2023-11-20/oglala-sioux-tribe-declares-emergency-as-it-seeks-federal-support); [Prism, 2025](https://prismreports.org/2025/04/02/pine-ridge-reservation-meth-violence/)).
 
 ## What has changed
 

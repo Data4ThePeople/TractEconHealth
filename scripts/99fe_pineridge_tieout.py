@@ -79,6 +79,41 @@ chk("AI share 1930", float(RC[1930]["ai_pct"]), f"from {r0(float(RC[1930]['ai_pc
 chk("everyone else 2020 (alt)", int(RC[2020]["everyone_else"]), f"and is {int(RC[2020]['everyone_else'])} in 2020")
 chk("ICT Star Comes Out quote", "We will never sell out our holy lands" in (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text(), "We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation")
 
+# edit 21: growth and poverty (history_final.csv, R046); edit 22: alcohol and drugs (99fg outputs)
+HF = {(r["year"], r["measure"]): float(r["value"]) for r in csv.DictReader(open(ROOT / "analysis/spotlight/history_final.csv")) if r["cand_id"] == "R046"}
+pv = lambda y: r0(HF[(y, "poverty_rate")])
+chk("poverty 1990/2000/2020-24", HF[("1990", "poverty_rate")], f"{pv('1990')}% of people lived below the poverty line in 1990, {pv('2000')}% in 2000 and {pv('2020-2024')}% in 2020 to 2024")
+PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014"]
+pop = {}
+for r in csv.DictReader(open(ROOT / "analysis/spotlight/history_final.csv")):
+    if r["cand_id"] in PICKS and r["measure"] == "population": pop.setdefault(r["cand_id"], {})[r["year"]] = float(r["value"])
+grew = [c for c, d in pop.items() if d[max(d)] > d[min(d)]]
+chk("only series pick that grew (first vs latest year)", ",".join(grew), "Pine Ridge is the only one where the population grew" if grew == ["R046"] else "MISMATCH")
+IH = {(r["measure"], r["sex"]): r for r in csv.DictReader(open(ROOT / "analysis/spotlight/health_ihme_pineridge.csv"))}
+ci = lambda s, k: IH[("cirrhosis_deaths", s)][k]
+chk("cirrhosis rank women", int(ci("Female", "rank_of_3142")), "highest death rate from cirrhosis and other chronic liver disease of all 3,142 counties, for both women and men")
+chk("cirrhosis rank men", int(ci("Male", "rank_of_3142")) == 3142 and int(ci("Female", "rank_of_3142")) == 3142, "for both women and men")
+chk("cirrhosis women", float(ci("Female", "county")), f"For women, the rate was {float(ci('Female','county')):.1f} deaths per 100,000 people, compared with {float(ci('Female','us')):.1f} for the U.S.")
+chk("cirrhosis men", float(ci("Male", "county")), f"For men, it was {float(ci('Male','county')):.1f}, compared with {float(ci('Male','us')):.1f}")
+chk("cirrhosis change 1980-2014", float(ci("Female", "pct_change")), f"rose {r0(float(ci('Female','pct_change')))}% for women and {r0(float(ci('Male','pct_change')))}% for men")
+chk("cirrhosis SD (alt)", float(ci("Female", "south_dakota")), f"South Dakota {float(ci('Female','south_dakota')):.1f}, United States {float(ci('Female','us')):.1f}. Men: Oglala Lakota County {float(ci('Male','county')):.1f}, South Dakota {float(ci('Male','south_dakota')):.1f}")
+hd = lambda s, k: float(IH[("heavy_drinking_pct", s)][k])
+chk("heavy drinking men", hd("Male", "county"), f"{hd('Male','county'):.1f}% of men in the county drank heavily, compared with {hd('Male','us'):.1f}%")
+chk("heavy drinking women", hd("Female", "county"), f"For women, it was {hd('Female','county'):.1f}%, compared with {hd('Female','us'):.1f}%")
+CH = {(r["measure"], r["area"]): r for r in csv.DictReader(open(ROOT / "analysis/spotlight/health_chr_pineridge.csv"))}
+ad = CH[("alcohol_impaired_driving_deaths_share", "Oglala Lakota County")]
+chk("alcohol driving deaths", float(ad["value"]), f"{int(float(ad['numerator']))} of the {int(float(ad['denominator']))} driving deaths in the county involved alcohol, {r0(100*float(ad['value']))}%, compared with {r0(100*float(CH[('alcohol_impaired_driving_deaths_share','United States')]['value']))}%")
+od = lambda a, k="value": float(CH[("drug_overdose_deaths_per_100k", a)][k])
+chk("overdose deaths count", od("Oglala Lakota County", "numerator"), f"the county had {int(od('Oglala Lakota County','numerator'))} overdose deaths, a rate of {od('Oglala Lakota County'):.1f} per 100,000")
+chk("overdose US and SD", od("United States"), f"The U.S. rate was {od('United States'):.1f} and South Dakota's was {od('South Dakota'):.1f}")
+chk("overdose CI", od("Oglala Lakota County", "ci_low"), f"a range of {od('Oglala Lakota County','ci_low'):.1f} to {od('Oglala Lakota County','ci_high'):.1f}")
+hv = (ROOT / "analysis/spotlight/sourced/pineridge_health_verify.md").read_text()
+chk("Lange quote verbatim", "The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless" in hv, "The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless")
+chk("Lange treaties 1825/1851/1868", "1825, 1851 and 1868 treaties" in hv, "treaties from 1825, 1851 and 1868")
+chk("Bear Runner Jan 2020", "January 8, 2020" in open(ROOT / "analysis/spotlight/independent/pineridge/raw/sources/txt/health_hubcity.txt").read() if (ROOT / "analysis/spotlight/independent/pineridge/raw/sources/txt/health_hubcity.txt").exists() else "Jan. 8, 2020" in hv, "In January 2020, Oglala Sioux Tribe President Julian Bear Runner")
+chk("emergencies Nov 2023 and Jan 2025", "Nov. 20, 2023" in hv and "By January of this year" in hv, "November 2023 and January 2025")
+chk("2022 lawsuit", "a 2022 lawsuit" in hv, "In 2022 the tribe sued")
+
 # coverage: second query, group-free, tract by tract
 T = ["46102941000", "46102941100", "46102941200", "46071941200", "46007941200"]
 num = den = 0
