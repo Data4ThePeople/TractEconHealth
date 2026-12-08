@@ -1,0 +1,11 @@
+measure,sex,county,south_dakota,us,rank_of_3142,pct_change
+mental_substance_deaths,Female,20.8,6.0,8.2,3043,108.6
+mental_substance_deaths,Male,60.6,11.4,18.7,3126,0.3
+cirrhosis_deaths,Female,158.0,14.8,11.8,3142,25.9
+cirrhosis_deaths,Male,231.0,21.6,22.2,3142,31.7
+heavy_drinking_pct,Female,8.6,6.6,6.7,2732,62.0
+heavy_drinking_pct,Male,26.8,13.0,9.9,3136,75.1
+binge_drinking_pct,Female,11.6,15.6,12.4,1773,-18.4
+binge_drinking_pct,Male,34.3,30.9,24.5,2914,29.9
+life_expectancy,Female,71.0,82.0,81.5,3142,6.1
+life_expectancy,Male,62.8,77.2,76.7,3142,10.9
