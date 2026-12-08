@@ -9,3 +9,12 @@
   - "All the Sioux tribes have informed the United States since 1980 that 'The Black Hills Are Not For Sale'."
   - Value described only as speculation ("Speculation is that interest earnings are worth over $1 billion"); no official balance or date.
 - Christian Science Monitor, June 28, 2023: 403, not read.
+
+## Gunnery range, Black Hills acreage, Bennett County (read 2026-12-08 via the independent tie-out's saved copies)
+
+- Meadows, "Badlands bombing range," American Indian magazine (Smithsonian), 2023. https://www.americanindianmagazine.org/story/Badlands-bombing-range
+  - "In 1942, the U.S. Department of War and Army Air Force took possession of 341,726 acres of land on the Pine Ridge Reservation"
+  - "That year, the U.S. Congress returned 202,357 acres of the former range to the Oglala Lakota Nation and designated 136,882 acres as the Badlands National Monument, later renamed Badlands National Park. In 1978, all remaining badland Bombing Range lands were declared excess except for 2,486 acres on Bouquet Table, formally known as the Impact Area and renamed the Air Force Retained Area or Badlands Gunnery Range."
+- National Park Service, aerial gunnery range: "the U.S. Air Force (USAF) took possession of 341,726 acres of land on the Pine Ridge Reservation ... Included in this range was 337 acres from then Badlands National Monument. This land was used extensively in the early 1940s"
+- Rosebud Sioux Tribe v. Kneip, 430 U.S. 584 (1977): "in 1877 approximately 7.5 million acres, consisting of the Black Hills portion of the Great Sioux Reservation, were removed from the reservation"
+- Interior Board of Indian Appeals, 39 IBIA 301 (2004): "The parties do not dispute that the Pine Ridge Reservation was judicially diminished and that Bennett County was removed from the reservation" (PDF text has broken spacing; words as read).

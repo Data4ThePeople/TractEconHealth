@@ -66,7 +66,7 @@ chk("births avg 2021-24", avg(c, "b"), f"about {r0(avg(c, 'b'))} births, {r0(avg
 chk("births change", 100 * (avg(c, "b") / avg(a, "b") - 1), f"Births fell {r0(-100 * (avg(c, 'b') / avg(a, 'b') - 1))}%")
 chk("deaths change", 100 * (avg(c, "d") / avg(a, "d") - 1), f"deaths rose {r0(100 * (avg(c, 'd') / avg(a, 'd') - 1))}%")
 allm = {**a, **b, **c}; pos = [y for y, v in allm.items() if v["m"] > 0]
-chk("years with net in-moves", len(pos), "every year but two since 2001")
+chk("years with net in-moves", len(pos), "in all but two of the years with estimates since 2001")
 chk("estimate base 2020", int(rc["ESTIMATESBASE2020"]), f"from {int(rc['ESTIMATESBASE2020']):,} in April 2020")
 chk("estimate 2024", int(rc["POPESTIMATE2024"]), f"to {int(rc['POPESTIMATE2024']):,} in July 2024")
 chk("births 2001 (chart label)", a[2001]["b"], f"Births: {a[2001]['b']} in 2001")
@@ -98,7 +98,8 @@ for yr in (2024, 2025):
         chk("SFY25 statewide", float(re.search(r"entire state of South Dakota, (\d+)%", t)[1]), "Statewide, the share was 16%")
         chk("expansion date", "July 1st 2023" in t, "on July 1, 2023, under Constitutional Amendment D")
         q = "While Indian Health Services (IHS) is responsible for providing health care to American Indians, South Dakota Medicaid serves as the safety net for this population"
-        chk("SD Medicaid quote verbatim", q in re.sub(r"\s+", " ", t), q)
+        chk("SD Medicaid quote verbatim", q in re.sub(r"\s+", " ", t), "\"serves as the safety net for this population,\"")
+        chk("SD Medicaid pays for IHS care", "reimburse services accessed through the IHS system" in re.sub(r"\s+", " ", t), "pays for care people get through the Indian Health Service")
     else:
         chk("SFY24 enrolled share (alt)", 100 * n / d, f"Oglala Lakota County {r0(100 * n / d)}% in July 2023 to June 2024")
 
@@ -110,6 +111,13 @@ chk("Article IX ten thousand dollars", "ten thousand dollars per annum shall be 
 law = re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", (R / "plaw119-21.htm").read_text(errors="ignore")))
 chk("71119 Indian exclusion", bool(re.search(r"SEC\. 71119.*?is an Indian or an Urban Indian", law)), "section 71119")
 chk("10102 SNAP Indian exception", bool(re.search(r"SEC\. 10102.*?an Indian or an Urban Indian", law)), "(section 10102)")
+
+vf_all = (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text()
+# gunnery range, Kneip acreage, IBIA wording (quotes in pineridge_verify.md)
+chk("Meadows 2,486 acres Bouquet Table", "except for 2,486 acres on Bouquet Table" in vf_all, "except for 2,486 acres on Bouquet Table, which the Air Force kept")
+chk("Meadows 1942 341,726 on the reservation", "In 1942, the U.S. Department of War and Army Air Force took possession of 341,726 acres of land on the Pine Ridge Reservation" in vf_all, "In 1942, the military took 341,726 acres on the Pine Ridge Reservation")
+chk("Kneip 7.5 million acres", "in 1877 approximately 7.5 million acres" in vf_all, "about 7.5 million acres")
+chk("IBIA do not dispute", "do not dispute that the Pine Ridge Reservation was judicially diminished and that Bennett County was removed" in vf_all, '"do not dispute" that it was removed from the reservation')
 
 # Black Hills award not accepted (quotes in analysis/spotlight/sourced/pineridge_verify.md)
 vf = (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text()

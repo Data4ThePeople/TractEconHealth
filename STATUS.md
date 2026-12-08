@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 (POST_v2.md), since 2026-12-08. Claude's tie-out 40/40; independent tie-out running; look-over edits proposed. Target: next rural slot.
+Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 (POST_v2.md), since 2026-12-08. Look-over edits 1-7 and tie-out edits 8-17 accepted and applied; Claude's tie-out 48/48; independent tie-out done (all numbers match). Ready to close Step 1. Target: next rural slot.
 Previous: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
 Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
@@ -166,6 +166,7 @@ None.
 - 2026-12-08 spotlight-helena-elaine: 2f done; 2g skipped for the end-of-week email (Eric). Step 3: SOCIAL.md written (X, Bluesky, LinkedIn).
 - 2026-12-08 spotlight-helena-elaine: step 3 done (Eric). Step 4 deferred to another day. Eric moved to the next post.
 - 2026-12-08 Eric picked spotlight-pine-ridge as the next post. Claude's tie-out 40/40; independent tie-out started; Black Hills award sources saved (pineridge_verify.md).
+- 2026-12-08 spotlight-pine-ridge: edits 1-7 (award not taken, causal line cut, SNAP, Vachon 1940 hero and boardwalk photos, sentence move) and independent tie-out edits 8-17 (gunnery range gap explained, citations, quote endings, poverty 55%, 1990 dip, Martin tract) accepted and applied. Tie-out 48/48.
 - 2026-12-07 spotlight-martinsville-henry: drafted on branch worktree-agent-a68a7006d8815aaa8 (not merged), Claude's tie-out 156/156; independent tie-out running. Open for Eric: photo (no usable LOC photo except a Dutch Inn motel shot), life expectancy in the table (tract 73.0 vs. county figures), date placeholder 2026-12-14, own slot or swap.
 - 2026-12-07 spotlight-martinsville-henry: independent tie-out 156/157 (only miss: series-wide U.S. tract life expectancy 78.7 vs. 78.6); 6 wording/source fixes applied on the branch; Claude's tie-out 157/157. Branch has a 107 MB commit of raw downloads in its history (untracked in the next commit); squash-merge it to keep main clean.
 - 2026-12-07 Idea on hold (Eric): Arkansas vs. Mississippi Delta Medicaid contrast. Quick, not tied out, ACS 5-yr B27010 uninsured 19-64, 2009-13 to 2020-24: Phillips 28.6 to 12.6, Lee 33.0 to 10.3, Coahoma 29.7 to 20.2, Tunica 33.4 to 22.6, Bolivar 27.4 to 15.9; AR 24.9 to 12.8, MS 24.9 to 16.4. MS has not expanded (bills died in the 2026 session). Descriptive only, no causal claim. Would need a script, tie-out rows and an independent check.
