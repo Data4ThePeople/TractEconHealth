@@ -59,13 +59,11 @@ On April 29, 1868, a second Fort Laramie Treaty set apart the Great Sioux Reserv
 
 The same treaty made a second promise. In Article XIII, "The United States hereby agrees to furnish annually, to the Indians, the Physician, Teachers, Carpenter, Miller, Engineer, Farmer, and Blacksmiths." Article IX let the United States withdraw the physician and the others after 10 years and spend $10,000 a year on education instead ([National Archives](https://www.archives.gov/milestone-documents/fort-laramie-treaty)).
 
-Within nine years, Congress began to take back the land.
-
 ## The land is cut down
 
 ::: spacer 5px
 
-On Feb. 28, 1877, Congress took the Black Hills, about 7.5 million acres. The agreement behind the act was signed by only about 10% of adult Sioux men, not the three-fourths the treaty required ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)).
+Within nine years, Congress began to take back the land. On Feb. 28, 1877, Congress took the Black Hills, about 7.5 million acres. The agreement behind the act was signed by only about 10% of adult Sioux men, not the three-fourths the treaty required ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)).
 
 On March 2, 1889, another act of Congress returned about half of the remaining reservation to the public domain and carved six separate reservations out of the rest. Pine Ridge was one of them ([Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html)). The maps below show the 1868 reservation, what the 1877 and 1889 acts took and opened, and the Pine Ridge Reservation today.
 
