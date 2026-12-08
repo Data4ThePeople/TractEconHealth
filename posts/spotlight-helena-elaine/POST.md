@@ -4,12 +4,12 @@ prismic_label: "Helena and Elaine: Sharecroppers Who Organized, a Massacre, and 
 subtitle: How Helena-West Helena and Elaine, in the Arkansas Delta, went from a cotton county worked by Black sharecroppers to one of the places in America losing people fastest, with some of the worst health in the country.
 slug: spotlight-helena-elaine
 date: 2026-12-08
-time: 07:30:00-06:00
+time: 06:45:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
-meta_title: "Helena and Elaine, Arkansas: Cotton, the Elaine Massacre and Medicaid"
-description: "Phillips County, Arkansas, has lost 64% of its people since 1950. Its life expectancy is the lowest in the state, and Medicaid covers almost half of working-age adults."
-keywords: Helena-West Helena Arkansas history, Elaine massacre 1919, Phillips County Arkansas poverty, Moore v. Dempsey, Arkansas Delta sharecroppers, Phillips County life expectancy, Helena hospital rural emergency hospital, Arkansas Medicaid work requirement 2027
+meta_title: "Helena and Elaine, AR: Cotton, a Massacre and Medicaid"
+description: "Phillips County, Ark., lost 64% of its people since 1950 and has the state's lowest life expectancy. In Helena and Elaine, 47% of adults 19-64 use Medicaid."
+keywords: Helena-West Helena Arkansas history, Elaine massacre 1919, Phillips County Arkansas poverty, Moore v. Dempsey, Arkansas Delta sharecroppers, Phillips County life expectancy, Phillips County schools and SNAP, Arkansas Medicaid work requirement 2027
 hero: images/spotlight-helena-elaine-hero-1680x1080.png
 hero_alt: "A black-and-white photo from December 1938 of the general store of the Lakeview Cooperative Association, a federal farm community for Black families in Phillips County, Arkansas. The white wooden store has a sign over its porch that reads Lakeview Co-operative Ass'n. Four Black men and boys stand on the porch and steps, and a gas pump stands by the steps, under a clear sky over flat, bare ground."
 drop_cap: false
@@ -94,7 +94,7 @@ The federal government also tried to help some Black farm families own land. In 
 
 ::: spacer 5px
 
-After World War II, cotton farming changed in ways that needed far fewer workers. Demand for cotton fell as synthetic fabrics spread, and soybeans replaced cotton in many fields ([Encyclopedia of Arkansas, "Phillips County"](https://encyclopediaofarkansas.net/entries/phillips-county-797/)). Machines also took over the cotton harvest. The first mechanical cotton pickers were made for sale in 1949, and by the late 1960s machines harvested nearly the whole crop. Historian Donald Holley found that farm workers left first, pulled by higher wages in factories, and machines followed. In his study, machines accounted for less than 40% of the drop in hand picking ([Donald Holley, "Mechanical Cotton Picker," EH.Net Encyclopedia](https://eh.net/encyclopedia/mechanical-cotton-picker/)).
+After World War II, cotton farming changed in ways that needed far fewer workers. Demand for cotton fell as synthetic fabrics spread, and soybeans replaced cotton in many fields ([Encyclopedia of Arkansas, "Phillips County"](https://encyclopediaofarkansas.net/entries/phillips-county-797/)). Machines also took over the cotton harvest. The first mechanical cotton pickers were made for sale in 1949, and by the late 1960s machines harvested nearly the whole crop. Historian Donald Holley found that farm workers left first, pulled by higher wages in factories, and machines followed. In his study, machines accounted for less than 40% of the drop in hand picking ([Donald Holley, "Mechanical Cotton Picker," EH.Net Encyclopedia](https://eh.net/encyclopedia/mechanical-cotton-picker/)). Our story on [Clarksdale, Miss.](https://www.data4thepeople.com/p/spotlight-clarksdale), about 23 miles east across the river, looks at the same changes on the Mississippi side.
 
 The number of Black farm operators in Phillips County fell from 4,646 in 1940 to 2,948 in 1950, a 37% drop in 10 years ([U.S. Census of Agriculture, via IPUMS NHGIS](https://www.nhgis.org/)). The county's Black population, which peaked at 32,929 in 1920, was 10,343 in 2020.
 
