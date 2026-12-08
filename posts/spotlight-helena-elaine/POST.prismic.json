@@ -2508,6 +2508,28 @@
           },
           {
             "type": "list-item",
+            "text": "Hero photo. Store of the Lakeview Cooperative Association, Phillips County, December 1938, by Russell Lee for the Farm Security Administration, Library of Congress, no known restrictions on publication. Cropped.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 11,
+                "type": "strong"
+              },
+              {
+                "start": 144,
+                "end": 163,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.loc.gov/pictures/item/2017781875/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
             "text": "Photos. All from the Library of Congress, with no known restrictions on publication, as each item's record states: Elaine, 1919; Lakeview, 1938; and Helena flood, 1927.",
             "spans": [
               {
