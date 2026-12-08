@@ -150,6 +150,14 @@ The timing of low funding lines up with the gap in life expectancy, but neither 
 
 Parts of the record have been contested and partly answered. The Supreme Court found in 1980 that the Black Hills taking required payment, and the tribes have not taken the money. Congress returned most of the gunnery range land in 1968. South Dakota expanded Medicaid in 2023, and most people in the county are now enrolled. The land base is still a fraction of what the 1868 treaty set apart, and the gap in life expectancy has not closed.
 
+## [Eric's opinion section: heading]
+
+::: spacer 5px
+
+Note: This section switches to my opinion.
+
+[Eric's opinion section]
+
 ::: divider
 
 ## How we built this

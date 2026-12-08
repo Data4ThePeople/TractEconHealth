@@ -18,3 +18,9 @@
 - National Park Service, aerial gunnery range: "the U.S. Air Force (USAF) took possession of 341,726 acres of land on the Pine Ridge Reservation ... Included in this range was 337 acres from then Badlands National Monument. This land was used extensively in the early 1940s"
 - Rosebud Sioux Tribe v. Kneip, 430 U.S. 584 (1977): "in 1877 approximately 7.5 million acres, consisting of the Black Hills portion of the Great Sioux Reservation, were removed from the reservation"
 - Interior Board of Indian Appeals, 39 IBIA 301 (2004): "The parties do not dispute that the Pine Ridge Reservation was judicially diminished and that Bennett County was removed from the reservation" (PDF text has broken spacing; words as read).
+
+## How the Black Hills award was set (United States v. Sioux Nation of Indians, 448 U.S. 371, 1980)
+
+- "The Commission determined that the fair market value of the Black Hills as of February 28, 1877, was $17.1 million. In addition, the United States was held liable for gold removed by trespassing prospectors prior to that date, with a fair market value in the ground of $450,000."
+- "the court held that the Sioux were entitled to an award of interest on the principal sum of $17.1 million (the fair market value of the Black Hills as of 1877), dating from 1877."
+- "The court thus held that the Sioux were entitled to an award of interest, at the annual rate of 5%, on the principal sum of $17.1 million, dating from 1877."
