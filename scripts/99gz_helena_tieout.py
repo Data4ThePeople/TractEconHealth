@@ -282,6 +282,7 @@ s12, s25 = fns("JAN 2012"), fns("JUL 2025")
 check("SNAP persons Jan 2012", s12, 8398, "In January 2012, 8,398 people in Phillips County got SNAP", 0)
 check("SNAP persons Jul 2025", s25, 3840, "3,840 did, 54% fewer", 0)
 check("SNAP change %", 100 * (1 - s25 / s12), 54, "54% fewer")
+check("SNAP Jan to Jul 2022 drop %", 100 * (1 - fns("JUL 2022") / fns("JAN 2022")), 26, "fell 26% in six months")
 with _zf.ZipFile(RAW / "snap/snap-zip-fy69tocurrent-11.zip") as z:
     def arm(fy, mon):
         x = pd.read_excel(_io.BytesIO(z.read([n for n in z.namelist() if Path(n).name.upper() == fy][0])), sheet_name="SWRO", header=None)

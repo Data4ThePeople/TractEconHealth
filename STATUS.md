@@ -6,7 +6,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 ## Current
 
 Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
-Step: 1 (reopened 2026-12-08 from 2b). Eric's 2b edits and all 13 of Claude's look-over edits applied; three add new analysis (SNAP from USDA FNS, Elaine-to-Marvell road distance and households with no vehicle, Lake View 2003 enrollment), so Step 1 is open until their independent tie-out is done. Eric wants to publish today, 2026-12-08. Title confirmed: "Helena and Elaine: Sharecroppers Who Organized, a Massacre, and a Delta County the Cotton Economy Left Behind".
+Step: 2c (slice markup), since 2026-12-08. Step 1 re-closed 2026-12-08 after the independent tie-out of the new numbers (all pass); 2b confirmed 2026-12-08. Eric wants to publish today, 2026-12-08. Title confirmed: "Helena and Elaine: Sharecroppers Who Organized, a Massacre, and a Delta County the Cotton Economy Left Behind".
 Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
 Since: 2026-12-07
 
@@ -158,6 +158,7 @@ None.
 - 2026-12-07 spotlight-helena-elaine: schools and police section added (bridge photo cut); census terms removed; Moore defendants named; EJI line on no white prosecutions added; history edits independently tied out. Eric confirmed the title and the 2026-12-08 07:30 Central slot.
 - 2026-12-07 spotlight-helena-elaine: step 1 done. Eric kept the U.S. tract life expectancy (78.7) and chart 04's "10.6 years" as they are, approved the schools and police section, removed the opinion section, and moved to 2b; he edits early 2026-12-08.
 - 2026-12-08 spotlight-helena-elaine: Eric's 2b edits in; Claude's look-over (13 edits) accepted. New analysis (scripts 99gn SNAP, 99go access) reopens Step 1; Claude's tie-out 145/145; independent tie-out running.
+- 2026-12-08 spotlight-helena-elaine: independent tie-out of the new numbers, 9/9 pass; SNAP 2022 drop sentence added; Claude's tie-out 146/146. Step 1 and 2b done; 2c started.
 - 2026-12-07 spotlight-martinsville-henry: drafted on branch worktree-agent-a68a7006d8815aaa8 (not merged), Claude's tie-out 156/156; independent tie-out running. Open for Eric: photo (no usable LOC photo except a Dutch Inn motel shot), life expectancy in the table (tract 73.0 vs. county figures), date placeholder 2026-12-14, own slot or swap.
 - 2026-12-07 spotlight-martinsville-henry: independent tie-out 156/157 (only miss: series-wide U.S. tract life expectancy 78.7 vs. 78.6); 6 wording/source fixes applied on the branch; Claude's tie-out 157/157. Branch has a 107 MB commit of raw downloads in its history (untracked in the next commit); squash-merge it to keep main clean.
 - 2026-12-07 Idea on hold (Eric): Arkansas vs. Mississippi Delta Medicaid contrast. Quick, not tied out, ACS 5-yr B27010 uninsured 19-64, 2009-13 to 2020-24: Phillips 28.6 to 12.6, Lee 33.0 to 10.3, Coahoma 29.7 to 20.2, Tunica 33.4 to 22.6, Bolivar 27.4 to 15.9; AR 24.9 to 12.8, MS 24.9 to 16.4. MS has not expanded (bills died in the 2026 session). Descriptive only, no causal claim. Would need a script, tie-out rows and an independent check.

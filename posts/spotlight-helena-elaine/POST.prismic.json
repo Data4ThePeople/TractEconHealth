@@ -245,7 +245,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Like most Delta counties, Phillips County grew cotton. After the Civil War, many freed slaves became tenant farmers and sharecroppers (Encyclopedia of Arkansas, \"Phillips County\"). A sharecropper did the work on a landowner's land, and the landowner supplied the equipment and supplies. At harvest, the sharecropper usually got half the crop and the landowner kept the rest (Encyclopedia of Arkansas, \"Sharecropping and Tenant Farming\").",
+            "text": "Like most Delta counties, Phillips County grew cotton. After the Civil War, many freed slaves became tenant farmers and sharecroppers (Encyclopedia of Arkansas, \"Phillips County\"). A sharecropper worked the landowner's land using the landowner's equipment and supplies. At harvest, the sharecropper was paid for their work with some portion (usually half) of the crop (Encyclopedia of Arkansas, \"Sharecropping and Tenant Farming\").",
             "spans": [
               {
                 "start": 135,
@@ -258,8 +258,8 @@
                 }
               },
               {
-                "start": 375,
-                "end": 435,
+                "start": 369,
+                "end": 429,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -272,11 +272,11 @@
           },
           {
             "type": "paragraph",
-            "text": "In 1900, 79% of Phillips County's people were Black, and 83% of its farms were run by Black farmers. But only 15% of those Black farmers owned any of the land they worked, compared with 55% of white farmers (U.S. Census of Agriculture, via IPUMS NHGIS).",
+            "text": "In 1900, 79% of Phillips County's people were Black, and Black farmers, as owners, renters or sharecroppers, worked 83% of its farms. But only 15% of those Black farmers owned any of the land they worked, compared with 55% of white farmers (U.S. Census of Agriculture, via IPUMS NHGIS).",
             "spans": [
               {
-                "start": 208,
-                "end": 251,
+                "start": 241,
+                "end": 284,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -414,11 +414,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Violence followed over the next days. On October 1, county officials asked the governor for U.S. troops, and he got permission to send more than 500 soldiers from Camp Pike, near Little Rock. They arrived on the morning of October 2. In the words of the Encyclopedia of Arkansas, \"estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost their lives\" (Encyclopedia of Arkansas).",
+            "text": "Violence followed over the next days. On October 1, Phillips County officials sent three telegrams to Gov. Charles Brough asking for U.S. troops. Brough got permission from the U.S. Department of War to send more than 500 soldiers from Camp Pike, near Little Rock. They arrived on the morning of October 2. In the words of the Encyclopedia of Arkansas, \"estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost their lives\" (Encyclopedia of Arkansas).",
             "spans": [
               {
-                "start": 411,
-                "end": 435,
+                "start": 484,
+                "end": 508,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -606,25 +606,15 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In 1933, to raise the price of cotton, the federal government paid landowners to plow up part of their crop. Owners were supposed to share the money with their tenants. The Encyclopedia of Arkansas says \"some owners chose to evict tenants rather than share payments\" (Encyclopedia of Arkansas, \"Cotton Industry\"). In July 1934, tenants and sharecroppers in Poinsett County, in northeast Arkansas, formed the Southern Tenant Farmers' Union (Encyclopedia of Arkansas, \"Southern Tenant Farmers' Union\").",
+            "text": "In 1933, to raise the price of cotton, the federal government paid landowners to plow up part of their cotton fields, destroying that cotton, so less would reach the market. Owners were supposed to share the money with their tenants. The Encyclopedia of Arkansas says \"some owners chose to evict tenants rather than share payments\" (Encyclopedia of Arkansas, \"Cotton Industry\").",
             "spans": [
               {
-                "start": 268,
-                "end": 311,
+                "start": 333,
+                "end": 376,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://encyclopediaofarkansas.net/entries/cotton-industry-2092/",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 440,
-                "end": 498,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://encyclopediaofarkansas.net/entries/southern-tenant-farmers-union-35/",
                   "target": "_blank"
                 }
               }
@@ -633,11 +623,11 @@
           },
           {
             "type": "paragraph",
-            "text": "The federal government also tried a different path. In 1938 it dedicated the Lakeview Resettlement Project in Phillips County, one of three farm communities in Arkansas set aside for Black farm families. It had 95 farms of 44 acres each, and families could buy their land after a trial period of renting (Encyclopedia of Arkansas, \"Lake View\").",
+            "text": "The federal government also tried to help some Black farm families own land. In 1938 it dedicated the Lakeview Resettlement Project in Phillips County, one of three farm communities in Arkansas set aside for Black farm families. It had 95 farms of 44 acres each, and families could buy their land after a trial period of renting (Encyclopedia of Arkansas, \"Lake View\").",
             "spans": [
               {
-                "start": 305,
-                "end": 342,
+                "start": 330,
+                "end": 367,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -697,6 +687,33 @@
       "primary": {
         "paragraph_text": [
           {
+            "type": "paragraph",
+            "text": "After World War II, cotton farming changed in ways that needed far fewer workers.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
             "type": "heading2",
             "text": "Cotton needed fewer hands",
             "spans": [],
@@ -725,11 +742,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Phillips County's population peaked in 1950. After World War II, demand for cotton fell as synthetic fabrics spread, and soybeans replaced cotton in many fields (Encyclopedia of Arkansas, \"Phillips County\"). Machines also took over the cotton harvest. The first mechanical cotton pickers were made for sale in 1949, and by the late 1960s machines harvested nearly the whole crop. Historian Donald Holley found that farm workers left first, pulled by higher wages in factories, and machines followed. In his study, machines accounted for less than 40% of the drop in hand picking (Donald Holley, \"Mechanical Cotton Picker,\" EH.Net Encyclopedia).",
+            "text": "After World War II, demand for cotton fell as synthetic fabrics spread, and soybeans replaced cotton in many fields (Encyclopedia of Arkansas, \"Phillips County\"). Machines also took over the cotton harvest. The first mechanical cotton pickers were made for sale in 1949, and by the late 1960s machines harvested nearly the whole crop. Historian Donald Holley found that farm workers left first, pulled by higher wages in factories, and machines followed. In his study, machines accounted for less than 40% of the drop in hand picking (Donald Holley, \"Mechanical Cotton Picker,\" EH.Net Encyclopedia).",
             "spans": [
               {
-                "start": 162,
-                "end": 205,
+                "start": 117,
+                "end": 160,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -738,8 +755,8 @@
                 }
               },
               {
-                "start": 580,
-                "end": 642,
+                "start": 535,
+                "end": 597,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1157,11 +1174,21 @@
           },
           {
             "type": "paragraph",
-            "text": "More babies were born in the county than people died in both decades. The loss came from people moving away. From 2000 to 2009, about 6,400 more people moved out of the county to other parts of the U.S. than moved in. From 2010 to 2020, it was about 4,700 (Census Bureau population estimates, 2000s; 2010s).",
+            "text": "More babies were born in the county than people died in both decades, about 880 more from 2000 to 2009 and about 250 more from 2010 to 2020 (Census Bureau population estimates). The loss came from people moving away. From 2000 to 2009, about 6,400 more people moved out of the county to other parts of the U.S. than moved in. From 2010 to 2020, it was about 4,700 (Census Bureau population estimates, 2000s; 2010s).",
             "spans": [
               {
-                "start": 257,
-                "end": 298,
+                "start": 141,
+                "end": 175,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 365,
+                "end": 406,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1170,8 +1197,8 @@
                 }
               },
               {
-                "start": 300,
-                "end": 305,
+                "start": 408,
+                "end": 413,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1238,7 +1265,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "As people left, homes emptied. The 2020 census counted 17% of homes in the four tracts as vacant, up from 8% in 1990. The Census Bureau's 2020-2024 survey puts it at 29%. The share of people with low incomes has changed less. The chart below shows both.",
+            "text": "As people left, homes emptied. The 2020 census counted 17% of homes in the four tracts as vacant, up from 8% in 1990. The Census Bureau's 2020-2024 survey puts it at 29%. Meanwhile, more than 60% of residents live below 200% of the federal poverty line. The chart below shows both.",
             "spans": [],
             "direction": "ltr"
           }
@@ -1346,7 +1373,7 @@
           },
           {
             "type": "paragraph",
-            "text": "In federal school records, Elaine High School last reported students in the 2005-06 school year, and Elaine's elementary school in 2008-09. Since then, the district's only schools have been in Marvell (U.S. Department of Education, Common Core of Data, via the Urban Institute Education Data Portal).",
+            "text": "In federal school records, Elaine High School last reported students in the 2005-06 school year, and Elaine's elementary school in 2008-09. Since then, the district's only schools have been in Marvell (U.S. Department of Education, Common Core of Data, via the Urban Institute Education Data Portal). Marvell is about 25 miles by road from Elaine. In the census tract around Elaine, 30% of households had no car, truck or van, compared with 8% of U.S. households (Census Bureau, American Community Survey 2020-2024, table B25044; OpenStreetMap route).",
             "spans": [
               {
                 "start": 202,
@@ -1367,17 +1394,47 @@
                   "url": "https://educationdata.urban.org/documentation/schools.html",
                   "target": "_blank"
                 }
+              },
+              {
+                "start": 464,
+                "end": 528,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.census.gov/table/ACSDT5Y2024.B25044",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 530,
+                "end": 549,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=34.3029%2C-90.8535%3B34.5615%2C-90.9159",
+                  "target": "_blank"
+                }
               }
             ],
             "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. The case led the state to change how it funds schools. \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\").",
+            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. In 2002, the Arkansas Supreme Court ruled that the state's school funding system was unconstitutional. In response, lawmakers passed a law that made districts with fewer than 350 students merge with others (Encyclopedia of Arkansas, \"School Consolidation\"), and later gave schools more money (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). Lake View had 164 students in the fall of 2003 (Common Core of Data). \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\").",
             "spans": [
               {
-                "start": 364,
-                "end": 436,
+                "start": 394,
+                "end": 442,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://encyclopediaofarkansas.net/entries/school-consolidation-5052/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 480,
+                "end": 552,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1386,8 +1443,28 @@
                 }
               },
               {
-                "start": 473,
-                "end": 511,
+                "start": 603,
+                "end": 622,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://nces.ed.gov/ccd/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 747,
+                "end": 819,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://encyclopediaofarkansas.net/entries/Lake-View-School-District-No-25-v-Huckabee-4167",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 856,
+                "end": 894,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1928,7 +2005,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Other supports are common too. In the four tracts, 38% of households got SNAP food aid in the past year, compared with 12% nationwide, and 19% got Supplemental Security Income, a payment for people with disabilities or older people with very low incomes, compared with 5% (Census Bureau, American Community Survey 2020-2024).",
+            "text": "Other supports are common too. In the four tracts, 38% of households got SNAP food aid in the past year, compared with 12% nationwide, and 19% got Supplemental Security Income, a payment for people with disabilities or older people with very low incomes, compared with 5% (Census Bureau, American Community Survey 2020-2024). USDA counts show the decline. In January 2012, 8,398 people in Phillips County got SNAP. In July 2025, the latest county count, 3,840 did, 54% fewer. Much of that drop came in 2022, when the county count fell 26% in six months. The county also lost people over those years. Statewide, the number of Arkansans on SNAP fell another 10% from July 2025 to August 2026 (USDA Food and Nutrition Service). In an earlier report, we found that the share of Arkansans in poverty who get SNAP fell from 90.3% in 2014 to 53.9% in 2023, the third-lowest rate in the country, and looked at the state rules that shape who gets it (Data 4 The People, \"Has America given up fighting the War on Poverty?\").",
             "spans": [
               {
                 "start": 273,
@@ -1939,13 +2016,33 @@
                   "url": "https://www.census.gov/programs-surveys/acs",
                   "target": "_blank"
                 }
+              },
+              {
+                "start": 691,
+                "end": 722,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 942,
+                "end": 1012,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/snap-poverty-initiation",
+                  "target": "_blank"
+                }
               }
             ],
             "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "Arkansas has tried a Medicaid work requirement before. In June 2018, it became the first state to require some adults on Medicaid to work or volunteer 80 hours a month (Encyclopedia of Arkansas, \"Health and Medicine\"). In five months, \"more than 18,000 people\" lost coverage, about 25% of those subject to the rule. A federal court stopped the program in March 2019, and an appeals court agreed in 2020 (Gresham v. Azar). In 2022 the Supreme Court set those rulings aside as moot (U.S. Supreme Court, docket 20-38).",
+            "text": "Arkansas has tried a Medicaid work requirement before. In June 2018, it became the first state to require some adults on Medicaid to work or volunteer 80 hours a month (Encyclopedia of Arkansas, \"Health and Medicine\"). In five months, \"more than 18,000 people\" lost coverage. That was about 25% of the people the rule applied to. A federal court stopped the program in March 2019, and an appeals court agreed in 2020 (Gresham v. Azar). In March 2021, the federal government withdrew its approval of Arkansas's work requirement (Georgetown University Center for Children and Families). In 2022, the Supreme Court set the lower court rulings aside because there was no longer a live dispute to decide (U.S. Supreme Court, docket 20-38).",
             "spans": [
               {
                 "start": 169,
@@ -1958,8 +2055,8 @@
                 }
               },
               {
-                "start": 404,
-                "end": 419,
+                "start": 418,
+                "end": 433,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1968,8 +2065,18 @@
                 }
               },
               {
-                "start": 481,
-                "end": 513,
+                "start": 528,
+                "end": 582,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://ccf.georgetown.edu/2021/03/19/medicaid-wars-rescind-and-withdraw-episode-ii/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 700,
+                "end": 732,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1991,6 +2098,83 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://governor.arkansas.gov/news_post/welfare-to-work-requirement-rollout-begins-july-1/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The state says this time will be different. In 2018, people could report their hours only online, and many did not get or understand the notices (Georgetown University Center for Children and Families, 2018; KFF, 2018). This time, the Arkansas Department of Human Services says it will first check wage records, SNAP records and other data. People it cannot confirm get a notice and a call. They can report online, by phone or in person, and can mail or drop off proof at a local DHS office (Arkansas DHS, ARHOME FAQ; Arkansas DHS, ARHOME requirement). In September, during the trial run, state records listed nearly 68,500 people as not meeting the rule, which KATV reported was not a final decision (KATV, Nov. 10, 2026). Arkansas Advocates for Children and Families, a nonprofit, says most of the people who lost coverage in 2018 were still eligible (AACF, May 19, 2026). The state held five town halls on the new rule, in Little Rock, Jonesboro, Fort Smith, Crossett and Hope. None was in Phillips County (Arkansas DHS). [look for any evidence or articles on how they are preparing to help Medicaid recipients navigate the new recertification challenges. how will they not repeat the same mistake from just a few years ago? i you cannt find anything, say it.]",
+            "spans": [
+              {
+                "start": 146,
+                "end": 206,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://ccf.georgetown.edu/2018/07/20/one-month-into-arkansas-medicaid-work-requirement-the-warning-lights-are-already-flashing/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 208,
+                "end": 217,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/medicaid/issue-brief/medicaid-work-requirements-in-arkansas-experience-and-perspectives-of-enrollees/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 492,
+                "end": 516,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/arhome-faq/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 518,
+                "end": 550,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/arhome-community-engagement-requirement/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 702,
+                "end": 721,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://katv.com/news/local/arkansas-begins-notifying-arhome-members-about-new-medicaid-work-rules",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 854,
+                "end": 872,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.aradvocates.org/what-medicaid-work-reporting-requirements-could-mean-for-arkansas-families/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1010,
+                "end": 1022,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://humanservices.arkansas.gov/news/dhs-to-host-free-public-town-halls-on-new-arhome-community-engagement-and-work-requirement/",
                   "target": "_blank"
                 }
               }
