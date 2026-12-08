@@ -414,11 +414,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Violence followed over the next days. On October 1, Phillips County officials sent three telegrams to Gov. Charles Brough asking for U.S. troops. Brough got permission from the U.S. War Department to send more than 500 soldiers from Camp Pike, near Little Rock. They arrived on the morning of October 2. In the words of the Encyclopedia of Arkansas, \"estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost their lives\" (Encyclopedia of Arkansas).",
+            "text": "Violence followed over the next days. On October 1, Phillips County officials sent three telegrams to Gov. Charles Brough asking for U.S. troops. Brough got permission from the U.S. Department of War to send more than 500 soldiers from Camp Pike, near Little Rock. They arrived on the morning of October 2. In the words of the Encyclopedia of Arkansas, \"estimates of the number of African Americans killed by whites have ranged into the hundreds; five white people lost their lives\" (Encyclopedia of Arkansas).",
             "spans": [
               {
-                "start": 481,
-                "end": 505,
+                "start": 484,
+                "end": 508,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
