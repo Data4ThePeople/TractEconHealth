@@ -1393,7 +1393,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. In 2002, the Arkansas Supreme Court ruled that the state's school funding system was unconstitutional. In response, lawmakers passed a law that made districts with fewer than 350 students merge with others (Encyclopedia of Arkansas, \"School Consolidation\"), and later gave schools more money (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). Lake View had 164 students in the fall of 2003 (Common Core of Data). \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\"). Lake View's two schools were listed under Barton-Lexa for one more school year and then dropped out of federal school records. Today the district's schools are in Barton, about 11 miles by road from Lake View (Common Core of Data; OpenStreetMap route).",
+            "text": "Lake View, a small town in Phillips County, had its own school district. In 1992, that district sued the state, saying Arkansas paid for schools in a way that was unequal and not enough. In 2002, the Arkansas Supreme Court ruled that the state's school funding system was unconstitutional. In response, lawmakers passed a law that made districts with fewer than 350 students merge with others (Encyclopedia of Arkansas, \"School Consolidation\"), and later gave schools more money (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). Lake View had 164 students in the fall of 2003 (Common Core of Data). \"Through a final series of reforms, the Lake View School District was consolidated with the Barton-Lexa School District\" (Encyclopedia of Arkansas, \"Lake View School District No. 25 v. Huckabee\"). That took effect on July 1, 2004 (Wikipedia, \"Lake View School District\"). Lake View's two schools reported students under Barton-Lexa for one more school year, 2004-05, and were listed as closed the next year. Today the district's schools are in Barton, about 11 miles by road from Lake View (Common Core of Data; OpenStreetMap route).",
             "spans": [
               {
                 "start": 394,
@@ -1446,8 +1446,8 @@
                 }
               },
               {
-                "start": 1107,
-                "end": 1126,
+                "start": 1116,
+                "end": 1135,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1456,8 +1456,8 @@
                 }
               },
               {
-                "start": 1128,
-                "end": 1147,
+                "start": 1137,
+                "end": 1156,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",

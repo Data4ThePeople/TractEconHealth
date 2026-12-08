@@ -1,0 +1,14 @@
+check,item,value,source,verdict
+1,Lake View Elem 2003-04 (portal year 2003),"LEA Lake View 0507650; enr 72; status 1 Open; NCESSCH 050765001360",https://educationdata.urban.org/api/v1/schools/ccd/directory/2003/?fips=5,
+1,C.V. White High 2003-04,"LEA Lake View; enr 92; status 1 Open; NCESSCH 050765001361",same,
+1,Lake View Elem 2004-05,"LEA Barton-Lexa 0502730; enr 34; status 5 Changed agency; NCESSCH 050273001360",https://educationdata.urban.org/api/v1/schools/ccd/directory/2004/?fips=5,
+1,C.V. White High 2004-05,"LEA Barton-Lexa; enr 68; status 5 Changed agency; NCESSCH 050273001361",same,
+1,Both schools 2005-06,"LEA Barton-Lexa; enr -2 (n/a); status 2 Closed",https://educationdata.urban.org/api/v1/schools/ccd/directory/2005/?fips=5,
+1,Both schools 2006-07 and 2007-08,not listed,directory/2006 and 2007,
+1,Claim: reported students under Barton-Lexa for 2004-05 then closed next year,holds,,PASS
+2,Barton district schools latest CCD (portal year 2024 = 2024-25),"Barton Elementary and Barton High; LEA Barton School District 0502730; both at 9546 Hwy 85 S; lat 34.5521 lon -90.7660; city_location LEXA (BARTON in 2022 and 2023)",https://educationdata.urban.org/api/v1/schools/ccd/directory/2024/?fips=5&leaid=0502730,
+2,Are they in Barton,"Yes: 0.3 mi from Barton hamlet (OSM node 34.5476,-90.7682); Lexa town centroid is 34.5982,-90.7519 (3+ mi north). Barton is unincorporated, not a Census place; 2024 CCD uses Lexa mailing city",https://nominatim.openstreetmap.org/search?q=Barton,+Phillips+County,+Arkansas&format=json,PASS
+3,Road distance Lake View city centroid (34.42116,-90.813314; 2024 Gazetteer GEOID 0538110) to schools,10.72 mi (23.8 min),https://router.project-osrm.org/route/v1/driving/-90.813314,34.42116;-90.765983,34.552105,
+3,Road distance old Lake View school site (14582 Hwy 44; 34.415211,-90.80224) to schools,10.63 mi (19.2 min),OSRM,
+3,Claim: about 11 miles by road,10.5-10.7 mi rounds to about 11,,PASS
+4,"""U.S. War Department"" as 1919 name","Department of War, commonly called the War Department, existed 1789-1947; both names correct. EoA page blocked by Cloudflare, not read",https://en.wikipedia.org/wiki/United_States_Department_of_War,PASS (EoA wording COULD NOT CHECK)
