@@ -1,30 +1,33 @@
 check,value,post_text,in_post
 farms all,271.0,271 farms,True
 farms native,158.0,"Of those, 158",True
-farms native share,58.30258302583026,"58%, had at least one",True
-reservation acres native share,84.67507710797153,held 85% of the reservation acres,True
-sales native share,38.645478312049164,made 39% of all farm sales,True
-sales native $M,28.234,$28.2 million of $73.1 million,True
-crop sales native share,8.454238883224845,and 8% of crop sales,True
+farms native share,58.30258302583026,farms 58%,True
+reservation acres native share,84.67507710797153,"farmland, 85% of it",True
+sales native share,38.645478312049164,39% of all sales,True
+crop sales native share,8.454238883224845,crop sales 8%,True
 livestock share of sales (most),82.5483513324847,Most farm sales here come from livestock,True
 livestock native share (alt),45.0281052579217,livestock sales 45%,True
-cropland share of land in farms ~10%,10.127167143831358,about a tenth of the land in farms is cropland,True
-native land on reservation,83.92276115008664,had 84% of their land on the reservation,True
-other land on reservation,37.967680548400324,Other farms had 38% of theirs,True
+other land off reservation,37.967680548400324,"Most of the other farms' land, 62%, is off the reservation",True
 sales per acre other,94.25630565748111,about $94 for every acre,True
-sales per acre native,23.75039956930635,Native-run farms sold about $24,True
+sales per acre native,23.75039956930635,compared with about $24 for Native-run farms,True
 hired labor native $M,1.22,$1.2 million for hired farm labor,True
 births avg 2001-09,376.0,"about 376 births, 123 deaths and 116 more people moving out",True
 births avg 2021-24,243.0,"about 243 births, 203 deaths and 112 more people moving out",True
 births change,-35.37234042553191,Births fell 35%,True
 deaths change,65.6391659111514,deaths rose 66%,True
-years with net in-moves,2,every year but two since 2001,True
+years with net in-moves,2,in all but two of the years with estimates since 2001,True
 estimate base 2020,13671,"from 13,671 in April 2020",True
 estimate 2024,13360,"to 13,360 in July 2024",True
 births 2001 (chart label),335,Births: 335 in 2001,True
 births 2024 (chart label),250,falling to 250 in 2024,True
 deaths 2001 (chart label),114,Deaths: 114 in 2001,True
 deaths 2024 (chart label),193,193 in 2024,True
+AI 1920,1799,"In 1920 the census counted 1,799 American Indian people",True
+AI 2020,12822,"in 2020 it counted 12,822",True
+"everyone else max <= 1,250",1215,"never passed about 1,250",True
+AI share 1930,76.8,from 77% in 1930 to 94% in 2020,True
+everyone else 2020 (alt),850,and is 850 in 2020,True
+ICT Star Comes Out quote,True,"We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation",True
 uninsured 19-64 five tracts,55.67054764984907,56% of adults ages 19 to 64 in these tracts show as uninsured,True
 uninsured 19-64 SD,12.484631720129652,compared with 12% in South Dakota and the country,True
 uninsured 19-64 US,11.745932145960559,compared with 12% in South Dakota and the country,True
@@ -33,11 +36,16 @@ SFY25 enrolled count,7998,"an average of 7,998 people in Oglala Lakota County",T
 SFY25 enrolled share,59.865269461077844,60% of the county's estimated population,True
 SFY25 statewide,16.0,"Statewide, the share was 16%",True
 expansion date,True,"on July 1, 2023, under Constitutional Amendment D",True
-SD Medicaid quote verbatim,True,"While Indian Health Services (IHS) is responsible for providing health care to American Indians, South Dakota Medicaid serves as the safety net for this population",True
+SD Medicaid quote verbatim,True,"""serves as the safety net for this population,""",True
+SD Medicaid pays for IHS care,True,pays for care people get through the Indian Health Service,True
 Article XIII quote verbatim,True,"The United States hereby agrees to furnish annually, to the Indians, the Physician, Teachers, Carpenter, Miller, Engineer, Farmer, and Blacksmiths",True
 Article IX ten thousand dollars,True,"$10,000 a year on education",True
 71119 Indian exclusion,True,section 71119,True
 10102 SNAP Indian exception,True,(section 10102),True
+"Meadows 2,486 acres Bouquet Table",True,"except for 2,486 acres on Bouquet Table, which the Air Force kept",True
+"Meadows 1942 341,726 on the reservation",True,"In 1942, the military took 341,726 acres on the Pine Ridge Reservation",True
+Kneip 7.5 million acres,True,about 7.5 million acres,True
+IBIA do not dispute,True,"""do not dispute"" that it was removed from the reservation",True
 PBS 2011 quote verbatim,True,The Sioux never wanted the money because the land was never for sale,True
 PBS 2011 fund over $1 billion,True,the fund was worth more than $1 billion,True
 ICT 2025 not accepted,True,The Sioux nations have not taken the money,True

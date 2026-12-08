@@ -31,24 +31,20 @@ with open(R / "amindian2022.csv", encoding="latin1") as f:
 g = lambda k, c: float(ag[k][c].replace(",", ""))
 chk("farms all", g("Farms", "All"), "271 farms")
 chk("farms native", g("Farms", "Native"), "Of those, 158")
-chk("farms native share", 100 * g("Farms", "Native") / g("Farms", "All"), f"{r0(100 * g('Farms', 'Native') / g('Farms', 'All'))}%, had at least one")
+chk("farms native share", 100 * g("Farms", "Native") / g("Farms", "All"), f"farms {r0(100 * g('Farms', 'Native') / g('Farms', 'All'))}%")
 ra = "Reservation acres on farm - acres"
-chk("reservation acres native share", 100 * g(ra, "Native") / g(ra, "All"), f"held {r0(100 * g(ra, 'Native') / g(ra, 'All'))}% of the reservation acres")
+chk("reservation acres native share", 100 * g(ra, "Native") / g(ra, "All"), f"farmland, {r0(100 * g(ra, 'Native') / g(ra, 'All'))}% of it")
 s = "Market value of agricultural products sold (000s $)"
-chk("sales native share", 100 * g(s, "Native") / g(s, "All"), f"made {r0(100 * g(s, 'Native') / g(s, 'All'))}% of all farm sales")
-chk("sales native $M", g(s, "Native") / 1000, f"${g(s, 'Native') / 1000:.1f} million of ${g(s, 'All') / 1000:.1f} million")
+chk("sales native share", 100 * g(s, "Native") / g(s, "All"), f"{r0(100 * g(s, 'Native') / g(s, 'All'))}% of all sales")
 cs = "Market value of Crops, including nursery and greenhouse crops sold (000s $)"
-chk("crop sales native share", 100 * g(cs, "Native") / g(cs, "All"), f"and {r0(100 * g(cs, 'Native') / g(cs, 'All'))}% of crop sales")
+chk("crop sales native share", 100 * g(cs, "Native") / g(cs, "All"), f"crop sales {r0(100 * g(cs, 'Native') / g(cs, 'All'))}%")
 ls = "Market value of Livestock, poultry, and their products sold (000s $)"
 chk("livestock share of sales (most)", 100 * g(ls, "All") / g(s, "All"), "Most farm sales here come from livestock")
 chk("livestock native share (alt)", 100 * g(ls, "Native") / g(ls, "All"), f"livestock sales {r0(100 * g(ls, 'Native') / g(ls, 'All'))}%")
-cl = 100 * g("Total cropland - acres", "All") / g("Land in farm - acres", "All")
-chk("cropland share of land in farms ~10%", cl, "about a tenth of the land in farms is cropland")
 la = "Land in farm - acres"
-chk("native land on reservation", 100 * g(ra, "Native") / g(la, "Native"), f"had {r0(100 * g(ra, 'Native') / g(la, 'Native'))}% of their land on the reservation")
-chk("other land on reservation", 100 * g(ra, "Non_Native") / g(la, "Non_Native"), f"Other farms had {r0(100 * g(ra, 'Non_Native') / g(la, 'Non_Native'))}% of theirs")
+chk("other land off reservation", 100 * g(ra, "Non_Native") / g(la, "Non_Native"), f"Most of the other farms' land, {r0(100 - 100 * g(ra, 'Non_Native') / g(la, 'Non_Native'))}%, is off the reservation")
 chk("sales per acre other", 1000 * g(s, "Non_Native") / g(la, "Non_Native"), f"about ${r0(1000 * g(s, 'Non_Native') / g(la, 'Non_Native'))} for every acre")
-chk("sales per acre native", 1000 * g(s, "Native") / g(la, "Native"), f"Native-run farms sold about ${r0(1000 * g(s, 'Native') / g(la, 'Native'))}")
+chk("sales per acre native", 1000 * g(s, "Native") / g(la, "Native"), f"compared with about ${r0(1000 * g(s, 'Native') / g(la, 'Native'))} for Native-run farms")
 chk("hired labor native $M", g("Hired farm labor (000s $)", "Native") / 1000, f"${g('Hired farm labor (000s $)', 'Native') / 1000:.1f} million for hired farm labor")
 
 # people
@@ -73,6 +69,15 @@ chk("births 2001 (chart label)", a[2001]["b"], f"Births: {a[2001]['b']} in 2001"
 chk("births 2024 (chart label)", c[2024]["b"], f"falling to {c[2024]['b']} in 2024")
 chk("deaths 2001 (chart label)", a[2001]["d"], f"Deaths: {a[2001]['d']} in 2001")
 chk("deaths 2024 (chart label)", c[2024]["d"], f"{c[2024]['d']} in 2024")
+
+# population by race (99ff)
+RC = {int(r["year"]): r for r in csv.DictReader(open(ROOT / "analysis/spotlight/race_pineridge.csv"))}
+chk("AI 1920", int(RC[1920]["american_indian"]), f"In 1920 the census counted {int(RC[1920]['american_indian']):,} American Indian people")
+chk("AI 2020", int(RC[2020]["american_indian"]), f"in 2020 it counted {int(RC[2020]['american_indian']):,}")
+chk("everyone else max <= 1,250", max(int(r["everyone_else"]) for r in RC.values()), "never passed about 1,250")
+chk("AI share 1930", float(RC[1930]["ai_pct"]), f"from {r0(float(RC[1930]['ai_pct']))}% in 1930 to {r0(float(RC[2020]['ai_pct']))}% in 2020")
+chk("everyone else 2020 (alt)", int(RC[2020]["everyone_else"]), f"and is {int(RC[2020]['everyone_else'])} in 2020")
+chk("ICT Star Comes Out quote", "We will never sell out our holy lands" in (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text(), "We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation")
 
 # coverage: second query, group-free, tract by tract
 T = ["46102941000", "46102941100", "46102941200", "46071941200", "46007941200"]
