@@ -1,0 +1,12 @@
+year,total,white,black,american_indian,ai_basis,everyone_else,ai_pct
+1920,2003,204,0.0,1799,neither white nor Negro,204,89.8
+1930,4058,938,3.0,3117,neither white nor Negro,941,76.8
+1940,5366,1215,0.0,4151,other (neither white nor Negro),1215,77.4
+1950,5669,891,13.0,4765,other (neither white nor Negro),904,84.1
+1960,6000,955,3.0,5042,Indian,958,84.0
+1970,8198,1107,,7065,American Indian and Alaska Native alone,1133,86.2
+1980,11323,685,,10575,American Indian and Alaska Native alone,748,93.4
+1990,9902,499,,9374,American Indian and Alaska Native alone,528,94.7
+2000,12466,562,,11743,American Indian and Alaska Native alone,723,94.2
+2010,13586,397,,13036,American Indian and Alaska Native alone,550,96.0
+2020,13672,446,,12822,American Indian and Alaska Native alone,850,93.8
