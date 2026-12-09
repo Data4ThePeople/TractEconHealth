@@ -1,6 +1,8 @@
 {
   "page_title": "Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them",
   "page_subtitle": "The 1868 treaty set apart land for the Lakota and promised a physician paid for by the United States. On the Pine Ridge Reservation, home of the Oglala Lakota Oyate, this post follows each promise to today.",
+  "published_date": "2026-12-09",
+  "updated_date": "2026-12-09",
   "meta_title": "Pine Ridge Reservation: Broken Treaties, Land, and Health",
   "meta_description": "The 1868 treaty set apart land for the Lakota and promised a physician. On Pine Ridge today, 55% live in poverty and life expectancy is 58.4 years.",
   "meta_keywords": "Pine Ridge Reservation history, Fort Laramie Treaty 1868, Black Hills land claim, Oglala Lakota County life expectancy, Pine Ridge Reservation poverty, Wounded Knee 1890, Indian Health Service underfunding, Oglala Sioux Tribe police funding",
@@ -127,8 +129,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "d5MlRD4IR4r9BWXa",
           "alt": "Table comparing Pine Ridge with the United States. Economy: median household income $38,700 vs. $80,700; people in poverty 55% vs. 12%; unemployment 15% vs. 5%; households on SNAP 42% vs. 12%; homes vacant 16% vs. 10%. Health: life expectancy for the whole county 58.4 vs. 77.6 years; adults in fair or poor health 40% vs. 20%; diabetes 22% vs. 12%; high blood pressure 40% vs. 34%; frequent mental distress 25% vs. 17%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 2000
+          }
         },
         "source_text": [
           {
@@ -231,8 +238,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "C0r9q83qaWqs0WNR",
           "alt": "Map titled \"The five tracts cover most of the Pine Ridge Reservation.\" The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded blue, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City, off the edge of the map, is about 80 miles to the northwest.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1140
+          }
         },
         "source_text": [
           {
@@ -603,8 +615,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "KWlbeWLA0nnrdiod",
           "alt": "Three maps titled \"Acts of Congress cut the Great Sioux Reservation into pieces.\" Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in orange; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in blue, a small part of the original area.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 720
+          }
         },
         "source_text": [
           {
@@ -1088,8 +1105,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "FKb7rfXF4Ldn2Yaq",
           "alt": "Bar chart titled \"Native-run farms: 85% of reservation farmland, 39% of sales.\" Farms with at least one Native American producer on the Pine Ridge Reservation, 2022: 58% of the reservation's 271 farms, 85% of reservation farmland and 39% of all farm sales.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1227,8 +1249,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "i6OZ9-YqjfLSOjSL",
           "alt": "Black-and-white photo from November 1940 of a wooden boardwalk in the village of Pine Ridge, South Dakota. The boards run past a fence, bare shrubs and an old frame building with snow on its roof. At the far end, two people stand near a parked car, under an arched sign for \"The Evans Store,\" with a Standard Service gas station sign and a Coca-Cola sign beyond.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1100,
+            "height": 1688
+          }
         },
         "source_text": [
           {
@@ -1336,8 +1363,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "2fWHVxXg6vgCNowA",
           "alt": "Line chart of Oglala Lakota County's population in each census from 1920 to 2020. It rises from 2,003 in 1920 to about 11,300 in 1980, dips to about 9,900 in 1990, then rises to 13,672 in 2020.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1465,8 +1497,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "Lfxt-OMfKoUClXXh",
           "alt": "Line chart titled \"Most people here live below twice the poverty line.\" Share of people in the five Pine Ridge tracts. Below twice the poverty line: 84% in 1990, 77% in 2000, 74% in 2008-12 and 79% in 2020-24. Below the poverty line: 59%, 51%, 47% and 55%. For the U.S., the share below twice the poverty line stays between 28% and 34%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1655,8 +1692,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "oUl4UJlUk7LGLVnD",
           "alt": "Two bar charts titled \"The survey says uninsured; state records say Medicaid.\" Left: adults 19 to 64 the Census Bureau's survey counts as uninsured, 2020-2024: Pine Ridge 56%, South Dakota 12%, United States 12%. Right: people of all ages enrolled in South Dakota Medicaid in an average month: Oglala Lakota County 55% in July 2023 to June 2024 and 60% in July 2024 to June 2025; South Dakota 14% and 16%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1832,8 +1874,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "0TNJdmlX5bFI8q-C",
           "alt": "Bar chart of life expectancy at birth, 2021 to 2023: Oglala Lakota County 58.4 years, South Dakota 77.4 years, United States 77.6 years.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          }
         },
         "source_text": [
           {
@@ -1951,8 +1998,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "oTS422hgkttmlK4h",
           "alt": "Bar chart titled \"Highest liver disease death rate of any U.S. county, 2014.\" Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014. Women: Oglala Lakota County 158.0, South Dakota 14.8, United States 11.8. Men: Oglala Lakota County 231.0, South Dakota 21.6, United States 22.2.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -2669,5 +2721,23 @@
       }
     }
   ],
-  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them\",\n  \"description\": \"The 1868 treaty set apart land for the Lakota and promised a physician. On Pine Ridge today, 55% live in poverty and life expectancy is 58.4 years.\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"Pine Ridge Reservation history\",\n    \"Fort Laramie Treaty 1868\",\n    \"Black Hills land claim\",\n    \"Oglala Lakota County life expectancy\",\n    \"Pine Ridge Reservation poverty\",\n    \"Wounded Knee 1890\",\n    \"Indian Health Service underfunding\",\n    \"Oglala Sioux Tribe police funding\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-pine-ridge\"\n  }\n}"
+  "featured_image": {
+    "id": "5xZoXYS0rMoi6MmF",
+    "alt": "Black-and-white photo from November 1940 of the Pine Ridge area in southwestern South Dakota. Snow covers rolling grassland. Rows of pine trees run along the hills in the distance, and a line of bare trees follows a creek in the foreground, under a wide sky with thin clouds. Photo by John Vachon for the Farm Security Administration.",
+    "copyright": null,
+    "dimensions": {
+      "width": 1680,
+      "height": 1080
+    }
+  },
+  "meta_image": {
+    "id": "5xZoXYS0rMoi6MmF",
+    "alt": "Black-and-white photo from November 1940 of the Pine Ridge area in southwestern South Dakota. Snow covers rolling grassland. Rows of pine trees run along the hills in the distance, and a line of bare trees follows a creek in the foreground, under a wide sky with thin clouds. Photo by John Vachon for the Farm Security Administration.",
+    "copyright": null,
+    "dimensions": {
+      "width": 1680,
+      "height": 1080
+    }
+  },
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them\",\n  \"description\": \"The 1868 treaty set apart land for the Lakota and promised a physician. On Pine Ridge today, 55% live in poverty and life expectancy is 58.4 years.\",\n  \"image\": \"https://images.prismic.io/data4thepeople/5xZoXYS0rMoi6MmF_spotlight-pine-ridge-hero-1680x1080.png?auto=format,compress\",\n  \"datePublished\": \"2026-12-09T09:45:00-05:00\",\n  \"dateModified\": \"2026-12-09T09:45:00-05:00\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"Pine Ridge Reservation history\",\n    \"Fort Laramie Treaty 1868\",\n    \"Black Hills land claim\",\n    \"Oglala Lakota County life expectancy\",\n    \"Pine Ridge Reservation poverty\",\n    \"Wounded Knee 1890\",\n    \"Indian Health Service underfunding\",\n    \"Oglala Sioux Tribe police funding\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-pine-ridge\"\n  }\n}"
 }
