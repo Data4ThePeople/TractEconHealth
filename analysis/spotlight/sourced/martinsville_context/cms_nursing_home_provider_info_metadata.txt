@@ -1,0 +1,5 @@
+https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/4pq5-n9py (fetched 2026-12-09, raw JSON metadata, verbatim)
+title: Provider Information
+description: General information on currently active nursing homes, including number of certified beds, quality measure scores, staffing and other information used in the Five-Star Rating System. Data are presented as one row per nursing home.
+modified: 2026-11-01
+released: 2026-12-02

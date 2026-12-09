@@ -1,0 +1,23 @@
+https://www.bls.gov/oes/current/msa_def.htm (fetched 2026-12-09 with a web-fetch tool; BLS refuses direct downloads from this machine, so the text below is the tool's reproduction of the page, not a byte copy. Check against the page before quoting.)
+Page vintage line as returned: "May 2024 Metropolitan and Nonmetropolitan Area Definitions"
+
+Southwest Virginia nonmetropolitan area (code 5100001; link https://data.bls.gov/oes/#/area/5100001)
+Bland County
+Buchanan County
+Carroll County
+Dickenson County
+Galax city
+Grayson County
+Henry County
+Lee County
+Martinsville city
+Norton city
+Patrick County
+Russell County
+Smyth County
+Tazewell County
+Wise County
+Wythe County
+
+Other Virginia nonmetropolitan areas listed: Southside Virginia nonmetropolitan area (5100002), Northeast Virginia nonmetropolitan area (5100003), Northwest Virginia nonmetropolitan area (5100004).
+Note: the OEWS tables page (https://www.bls.gov/oes/current/oes_5100001.htm) returned the heading "Occupational Employment and Wage Statistics (OEWS) Tables" / "May 2025". The BLS API catalog for series OEUM5100001000000311120001 names the area "Southwest Virginia nonmetropolitan area".

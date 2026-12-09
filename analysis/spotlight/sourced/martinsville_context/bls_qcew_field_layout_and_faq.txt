@@ -1,0 +1,14 @@
+https://www.bls.gov/cew/about-data/downloadable-file-layouts/annual/naics-based-annual-layout.htm (fetched 2026-12-09 with a web-fetch tool; BLS refuses direct downloads from this machine, so the rows below are the tool's reproduction. Check against the page before quoting.)
+Page title: QCEW Field Layouts for NAICS-Based, Annual CSV Files : U.S. Bureau of Labor Statistics
+own_code | 1-character ownership code
+industry_code | 6-character industry code (NAICS, SuperSector)
+disclosure_code | 1-character disclosure code (either ' '(blank) or 'N' not disclosed)
+annual_avg_estabs | Annual average of quarterly establishment counts for a given year
+annual_avg_emplvl | Annual average of monthly employment levels for a given year
+total_annual_wages | Sum of the four quarterly total wage levels for a given year
+avg_annual_pay | Average annual pay based on employment and wage levels for a given year.
+
+https://www.bls.gov/cew/questions-and-answers.htm (fetched 2026-12-09 with a web-fetch tool, which returned question titles word for word but the answers only as a SUMMARY. Do not quote the summary lines.)
+Question titles as returned: "How do I get data prior to 2001?"; "What versions of NAICS and SIC does the QCEW program use?"; "Why are some data unavailable, or marked as ND, NA, or with a dash (-)?"; "What is included in employment?"
+SUMMARY (not quotation): NAICS-based data for 1990-2000 were reconstructed from 1987 SIC-coded records; 1975-1989 were not reconstructed. Suppressed cells carry disclosure code N, and higher-level totals still include them. Employment counts filled jobs by place of work; exclusions include the self-employed, some domestic workers, most elected officials, most railroad workers and some others.
+Observed in the files (this project, not BLS text): the 1990-2000 county files omit undisclosed industry rows instead of flagging them N; 2001 on flag them N.
