@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done again 2026-12-09 (charts rebuilt in the new design; independent chart tie-out 179/179; Claude's tie-out 71/71). Step 1 done again 2026-12-09 (independent tie-out of the 2b edits: all numbers match). 2b done 2026-12-09 (edits 1-33). Now 2c since 2026-12-09: slice markup, with a careful check of the chart layout (#### titles, captions, spacers).
+Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done again 2026-12-09 (charts rebuilt in the new design; independent chart tie-out 179/179; Claude's tie-out 71/71). Step 1 done again 2026-12-09 (independent tie-out of the 2b edits: all numbers match). 2b done 2026-12-09 (edits 1-33). 2c done 2026-12-09. Now 2d since 2026-12-09: hero (1940 Vachon photo already fitted to 1680x1080).
 Previous: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
 Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
@@ -195,3 +195,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: edit 33 applied (why the agent asked for troops: Ghost Dance not a war dance). Tie-out 90/90.
 - 2026-12-09 spotlight-pine-ridge: step 2b done (Eric). 2c opened: slice markup; Eric asked for a careful check of the new chart layout.
 - 2026-12-09 spotlight-pine-ridge: 2c check: 108 blocks; all 9 chart titles and alt texts match their meta files; chart 08 CSV now stores two decimals (independent tie-out note). PNG unchanged.
+- 2026-12-09 spotlight-pine-ridge: step 2c done (Eric). 2d opened.
