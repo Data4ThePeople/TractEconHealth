@@ -188,3 +188,4 @@ None.
 - 2026-12-09: spotlight-pine-ridge: Eric's 2b edits and opinion section in; his look-over edits 1-16 accepted and applied (farm jobs intro, chart 05 cut to three rows, per-acre gap explained, hired-labor line cut, charts 01d and 02b cut, poverty chart 08 added, life expectancy comparability note, police funding follow-up, opinion blanks filled). Claude's tie-out 69/69. Independent tie-out of the new work started; post stays in Step 1 until it is done.
 - 2026-12-09 spotlight-pine-ridge: tie-out wording edits 17-18 accepted and applied ($105 million; simple-interest source link). Claude's tie-out 69/69.
 - 2026-12-09 spotlight-pine-ridge: edit 19 applied (heading 'The land is taken'). Step 1 done (Eric), cleared from Stale; back to 2b.
+- 2026-12-09 spotlight-pine-ridge: edit 20 applied (1851 amendment: goods held until chiefs signed; Crow line dropped, Crows signed 1854). Tie-out 71/71.

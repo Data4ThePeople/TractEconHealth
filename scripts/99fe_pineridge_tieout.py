@@ -111,6 +111,8 @@ for nm, q in (("Two Bulls quote", "We accept the money, then we don't have the t
               ("Interior idle quote", "often lie idle"), ("Searchlight $31.1M", "$31.1 million"), ("Searchlight $4.2M", "$4.2 million"),
               ("Searchlight 150 officers", "around 150 officers"), ("Searchlight 30 police", "around 30 tribal police")):
     chk(nm, q in V, q.replace("around 150 officers", "about 150 officers").replace("around 30 tribal police", "about 30 in 2025"))
+chk("NPS 2003 comprehension quote", "by no means clear that they fully comprehended the drastic reduction" in V, "by no means clear that they fully comprehended the drastic reduction")
+chk("Anderson: goods held until chiefs signed", "could not be delivered until the various tribal leaders gave their approval" in V, "held back the goods the treaty promised until the chiefs signed the change")
 comp = 17.1e6 * 1.05 ** (1980 - 1877) / 1e9
 chk("compound 5% 1877-1980 ($B)", comp, f"about ${comp:.1f} billion by 1980")
 land_simple = 17.1 * (1 + 0.05 * (1980 - 1877))  # land value plus 5% simple interest, $M (PBS: $105 million)
