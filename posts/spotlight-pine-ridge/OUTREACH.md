@@ -3,7 +3,7 @@
 Post: https://www.data4thepeople.com/p/spotlight-pine-ridge
 List built Dec. 9, 2026. Each piece of work and each email was checked on the outlet's or group's own page unless noted. No address was guessed.
 
-## 4a. The list (awaiting Eric's confirmation)
+## 4a. The list (Eric confirmed 1-7 and 10-14, Dec. 9, 2026)
 
 ### Reporters
 
@@ -32,3 +32,24 @@ List built Dec. 9, 2026. Each piece of work and each email was checked on the ou
 | 16 | Nick Tilsen | NDN Collective (Rapid City), founder and CEO | [All Nine South Dakota Tribes Pass Resolutions Supporting Developing Legislation To Return Federal Lands](https://ndncollective.org/all-nine-south-dakota-tribes-pass-resolutions-supporting-developing-legislation-to-return-federal-lands/), June 9, 2026 | Their Black Hills land return effort meets the post's treaty history and the refused award. | No readable email. Media line on the [press page](https://ndncollective.org/press-releases/). An activist group with no party ties found; Eric's call. |
 
 Checked and left off: Thunder Valley CDC (on Pine Ridge, but nothing dated June to December 2026 and no emails shown); Oglala Lakota College, South Dakota Urban Indian Health, Center for Native American Youth, Association of American Indian Physicians, Indigenous Journalists Association (no recent work on these topics); Amelia Schafer (ICT), Arielle Zionts (KFF), Molly Wetsch (SD News Watch) (no Pine Ridge work in the window; emails public if wanted); Rapid City Journal (paywall gate), KILI Radio (site redirects elsewhere), Lakota Times (closed January 2026); High Country News, Grist, AP, NPR (no work in the window).
+
+## 4b. Drafts (saved in Gmail, not sent)
+
+Eric asked that emails to tribal and Native organizations (10-14) also say: "We did our best to put together this history as we saw it from public sources. If anything needs correcting, or if we have misread anything, please let us know and we will fix it."
+
+| # | Recipient | Subject | Drafted |
+|---|---|---|---|
+| 1 | Kevin Abourezk, kevin@ictnews.org | Pine Ridge's history, as a new government takes office | Dec. 9, 2026 |
+| 2 | Karin Eagle, no address (Eric to send through the Buffalo's Fire contact form) | Pine Ridge history and data for your coverage | Dec. 9, 2026 |
+| 3 | C.J. Keene, news@sdpb.org | For C.J. Keene: Pine Ridge police and treaty history | Dec. 9, 2026 |
+| 4 | Bart Pfankuch, bart.pfankuch@sdnewswatch.org | The history behind Pine Ridge's poverty | Dec. 9, 2026 |
+| 5 | Beth Warden, ksfy.general@gray.tv | For Beth Warden: the Black Hills claim, step by step | Dec. 9, 2026 |
+| 6 | Jazmin Orozco Rodriguez, jorozco@kff.org | A treaty's promise of a physician, and Pine Ridge today | Dec. 9, 2026 |
+| 7 | Katheryn Houghton, khoughton@kff.org | Pine Ridge's health history in one place | Dec. 9, 2026 |
+| 10 | Tawney Brunsch, tbrunsch@lakotafunds.org | Pine Ridge's history, with today's data | Dec. 9, 2026 |
+| 11 | Mauda Moran, media@narf.org | For Mauda Moran: the Black Hills and Pine Ridge today | Dec. 9, 2026 |
+| 12 | Jerilyn Church, info@gptchb.org (confirm on the contact page) | For Jerilyn Church: Pine Ridge's health history | Dec. 9, 2026 |
+| 13 | Ned Johnson, no address (Eric to use the envelope link on NIHB's staff page) | The treaty promise of a physician, and IHS today | Dec. 9, 2026 |
+| 14 | Amy Jakober, info@firstnations.org | For Amy Jakober: the Black Hills treaty history | Dec. 9, 2026 |
+
+No URL in any draft. Eric selects the title in each, presses Cmd+K and pastes the post link.
