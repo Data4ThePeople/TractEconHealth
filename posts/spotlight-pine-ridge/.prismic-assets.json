@@ -27,13 +27,6 @@
     "url": "https://images.prismic.io/data4thepeople/FKb7rfXF4Ldn2Yaq_05-land-farms.png?auto=format,compress",
     "stamp": "73135:1796823637"
   },
-  "images/03b-boardwalk-1940.jpg": {
-    "id": "i6OZ9-YqjfLSOjSL",
-    "width": 1100,
-    "height": 1688,
-    "url": "https://images.prismic.io/data4thepeople/i6OZ9-YqjfLSOjSL_03b-boardwalk-1940.jpg?auto=format,compress",
-    "stamp": "299583:1796735593"
-  },
   "images/01b-county-population.png": {
     "id": "2fWHVxXg6vgCNowA",
     "width": 1600,
@@ -75,5 +68,12 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/5xZoXYS0rMoi6MmF_spotlight-pine-ridge-hero-1680x1080.png?auto=format,compress",
     "stamp": "1017640:1796735593"
+  },
+  "images/03b-boardwalk-1940.jpg": {
+    "id": "lv3dxjOd__kzwa-0",
+    "width": 1100,
+    "height": 825,
+    "url": "https://images.prismic.io/data4thepeople/lv3dxjOd__kzwa-0_03b-boardwalk-1940.jpg?auto=format,compress",
+    "stamp": "193799:1796827309"
   }
 }
