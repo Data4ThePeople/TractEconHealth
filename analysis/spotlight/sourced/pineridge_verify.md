@@ -44,3 +44,8 @@ Source: proposed Sioux Nation Black Hills Act, 2020 draft bill (not law), https:
 - Section 2(5), verbatim: "the Lakota, Dakota and Nakota bands who were members of the alliance referred to as the Seven Council Fires."
 - Section 2(6), verbatim: "Cheyenne River Sioux Nation, Crow Creek Sioux Tribe, Lower Brule Sioux Tribe, Oglala Sioux Tribe, Rosebud Sioux Tribe, Standing Rock Sioux Tribe, Santee Sioux Tribe of Nebraska, and he Sioux Tribe of the Fort Peck Reservation." (typo "he" in original)
 - Not found: an official per-tribe distribution list for the 1980 award (Court of Claims judgment or Federal Register).
+
+## 1851 treaty: Senate amendment date (2026-12-09)
+- UNL Treaties Portal, https://treatiesportal.unl.edu/treatyoffortlaramie1851/index.html, verbatim: "The treaty was actually ratified on 24 May 1852, after the original fifty year annuity duration declared in Article 7 was adjusted to a \"term of ten years..." Cites Journal of the Senate, 1852, p. 703.
+- Kappler footnote (okstate): ratified by the Senate with an amendment changing the annuity in Article 7 from fifty to ten years (no date).
+- NPS Horse Creek Treaty page says "never ratified"; it conflicts with Kappler and UNL, so not used.

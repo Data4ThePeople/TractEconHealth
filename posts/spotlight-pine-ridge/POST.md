@@ -53,7 +53,7 @@ The map below shows where the five tracts sit on the reservation.
 
 ::: spacer 5px
 
-On Sept. 17, 1851, at Fort Laramie, the United States signed a treaty with the Sioux and other nations. The nations recognized each other's territories, and the U.S. got the right to build roads and military posts in them. The treaty promised $50,000 a year for 50 years. The U.S. Senate changed that to 10 years ([Kappler, Indian Affairs: Laws and Treaties, vol. 2](https://treaties.okstate.edu/treaties/treaty-of-fort-laramie-with-sioux-etc-1851-0594)).
+On Sept. 17, 1851, at Fort Laramie, the United States signed a treaty with the Sioux and other nations. The nations recognized each other's territories, and the U.S. got the right to build roads and military posts in them. The treaty promised $50,000 a year for 50 years. The U.S. Senate changed that to 10 years just eight months later, on May 24, 1852 ([Kappler, Indian Affairs: Laws and Treaties, vol. 2](https://treaties.okstate.edu/treaties/treaty-of-fort-laramie-with-sioux-etc-1851-0594); [University of Nebraska-Lincoln, Treaties Portal](https://treatiesportal.unl.edu/treatyoffortlaramie1851/index.html)).
 
 On April 29, 1868, a second Fort Laramie Treaty set apart the Great Sioux Reservation, about 25 million acres, "for the absolute and undisturbed use and occupation" of the Lakota and allied nations. Article XII said no part of it could be given up unless at least three-fourths of the adult men signed ([National Archives](https://www.archives.gov/milestone-documents/fort-laramie-treaty); [Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584)).
 

@@ -175,3 +175,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: step 1 done (Eric). POST_v2.md promoted to POST.md; tie-out 71/71 against it. 2b opened: Eric reads through and writes his opinion section.
 - 2026-12-09 spotlight-pine-ridge: terms aligned at Eric's request (Native American in place of American Indian outside source categories; charts 01d and 05 redrawn); tie-out 71/71.
 - 2026-12-09 spotlight-pine-ridge: "Sioux nations" now "Lakota, Dakota and Nakota nations" (Eric), sourced to the 2020 proposed Sioux Nation Black Hills Act; tie-out 71/71.
+- 2026-12-09 spotlight-pine-ridge: 1851 Senate change dated (May 24, 1852, eight months later; UNL Treaties Portal citing the Senate Journal). Tie-out 71/71.
