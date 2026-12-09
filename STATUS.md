@@ -197,3 +197,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: 2c check: 108 blocks; all 9 chart titles and alt texts match their meta files; chart 08 CSV now stores two decimals (independent tie-out note). PNG unchanged.
 - 2026-12-09 spotlight-pine-ridge: step 2c done (Eric). 2d opened.
 - 2026-12-09 spotlight-pine-ridge: step 2d done (Eric; hero kept as the 1940 Vachon photo). 2e opened.
+- 2026-12-09 spotlight-pine-ridge: 2e SEO accepted and written (meta title with Eric's comma, description, 8 keywords, Article schema, link to West Baltimore post).

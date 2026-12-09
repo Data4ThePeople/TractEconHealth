@@ -9,9 +9,9 @@ section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-pine-ridge-hero-1680x1080.png
 hero_alt: "Black-and-white photo from November 1940 of the Pine Ridge area in southwestern South Dakota. Snow covers rolling grassland. Rows of pine trees run along the hills in the distance, and a line of bare trees follows a creek in the foreground, under a wide sky with thin clouds. Photo by John Vachon for the Farm Security Administration."
-meta_title:
-description:
-keywords:
+meta_title: "Pine Ridge Reservation: Broken Treaties, Land, and Health"
+description: "The 1868 treaty set apart land for the Lakota and promised a physician. On Pine Ridge today, 55% live in poverty and life expectancy is 58.4 years."
+keywords: Pine Ridge Reservation history, Fort Laramie Treaty 1868, Black Hills land claim, Oglala Lakota County life expectancy, Pine Ridge Reservation poverty, Wounded Knee 1890, Indian Health Service underfunding, Oglala Sioux Tribe police funding
 drop_cap: false
 heading_spacer: 20px
 ---
@@ -200,7 +200,7 @@ Note: This section switches to my opinion.
 
 This is now the eighth deep dive in this series. By now, I thought I would no longer be surprised by the wrongs America has done to its communities. But what happened to the people of Pine Ridge hit me very hard.
 
-Taking land is not new. We have seen it in other places in this series: neighborhoods were redlined, and a decade or so later, homes there were bulldozed to build interstates. But taking land that is clearly sacred to the Native people who live on it is a different level of blatant seizure. It took the U.S. only eight months to renege on its deal with the Lakota and the other nations at Fort Laramie. And once it was clear that Native people could be bullied, the U.S. went back to the well time and again, taking more land that was never rightfully ours. This is an appalling and disgusting story. What makes it even more tragic is the deep connection the Lakota people have to their homeland. Unlike other places we have covered, people here are staying put, and growing, despite poverty among the deepest we have seen and the shortest lives of any place we have studied. It is heartbreaking.
+Taking land is not new. We have seen it in [other places in this series](https://www.data4thepeople.com/p/spotlight-west-baltimore): neighborhoods were redlined, and a decade or so later, homes there were bulldozed to build interstates. But taking land that is clearly sacred to the Native people who live on it is a different level of blatant seizure. It took the U.S. only eight months to renege on its deal with the Lakota and the other nations at Fort Laramie. And once it was clear that Native people could be bullied, the U.S. went back to the well time and again, taking more land that was never rightfully ours. This is an appalling and disgusting story. What makes it even more tragic is the deep connection the Lakota people have to their homeland. Unlike other places we have covered, people here are staying put, and growing, despite poverty among the deepest we have seen and the shortest lives of any place we have studied. It is heartbreaking.
 
 But it also shows how resilient people can be. In the face of such injustice, the rightful owners of this land still reject a settlement, in hopes that one day their land will be restored to them. And the settlement itself falls short. The court figured it with simple interest, not compound interest ([proposed Sioux Nation Black Hills Act](https://www.indianz.com/News/2020/07/13/siouxnationblackhillsact.pdf)). At 5% compounded each year from 1877, the $17.1 million value of the land would have grown to about $2.6 billion by 1980, not the roughly $105 million awarded.
 
