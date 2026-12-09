@@ -229,7 +229,8 @@ add(OG, 2025, "population_65plus", sw.AGE65PLUS_TOT.sum(), PSRC)
 KEY = read_env_file(Path.home() / ".claude/d4tp-process/.env")["BLS_API_KEY"]
 # 31-1121 and 31-1122 are not split out: SOC 2018 merged them into 31-1120, and the API has no series for them.
 OCC = {"000000": "all occupations", "311120": "home health and personal care aides", "311131": "nursing assistants", "292061": "licensed practical and vocational nurses",
-       "291141": "registered nurses", "211093": "social and human service assistants"}
+       "291141": "registered nurses", "211093": "social and human service assistants",
+       "510000": "production occupations"}  # 51-0000, factory production work: the like-for-like comparison for aide pay (added 2026-12-09)
 DT = {"01": "employment", "02": "employment_rse_pct", "03": "hourly_mean_wage", "04": "annual_mean_wage",
       "05": "mean_wage_rse_pct", "08": "hourly_median_wage", "13": "annual_median_wage",
       "16": "employment_per_1000_jobs", "17": "location_quotient"}
