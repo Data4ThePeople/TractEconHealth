@@ -8,3 +8,4 @@ analysis/spotlight/sources/**/*.pdf
 # Reporter project summary (unpublished work; keep out of the public repo)
 analysis/spotlight/sources/dayton/west-dayton-project-summary.md
 analysis/spotlight/independent/*/raw/
+posts/*/images/old-style/

@@ -70,4 +70,4 @@ titleblock(fig, "The county's growth came from Native American residents",
            "People counted in each census, Oglala Lakota County (Shannon County until 2015), 1920-2020.\n"
            "Before 1960, Native American = people counted as neither white nor Black. From 2000, census category American Indian alone.")
 credit(fig, "Source: Census Bureau decennial census county tables, via IPUMS NHGIS.")
-fig.savefig(ROOT / "posts/spotlight-pine-ridge/images/01d-race.png"); plt.close(fig)
+(ROOT / "posts/spotlight-pine-ridge/images/old-style").mkdir(exist_ok=True); fig.savefig(ROOT / "posts/spotlight-pine-ridge/images/old-style/01d-race.png")  # new design: 99fh; plt.close(fig)

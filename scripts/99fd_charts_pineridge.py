@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT
 from plot_style import use_house_style, titleblock, credit, INK, INK_DIM, GRID, BLUE, MAGENTA, YELLOW, SURFACE, MUTED
 
-use_house_style(); OUT = ROOT / "posts/spotlight-pine-ridge/images"; A = ROOT / "analysis/spotlight"
+use_house_style(); OUT = ROOT / "posts/spotlight-pine-ridge/images/old-style"; OUT.mkdir(exist_ok=True)  # new-design charts: 99fh; A = ROOT / "analysis/spotlight"
 L = pd.read_csv(A / "land_pineridge.csv").set_index("measure")
 P = pd.read_csv(A / "people_flow_pineridge.csv")
 C = pd.read_csv(A / "coverage_pineridge.csv")

@@ -1,0 +1,11 @@
+{
+  "title": "The survey says uninsured; state records say Medicaid",
+  "caption": "Left: the survey counts people with only Indian Health Service care as uninsured. Right: state records; 2023-24 means July 2023 to June 2024.",
+  "source": "Census Bureau, ACS 2020-2024, table B27010; South Dakota Department of Social Services, Medicaid Reports, SFY 2024 and 2025",
+  "source_ids": [],
+  "alt": "Two bar charts titled \"The survey says uninsured; state records say Medicaid.\" Left: adults 19 to 64 the Census Bureau's survey counts as uninsured, 2020-2024: Pine Ridge 56%, South Dakota 12%, United States 12%. Right: people of all ages enrolled in South Dakota Medicaid in an average month: Oglala Lakota County 55% in July 2023 to June 2024 and 60% in July 2024 to June 2025; South Dakota 14% and 16%.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": null,
+  "method_link": null
+}

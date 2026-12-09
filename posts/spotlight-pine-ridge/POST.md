@@ -34,6 +34,8 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how Pine Ridge compares with the country today.
 
+**Pine Ridge by the numbers**
+
 ![Table comparing Pine Ridge with the United States. Economy: median household income $38,700 vs. $80,700; people in poverty 55% vs. 12%; unemployment 15% vs. 5%; households on SNAP 42% vs. 12%; homes vacant 16% vs. 10%. Health: life expectancy for the whole county 58.4 vs. 77.6 years; adults in fair or poor health 40% vs. 20%; diabetes 22% vs. 12%; high blood pressure 40% vs. 34%; frequent mental distress 25% vs. 17%.](images/00-key-measures.png)
 *Census Bureau, CDC PLACES and County Health Rankings. Life expectancy is for all of Oglala Lakota County, 2021-2023. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
@@ -46,7 +48,9 @@ Most other places in this series lost something they once had: a plant, a payrol
 
 The map below shows where the five tracts sit on the reservation.
 
-![Map titled "The five tracts cover most of the Pine Ridge Reservation." The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded pink, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City is about 80 miles to the northwest.](images/00b-locator.png)
+**The five tracts cover most of the Pine Ridge Reservation**
+
+![Map titled "The five tracts cover most of the Pine Ridge Reservation." The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded blue, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City is about 80 miles to the northwest.](images/00b-locator.png)
 *Census Bureau 2020 tracts and places, 2024 reservation boundary, roads and landmarks.*
 
 ## Two promises in 1868
@@ -67,7 +71,9 @@ Within nine years, Congress began to take the land. On Feb. 28, 1877, it took th
 
 On March 2, 1889, another act of Congress returned about half of the remaining reservation to the public domain and carved six separate reservations out of the rest. Pine Ridge was one of them ([Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html)). The maps below show the 1868 reservation, what the 1877 and 1889 acts took and opened, and the Pine Ridge Reservation today.
 
-![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in yellow; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in pink, a small part of the original area.](images/01c-land-base.png)
+**Acts of Congress cut the Great Sioux Reservation into pieces**
+
+![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in orange; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in pink, a small part of the original area.](images/01c-land-base.png)
 *Royce, Indian Land Cessions in the United States (1899), digitized by the U.S. Forest Service; Census Bureau 2024 boundary.*
 
 On Dec. 29, 1890, soldiers of the Seventh Cavalry killed Lakota people camped at Wounded Knee Creek, inside one of today's tracts in this story. More than 250 Lakota were killed, and possibly up to 300. Twenty-five soldiers died ([Encyclopedia of the Great Plains, University of Nebraska-Lincoln](http://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056)).
@@ -88,7 +94,9 @@ The U.S. Department of Agriculture counts farms on each reservation every five y
 
 Native-run farms hold most of the reservation's farmland, 85% of it. But they made less than half of the money from farming, 39% of all sales. The chart below shows both shares.
 
-![Bar chart titled "Native-run farms hold most of the reservation's farmland, but less than half the sales." Share held by farms with at least one Native American producer on the Pine Ridge Reservation, 2022: farms 58%, reservation acres in farms 85%, all farm sales 39%, livestock sales 45%, crop sales 8%.](images/05-land-farms.png)
+**Native-run farms hold 85% of farmland but 39% of sales**
+
+![Bar chart titled "Native-run farms hold 85% of farmland but 39% of sales." Share held by farms with at least one Native American producer on the Pine Ridge Reservation, 2022: farms 58%, reservation acres in farms 85%, all farm sales 39%, livestock sales 45%, crop sales 8%.](images/05-land-farms.png)
 *Sales cover each farm's whole operation, including land it farms off the reservation.*
 
 Part of the gap is where the land is. Most of the other farms' land, 62%, is off the reservation, and their sales include all of it. But even acre for acre, the other farms sold far more: about $94 for every acre they farmed, compared with about $24 for Native-run farms ([USDA, 2022 Census of Agriculture](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv)). The census does not say who holds the leases on tribal and individual trust land, or how much lease money reaches Lakota landowners.
@@ -106,10 +114,14 @@ From 1952 to 1973, under the federal relocation program, an estimated 100,000 Na
 
 Even so, the county's population grew for most of the last century. The chart below shows its census counts since 1920. Census counts on reservations carry extra risk: the Census Bureau estimates it missed 5.64% of American Indian and Alaska Native people living on reservations in 2020 ([Census Bureau](https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html)). We did not find a source that explains the dip in 1990.
 
+**Oglala Lakota County has grown since 1920**
+
 ![Line chart of Oglala Lakota County's population in each census from 1920 to 2020. It rises from 2,003 in 1920 to about 11,300 in 1980, dips to about 9,900 in 1990, then rises to 13,672 in 2020.](images/01b-county-population.png)
 *The county was named Shannon County until 2015. Counts are for the whole county.*
 
 The growth came from Native American residents. In 1920 the census counted 1,799 Native American people in the county; in 2020 it counted 12,822. Everyone else together never passed about 1,250. Native American residents made up 90% of the county in 1920, 77% in 1930 and 94% in 2020 ([Census Bureau county tables, via IPUMS NHGIS](https://www.nhgis.org/)). The chart below shows both groups.
+
+**The county's growth came from Native American residents**
 
 ![Line chart titled "The county's growth came from Native American residents." People counted in each census in Oglala Lakota County, 1920 to 2020. Native American residents rise from 1,799 in 1920 to about 10,600 in 1980, dip to about 9,400 in 1990, and reach 12,822 in 2020. Everyone else stays between about 200 and 1,200 the whole time, and is 850 in 2020.](images/01d-race.png)
 *Before 1960, the county tables we used do not show Native Americans separately; here they are people counted as neither white nor Black. From 2000, the census category American Indian alone.*
@@ -118,7 +130,9 @@ Of the 10 places in this series, Pine Ridge is the only one where the population
 
 Since at least 2001, the growth has come from births, not from people moving in. The Census Bureau's yearly estimates show more people moving away than arriving in all but two of the years with estimates since 2001. From 2001 to 2009, the county averaged about 376 births, 123 deaths and 116 more people moving out than in each year. From 2021 to 2024, it averaged about 243 births, 203 deaths and 112 more people moving out than in ([Census Bureau, county population estimates, Vintages 2009, 2020 and 2024](https://www2.census.gov/programs-surveys/popest/datasets/)). Births fell 35%, and deaths rose 66%. The estimate for the county fell from 13,671 in April 2020 to 13,360 in July 2024. The chart below shows each year.
 
-![Chart titled "Fewer births, more deaths, and more people moving away than arriving." Oglala Lakota County, 2001 to 2024. Births: 335 in 2001, about 410 in 2006 and 2007, falling to 250 in 2024. Deaths: 114 in 2001, rising to about 220 in 2021 and 193 in 2024. Bars for people moving in minus people moving out are below zero in all but two years.](images/02b-births-deaths.png)
+**Fewer births, more deaths and more people moving away**
+
+![Chart titled "Fewer births, more deaths and more people moving away." Oglala Lakota County, 2001 to 2024. Births: 335 in 2001, about 410 in 2006 and 2007, falling to 250 in 2024. Deaths: 114 in 2001, rising to about 220 in 2021 and 193 in 2024. Bars for people moving in minus people moving out are below zero in all but two years.](images/02b-births-deaths.png)
 *Yearly estimates from July to June. Breaks in the lines mark where one set of estimates ends and the next begins.*
 
 These are estimates built from records, and they may miss people here for the same reasons the census does. The next part of the record follows the treaty's second promise.
@@ -133,7 +147,9 @@ The Indian Health Service is not insurance. The Census Bureau says, "People whos
 
 Medicaid fills part of the gap. South Dakota's Medicaid agency says that while the Indian Health Service "is responsible for providing health care to American Indians," South Dakota Medicaid "serves as the safety net for this population," and it pays for care people get through the Indian Health Service. South Dakota expanded Medicaid to more adults on July 1, 2023, under Constitutional Amendment D, after most of those survey years. In the year ending June 2025, an average of 7,998 people in Oglala Lakota County were enrolled in South Dakota Medicaid each month, 60% of the county's estimated population. Statewide, the share was 16% ([South Dakota Department of Social Services, Medicaid Report, 2025](https://dss.sd.gov/docs/medicaid/reports/2025_Medicaid_Report.pdf)). The chart below shows both measures.
 
-![Two bar charts titled "The survey counts most adults here as uninsured. State records show most residents on Medicaid." Left: adults 19 to 64 the Census Bureau's survey counts as uninsured, 2020-2024: Pine Ridge 56%, South Dakota 12%, United States 12%. Right: people of all ages enrolled in South Dakota Medicaid in an average month: Oglala Lakota County 55% in July 2023 to June 2024 and 60% in July 2024 to June 2025; South Dakota 14% and 16%.](images/06-coverage.png)
+**The survey says uninsured; state records say Medicaid**
+
+![Two bar charts titled "The survey says uninsured; state records say Medicaid." Left: adults 19 to 64 the Census Bureau's survey counts as uninsured, 2020-2024: Pine Ridge 56%, South Dakota 12%, United States 12%. Right: people of all ages enrolled in South Dakota Medicaid in an average month: Oglala Lakota County 55% in July 2023 to June 2024 and 60% in July 2024 to June 2025; South Dakota 14% and 16%.](images/06-coverage.png)
 *The two measures cover different people and years. The survey counts people with only Indian Health Service care as uninsured.*
 
 The 2025 federal law that adds work requirements for some adults on Medicaid does not apply to people who are Indians under federal health law. It lists them among those excluded from the requirement ([Public Law 119-21, section 71119](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). The same law exempts them from new SNAP work rules (section 10102). So the work requirement the [Flint post](https://www.data4thepeople.com/p/spotlight-north-flint) describes does not apply to adults here who are Indians under federal law.
@@ -146,6 +162,8 @@ Coverage on paper is not the same as health. The last part of the record is the 
 
 Life expectancy in this county has been far below the U.S. figure for as long as the county records we found go back. Researchers estimate it was 61.3 years in 1980 and 66.8 years in 2014, the lowest of any U.S. county in 2014. Over the same years, the U.S. figure rose from 73.8 to 79.1. The gap was about 12 years at both ends ([Indian Country Today, 2017](https://ictnews.org/archive/life-expectancy-falling-us-tribal-communities-not-much/); [Dwyer-Lindgren et al., JAMA Internal Medicine, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5543324/)). The latest county figure, 58.4 years for 2021-2023, comes from a different source and covers the pandemic years, so it should not be read as a straight continuation of that series. The chart below compares it with South Dakota and the country.
 
+**Life expectancy here is 19.2 years below the U.S.**
+
 ![Bar chart of life expectancy at birth, 2021 to 2023: Oglala Lakota County 58.4 years, South Dakota 77.4 years, United States 77.6 years.](images/04-life-expectancy.png)
 *Life expectancy from County Health Rankings & Roadmaps, based on death records, for the whole county.*
 
@@ -157,7 +175,9 @@ The timing of low funding lines up with the gap in life expectancy, but neither 
 
 Researchers at the University of Washington's Institute for Health Metrics and Evaluation estimate death rates for every U.S. county. In 2014, Oglala Lakota County had the highest death rate from cirrhosis and other chronic liver disease of all 3,142 counties, for both women and men. For women, the rate was 158.0 deaths per 100,000 people, compared with 11.8 for the U.S. For men, it was 231.0, compared with 22.2. From 1980 to 2014, the rate rose 26% for women and 32% for men ([IHME, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf)). The chart below compares the county with South Dakota and the U.S.
 
-![Bar chart titled "In 2014, the death rate from liver disease was the highest of any U.S. county." Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014. Women: Oglala Lakota County 158.0, South Dakota 14.8, United States 11.8. Men: Oglala Lakota County 231.0, South Dakota 21.6, United States 22.2.](images/07-liver.png)
+**Highest liver disease death rate of any U.S. county, 2014**
+
+![Bar chart titled "Highest liver disease death rate of any U.S. county, 2014." Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014. Women: Oglala Lakota County 158.0, South Dakota 14.8, United States 11.8. Men: Oglala Lakota County 231.0, South Dakota 21.6, United States 22.2.](images/07-liver.png)
 *Rates are age-standardized, so places with older and younger populations can be compared.*
 
 In 2012, 26.8% of men in the county drank heavily, compared with 9.9% for the U.S. For women, it was 8.6%, compared with 6.7% ([IHME, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf)). From 2019 to 2023, 20 of the 30 driving deaths in the county involved alcohol, 67%, compared with 26% for the U.S. ([County Health Rankings](https://www.countyhealthrankings.org/)).

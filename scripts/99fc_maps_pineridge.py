@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, RAW
 from plot_style import use_house_style, titleblock, credit, INK, INK_DIM, MUTED, GRID, BLUE, MAGENTA, YELLOW, SURFACE
 
-use_house_style(); CRS = "EPSG:5070"; MI = 1609.344; R = RAW / "pineridge"; OUT = ROOT / "posts/spotlight-pine-ridge/images"
+use_house_style(); CRS = "EPSG:5070"; MI = 1609.344; R = RAW / "pineridge"; OUT = ROOT / "posts/spotlight-pine-ridge/images/old-style"; OUT.mkdir(exist_ok=True)  # new-design charts: 99fh
 T = pd.read_csv(ROOT / "analysis/spotlight/final_sets.csv", dtype={"tracts": str}).set_index("cand_id").loc["R046"].tracts.split(";")
 tr = gpd.read_file(RAW / "tiger" / "cb_2020_us_tract_500k.shp").query("GEOID in @T").to_crs(CRS)
 st = gpd.read_file(f"zip://{RAW / 'tiger' / 'cb_2020_us_state_500k.zip'}").to_crs(CRS)

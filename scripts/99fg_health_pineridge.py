@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, RAW
 from plot_style import use_house_style, titleblock, credit, INK, INK_DIM, GRID, BLUE, YELLOW, MAGENTA, SURFACE, MUTED
 
-H = RAW / "pineridge/health"; A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-pine-ridge/images"
+H = RAW / "pineridge/health"; A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-pine-ridge/images/old-style"; OUT.mkdir(exist_ok=True)  # new-design charts: 99fh
 
 # H1: IHME profile
 txt = "\n".join(p.extract_text() for p in pypdf.PdfReader(H / "ihme_oglala_2015.pdf").pages)

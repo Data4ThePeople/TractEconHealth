@@ -69,9 +69,12 @@ def xlabels(ax, xs):
     ax.set_xticks(list(xs)); ax.set_xticklabels([("2020-24" if x == 2022 else str(int(x))) for x in xs])
 
 
+NEW_DESIGN = {"R046"}  # charts rebuilt in the new site design (99fh); old-style output goes to images/old-style
+
+
 def build(cid):
     C = CFG[cid]; rural = "city" not in C
-    out = ROOT / "posts" / C["slug"] / "images"; out.mkdir(parents=True, exist_ok=True)
+    out = ROOT / "posts" / C["slug"] / "images" / ("old-style" if cid in NEW_DESIGN else ""); out.mkdir(parents=True, exist_ok=True)
     tracts = sets.loc[cid, "tracts"].split(";"); n = len(tracts)
     h = H[H.cand_id == cid]
     outline = G20.loc[tracts].to_crs(4326).dissolve()

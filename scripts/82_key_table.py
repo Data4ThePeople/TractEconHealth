@@ -66,7 +66,7 @@ def build(cid):
     pl = "CDC PLACES 2024" if "2024" in k[k.side == "health"].source.iloc[-1] else "CDC PLACES 2025"
     credit(fig, f"Sources: Census Bureau, American Community Survey 2020-2024; {pl} (model estimates for adults); {le_note}.\n"
                 f"Blue bar: {name}. Gray bar: U.S.")
-    out = ROOT / "posts" / C["slug"] / "images"; out.mkdir(parents=True, exist_ok=True)
+    out = ROOT / "posts" / C["slug"] / "images" / ("old-style" if cid in ("R046",) else ""); out.mkdir(parents=True, exist_ok=True)
     fig.savefig(out / "00-key-measures.png"); plt.close(fig)
     print(cid, out / "00-key-measures.png")
 

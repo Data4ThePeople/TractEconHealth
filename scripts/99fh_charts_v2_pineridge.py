@@ -2,9 +2,9 @@
 
 Same data, numbers, date ranges, axis scales and chart types as the old charts (99fc, 99fd, 99ff, 99fg, 81, 82).
 Only the look changes: light background, Inter, site colors, and no title, subtitle or source drawn in the picture.
-Each chart writes three files to posts/spotlight-pine-ridge/images/v2/: the PNG, a CSV (date, value, series) and a
+Each chart writes three files to posts/spotlight-pine-ridge/images/: the PNG, a CSV (date, value, series) and a
 .meta.json with the title, caption, source and alt text the page shows as text. The old charts in images/ stay as they
-are until Eric approves the new set.
+were replaced on 2026-12-09 after Eric approved the new set; the old scripts now draw into images/old-style/ (not committed).
 """
 import json, os, sys
 from pathlib import Path
@@ -15,7 +15,7 @@ from common import ROOT, RAW
 import d4tp_chart_style as d4
 
 d4.use()
-A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-pine-ridge/images/v2"; OUT.mkdir(parents=True, exist_ok=True)
+A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-pine-ridge/images"; OUT.mkdir(parents=True, exist_ok=True)
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
 pct = plt.FuncFormatter(lambda v, _: f"{v:.0f}%"); com = plt.FuncFormatter(lambda v, _: f"{v:,.0f}")
@@ -164,7 +164,7 @@ for yy, (k, lab) in zip(ys, items):
     rows.append(("2022", v, lab.replace("\n", " ")))
 ax.set_yticks(ys); ax.set_yticklabels([i[1] for i in items], color=d4.TEXT, fontsize=d4.LABEL_PT); ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100])
 ax.xaxis.set_major_formatter(pct); ax.grid(axis="y", visible=False); ax.grid(axis="x", visible=True)
-out(fig, "05-land-farms", rows, title="Native-run farms hold most of the reservation's farmland, but less than half the sales",
+out(fig, "05-land-farms", rows, title="Native-run farms hold 85% of farmland but 39% of sales",
     caption="Share that farms with at least one Native American producer hold, Pine Ridge Reservation, 2022. Sales cover each farm's whole operation.",
     source="USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1", width="column", data_through="2022", cadence="every five years")
 
@@ -223,7 +223,7 @@ ax.text(2001.5, 455, "Births", fontsize=d4.LABEL_PT, fontweight="semibold", colo
 ax.text(2012.3, 80, "Deaths", fontsize=d4.LABEL_PT, fontweight="semibold", color=OT, va="top")
 ax.text(2009.5, -285, "Moving in minus moving out", fontsize=d4.LABEL_PT, fontweight="semibold", color=TT, va="top")
 ax.set_xlim(2000, 2025.5); ax.set_ylim(-350, 470); ax.set_xticks(range(2001, 2025, 4))
-out(fig, "02b-births-deaths", rows, title="Fewer births, more deaths, and more people moving away than arriving",
+out(fig, "02b-births-deaths", rows, title="Fewer births, more deaths and more people moving away",
     caption="Oglala Lakota County, yearly estimates from July to June, 2001-2024. Breaks in the lines mark where one set of estimates ends and the next begins.",
     source="Census Bureau, county population estimates and components of change, Vintages 2009, 2020 and 2024",
     width="column", data_through="2024", cadence="yearly")
@@ -252,7 +252,7 @@ a2.set_xticks([0, 1]); a2.set_xticklabels(["Oglala Lakota\nCounty", "South\nDako
 a2.set_title("People of all ages enrolled in S.D.\nMedicaid in an average month", loc="left", fontsize=d4.NOTE_PT, fontweight="semibold", color=d4.TEXT)
 for a in (a1, a2):
     a.set_ylim(0, 75); a.set_yticks([0, 25, 50, 75]); a.yaxis.set_major_formatter(pct)
-out(fig, "06-coverage", rows, title="The survey counts most adults here as uninsured. State records show most residents on Medicaid",
+out(fig, "06-coverage", rows, title="The survey says uninsured; state records say Medicaid",
     caption="Left: the survey counts people with only Indian Health Service care as uninsured. Right: state records; 2023-24 means July 2023 to June 2024.",
     source="Census Bureau, ACS 2020-2024, table B27010; South Dakota Department of Social Services, Medicaid Reports, SFY 2024 and 2025",
     width="column", data_through="2025")
@@ -269,7 +269,7 @@ for yy, (lab, v) in zip(ys, lr):
 ax.set_yticks(ys); ax.set_yticklabels([r[0] for r in lr], color=d4.TEXT, fontsize=d4.LABEL_PT); ax.set_xticks([]); ax.grid(False)
 ax.set_xlim(0, max(v for _, v in lr) * 1.3); ax.spines["bottom"].set_visible(False)
 out(fig, "04-life-expectancy", [("2021-2023", round(v, 1), lab) for lab, v in lr],
-    title=f"Life expectancy in Oglala Lakota County is {round(le['00000'], 1) - round(le['46102'], 1):.1f} years below the U.S.",
+    title=f"Life expectancy here is {round(le['00000'], 1) - round(le['46102'], 1):.1f} years below the U.S.",
     caption="Life expectancy at birth, 2021-2023, from death records, for the whole county.",
     source="County Health Rankings & Roadmaps, 2026 supplemental release", width="column", data_through="2023")
 
@@ -286,7 +286,7 @@ for i, sex in enumerate(("Female", "Male")):
     ax.text(i * 1.3, -0.20, "Women" if sex == "Female" else "Men", transform=ax.get_xaxis_transform(), ha="center", va="top",
             fontsize=d4.LABEL_PT, fontweight="bold", color=d4.TEXT)
 ax.set_xticks(ticks); ax.set_xticklabels(tl, fontsize=d4.NOTE_PT); ax.set_ylim(0, 260)
-out(fig, "07-liver", rows, title="In 2014, the death rate from liver disease was the highest of any U.S. county",
+out(fig, "07-liver", rows, title="Highest liver disease death rate of any U.S. county, 2014",
     caption="Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014. "
             "Oglala Lakota County ranked last of 3,142 U.S. counties for women and for men.",
     source="Institute for Health Metrics and Evaluation (IHME), US County Profile: Oglala Lakota County, 2015",
