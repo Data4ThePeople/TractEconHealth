@@ -189,3 +189,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: tie-out wording edits 17-18 accepted and applied ($105 million; simple-interest source link). Claude's tie-out 69/69.
 - 2026-12-09 spotlight-pine-ridge: edit 19 applied (heading 'The land is taken'). Step 1 done (Eric), cleared from Stale; back to 2b.
 - 2026-12-09 spotlight-pine-ridge: edit 20 applied (1851 amendment: goods held until chiefs signed; Crow line dropped, Crows signed 1854). Tie-out 71/71.
+- 2026-12-09 spotlight-pine-ridge: context edits 21-27 accepted and applied (1876 rations law and 1877 taking; 1889 act and ration cut; Wounded Knee lead-up and 1990 resolution; allotment; gunnery range notice and pay; Whiteclay; physician promise). Source texts saved in analysis/spotlight/sourced/pineridge_context/. Tie-out 87/87.

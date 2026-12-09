@@ -113,6 +113,15 @@ for nm, q in (("Two Bulls quote", "We accept the money, then we don't have the t
     chk(nm, q in V, q.replace("around 150 officers", "about 150 officers").replace("around 30 tribal police", "about 30 in 2025"))
 chk("NPS 2003 comprehension quote", "by no means clear that they fully comprehended the drastic reduction" in V, "by no means clear that they fully comprehended the drastic reduction")
 chk("Anderson: goods held until chiefs signed", "could not be delivered until the various tribal leaders gave their approval" in V, "held back the goods the treaty promised until the chiefs signed the change")
+for q in ("there shall be no appropriation made for the subsistence", "no longer had any obligation to provide them with subsistence rations",
+          "A more ripe and rank case of dishonorable dealings will never, in all probability, be found in our history",
+          "Without our assurances to this effect it would have been impossible to have secured their consent to the cession of their lands",
+          "1,000,000 pounds", "suffering poor conditions on reservations", "deep regret on behalf of the United States to the descendants of the victims and survivors",
+          "each male Sioux head of household took 320 acres of land and most other individuals 160 acres", "$12.30",
+          "were not able to buy substitute land with the compensation they had been paid", "only 10 days to leave",
+          "nine residents", "3.5 million cans of beer", "one physician", "competent physician-led healthcare"):
+    chk("context edits 21-27: " + q[:40], q in V, q.replace("only 10 days to leave", "given only 10 days to leave").replace("3.5 million cans of beer", "about 3.5 million cans of beer a year"))
+chk("ILTF 138 to 48 million acres", "138 million acres in 1887 to 48 million acres" in V, "from 138 million acres in 1887 to 48 million acres in 1934")
 comp = 17.1e6 * 1.05 ** (1980 - 1877) / 1e9
 chk("compound 5% 1877-1980 ($B)", comp, f"about ${comp:.1f} billion by 1980")
 land_simple = 17.1 * (1 + 0.05 * (1980 - 1877))  # land value plus 5% simple interest, $M (PBS: $105 million)
