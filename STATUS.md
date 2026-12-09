@@ -183,3 +183,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: independent tie-out of the rebuilt charts: 179/179 values match. Look and label fixes applied (06 axis back to 0-70%, 01c labels, overlaps, captions, CSV dates, 01c alt). Three wording edits to Eric (02b title, 05 title, 00b alt).
 - 2026-12-09 spotlight-pine-ridge: chart tie-out wording edits 1-3 accepted and applied (02b and 05 titles; 00b alt). Step 1 ready to close.
 - 2026-12-09 spotlight-pine-ridge: step 1 done (Eric), cleared from Stale. 2b opened: Eric's read-through.
+- 2026-12-09 spotlight-pine-ridge: 2b edit 4 accepted and applied (Senate 'unilaterally'; tribes asked to accept, all but the Crow did; Dictionary of American History added).

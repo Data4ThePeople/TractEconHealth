@@ -49,3 +49,7 @@ Source: proposed Sioux Nation Black Hills Act, 2020 draft bill (not law), https:
 - UNL Treaties Portal, https://treatiesportal.unl.edu/treatyoffortlaramie1851/index.html, verbatim: "The treaty was actually ratified on 24 May 1852, after the original fifty year annuity duration declared in Article 7 was adjusted to a \"term of ten years..." Cites Journal of the Senate, 1852, p. 703.
 - Kappler footnote (okstate): ratified by the Senate with an amendment changing the annuity in Article 7 from fifty to ten years (no date).
 - NPS Horse Creek Treaty page says "never ratified"; it conflicts with Kappler and UNL, so not used.
+
+## 1851 treaty: "unilaterally" and tribal acceptance (2026-12-09)
+- Rzeczkowski, Dictionary of American History (Encyclopedia.com), https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/laramie-fort-treaty-1851, verbatim: "In ratifying the treaty the Senate unilaterally reduced the annuity provision to ten years, with an option for an additional five at the discretion of the president."
+- Kappler footnote (okstate): the Senate amendment was "subject to acceptance by the tribes"; assent of all tribes except the Crows was procured.
