@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done again 2026-12-09 (charts rebuilt in the new design; independent chart tie-out 179/179; Claude's tie-out 71/71). Step 1 done again 2026-12-09 (independent tie-out of the 2b edits: all numbers match). 2b done 2026-12-09 (edits 1-33). 2c done 2026-12-09. 2d done 2026-12-09 (1940 Vachon photo). 2e done 2026-12-09. 2f done 2026-12-09 (draft axlnDBIAAC0AqNBc, Migration Release; publish 2026-12-09 09:45 ET). 2g skipped (Eric). Now Step 3 since 2026-12-09: SOCIAL.md from Eric's opinion section.
+Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done again 2026-12-09 (charts rebuilt in the new design; independent chart tie-out 179/179; Claude's tie-out 71/71). Step 1 done again 2026-12-09 (independent tie-out of the 2b edits: all numbers match). 2b done 2026-12-09 (edits 1-33). 2c done 2026-12-09. 2d done 2026-12-09 (1940 Vachon photo). 2e done 2026-12-09. 2f done 2026-12-09 (draft axlnDBIAAC0AqNBc, Migration Release; publish 2026-12-09 09:45 ET). 2g skipped (Eric). Step 3 done 2026-12-09. Now 4a since 2026-12-09: outreach list.
 Previous: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
 Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
@@ -204,3 +204,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: edit 34, new title 'Pine Ridge: Broken Promises, Deep Poverty and Some of the Shortest Lives in America'; draft updated.
 - 2026-12-09 spotlight-pine-ridge: boardwalk photo cropped to 1100x825 (top of the frame), Eric; re-uploaded, draft updated.
 - 2026-12-09 spotlight-pine-ridge: step 2f done (Eric). 2g skipped (Eric). Step 3 opened: social posts drawn from Eric's opinion section.
+- 2026-12-09 spotlight-pine-ridge: step 3 done (Eric). 4a opened.
