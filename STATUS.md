@@ -201,3 +201,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: step 2e done (Eric). 2f opened.
 - 2026-12-09 spotlight-pine-ridge: 2f: pushed to Prismic as draft axlnDBIAAC0AqNBc in the Migration Release (91 slices, 11 images incl. hero; tags and author empty). --verify needs a read token not in .env.
 - 2026-12-09 spotlight-pine-ridge: date set to 2026-12-09, time 09:45 ET (Eric); draft axlnDBIAAC0AqNBc updated.
+- 2026-12-09 spotlight-pine-ridge: edit 34, new title 'Pine Ridge: Broken Promises, Deep Poverty and Some of the Shortest Lives in America'; draft updated.

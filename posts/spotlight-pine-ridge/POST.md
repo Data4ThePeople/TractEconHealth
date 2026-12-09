@@ -1,6 +1,6 @@
 ---
-title: "Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them"
-prismic_label: "Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them"
+title: "Pine Ridge: Broken Promises, Deep Poverty and Some of the Shortest Lives in America"
+prismic_label: "Pine Ridge: Broken Promises, Deep Poverty and Some of the Shortest Lives in America"
 subtitle: The 1868 treaty set apart land for the Lakota and promised a physician paid for by the United States. On the Pine Ridge Reservation, home of the Oglala Lakota Oyate, this post follows each promise to today.
 slug: spotlight-pine-ridge
 date: 2026-12-09
