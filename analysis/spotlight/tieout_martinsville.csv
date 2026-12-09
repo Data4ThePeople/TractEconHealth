@@ -185,3 +185,28 @@ full duals,2373.0,2400.0,"For about 2,400 of them",True,True
 partial duals,1608.0,1600.0,"For about 1,600",True,True
 tract Medicare share (ACS),26.37,26.0,"puts the share of people with Medicare at 26%, compared with 18% nationwide",True,True
 U.S. Medicare share (ACS),18.38,18.0,"puts the share of people with Medicare at 26%, compared with 18% nationwide",True,True
+62412 jobs 2007,72.0,72.0,"rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs",True,True
+62412 jobs 2025,1215.0,1215.0,"rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs",True,True
+62412 share 2025,5.99,6.0,"rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs",True,True
+62412 share VA,1.02,1.0,That share was 1% in Virginia and 2% in the U.S.,True,True
+62412 share US,2.04,2.0,That share was 1% in Virginia and 2% in the U.S.,True,True
+62412 pay 2025,28344.0,28344.0,"These jobs paid an average of $28,344 in 2025",True,True
+mfg pay 2025,55838.0,55838.0,"average factory pay here of $55,838",True,True
+62412 pay about half,50.761,50.0,about half the average factory pay,True,True
+OEWS region share of people,18.0,18.0,Martinsville and Henry County hold 18% of its people,True,True
+"aides per 1,000 Southwest Virginia n",33.948,34.0,"for every 1,000 jobs, May 2025",True,True
+"aides per 1,000 Virginia",17.052,17.0,"for every 1,000 jobs, May 2025",True,True
+"aides per 1,000 United States",27.691,28.0,"for every 1,000 jobs, May 2025",True,True
+aide median pay,27780.0,27780.0,"earned $27,780 a year in May 2025",True,True
+aide vs production gap,17180.0,17180.0,"$17,180 less than the median factory production worker",True,True
+aide 38% less (chart title),38.212,38.0,Home health aides here earn 38% less than factory workers,True,True
+production median (chart),44960.0,44960.0,"$44,960 for factory production workers",True,True
+aide median VA,30300.0,30300.0,"$30,300 in Virginia",True,True
+aide median US,35800.0,35800.0,"$35,800 in the U.S.",True,True
+region aides count (alt),3950.0,3950.0,"The region had about 3,950 aides",True,True
+nursing homes,4.0,4.0,four nursing homes with 592 beds,True,True
+beds,592.0,592.0,four nursing homes with 592 beds,True,True
+"beds per 1,000 65+",37.33,37.0,"37 beds for every 1,000 residents 65 and older",True,True
+"beds per 1,000 65+ VA",19.98,20.0,Virginia has 20.,True,True
+occupancy,69.8,70.0,"About 70% of the beds here were filled, compared with 87% statewide",True,True
+occupancy VA,86.9,87.0,"About 70% of the beds here were filled, compared with 87% statewide",True,True

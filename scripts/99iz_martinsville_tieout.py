@@ -268,6 +268,37 @@ check("partial duals", md(MH, "cms_part_dual_tot_benes"), 1600, "For about 1,600
 check("tract Medicare share (ACS)", md("The 8 tracts", "medicare_pct_all_people"), 26, "puts the share of people with Medicare at 26%, compared with 18% nationwide")
 check("U.S. Medicare share (ACS)", md("United States", "medicare_pct_all_people"), 18, "puts the share of people with Medicare at 26%, compared with 18% nationwide")
 
+# ---------- care jobs (edits 17-19, 2026-12-09): 99im output ----------
+CJ = pd.read_csv(A / "care_jobs_martinsville.csv"); cj = lambda g, y, m: float(CJ[(CJ.geography == g) & (CJ.year == y) & (CJ.measure == m)].value.iloc[0])
+MHc, RGc = "Martinsville + Henry County", "Southwest Virginia nonmetropolitan area (OEWS 5100001)"
+check("62412 jobs 2007", cj(MHc, 2007, "qcew_private_62412_employment"), 72, "rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs", 0)
+check("62412 jobs 2025", cj(MHc, 2025, "qcew_private_62412_employment"), 1215, "rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs", 0)
+check("62412 share 2025", cj(MHc, 2025, "qcew_private_62412_pct_of_private_employment"), 6, "rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs")
+check("62412 share VA", cj("Virginia", 2025, "qcew_private_62412_pct_of_private_employment"), 1, "That share was 1% in Virginia and 2% in the U.S.")
+check("62412 share US", cj("United States", 2025, "qcew_private_62412_pct_of_private_employment"), 2, "That share was 1% in Virginia and 2% in the U.S.")
+check("62412 pay 2025", cj(MHc, 2025, "qcew_private_62412_avg_annual_pay"), 28344, "These jobs paid an average of $28,344 in 2025", 0)
+check("mfg pay 2025", cj(MHc, 2025, "qcew_private_31-33_avg_annual_pay"), 55838, "average factory pay here of $55,838", 0)
+check("62412 pay about half", 100 * cj(MHc, 2025, "qcew_private_62412_avg_annual_pay") / cj(MHc, 2025, "qcew_private_31-33_avg_annual_pay"), 50, "about half the average factory pay", 2)
+check("OEWS region share of people", cj(RGc, 2025, "pct_of_population_in_martinsville_plus_henry"), 18, "Martinsville and Henry County hold 18% of its people")
+for g, mm, vv in ((RGc, "", 34), ("Virginia", "", 17), ("United States", "_derived", 28)):
+    check(f"aides per 1,000 {g[:20]}", cj(g, 2025, "oews_home_health_and_personal_care_aides_employment_per_1000_jobs" + mm), vv,
+          f"for every 1,000 jobs, May 2025", 0.5)
+check("aide median pay", cj(RGc, 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"), 27780, "earned $27,780 a year in May 2025", 0)
+check("aide vs production gap", cj(RGc, 2025, "oews_production_occupations_annual_median_wage") - cj(RGc, 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"),
+      17180, "$17,180 less than the median factory production worker", 0)
+check("aide 38% less (chart title)", 100 * (1 - cj(RGc, 2025, "oews_home_health_and_personal_care_aides_annual_median_wage") / cj(RGc, 2025, "oews_production_occupations_annual_median_wage")),
+      38, "Home health aides here earn 38% less than factory workers")
+check("production median (chart)", cj(RGc, 2025, "oews_production_occupations_annual_median_wage"), 44960, "$44,960 for factory production workers", 0)
+check("aide median VA", cj("Virginia", 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"), 30300, "$30,300 in Virginia", 0)
+check("aide median US", cj("United States", 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"), 35800, "$35,800 in the U.S.", 0)
+check("region aides count (alt)", cj(RGc, 2025, "oews_home_health_and_personal_care_aides_employment"), 3950, "The region had about 3,950 aides", 0)
+check("nursing homes", cj(MHc, 2026, "cms_nursing_homes"), 4, "four nursing homes with 592 beds", 0)
+check("beds", cj(MHc, 2026, "cms_certified_beds"), 592, "four nursing homes with 592 beds", 0)
+check("beds per 1,000 65+", cj(MHc, 2026, "cms_certified_beds_per_1000_age65plus"), 37, "37 beds for every 1,000 residents 65 and older")
+check("beds per 1,000 65+ VA", cj("Virginia", 2026, "cms_certified_beds_per_1000_age65plus"), 20, "Virginia has 20.")
+check("occupancy", cj(MHc, 2026, "cms_occupancy_pct"), 70, "About 70% of the beds here were filled, compared with 87% statewide")
+check("occupancy VA", cj("Virginia", 2026, "cms_occupancy_pct"), 87, "About 70% of the beds here were filled, compared with 87% statewide")
+
 # ---------- coverage: numbers in the body that no check covers ----------
 body = POST.split("::: blurb")[1].split(":::", 1)[1]
 body = re.sub(r"\]\([^)]*\)", "]", body)  # drop link URLs

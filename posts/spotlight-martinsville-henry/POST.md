@@ -138,6 +138,22 @@ These numbers cannot tell us what happened to each person who left the labor for
 
 The Census Bureau's population estimates show part of it. In the 2000s, about 4,700 more people moved out of Martinsville and Henry County to other parts of the U.S. than moved in. In the 2010s, the number was about 2,400. In both decades, more people died than were born, and in the 2010s, deaths outnumbered births by 3,182 ([Census Bureau, county population estimates](https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/)).
 
+Some of the work that has grown is care for older and disabled people. Jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)).
+
+The government's survey of jobs and pay is not detailed enough to show Martinsville and Henry County alone. The closest area is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://www.bls.gov/oes/current/oes_5100001.htm)).
+
+#### Home health aides are more common in this region
+
+![Bar chart titled "Home health aides are more common in this region." Home health and personal care aides for every 1,000 jobs in May 2025: 34 in the Southwest Virginia region, which includes Martinsville and Henry County, 17 in Virginia and 28 in the United States. The region had about 3,950 aides.](images/10-aides.png)
+*Home health and personal care aides for every 1,000 jobs, May 2025. The region is the 16 counties and cities of the Southwest Virginia nonmetropolitan area, from Lee County to Henry County, the smallest area with these figures. Martinsville and Henry County hold 18% of its people.*
+
+The median aide in the region earned $27,780 a year in May 2025, $17,180 less than the median factory production worker. The chart below compares the two ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://www.bls.gov/oes/current/oes_5100001.htm)).
+
+#### Home health aides here earn 38% less than factory workers
+
+![Bar chart titled "Home health aides here earn 38% less than factory workers." Median yearly pay in the Southwest Virginia region, which includes Martinsville and Henry County, May 2025: $44,960 for factory production workers and $27,780 for home health and personal care aides.](images/10b-aide-pay.png)
+*Median yearly pay in the Southwest Virginia region, May 2025. Factory production workers are all production occupations. For comparison, the median aide earned $30,300 in Virginia and $35,800 in the U.S.*
+
 ## Paychecks give way to government payments
 
 ::: spacer 5px
@@ -188,6 +204,8 @@ In the eight tracts, 33% of adults say their health is fair or poor, compared wi
 
 For 2021 to 2023, County Health Rankings put life expectancy in the city of Martinsville at 66.6 years. That is the third lowest of Virginia's 133 counties and cities, after Petersburg and Norton. Only about 1% of U.S. counties were lower. In Henry County, life expectancy was 71.2 years. Virginia's figure was 77.8, and the country's was 77.6 ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)).
 
+The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20. About 70% of the beds here were filled, compared with 87% statewide ([Centers for Medicare & Medicaid Services, nursing home provider data](https://data.cms.gov/provider-data/dataset/4pq5-n9py)).
+
 ## Who pays for care
 
 ::: spacer 5px
@@ -229,6 +247,7 @@ Note: This section switches to my opinion.
 - **Trade certifications.** Notices from the U.S. Department of Labor published in the [Federal Register](https://www.federalregister.gov/), linked in the text. A certification means the department found that imports or a move of production abroad contributed to the job losses at that plant. It does not give the number of jobs lost.
 - **Income.** Shares of personal income are from the Bureau of Economic Analysis table CAINC4, 1969-2025: wages and salaries (counted where the jobs are) and personal current transfer receipts, each divided by personal income. The pandemic relief is from table CAINC35, lines 2400 (unemployment insurance) and 2700 (other government payments, which hold the 2020 and 2021 economic impact payments). Without those two lines, government payments were 37.4% of 2020 income and wages 38.6%. CAINC35 ends in 2022.
 - **Ages.** People ages 25 to 54 and 65 and older are from the National Cancer Institute's [SEER county population estimates](https://seer.cancer.gov/popdata/), which use Census Bureau estimates by single year of age, 1969-2024. SEER reports Martinsville and Henry County as one area for 1969-1979 and separately after; we add them together. Labor force shares by age are from the American Community Survey, table B23001, 2008-2012 and 2020-2024.
+- **Care jobs.** Jobs and average pay by industry are from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages, private employers, Martinsville city and Henry County added together. Services for the elderly and people with disabilities is industry 62412; factory jobs are industries 31-33. BLS withholds counts for small industries in some years, so we use only years it published for both places. Aides per 1,000 jobs and median pay are from BLS's Occupational Employment and Wage Statistics, May 2025, for the Southwest Virginia nonmetropolitan area (home health and personal care aides, 31-1120; production occupations, 51-0000). Nursing homes and beds are from CMS's nursing home provider data (November 2026), and residents 65 and older from the Census Bureau's 2025 estimates.
 - **Medicare.** Counts of people with Medicare, and with both Medicare and Medicaid, are from the Centers for Medicare & Medicaid Services' Medicare Monthly Enrollment data for 2025, counted as person-years. We add Martinsville city and Henry County together, because from 2023 on the data assign many Henry County residents to the city: the city's count of enrollees 65 and older is larger than its population 65 and older. Full and partial dual eligibility follow [CMS's definitions](https://www.cms.gov/files/document/dual-eligible-categories-01152026.pdf). Shares use the Census Bureau's 2025 population estimates. The tract share with Medicare is from the American Community Survey, table C27006.
 - **Care and income support.** Census Bureau, American Community Survey 2020-2024: tables C27007 (Medicaid or other means-tested coverage), B27010 (no health insurance, and employer coverage alone), B19051 (earnings), B19055 (Social Security), B19056 (Supplemental Security Income) and B22003 (SNAP), summed across the eight tracts.
 - **Life expectancy ranks.** County Health Rankings & Roadmaps 2026 data, measure v147 (2021-2023), counting Virginia's independent cities as counties. The ranks are our own count of the 3,066 U.S. counties and the 133 Virginia counties and cities with a value.
