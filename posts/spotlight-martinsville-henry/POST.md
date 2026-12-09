@@ -140,14 +140,14 @@ The Census Bureau's population estimates show part of it. In the 2000s, about 4,
 
 Some of the work that has grown is care for older and disabled people. Jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)).
 
-The government's survey of jobs and pay is not detailed enough to show Martinsville and Henry County alone. The closest area is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://www.bls.gov/oes/current/oes_5100001.htm)).
+The government's survey of jobs and pay is not detailed enough to show Martinsville and Henry County alone. The closest area is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://data.bls.gov/oes/#/area/5100001/2025)).
 
 #### Home health aides are more common in this region
 
 ![Bar chart titled "Home health aides are more common in this region." Home health and personal care aides for every 1,000 jobs in May 2025: 34 in the Southwest Virginia region, which includes Martinsville and Henry County, 17 in Virginia and 28 in the United States. The region had about 3,950 aides.](images/10-aides.png)
 *Home health and personal care aides for every 1,000 jobs, May 2025. The region is the 16 counties and cities of the Southwest Virginia nonmetropolitan area, from Lee County to Henry County, the smallest area with these figures. Martinsville and Henry County hold 18% of its people.*
 
-The median aide in the region earned $27,780 a year in May 2025, $17,180 less than the median factory production worker. The chart below compares the two ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://www.bls.gov/oes/current/oes_5100001.htm)).
+The median aide in the region earned $27,780 a year in May 2025, $17,180 less than the median factory production worker. The chart below compares the two ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://data.bls.gov/oes/#/area/5100001/2025)).
 
 #### Home health aides here earn 38% less than factory workers
 
