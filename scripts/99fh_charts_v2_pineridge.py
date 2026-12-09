@@ -31,6 +31,8 @@ def alt_of(png):
 
 
 def out(fig, stem, rows, **meta):
+    if f"images/{stem}.png)" not in POST:  # charts Eric cut in 2b (01d, 02b, 2026-12-09) are no longer drawn
+        plt.close(fig); print("skipped", stem, "(not in POST.md)"); return
     d4.save(fig, OUT / f"{stem}.png"); plt.close(fig)
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     meta.setdefault("alt", alt_of(f"{stem}.png"))
@@ -155,8 +157,8 @@ out(fig, "01c-land-base", [("1877", 598, "Royce area number: Black Hills and lan
 
 # ---------- 05 land and farms ----------
 L = pd.read_csv(A / "land_pineridge.csv").set_index("measure")
-items = [("farms", "Farms"), ("land_acres_reservation", "Reservation acres\nin farms"), ("sales_000", "All farm sales"),
-         ("livestock_sales_000", "Livestock sales"), ("crop_sales_000", "Crop sales")]
+nf = int(L.loc["farms", "all"])  # three rows, each labeled in full (Eric, 2b edit 3, 2026-12-09)
+items = [("farms", f"Share of the\nreservation's {nf} farms"), ("land_acres_reservation", "Share of\nreservation farmland"), ("sales_000", "Share of all\nfarm sales")]
 fig, ax = d4.figure(); ys = np.arange(len(items))[::-1]; rows = []
 for yy, (k, lab) in zip(ys, items):
     v = L.loc[k, "native_share_pct"]
@@ -166,7 +168,7 @@ for yy, (k, lab) in zip(ys, items):
 ax.set_yticks(ys); ax.set_yticklabels([i[1] for i in items], color=d4.TEXT, fontsize=d4.LABEL_PT); ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100])
 ax.xaxis.set_major_formatter(pct); ax.grid(axis="y", visible=False); ax.grid(axis="x", visible=True)
 out(fig, "05-land-farms", rows, title="Native-run farms: 85% of reservation farmland, 39% of sales",
-    caption="Share that farms with at least one Native American producer hold, Pine Ridge Reservation, 2022. Sales cover each farm's whole operation, including land it farms off the reservation.",
+    caption="Farms with at least one Native American producer, Pine Ridge Reservation, 2022. Sales cover each farm's whole operation, including land it farms off the reservation.",
     source="USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1", width="column", data_through="2022", cadence="every five years")
 
 # ---------- 01b county population ----------

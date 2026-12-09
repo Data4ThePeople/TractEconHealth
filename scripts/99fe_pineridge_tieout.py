@@ -31,21 +31,22 @@ with open(R / "amindian2022.csv", encoding="latin1") as f:
 g = lambda k, c: float(ag[k][c].replace(",", ""))
 chk("farms all", g("Farms", "All"), "271 farms")
 chk("farms native", g("Farms", "Native"), "Of those, 158")
-chk("farms native share", 100 * g("Farms", "Native") / g("Farms", "All"), f"farms {r0(100 * g('Farms', 'Native') / g('Farms', 'All'))}%")
+chk("farms native share", 100 * g("Farms", "Native") / g("Farms", "All"), f"{r0(100 * g('Farms', 'Native') / g('Farms', 'All'))}% of the reservation's 271 farms")
 ra = "Reservation acres on farm - acres"
 chk("reservation acres native share", 100 * g(ra, "Native") / g(ra, "All"), f"farmland, {r0(100 * g(ra, 'Native') / g(ra, 'All'))}% of it")
 s = "Market value of agricultural products sold (000s $)"
 chk("sales native share", 100 * g(s, "Native") / g(s, "All"), f"{r0(100 * g(s, 'Native') / g(s, 'All'))}% of all sales")
 cs = "Market value of Crops, including nursery and greenhouse crops sold (000s $)"
-chk("crop sales native share", 100 * g(cs, "Native") / g(cs, "All"), f"crop sales {r0(100 * g(cs, 'Native') / g(cs, 'All'))}%")
 ls = "Market value of Livestock, poultry, and their products sold (000s $)"
 chk("livestock share of sales (most)", 100 * g(ls, "All") / g(s, "All"), "Most farm sales here come from livestock")
-chk("livestock native share (alt)", 100 * g(ls, "Native") / g(ls, "All"), f"livestock sales {r0(100 * g(ls, 'Native') / g(ls, 'All'))}%")
 la = "Land in farm - acres"
-chk("other land off reservation", 100 * g(ra, "Non_Native") / g(la, "Non_Native"), f"Most of the other farms' land, {r0(100 - 100 * g(ra, 'Non_Native') / g(la, 'Non_Native'))}%, is off the reservation")
-chk("sales per acre other", 1000 * g(s, "Non_Native") / g(la, "Non_Native"), f"about ${r0(1000 * g(s, 'Non_Native') / g(la, 'Non_Native'))} for every acre")
-chk("sales per acre native", 1000 * g(s, "Native") / g(la, "Native"), f"compared with about ${r0(1000 * g(s, 'Native') / g(la, 'Native'))} for Native-run farms")
-chk("hired labor native $M", g("Hired farm labor (000s $)", "Native") / 1000, f"${g('Hired farm labor (000s $)', 'Native') / 1000:.1f} million for hired farm labor")
+# 2b edit 4 (2026-12-09): land mix and per-acre sales, each over all land in farms
+pa = lambda k, c: 1000 * g(k, c) / g(la, c)
+cr = "Total cropland - acres"; bc = "Beef cows - number"
+chk("cropland share native/other", 100 * g(cr, "Native") / g(la, "Native"), f"{r0(100 * g(cr, 'Native') / g(la, 'Native'))}% of their land is cropland, compared with {r0(100 * g(cr, 'Non_Native') / g(la, 'Non_Native'))}% for the other farms")
+chk("crop sales per acre", pa(cs, "Native"), f"Crops brought in about ${r0(pa(cs, 'Native'))} an acre for Native-run farms and about ${r0(pa(cs, 'Non_Native'))} for the others")
+chk("livestock sales per acre", pa(ls, "Native"), f"about ${r0(pa(ls, 'Native'))} an acre, compared with about ${r0(pa(ls, 'Non_Native'))}")
+chk("beef cows per 1,000 acres", g(bc, "Native") / g(la, "Native") * 1000, f"about {r0(g(bc, 'Non_Native') / g(la, 'Non_Native') * 1000)} beef cows for every 1,000 acres; Native-run farms kept about {r0(g(bc, 'Native') / g(la, 'Native') * 1000)}")
 
 # people
 def pep(f, fips, years):
@@ -53,22 +54,6 @@ def pep(f, fips, years):
         for row in csv.DictReader(fh):
             if row["STATE"] == "46" and row["COUNTY"] == fips:
                 return {y: dict(b=int(row[f"BIRTHS{y}"]), d=int(row[f"DEATHS{y}"]), m=int(row[f"NETMIG{y}"])) for y in years}, row
-a, _ = pep("co-est2009-alldata.csv", "113", range(2001, 2010))
-b, _ = pep("co-est2020-alldata.csv", "102", range(2011, 2021))
-c, rc = pep("co-est2024-alldata.csv", "102", range(2021, 2025))
-avg = lambda d, k: sum(v[k] for v in d.values()) / len(d)
-chk("births avg 2001-09", avg(a, "b"), f"about {r0(avg(a, 'b'))} births, {r0(avg(a, 'd'))} deaths and {r0(-avg(a, 'm'))} more people moving out")
-chk("births avg 2021-24", avg(c, "b"), f"about {r0(avg(c, 'b'))} births, {r0(avg(c, 'd'))} deaths and {r0(-avg(c, 'm'))} more people moving out")
-chk("births change", 100 * (avg(c, "b") / avg(a, "b") - 1), f"Births fell {r0(-100 * (avg(c, 'b') / avg(a, 'b') - 1))}%")
-chk("deaths change", 100 * (avg(c, "d") / avg(a, "d") - 1), f"deaths rose {r0(100 * (avg(c, 'd') / avg(a, 'd') - 1))}%")
-allm = {**a, **b, **c}; pos = [y for y, v in allm.items() if v["m"] > 0]
-chk("years with net in-moves", len(pos), "in all but two of the years with estimates since 2001")
-chk("estimate base 2020", int(rc["ESTIMATESBASE2020"]), f"from {int(rc['ESTIMATESBASE2020']):,} in April 2020")
-chk("estimate 2024", int(rc["POPESTIMATE2024"]), f"to {int(rc['POPESTIMATE2024']):,} in July 2024")
-chk("births 2001 (chart label)", a[2001]["b"], f"Births: {a[2001]['b']} in 2001")
-chk("births 2024 (chart label)", c[2024]["b"], f"falling to {c[2024]['b']} in 2024")
-chk("deaths 2001 (chart label)", a[2001]["d"], f"Deaths: {a[2001]['d']} in 2001")
-chk("deaths 2024 (chart label)", c[2024]["d"], f"{c[2024]['d']} in 2024")
 
 # population by race (99ff)
 _ch = {(r['measure'], r['area']): r for r in csv.DictReader(open(ROOT / 'analysis/spotlight/health_chr_pineridge.csv'))}
@@ -78,14 +63,19 @@ chk("AI 1920", int(RC[1920]["american_indian"]), f"In 1920 the census counted {i
 chk("AI 2020", int(RC[2020]["american_indian"]), f"in 2020 it counted {int(RC[2020]['american_indian']):,}")
 chk("everyone else max <= 1,250", max(int(r["everyone_else"]) for r in RC.values()), "never passed about 1,250")
 chk("AI share 1920/1930/2020", float(RC[1930]["ai_pct"]), f"made up {r0(float(RC[1920]['ai_pct']))}% of the county in 1920, {r0(float(RC[1930]['ai_pct']))}% in 1930 and {r0(float(RC[2020]['ai_pct']))}% in 2020")
-chk("overdose CI includes U.S. rate", float(CHO[0]) <= float(CHO[2]) <= float(CHO[1]), "close to the U.S. rate, and may be lower")
-chk("everyone else 2020 (alt)", int(RC[2020]["everyone_else"]), f"and is {int(RC[2020]['everyone_else'])} in 2020")
 chk("ICT Star Comes Out quote", "We will never sell out our holy lands" in (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text(), "We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation")
 
 # edit 21: growth and poverty (history_final.csv, R046); edit 22: alcohol and drugs (99fg outputs)
 HF = {(r["year"], r["measure"]): float(r["value"]) for r in csv.DictReader(open(ROOT / "analysis/spotlight/history_final.csv")) if r["cand_id"] == "R046"}
 pv = lambda y: r0(HF[(y, "poverty_rate")])
 chk("poverty 1990/2000/2020-24", HF[("1990", "poverty_rate")], f"{pv('1990')}% of people lived below the poverty line in 1990, {pv('2000')}% in 2000 and {pv('2020-2024')}% in 2020 to 2024")
+# 2b edit 7 (2026-12-09): below twice the poverty line (83_below200.py) and chart 08
+B2 = {(r["area"], r["year"]): float(r["value"]) for r in csv.DictReader(open(ROOT / "analysis/spotlight/below200.csv"))}
+chk("below 200% five tracts and U.S.", B2[("R046", "2020-2024")], f"{r0(B2[('R046', '2020-2024')])}% of people in the five tracts lived below twice the poverty line in 2020 to 2024, compared with {r0(B2[('US', '2020-2024')])}% in the U.S.")
+chk("chart 08 alt below 200%", B2[("R046", "1990")], "Below twice the poverty line: " + ", ".join(f"{r0(B2[('R046', y)])}% in {l}" for y, l in (("1990", "1990"), ("2000", "2000"), ("2008-2012", "2008-12"))) + f" and {r0(B2[('R046', '2020-2024')])}% in 2020-24")
+chk("chart 08 alt poverty", HF[("2008-2012", "poverty_rate")], "Below the poverty line: " + ", ".join(f"{pv(y)}%" for y in ("1990", "2000", "2008-2012")) + f" and {pv('2020-2024')}%")
+us = [B2[("US", y)] for y in ("1990", "2000", "2008-2012", "2020-2024")]
+chk("chart 08 alt U.S. range", min(us), f"stays between {r0(min(us))}% and {r0(max(us))}%")
 PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014"]
 pop = {}
 for r in csv.DictReader(open(ROOT / "analysis/spotlight/history_final.csv")):
@@ -106,16 +96,24 @@ chk("heavy drinking women", hd("Female", "county"), f"For women, it was {hd('Fem
 CH = {(r["measure"], r["area"]): r for r in csv.DictReader(open(ROOT / "analysis/spotlight/health_chr_pineridge.csv"))}
 ad = CH[("alcohol_impaired_driving_deaths_share", "Oglala Lakota County")]
 chk("alcohol driving deaths", float(ad["value"]), f"{int(float(ad['numerator']))} of the {int(float(ad['denominator']))} driving deaths in the county involved alcohol, {r0(100*float(ad['value']))}%, compared with {r0(100*float(CH[('alcohol_impaired_driving_deaths_share','United States')]['value']))}%")
-od = lambda a, k="value": float(CH[("drug_overdose_deaths_per_100k", a)][k])
-chk("overdose deaths count", od("Oglala Lakota County", "numerator"), f"the county had {int(od('Oglala Lakota County','numerator'))} overdose deaths, a rate of {od('Oglala Lakota County'):.1f} per 100,000")
-chk("overdose US and SD", od("United States"), f"The U.S. rate was {od('United States'):.1f} and South Dakota's was {od('South Dakota'):.1f}")
-chk("overdose CI", od("Oglala Lakota County", "ci_low"), f"a range of {od('Oglala Lakota County','ci_low'):.1f} to {od('Oglala Lakota County','ci_high'):.1f}")
 hv = (ROOT / "analysis/spotlight/sourced/pineridge_health_verify.md").read_text()
 chk("Lange quote verbatim", "The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless" in hv, "The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless")
 chk("Lange treaties 1825/1851/1868", "1825, 1851 and 1868 treaties" in hv, "treaties from 1825, 1851 and 1868")
 chk("Bear Runner Jan 2020", "January 8, 2020" in open(ROOT / "analysis/spotlight/independent/pineridge/raw/sources/txt/health_hubcity.txt").read() if (ROOT / "analysis/spotlight/independent/pineridge/raw/sources/txt/health_hubcity.txt").exists() else "Jan. 8, 2020" in hv, "In January 2020, Oglala Sioux Tribe President Julian Bear Runner")
 chk("emergencies Nov 2023 and Jan 2025", "Nov. 20, 2023" in hv and "By January of this year" in hv, "November 2023 and January 2025")
 chk("2022 lawsuit", "a 2022 lawsuit" in hv, "In 2022 the tribe sued")
+
+# 2b edits 1, 4, 11, 16 (2026-12-09): quotes and figures recorded in pineridge_verify.md
+V = (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text()
+for nm, q in (("Two Bulls quote", "We accept the money, then we don't have the treaty obligations that the federal government has with us"),
+              ("ICT lawyer quote", "real movement on the substantive order of the court"),
+              ("Interior fractionated quote", "one of the most highly-fractionated land ownership locations in Indian Country"),
+              ("Interior idle quote", "often lie idle"), ("Searchlight $31.1M", "$31.1 million"), ("Searchlight $4.2M", "$4.2 million"),
+              ("Searchlight 150 officers", "around 150 officers"), ("Searchlight 30 police", "around 30 tribal police")):
+    chk(nm, q in V, q.replace("around 150 officers", "about 150 officers").replace("around 30 tribal police", "about 30 in 2025"))
+comp = 17.1e6 * 1.05 ** (1980 - 1877) / 1e9
+chk("compound 5% 1877-1980 ($B)", comp, f"about ${comp:.1f} billion by 1980")
+chk("simple-interest award ($M)", 105994430.52 / 1e6, f"roughly ${105994430.52 / 1e6:.0f} million awarded")
 
 # coverage: second query, group-free, tract by tract
 T = ["46102941000", "46102941100", "46102941200", "46071941200", "46007941200"]
@@ -129,6 +127,15 @@ for geo, lab in (("state:46", "SD"), ("us:1", "US")):
     j = requests.get("https://api.census.gov/data/2024/acs/acs5", params={"get": "B27010_033E,B27010_050E,B27010_018E,B27010_034E", "for": geo, "key": KEY}, timeout=60).json()
     v = [int(x) for x in j[1][:4]]
     chk(f"uninsured 19-64 {lab}", 100 * (v[0] + v[1]) / (v[2] + v[3]), "compared with 12% in South Dakota and the country")
+
+# 2b edit 2 (2026-12-09): working residents by industry, ACS C24050, tract by tract
+jv = ["C24050_001E", "C24050_002E", "C24050_011E"]; jt = [0, 0, 0]
+for t in T:
+    j = requests.get("https://api.census.gov/data/2024/acs/acs5", params={"get": ",".join(jv), "for": f"tract:{t[5:]}", "in": f"state:{t[:2]} county:{t[2:5]}", "key": KEY}, timeout=60).json()
+    jt = [a + int(b) for a, b in zip(jt, j[1][:3])]
+ju = [int(x) for x in requests.get("https://api.census.gov/data/2024/acs/acs5", params={"get": ",".join(jv), "for": "us:1", "key": KEY}, timeout=60).json()[1][:3]]
+chk("farm jobs share five tracts vs U.S.", 100 * jt[1] / jt[0], f"about {r0(100 * jt[1] / jt[0])}% of working residents in the five tracts worked in farming, ranching and related work, compared with about {r0(100 * ju[1] / ju[0])}% nationally")
+chk("schools, health, social services share", 100 * jt[2] / jt[0], f"Schools, health care and social services employed about {r0(100 * jt[2] / jt[0])}%")
 
 # state Medicaid records (pypdf, own regex)
 for yr in (2024, 2025):

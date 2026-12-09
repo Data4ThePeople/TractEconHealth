@@ -1,35 +1,24 @@
 check,value,post_text,in_post
 farms all,271.0,271 farms,True
 farms native,158.0,"Of those, 158",True
-farms native share,58.30258302583026,farms 58%,True
+farms native share,58.30258302583026,58% of the reservation's 271 farms,True
 reservation acres native share,84.67507710797153,"farmland, 85% of it",True
 sales native share,38.645478312049164,39% of all sales,True
-crop sales native share,8.454238883224845,crop sales 8%,True
 livestock share of sales (most),82.5483513324847,Most farm sales here come from livestock,True
-livestock native share (alt),45.0281052579217,livestock sales 45%,True
-other land off reservation,37.967680548400324,"Most of the other farms' land, 62%, is off the reservation",True
-sales per acre other,94.25630565748111,about $94 for every acre,True
-sales per acre native,23.75039956930635,compared with about $24 for Native-run farms,True
-hired labor native $M,1.22,$1.2 million for hired farm labor,True
-births avg 2001-09,376.0,"about 376 births, 123 deaths and 116 more people moving out",True
-births avg 2021-24,243.0,"about 243 births, 203 deaths and 112 more people moving out",True
-births change,-35.37234042553191,Births fell 35%,True
-deaths change,65.6391659111514,deaths rose 66%,True
-years with net in-moves,2,in all but two of the years with estimates since 2001,True
-estimate base 2020,13671,"from 13,671 in April 2020",True
-estimate 2024,13360,"to 13,360 in July 2024",True
-births 2001 (chart label),335,Births: 335 in 2001,True
-births 2024 (chart label),250,falling to 250 in 2024,True
-deaths 2001 (chart label),114,Deaths: 114 in 2001,True
-deaths 2024 (chart label),193,193 in 2024,True
+cropland share native/other,5.594811487407258,"6% of their land is cropland, compared with 21% for the other farms",True
+crop sales per acre,0.9068120257743233,Crops brought in about $1 an acre for Native-run farms and about $25 for the others,True
+livestock sales per acre,22.843587543532024,"about $23 an acre, compared with about $70",True
+"beef cows per 1,000 acres",20.30569154931947,"about 52 beef cows for every 1,000 acres; Native-run farms kept about 20",True
 AI 1920,1799,"In 1920 the census counted 1,799 Native American people",True
 AI 2020,12822,"in 2020 it counted 12,822",True
 "everyone else max <= 1,250",1215,"never passed about 1,250",True
 AI share 1920/1930/2020,76.8,"made up 90% of the county in 1920, 77% in 1930 and 94% in 2020",True
-overdose CI includes U.S. rate,True,"close to the U.S. rate, and may be lower",True
-everyone else 2020 (alt),850,and is 850 in 2020,True
 ICT Star Comes Out quote,True,"We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation",True
 poverty 1990/2000/2020-24,59.45,"59% of people lived below the poverty line in 1990, 51% in 2000 and 55% in 2020 to 2024",True
+below 200% five tracts and U.S.,78.77,"79% of people in the five tracts lived below twice the poverty line in 2020 to 2024, compared with 28% in the U.S.",True
+chart 08 alt below 200%,84.12,"Below twice the poverty line: 84% in 1990, 77% in 2000, 74% in 2008-12 and 79% in 2020-24",True
+chart 08 alt poverty,46.67,"Below the poverty line: 59%, 51%, 47% and 55%",True
+chart 08 alt U.S. range,28.25,stays between 28% and 34%,True
 only series pick that grew (first vs latest year),R046,Pine Ridge is the only one where the population grew,True
 cirrhosis rank women,3142,"highest death rate from cirrhosis and other chronic liver disease of all 3,142 counties, for both women and men",True
 cirrhosis rank men,True,for both women and men,True
@@ -40,17 +29,26 @@ cirrhosis SD (alt),14.8,"South Dakota 14.8, United States 11.8. Men: Oglala Lako
 heavy drinking men,26.8,"26.8% of men in the county drank heavily, compared with 9.9%",True
 heavy drinking women,8.6,"For women, it was 8.6%, compared with 6.7%",True
 alcohol driving deaths,0.6666666666666666,"20 of the 30 driving deaths in the county involved alcohol, 67%, compared with 26%",True
-overdose deaths count,11.0,"the county had 11 overdose deaths, a rate of 27.1 per 100,000",True
-overdose US and SD,31.961625387522595,The U.S. rate was 32.0 and South Dakota's was 10.8,True
-overdose CI,13.545376963508815,a range of 13.5 to 48.6,True
 Lange quote verbatim,True,The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless,True
 Lange treaties 1825/1851/1868,True,"treaties from 1825, 1851 and 1868",True
 Bear Runner Jan 2020,True,"In January 2020, Oglala Sioux Tribe President Julian Bear Runner",True
 emergencies Nov 2023 and Jan 2025,True,November 2023 and January 2025,True
 2022 lawsuit,True,In 2022 the tribe sued,True
+Two Bulls quote,True,"We accept the money, then we don't have the treaty obligations that the federal government has with us",True
+ICT lawyer quote,True,real movement on the substantive order of the court,True
+Interior fractionated quote,True,one of the most highly-fractionated land ownership locations in Indian Country,True
+Interior idle quote,True,often lie idle,True
+Searchlight $31.1M,True,$31.1 million,True
+Searchlight $4.2M,True,$4.2 million,True
+Searchlight 150 officers,True,about 150 officers,True
+Searchlight 30 police,True,about 30 in 2025,True
+compound 5% 1877-1980 ($B),2.6031183558050035,about $2.6 billion by 1980,True
+simple-interest award ($M),105.99443052,roughly $106 million awarded,True
 uninsured 19-64 five tracts,55.67054764984907,56% of adults ages 19 to 64 in these tracts show as uninsured,True
 uninsured 19-64 SD,12.484631720129652,compared with 12% in South Dakota and the country,True
 uninsured 19-64 US,11.745932145960559,compared with 12% in South Dakota and the country,True
+farm jobs share five tracts vs U.S.,8.995160831198406,"about 9% of working residents in the five tracts worked in farming, ranching and related work, compared with about 2% nationally",True
+"schools, health, social services share",48.05009962994591,"Schools, health care and social services employed about 48%",True
 SFY24 enrolled share (alt),55.15110912609796,Oglala Lakota County 55% in July 2023 to June 2024,True
 SFY25 enrolled count,7998,"an average of 7,998 people in Oglala Lakota County",True
 SFY25 enrolled share,59.865269461077844,60% of the county's estimated population,True
