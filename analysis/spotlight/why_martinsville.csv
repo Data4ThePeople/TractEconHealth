@@ -1,0 +1,994 @@
+item,geography,year,measure,value,source
+1 income,Henry County + Martinsville (BEA 51929),1969,transfers_pct_of_personal_income,5.7413,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1969,wages_pct_of_personal_income,87.0066,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1969,transfers_minus_wages_pts,-81.2653,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1970,transfers_pct_of_personal_income,6.7706,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1970,wages_pct_of_personal_income,84.8066,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1970,transfers_minus_wages_pts,-78.036,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1971,transfers_pct_of_personal_income,7.4887,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1971,wages_pct_of_personal_income,83.8595,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1971,transfers_minus_wages_pts,-76.3708,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1972,transfers_pct_of_personal_income,7.5194,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1972,wages_pct_of_personal_income,84.5844,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1972,transfers_minus_wages_pts,-77.065,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1973,transfers_pct_of_personal_income,8.2839,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1973,wages_pct_of_personal_income,84.5747,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1973,transfers_minus_wages_pts,-76.2908,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1974,transfers_pct_of_personal_income,9.2429,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1974,wages_pct_of_personal_income,83.1764,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1974,transfers_minus_wages_pts,-73.9335,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1975,transfers_pct_of_personal_income,13.715,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1975,wages_pct_of_personal_income,77.348,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1975,transfers_minus_wages_pts,-63.633,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1976,transfers_pct_of_personal_income,11.4696,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1976,wages_pct_of_personal_income,80.3381,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1976,transfers_minus_wages_pts,-68.8685,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1977,transfers_pct_of_personal_income,10.8407,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1977,wages_pct_of_personal_income,80.6636,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1977,transfers_minus_wages_pts,-69.8229,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1978,transfers_pct_of_personal_income,10.749,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1978,wages_pct_of_personal_income,80.0392,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1978,transfers_minus_wages_pts,-69.2902,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1979,transfers_pct_of_personal_income,11.4607,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1979,wages_pct_of_personal_income,79.3905,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1979,transfers_minus_wages_pts,-67.9299,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1980,transfers_pct_of_personal_income,12.5506,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1980,wages_pct_of_personal_income,76.1297,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1980,transfers_minus_wages_pts,-63.579,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1981,transfers_pct_of_personal_income,12.8687,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1981,wages_pct_of_personal_income,74.0505,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1981,transfers_minus_wages_pts,-61.1818,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1982,transfers_pct_of_personal_income,13.5646,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1982,wages_pct_of_personal_income,71.9853,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1982,transfers_minus_wages_pts,-58.4207,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1983,transfers_pct_of_personal_income,12.7303,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1983,wages_pct_of_personal_income,72.3332,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1983,transfers_minus_wages_pts,-59.6029,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1984,transfers_pct_of_personal_income,12.2735,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1984,wages_pct_of_personal_income,70.9719,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1984,transfers_minus_wages_pts,-58.6985,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1985,transfers_pct_of_personal_income,12.5618,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1985,wages_pct_of_personal_income,70.0673,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1985,transfers_minus_wages_pts,-57.5055,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1986,transfers_pct_of_personal_income,12.3052,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1986,wages_pct_of_personal_income,71.3545,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1986,transfers_minus_wages_pts,-59.0493,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1987,transfers_pct_of_personal_income,12.0319,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1987,wages_pct_of_personal_income,72.8745,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1987,transfers_minus_wages_pts,-60.8427,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1988,transfers_pct_of_personal_income,13.0694,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1988,wages_pct_of_personal_income,68.6697,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1988,transfers_minus_wages_pts,-55.6003,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1989,transfers_pct_of_personal_income,13.0029,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1989,wages_pct_of_personal_income,66.1134,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1989,transfers_minus_wages_pts,-53.1105,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1990,transfers_pct_of_personal_income,14.1896,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1990,wages_pct_of_personal_income,64.8773,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1990,transfers_minus_wages_pts,-50.6877,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1991,transfers_pct_of_personal_income,16.0579,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1991,wages_pct_of_personal_income,62.3623,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1991,transfers_minus_wages_pts,-46.3044,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1992,transfers_pct_of_personal_income,16.4812,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1992,wages_pct_of_personal_income,62.5138,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1992,transfers_minus_wages_pts,-46.0326,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1993,transfers_pct_of_personal_income,16.6059,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1993,wages_pct_of_personal_income,61.2697,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1993,transfers_minus_wages_pts,-44.6638,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1994,transfers_pct_of_personal_income,16.9301,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1994,wages_pct_of_personal_income,59.8918,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1994,transfers_minus_wages_pts,-42.9616,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1995,transfers_pct_of_personal_income,17.9164,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1995,wages_pct_of_personal_income,59.1435,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1995,transfers_minus_wages_pts,-41.2271,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1996,transfers_pct_of_personal_income,18.3104,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1996,wages_pct_of_personal_income,59.5098,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1996,transfers_minus_wages_pts,-41.1994,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1997,transfers_pct_of_personal_income,17.7643,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1997,wages_pct_of_personal_income,58.9987,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1997,transfers_minus_wages_pts,-41.2344,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1998,transfers_pct_of_personal_income,17.9866,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1998,wages_pct_of_personal_income,57.6659,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1998,transfers_minus_wages_pts,-39.6793,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),1999,transfers_pct_of_personal_income,19.0413,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),1999,wages_pct_of_personal_income,57.0034,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),1999,transfers_minus_wages_pts,-37.9622,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2000,transfers_pct_of_personal_income,19.7762,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2000,wages_pct_of_personal_income,53.9618,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2000,transfers_minus_wages_pts,-34.1856,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2001,transfers_pct_of_personal_income,21.2541,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2001,wages_pct_of_personal_income,51.3364,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2001,transfers_minus_wages_pts,-30.0823,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2002,transfers_pct_of_personal_income,23.2627,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2002,wages_pct_of_personal_income,48.1866,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2002,transfers_minus_wages_pts,-24.9239,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2003,transfers_pct_of_personal_income,23.7266,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2003,wages_pct_of_personal_income,46.2087,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2003,transfers_minus_wages_pts,-22.4821,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2004,transfers_pct_of_personal_income,23.9335,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2004,wages_pct_of_personal_income,45.85,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2004,transfers_minus_wages_pts,-21.9165,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2005,transfers_pct_of_personal_income,25.445,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2005,wages_pct_of_personal_income,47.0202,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2005,transfers_minus_wages_pts,-21.5752,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2006,transfers_pct_of_personal_income,26.3296,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2006,wages_pct_of_personal_income,46.1632,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2006,transfers_minus_wages_pts,-19.8337,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2007,transfers_pct_of_personal_income,27.2869,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2007,wages_pct_of_personal_income,45.6288,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2007,transfers_minus_wages_pts,-18.3418,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2008,transfers_pct_of_personal_income,29.5547,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2008,wages_pct_of_personal_income,42.6626,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2008,transfers_minus_wages_pts,-13.1079,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2009,transfers_pct_of_personal_income,33.0601,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2009,wages_pct_of_personal_income,40.3889,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2009,transfers_minus_wages_pts,-7.3288,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2010,transfers_pct_of_personal_income,33.4238,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2010,wages_pct_of_personal_income,40.3779,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2010,transfers_minus_wages_pts,-6.9541,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2011,transfers_pct_of_personal_income,33.8132,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2011,wages_pct_of_personal_income,38.8868,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2011,transfers_minus_wages_pts,-5.0736,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2012,transfers_pct_of_personal_income,33.0883,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2012,wages_pct_of_personal_income,39.2854,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2012,transfers_minus_wages_pts,-6.1972,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2013,transfers_pct_of_personal_income,33.951,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2013,wages_pct_of_personal_income,39.894,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2013,transfers_minus_wages_pts,-5.943,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2014,transfers_pct_of_personal_income,33.9394,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2014,wages_pct_of_personal_income,39.4027,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2014,transfers_minus_wages_pts,-5.4633,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2015,transfers_pct_of_personal_income,34.49,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2015,wages_pct_of_personal_income,39.1599,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2015,transfers_minus_wages_pts,-4.6699,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2016,transfers_pct_of_personal_income,34.7631,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2016,wages_pct_of_personal_income,39.5177,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2016,transfers_minus_wages_pts,-4.7546,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2017,transfers_pct_of_personal_income,35.0813,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2017,wages_pct_of_personal_income,39.0649,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2017,transfers_minus_wages_pts,-3.9836,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2018,transfers_pct_of_personal_income,35.133,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2018,wages_pct_of_personal_income,39.4983,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2018,transfers_minus_wages_pts,-4.3653,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2019,transfers_pct_of_personal_income,35.7791,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2019,wages_pct_of_personal_income,38.7902,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2019,transfers_minus_wages_pts,-3.0111,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2020,transfers_pct_of_personal_income,41.0528,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2020,wages_pct_of_personal_income,36.353,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2020,transfers_minus_wages_pts,4.6998,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2021,transfers_pct_of_personal_income,42.3438,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2021,wages_pct_of_personal_income,36.2559,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2021,transfers_minus_wages_pts,6.0879,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2022,transfers_pct_of_personal_income,39.6861,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2022,wages_pct_of_personal_income,39.2376,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2022,transfers_minus_wages_pts,0.4485,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2023,transfers_pct_of_personal_income,39.2523,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2023,wages_pct_of_personal_income,39.0966,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2023,transfers_minus_wages_pts,0.1558,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2024,transfers_pct_of_personal_income,38.6471,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2024,wages_pct_of_personal_income,39.23,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2024,transfers_minus_wages_pts,-0.5829,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,Henry County + Martinsville (BEA 51929),2025,transfers_pct_of_personal_income,40.0455,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,Henry County + Martinsville (BEA 51929),2025,wages_pct_of_personal_income,37.4521,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,Henry County + Martinsville (BEA 51929),2025,transfers_minus_wages_pts,2.5934,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line1000_thousand_usd,779213.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2000_thousand_usd,764055.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2100_thousand_usd,299802.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2110_thousand_usd,296729.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2200_thousand_usd,344761.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2210_thousand_usd,204734.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2220_thousand_usd,138574.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2300_thousand_usd,70829.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2310_thousand_usd,16132.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2330_thousand_usd,22612.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2340_thousand_usd,11807.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2400_thousand_usd,4231.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2410_thousand_usd,4051.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2420_thousand_usd,180.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2500_thousand_usd,18893.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line2700_thousand_usd,13669.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc35_line5000_thousand_usd,37967.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2015,cainc4_line47_thousand_usd,778646.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line1000_thousand_usd,798775.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2000_thousand_usd,781817.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2100_thousand_usd,301065.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2110_thousand_usd,298615.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2200_thousand_usd,359963.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2210_thousand_usd,210326.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2220_thousand_usd,148239.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2300_thousand_usd,69948.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2310_thousand_usd,16693.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2330_thousand_usd,20785.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2340_thousand_usd,12305.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2400_thousand_usd,3477.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2410_thousand_usd,3349.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2420_thousand_usd,128.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2500_thousand_usd,20283.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line2700_thousand_usd,15246.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc35_line5000_thousand_usd,39251.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2016,cainc4_line47_thousand_usd,798013.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line1000_thousand_usd,820209.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2000_thousand_usd,805777.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2100_thousand_usd,303552.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2110_thousand_usd,301371.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2200_thousand_usd,380263.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2210_thousand_usd,217567.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2220_thousand_usd,161340.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2300_thousand_usd,67711.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2310_thousand_usd,16478.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2330_thousand_usd,18791.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2340_thousand_usd,12580.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2400_thousand_usd,3229.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2410_thousand_usd,3111.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2420_thousand_usd,118.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2500_thousand_usd,24345.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line2700_thousand_usd,15363.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc35_line5000_thousand_usd,39176.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2017,cainc4_line47_thousand_usd,819433.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line1000_thousand_usd,842713.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2000_thousand_usd,827870.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2100_thousand_usd,310351.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2110_thousand_usd,308238.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2200_thousand_usd,390533.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2210_thousand_usd,225691.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2220_thousand_usd,163504.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2300_thousand_usd,66206.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2310_thousand_usd,16122.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2330_thousand_usd,17532.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2340_thousand_usd,13106.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2400_thousand_usd,2885.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2410_thousand_usd,2788.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2420_thousand_usd,97.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2500_thousand_usd,26210.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line2700_thousand_usd,19788.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc35_line5000_thousand_usd,44056.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2018,cainc4_line47_thousand_usd,842367.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line1000_thousand_usd,887051.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2000_thousand_usd,870927.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2100_thousand_usd,321463.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2110_thousand_usd,319240.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2200_thousand_usd,415964.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2210_thousand_usd,241149.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2220_thousand_usd,173330.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2300_thousand_usd,69347.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2310_thousand_usd,17414.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2330_thousand_usd,16853.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2340_thousand_usd,15771.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2400_thousand_usd,2659.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2410_thousand_usd,2539.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2420_thousand_usd,120.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2500_thousand_usd,30004.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line2700_thousand_usd,18667.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc35_line5000_thousand_usd,45296.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2019,cainc4_line47_thousand_usd,886831.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line1000_thousand_usd,1104978.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2000_thousand_usd,1078178.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2100_thousand_usd,327995.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2110_thousand_usd,325610.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2200_thousand_usd,459887.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2210_thousand_usd,241310.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2220_thousand_usd,217002.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2300_thousand_usd,84709.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2310_thousand_usd,17345.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2330_thousand_usd,32333.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2340_thousand_usd,16132.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2400_thousand_usd,79618.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2410_thousand_usd,79189.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2420_thousand_usd,429.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2500_thousand_usd,35887.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line2700_thousand_usd,76779.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc35_line5000_thousand_usd,97907.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2020,cainc4_line47_thousand_usd,1105539.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line1000_thousand_usd,1231081.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2000_thousand_usd,1203883.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2100_thousand_usd,330365.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2110_thousand_usd,327579.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2200_thousand_usd,517127.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2210_thousand_usd,250227.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2220_thousand_usd,265226.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2300_thousand_usd,129758.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2310_thousand_usd,17697.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2330_thousand_usd,50840.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2340_thousand_usd,41744.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2400_thousand_usd,42872.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2410_thousand_usd,42382.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2420_thousand_usd,490.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2500_thousand_usd,37180.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line2700_thousand_usd,132827.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc35_line5000_thousand_usd,183612.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2021,cainc4_line47_thousand_usd,1237516.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line1000_thousand_usd,1188758.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2000_thousand_usd,1160251.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2100_thousand_usd,359981.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2110_thousand_usd,357251.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2200_thousand_usd,593397.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2210_thousand_usd,261710.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2220_thousand_usd,329898.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2300_thousand_usd,128137.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2310_thousand_usd,19787.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2330_thousand_usd,45934.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2340_thousand_usd,42271.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2400_thousand_usd,1027.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2410_thousand_usd,1000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2420_thousand_usd,27.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2500_thousand_usd,39838.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line2700_thousand_usd,23156.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc35_line5000_thousand_usd,67265.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,Henry County + Martinsville (BEA 51929),2022,cainc4_line47_thousand_usd,1184469.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1969,transfers_pct_of_personal_income,7.8766,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1969,wages_pct_of_personal_income,64.733,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1969,transfers_minus_wages_pts,-56.8564,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1970,transfers_pct_of_personal_income,8.7353,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1970,wages_pct_of_personal_income,63.7551,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1970,transfers_minus_wages_pts,-55.0198,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1971,transfers_pct_of_personal_income,9.5443,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1971,wages_pct_of_personal_income,62.6515,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1971,transfers_minus_wages_pts,-53.1072,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1972,transfers_pct_of_personal_income,9.6546,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1972,wages_pct_of_personal_income,62.3258,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1972,transfers_minus_wages_pts,-52.6712,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1973,transfers_pct_of_personal_income,9.956,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1973,wages_pct_of_personal_income,62.0876,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1973,transfers_minus_wages_pts,-52.1316,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1974,transfers_pct_of_personal_income,10.7348,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1974,wages_pct_of_personal_income,61.6421,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1974,transfers_minus_wages_pts,-50.9073,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1975,transfers_pct_of_personal_income,12.5081,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1975,wages_pct_of_personal_income,59.4548,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1975,transfers_minus_wages_pts,-46.9467,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1976,transfers_pct_of_personal_income,12.3584,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1976,wages_pct_of_personal_income,59.8342,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1976,transfers_minus_wages_pts,-47.4758,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1977,transfers_pct_of_personal_income,11.8132,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1977,wages_pct_of_personal_income,59.8784,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1977,transfers_minus_wages_pts,-48.0651,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1978,transfers_pct_of_personal_income,11.3458,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1978,wages_pct_of_personal_income,60.128,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1978,transfers_minus_wages_pts,-48.7822,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1979,transfers_pct_of_personal_income,11.401,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1979,wages_pct_of_personal_income,60.2071,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1979,transfers_minus_wages_pts,-48.8062,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1980,transfers_pct_of_personal_income,12.1382,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1980,wages_pct_of_personal_income,59.0755,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1980,transfers_minus_wages_pts,-46.9373,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1981,transfers_pct_of_personal_income,12.3413,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1981,wages_pct_of_personal_income,58.0435,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1981,transfers_minus_wages_pts,-45.7022,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1982,transfers_pct_of_personal_income,12.8217,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1982,wages_pct_of_personal_income,56.8471,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1982,transfers_minus_wages_pts,-44.0254,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1983,transfers_pct_of_personal_income,12.9548,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1983,wages_pct_of_personal_income,56.1991,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1983,transfers_minus_wages_pts,-43.2443,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1984,transfers_pct_of_personal_income,12.2498,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1984,wages_pct_of_personal_income,56.042,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1984,transfers_minus_wages_pts,-43.7922,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1985,transfers_pct_of_personal_income,12.1352,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1985,wages_pct_of_personal_income,56.2281,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1985,transfers_minus_wages_pts,-44.0929,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1986,transfers_pct_of_personal_income,12.1501,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1986,wages_pct_of_personal_income,56.3168,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1986,transfers_minus_wages_pts,-44.1667,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1987,transfers_pct_of_personal_income,11.9053,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1987,wages_pct_of_personal_income,57.138,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1987,transfers_minus_wages_pts,-45.2327,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1988,transfers_pct_of_personal_income,11.6642,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1988,wages_pct_of_personal_income,56.9589,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1988,transfers_minus_wages_pts,-45.2947,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1989,transfers_pct_of_personal_income,11.817,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1989,wages_pct_of_personal_income,55.8571,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1989,transfers_minus_wages_pts,-44.0401,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1990,transfers_pct_of_personal_income,12.195,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1990,wages_pct_of_personal_income,55.7417,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1990,transfers_minus_wages_pts,-43.5467,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1991,transfers_pct_of_personal_income,13.1705,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1991,wages_pct_of_personal_income,55.2407,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1991,transfers_minus_wages_pts,-42.0701,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1992,transfers_pct_of_personal_income,13.834,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1992,wages_pct_of_personal_income,54.6912,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1992,transfers_minus_wages_pts,-40.8573,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1993,transfers_pct_of_personal_income,14.0495,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1993,wages_pct_of_personal_income,54.4415,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1993,transfers_minus_wages_pts,-40.3919,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1994,transfers_pct_of_personal_income,13.9685,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1994,wages_pct_of_personal_income,54.4578,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1994,transfers_minus_wages_pts,-40.4894,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1995,transfers_pct_of_personal_income,14.0707,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1995,wages_pct_of_personal_income,54.3754,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1995,transfers_minus_wages_pts,-40.3048,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1996,transfers_pct_of_personal_income,13.9491,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1996,wages_pct_of_personal_income,54.2318,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1996,transfers_minus_wages_pts,-40.2827,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1997,transfers_pct_of_personal_income,13.5079,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1997,wages_pct_of_personal_income,54.7889,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1997,transfers_minus_wages_pts,-41.281,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1998,transfers_pct_of_personal_income,12.9731,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1998,wages_pct_of_personal_income,55.0827,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1998,transfers_minus_wages_pts,-42.1096,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,1999,transfers_pct_of_personal_income,12.8614,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,1999,wages_pct_of_personal_income,55.8601,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,1999,transfers_minus_wages_pts,-42.9986,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2000,transfers_pct_of_personal_income,12.6131,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2000,wages_pct_of_personal_income,55.9586,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2000,transfers_minus_wages_pts,-43.3455,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2001,transfers_pct_of_personal_income,13.2653,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2001,wages_pct_of_personal_income,55.0619,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2001,transfers_minus_wages_pts,-41.7966,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2002,transfers_pct_of_personal_income,14.0509,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2002,wages_pct_of_personal_income,54.5839,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2002,transfers_minus_wages_pts,-40.533,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2003,transfers_pct_of_personal_income,14.2192,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2003,wages_pct_of_personal_income,54.1836,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2003,transfers_minus_wages_pts,-39.9644,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2004,transfers_pct_of_personal_income,14.1994,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2004,wages_pct_of_personal_income,54.1197,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2004,transfers_minus_wages_pts,-39.9203,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2005,transfers_pct_of_personal_income,14.389,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2005,wages_pct_of_personal_income,53.9655,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2005,transfers_minus_wages_pts,-39.5766,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2006,transfers_pct_of_personal_income,14.2924,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2006,wages_pct_of_personal_income,53.5924,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2006,transfers_minus_wages_pts,-39.3,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2007,transfers_pct_of_personal_income,14.4911,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2007,wages_pct_of_personal_income,53.6085,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2007,transfers_minus_wages_pts,-39.1174,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2008,transfers_pct_of_personal_income,15.7371,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2008,wages_pct_of_personal_income,52.5709,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2008,transfers_minus_wages_pts,-36.8338,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2009,transfers_pct_of_personal_income,17.8027,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2009,wages_pct_of_personal_income,51.7612,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2009,transfers_minus_wages_pts,-33.9585,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2010,transfers_pct_of_personal_income,18.5305,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2010,wages_pct_of_personal_income,50.7142,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2010,transfers_minus_wages_pts,-32.1837,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2011,transfers_pct_of_personal_income,17.7345,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2011,wages_pct_of_personal_income,49.7432,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2011,transfers_minus_wages_pts,-32.0087,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2012,transfers_pct_of_personal_income,16.9929,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2012,wages_pct_of_personal_income,49.7504,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2012,transfers_minus_wages_pts,-32.7575,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2013,transfers_pct_of_personal_income,17.2386,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2013,wages_pct_of_personal_income,50.5201,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2013,transfers_minus_wages_pts,-33.2815,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2014,transfers_pct_of_personal_income,17.1978,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2014,wages_pct_of_personal_income,50.532,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2014,transfers_minus_wages_pts,-33.3343,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2015,transfers_pct_of_personal_income,17.3618,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2015,wages_pct_of_personal_income,50.7645,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2015,transfers_minus_wages_pts,-33.4027,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2016,transfers_pct_of_personal_income,17.4821,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2016,wages_pct_of_personal_income,50.9089,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2016,transfers_minus_wages_pts,-33.4268,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2017,transfers_pct_of_personal_income,17.1418,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2017,wages_pct_of_personal_income,50.8406,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2017,transfers_minus_wages_pts,-33.6988,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2018,transfers_pct_of_personal_income,16.9931,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2018,wages_pct_of_personal_income,50.7477,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2018,transfers_minus_wages_pts,-33.7546,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2019,transfers_pct_of_personal_income,17.1506,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2019,wages_pct_of_personal_income,50.7567,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2019,transfers_minus_wages_pts,-33.6061,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2020,transfers_pct_of_personal_income,21.5935,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2020,wages_pct_of_personal_income,48.1778,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2020,transfers_minus_wages_pts,-26.5843,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2021,transfers_pct_of_personal_income,21.6836,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2021,wages_pct_of_personal_income,47.9365,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2021,transfers_minus_wages_pts,-26.2528,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2022,transfers_pct_of_personal_income,18.6998,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2022,wages_pct_of_personal_income,50.1882,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2022,transfers_minus_wages_pts,-31.4884,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2023,transfers_pct_of_personal_income,17.9854,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2023,wages_pct_of_personal_income,49.6245,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2023,transfers_minus_wages_pts,-31.6391,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2024,transfers_pct_of_personal_income,18.1595,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2024,wages_pct_of_personal_income,49.5488,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2024,transfers_minus_wages_pts,-31.3893,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income,United States,2025,transfers_pct_of_personal_income,18.6652,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 47/line 10
+1 income,United States,2025,wages_pct_of_personal_income,49.2635,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) line 50/line 10
+1 income,United States,2025,transfers_minus_wages_pts,-30.5983,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2015,cainc35_line1000_thousand_usd,2685370000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2000_thousand_usd,2612314000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2100_thousand_usd,907978000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2110_thousand_usd,871793000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2200_thousand_usd,1197744000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2210_thousand_usd,634938000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2220_thousand_usd,547528000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2300_thousand_usd,273685000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2310_thousand_usd,56661000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2330_thousand_usd,68737000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2340_thousand_usd,78667000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2400_thousand_usd,32861000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2410_thousand_usd,31827000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2420_thousand_usd,1034000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2500_thousand_usd,92568000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line2700_thousand_usd,44068000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc35_line5000_thousand_usd,125884000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2015,cainc4_line47_thousand_usd,2685370000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2016,cainc35_line1000_thousand_usd,2776983000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2000_thousand_usd,2694122000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2100_thousand_usd,930383000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2110_thousand_usd,896472000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2200_thousand_usd,1250495000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2210_thousand_usd,662109000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2220_thousand_usd,574219000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2300_thousand_usd,270675000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2310_thousand_usd,56449000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2330_thousand_usd,65502000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2340_thousand_usd,78319000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2400_thousand_usd,32266000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2410_thousand_usd,31414000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2420_thousand_usd,852000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2500_thousand_usd,96773000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line2700_thousand_usd,49442000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc35_line5000_thousand_usd,130814000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2016,cainc4_line47_thousand_usd,2776983000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2017,cainc35_line1000_thousand_usd,2855645000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2000_thousand_usd,2784254000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2100_thousand_usd,958891000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2110_thousand_usd,926072000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2200_thousand_usd,1291546000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2210_thousand_usd,691829000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2220_thousand_usd,585321000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2300_thousand_usd,269786000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2310_thousand_usd,56414000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2330_thousand_usd,64255000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2340_thousand_usd,79572000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2400_thousand_usd,30634000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2410_thousand_usd,29645000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2420_thousand_usd,989000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2500_thousand_usd,111409000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line2700_thousand_usd,56334000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc35_line5000_thousand_usd,136912000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2017,cainc4_line47_thousand_usd,2855645000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2018,cainc35_line1000_thousand_usd,2976239000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2000_thousand_usd,2901942000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2100_thousand_usd,1005883000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2110_thousand_usd,972412000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2200_thousand_usd,1349704000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2210_thousand_usd,733569000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2220_thousand_usd,602041000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2300_thousand_usd,262772000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2310_thousand_usd,56857000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2330_thousand_usd,58190000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2340_thousand_usd,79265000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2400_thousand_usd,28026000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2410_thousand_usd,27168000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2420_thousand_usd,858000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2500_thousand_usd,119705000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line2700_thousand_usd,66018000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc35_line5000_thousand_usd,148318000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2018,cainc4_line47_thousand_usd,2976239000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2019,cainc35_line1000_thousand_usd,3144300000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2000_thousand_usd,3062698000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2100_thousand_usd,1065571000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2110_thousand_usd,1030743000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2200_thousand_usd,1428945000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2210_thousand_usd,787237000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2220_thousand_usd,626832000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2300_thousand_usd,271873000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2310_thousand_usd,57716000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2330_thousand_usd,54711000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2340_thousand_usd,91565000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2400_thousand_usd,27839000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2410_thousand_usd,27028000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2420_thousand_usd,811000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2500_thousand_usd,130902000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line2700_thousand_usd,63671000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc35_line5000_thousand_usd,157668000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2019,cainc4_line47_thousand_usd,3147059000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2020,cainc35_line1000_thousand_usd,4229900000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2000_thousand_usd,4062567000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2100_thousand_usd,1114448000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2110_thousand_usd,1077928000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2200_thousand_usd,1503012000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2210_thousand_usd,816782000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2220_thousand_usd,671054000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2300_thousand_usd,318495000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2310_thousand_usd,57932000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2330_thousand_usd,98703000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2340_thousand_usd,94425000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2400_thousand_usd,529825000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2410_thousand_usd,528817000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2420_thousand_usd,1008000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2500_thousand_usd,145416000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line2700_thousand_usd,374750000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc35_line5000_thousand_usd,430656000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2020,cainc4_line47_thousand_usd,4235144000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2021,cainc35_line1000_thousand_usd,4641843000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2000_thousand_usd,4483663000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2100_thousand_usd,1152161000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2110_thousand_usd,1114600000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2200_thousand_usd,1640430000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2210_thousand_usd,874460000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2220_thousand_usd,749686000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2300_thousand_usd,468166000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2310_thousand_usd,56920000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2330_thousand_usd,149034000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2340_thousand_usd,194340000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2400_thousand_usd,324193000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2410_thousand_usd,323452000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2420_thousand_usd,741000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2500_thousand_usd,154064000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line2700_thousand_usd,666501000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc35_line5000_thousand_usd,854449000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2021,cainc4_line47_thousand_usd,4660429000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 income detail,United States,2022,cainc35_line1000_thousand_usd,4002084000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2000_thousand_usd,3846653000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2100_thousand_usd,1249338000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2110_thousand_usd,1211508000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2200_thousand_usd,1771132000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2210_thousand_usd,926088000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2220_thousand_usd,827323000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2300_thousand_usd,449854000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2310_thousand_usd,58946000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2330_thousand_usd,127687000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2340_thousand_usd,191274000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2400_thousand_usd,22437000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2410_thousand_usd,21974000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2420_thousand_usd,463000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2500_thousand_usd,170510000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line2700_thousand_usd,100445000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc35_line5000_thousand_usd,261450000.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 income detail,United States,2022,cainc4_line47_thousand_usd,4141866000.0,BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,ui_line2400_pct_of_transfers,0.2998,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,other_gov_line2700_pct_of_transfers,2.1044,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,ui_plus_2700_thousand_usd,21326.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,transfers_pct_PI_drop_all_2400_2700,35.2217,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,wages_pct_PI_drop_all_2400_2700,39.1269,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,transfers_pct_PI_drop_excess_over_2019,35.7791,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,wages_pct_PI_drop_excess_over_2019,38.7902,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,transfers_minus_wages_drop_all_thousand_usd,-95961.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,transfers_minus_wages_drop_excess_thousand_usd,-74635.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,transfers_pct_PI_drop_excess_2330_2340_2400_2700,35.7791,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,wages_pct_PI_drop_excess_2330_2340_2400_2700,38.7902,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,transfers_minus_wages_drop_excess_2330_2340_2400_2700_thousand_usd,-74635.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2019,cainc35_minus_cainc4_transfers_thousand_usd,220.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip) vs BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,ui_line2400_pct_of_transfers,7.2054,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,other_gov_line2700_pct_of_transfers,6.9485,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,ui_plus_2700_thousand_usd,156397.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,transfers_pct_PI_drop_all_2400_2700,37.4183,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,wages_pct_PI_drop_all_2400_2700,38.5944,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,transfers_pct_PI_drop_excess_over_2019,37.94,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,wages_pct_PI_drop_excess_over_2019,38.2726,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,transfers_minus_wages_drop_all_thousand_usd,-29834.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,transfers_minus_wages_drop_excess_thousand_usd,-8508.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,transfers_pct_PI_drop_excess_2330_2340_2400_2700,37.5533,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,wages_pct_PI_drop_excess_2330_2340_2400_2700,38.5111,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,transfers_minus_wages_drop_excess_2330_2340_2400_2700_thousand_usd,-24349.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2020,cainc35_minus_cainc4_transfers_thousand_usd,-561.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip) vs BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,ui_line2400_pct_of_transfers,3.4825,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,other_gov_line2700_pct_of_transfers,10.7895,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,ui_plus_2700_thousand_usd,175699.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,transfers_pct_PI_drop_all_2400_2700,38.6559,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,wages_pct_PI_drop_all_2400_2700,38.575,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,transfers_pct_PI_drop_excess_over_2019,39.1285,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,wages_pct_PI_drop_excess_over_2019,38.2778,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,transfers_minus_wages_drop_all_thousand_usd,2223.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,transfers_minus_wages_drop_excess_thousand_usd,23549.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,transfers_pct_PI_drop_excess_2330_2340_2400_2700,37.7808,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,wages_pct_PI_drop_excess_2330_2340_2400_2700,39.1253,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,transfers_minus_wages_drop_excess_2330_2340_2400_2700_thousand_usd,-36411.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2021,cainc35_minus_cainc4_transfers_thousand_usd,-6435.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip) vs BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,ui_line2400_pct_of_transfers,0.0864,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,other_gov_line2700_pct_of_transfers,1.9479,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,ui_plus_2700_thousand_usd,24183.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,transfers_pct_PI_drop_all_2400_2700,39.1934,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,wages_pct_PI_drop_all_2400_2700,39.5581,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,transfers_pct_PI_drop_excess_over_2019,39.6284,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,wages_pct_PI_drop_excess_over_2019,39.2752,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,transfers_minus_wages_drop_all_thousand_usd,-10796.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,transfers_minus_wages_drop_excess_thousand_usd,10530.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,transfers_pct_PI_drop_excess_2330_2340_2400_2700,38.4816,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,wages_pct_PI_drop_excess_2330_2340_2400_2700,40.0212,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,transfers_minus_wages_drop_excess_2330_2340_2400_2700_thousand_usd,-45051.0,"BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip) minus BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip)"
+1 pandemic,Henry County + Martinsville (BEA 51929),2022,cainc35_minus_cainc4_transfers_thousand_usd,4289.0,"BEA CAINC35, 2023 vintage (apps.bea.gov/regional/zip/CAINC35.zip) vs BEA CAINC4 (apps.bea.gov/regional/zip/CAINC4.zip)"
+2 aging,Henry County + Martinsville city,2010,pop_total,67888.0,"Census county population estimates by age and sex, vintage 2020, July 1"
+2 aging,Henry County + Martinsville city,2010,pop_16_plus,55555.0,"Census county population estimates by age and sex, vintage 2020, July 1"
+2 aging,Henry County + Martinsville city,2010,pop_16_64,42188.0,"Census county population estimates by age and sex, vintage 2020, July 1"
+2 aging,Henry County + Martinsville city,2010,pop_65_plus,13367.0,"Census county population estimates by age and sex, vintage 2020, July 1"
+2 aging,Henry County + Martinsville city,2010,pct_65_plus_of_total,19.6898,"Census county population estimates by age and sex, vintage 2020, July 1"
+2 aging,Henry County + Martinsville city,2010,pct_65_plus_of_16_plus,24.0608,"Census county population estimates by age and sex, vintage 2020, July 1"
+2 aging,Henry County + Martinsville city,2024,pop_total,63312.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2024,pop_16_plus,52421.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2024,pop_16_64,36784.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2024,pop_65_plus,15637.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2024,pct_65_plus_of_total,24.6983,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2024,pct_65_plus_of_16_plus,29.8296,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2025,pop_total,63091.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2025,pop_16_plus,52297.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2025,pop_16_64,36439.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2025,pop_65_plus,15858.0,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2025,pct_65_plus_of_total,25.1351,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2025,pct_65_plus_of_16_plus,30.323,"Census county population estimates by age and sex, vintage 2025, July 1"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_16_plus,55420.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_16_64,42135.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pct_65_plus_of_16_plus,23.9715,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_labor_force,31137.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_lfpr_16-24,62.0148,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_16-24,6621.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_lfpr_25-44,78.1096,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_25-44,15436.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_lfpr_45-54,74.333,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_45-54,10644.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_lfpr_55-64,56.6144,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_55-64,9434.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_lfpr_65+,12.9545,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2008-2012,acs_pop_65+,13285.0,"ACS 5-year 2008-2012, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_16_plus,51967.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_16_64,37249.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pct_65_plus_of_16_plus,28.3218,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_labor_force,27644.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_lfpr_16-24,55.4029,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_16-24,6404.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_lfpr_25-44,76.8845,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_25-44,13571.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_lfpr_45-54,77.9129,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_45-54,7647.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_lfpr_55-64,59.4266,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_55-64,9627.0,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_lfpr_65+,13.4733,"ACS 5-year 2020-2024, table B23001"
+2 aging,Henry County + Martinsville city,2020-2024,acs_pop_65+,14718.0,"ACS 5-year 2020-2024, table B23001"
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_total,-3493.0,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_from_pop_size_16plus,-1940.0228,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_from_age_sex_mix,-1553.4935,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_from_participation_within_age,0.5163,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_total_pct,-11.2182,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_pop_and_age_pct,-11.2198,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2008-2012 to 2020-2024,acs_lf_change_age_mix_pct,-4.9892,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed
+2 aging decomposition,Henry County + Martinsville city,2010,expected_lf_fixed_2008_2012_rates_popest,31181.927,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed x Census county population estimates by age and sex
+2 aging decomposition,Henry County + Martinsville city,2024,expected_lf_fixed_2008_2012_rates_popest,27425.5822,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed x Census county population estimates by age and sex
+2 aging decomposition,Henry County + Martinsville city,2025,expected_lf_fixed_2008_2012_rates_popest,27266.8016,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed x Census county population estimates by age and sex
+2 aging decomposition,Henry County + Martinsville city,2010 to 2025,expected_lf_change_pct_pop_and_age,-12.5558,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed x Census county population estimates by age and sex
+2 aging decomposition,Henry County + Martinsville city,2010 to 2025,expected_lf_change_pct_pop_size_only,-5.8645,Census county population estimates by age and sex
+2 aging decomposition,Henry County + Martinsville city,2010 to 2025,expected_lf_change_pct_age_mix_only,-6.6913,shift-share: ACS 2008-2012 B23001 participation by sex and age held fixed x Census county population estimates by age and sex
+3 unemployment,Henry County,1990,unemployment_rate,7.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1990,unemployment_rate,9.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1990,unemployment_rate,8.054,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1990,labor_force,40340.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1990,employed,37091.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1990,unemployed,3249.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1990,unemployment_rate,5.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1991,unemployment_rate,10.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1991,unemployment_rate,13.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1991,unemployment_rate,10.9169,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1991,labor_force,40387.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1991,employed,35978.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1991,unemployed,4409.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1991,unemployment_rate,6.8,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1992,unemployment_rate,6.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1992,unemployment_rate,8.0,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1992,unemployment_rate,6.9618,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1992,labor_force,38984.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1992,employed,36270.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1992,unemployed,2714.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1992,unemployment_rate,7.5,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1993,unemployment_rate,5.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1993,unemployment_rate,7.4,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1993,unemployment_rate,5.9927,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1993,labor_force,38013.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1993,employed,35735.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1993,unemployed,2278.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1993,unemployment_rate,6.9,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1994,unemployment_rate,7.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1994,unemployment_rate,9.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1994,unemployment_rate,8.0345,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1994,labor_force,38123.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1994,employed,35060.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1994,unemployed,3063.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1994,unemployment_rate,6.1,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1995,unemployment_rate,8.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1995,unemployment_rate,8.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1995,unemployment_rate,8.4106,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1995,labor_force,37631.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1995,employed,34466.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1995,unemployed,3165.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1995,unemployment_rate,5.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1996,unemployment_rate,6.8,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1996,unemployment_rate,8.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1996,unemployment_rate,7.0878,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1996,labor_force,36711.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1996,employed,34109.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1996,unemployed,2602.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1996,unemployment_rate,5.4,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1997,unemployment_rate,3.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1997,unemployment_rate,4.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1997,unemployment_rate,3.9484,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1997,labor_force,35179.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1997,employed,33790.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1997,unemployed,1389.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1997,unemployment_rate,4.9,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1998,unemployment_rate,3.8,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1998,unemployment_rate,5.2,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1998,unemployment_rate,4.0742,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1998,labor_force,34731.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1998,employed,33316.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1998,unemployed,1415.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1998,unemployment_rate,4.5,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,1999,unemployment_rate,6.2,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,1999,unemployment_rate,9.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,1999,unemployment_rate,6.8651,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1999,labor_force,34464.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1999,employed,32098.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,1999,unemployed,2366.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,1999,unemployment_rate,4.2,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2000,unemployment_rate,4.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2000,unemployment_rate,7.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2000,unemployment_rate,5.4485,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2000,labor_force,35643.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2000,employed,33701.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2000,unemployed,1942.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2000,unemployment_rate,4.0,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2001,unemployment_rate,5.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2001,unemployment_rate,7.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2001,unemployment_rate,6.205,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2001,labor_force,35310.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2001,employed,33119.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2001,unemployed,2191.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2001,unemployment_rate,4.7,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2002,unemployment_rate,10.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2002,unemployment_rate,12.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2002,unemployment_rate,10.5423,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2002,labor_force,34907.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2002,employed,31227.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2002,unemployed,3680.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2002,unemployment_rate,5.8,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2003,unemployment_rate,10.0,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2003,unemployment_rate,10.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2003,unemployment_rate,10.1343,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2003,labor_force,34546.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2003,employed,31045.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2003,unemployed,3501.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2003,unemployment_rate,6.0,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2004,unemployment_rate,9.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2004,unemployment_rate,12.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2004,unemployment_rate,9.8111,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2004,labor_force,32351.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2004,employed,29177.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2004,unemployed,3174.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2004,unemployment_rate,5.5,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2005,unemployment_rate,6.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2005,unemployment_rate,9.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2005,unemployment_rate,7.1521,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2005,labor_force,31599.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2005,employed,29339.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2005,unemployed,2260.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2005,unemployment_rate,5.1,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2006,unemployment_rate,4.8,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2006,unemployment_rate,7.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2006,unemployment_rate,5.2368,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2006,labor_force,31145.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2006,employed,29514.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2006,unemployed,1631.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2006,unemployment_rate,4.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2007,unemployment_rate,5.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2007,unemployment_rate,8.4,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2007,unemployment_rate,6.1082,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2007,labor_force,32006.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2007,employed,30051.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2007,unemployed,1955.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2007,unemployment_rate,4.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2008,unemployment_rate,8.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2008,unemployment_rate,12.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2008,unemployment_rate,9.0171,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2008,labor_force,31662.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2008,employed,28807.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2008,unemployed,2855.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2008,unemployment_rate,5.8,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2009,unemployment_rate,13.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2009,unemployment_rate,19.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2009,unemployment_rate,14.9597,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2009,labor_force,32367.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2009,employed,27525.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2009,unemployed,4842.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2009,unemployment_rate,9.3,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2010,unemployment_rate,14.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2010,unemployment_rate,16.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2010,unemployment_rate,14.665,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2010,labor_force,30017.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2010,employed,25615.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2010,unemployed,4402.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2010,unemployment_rate,9.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2011,unemployment_rate,12.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2011,unemployment_rate,14.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2011,unemployment_rate,12.571,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2011,labor_force,28502.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2011,employed,24919.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2011,unemployed,3583.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2011,unemployment_rate,8.9,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2012,unemployment_rate,10.2,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2012,unemployment_rate,12.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2012,unemployment_rate,10.5889,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2012,labor_force,28360.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2012,employed,25357.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2012,unemployed,3003.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2012,unemployment_rate,8.1,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2013,unemployment_rate,8.8,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2013,unemployment_rate,10.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2013,unemployment_rate,9.2375,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2013,labor_force,29077.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2013,employed,26391.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2013,unemployed,2686.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2013,unemployment_rate,7.4,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2014,unemployment_rate,7.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2014,unemployment_rate,9.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2014,unemployment_rate,7.8819,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2014,labor_force,28521.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2014,employed,26273.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2014,unemployed,2248.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2014,unemployment_rate,6.2,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2015,unemployment_rate,6.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2015,unemployment_rate,8.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2015,unemployment_rate,6.7401,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2015,labor_force,27774.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2015,employed,25902.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2015,unemployed,1872.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2015,unemployment_rate,5.3,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2016,unemployment_rate,5.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2016,unemployment_rate,6.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2016,unemployment_rate,5.8987,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2016,labor_force,26989.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2016,employed,25397.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2016,unemployed,1592.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2016,unemployment_rate,4.9,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2017,unemployment_rate,5.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2017,unemployment_rate,5.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2017,unemployment_rate,5.2618,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2017,labor_force,27196.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2017,employed,25765.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2017,unemployed,1431.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2017,unemployment_rate,4.4,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2018,unemployment_rate,4.2,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2018,unemployment_rate,4.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2018,unemployment_rate,4.2087,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2018,labor_force,27063.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2018,employed,25924.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2018,unemployed,1139.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2018,unemployment_rate,3.9,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2019,unemployment_rate,3.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2019,unemployment_rate,3.8,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2019,unemployment_rate,3.7387,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2019,labor_force,27095.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2019,employed,26082.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2019,unemployed,1013.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2019,unemployment_rate,3.7,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2020,unemployment_rate,8.9,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2020,unemployment_rate,10.5,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2020,unemployment_rate,9.2618,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2020,labor_force,27176.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2020,employed,24659.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2020,unemployed,2517.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2020,unemployment_rate,8.1,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2021,unemployment_rate,5.2,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2021,unemployment_rate,6.7,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2021,unemployment_rate,5.5712,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2021,labor_force,26924.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2021,employed,25424.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2021,unemployed,1500.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2021,unemployment_rate,5.3,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2022,unemployment_rate,3.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2022,unemployment_rate,4.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2022,unemployment_rate,3.6861,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2022,labor_force,27292.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2022,employed,26286.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2022,unemployed,1006.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2022,unemployment_rate,3.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2023,unemployment_rate,3.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2023,unemployment_rate,4.2,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2023,unemployment_rate,3.7336,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2023,labor_force,27614.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2023,employed,26583.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2023,unemployed,1031.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2023,unemployment_rate,3.6,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2024,unemployment_rate,4.1,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2024,unemployment_rate,4.6,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2024,unemployment_rate,4.1911,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2024,labor_force,27272.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2024,employed,26129.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2024,unemployed,1143.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2024,unemployment_rate,4.0,BLS CPS LNU04000000 annual average
+3 unemployment,Henry County,2025,unemployment_rate,4.8,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Martinsville city,2025,unemployment_rate,5.3,"BLS LAUS annual average (M13), API v2"
+3 unemployment,Henry County + Martinsville city,2025,unemployment_rate,4.9389,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2025,labor_force,26423.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2025,employed,25118.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,Henry County + Martinsville city,2025,unemployed,1305.0,"BLS LAUS annual average (M13), API v2, summed"
+3 unemployment,United States,2025,unemployment_rate,4.3,BLS CPS LNU04000000 annual average

@@ -1,0 +1,228 @@
+https://seer.cancer.gov/popdata/popdic.html fetched 2026-12-09
+ 
+ SEER Data Dictionary for U.S. County Population Estimates - SEER Population Data 
+ Skip to Main Content 
+ An official website of the United States government
+ NIH Websites Are Changing Per Executive Order 14434 , federal agencies are now using "Super Intelligence" (SI) in place of "Artificial Intelligence" (AI). You may see both terms across NIH content during this transition. 
+ @font-face{font-family:Open Sans;font-style:normal;font-weight:400;font-stretch:100%;font-display:swap;src:url(https://fonts.gstatic.com/s/opensans/v36/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}.usa-site-alert .usa-alert{color:#1b1b1b}.usa-site-alert .usa-alert .usa-alert__body{font-family:Open Sans,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;font-size:1.01rem;line-height:1.6;margin-left:0;margin-right:0;max-width:87.5rem;padding:1rem;position:relative}@media all and (min-width: 64em){.usa-site-alert .usa-alert .usa-alert__body{padding-left:1.8333333333rem}}.usa-site-alert .usa-alert .usa-alert__text{margin-bottom:0;margin-top:0}.usa-site-alert .usa-alert .usa-alert__text strong{font-weight:700;}.usa-site-alert .usa-alert .usa-alert__text:only-child{padding-bottom:0;padding-top:0}.usa-site-alert .usa-alert>.usa-list,.usa-site-alert .usa-alert .usa-alert__body>.usa-list{padding-left:2ch}.usa-site-alert .usa-alert>.usa-list:last-child,.usa-site-alert .usa-alert .usa-alert__body>.usa-list:last-child{margin-bottom:0}.usa-site-alert--info{background-color:#d4e7f2;}.usa-site-alert--info .usa-alert .usa-alert__body{color:#1b1b1b;background-color:#d4e7f2;padding-left:2.9166666667rem}.usa-site-alert--info .usa-alert .usa-alert__body:before{background:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-6h2v6zm0-8h-2V7h2v2z'/%3e%3c/svg%3e") no-repeat center/contain;display:inline-block;height:2rem;width:2rem;content:"";display:block;height:4;left:.5rem;position:absolute;top:.75rem}@supports ((-webkit-mask: url()) or (mask: url())){.usa-site-alert--info .usa-alert .usa-alert__body:before{background:none;background-color:#1b1b1b;-webkit-mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-6h2v6zm0-8h-2V7h2v2z'/%3e%3c/svg%3e") no-repeat center/contain;mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-6h2v6zm0-8h-2V7h2v2z'/%3e%3c/svg%3e") no-repeat center/contain}}@media all and (min-width: 64em){.usa-site-alert--info .usa-alert .usa-alert__body:before{left:1.5rem}}@media all and (min-width: 64em){.usa-site-alert--info .usa-alert .usa-alert__body{padding-left:4rem;padding-right:4rem}}.usa-site-alert--info .usa-alert .usa-alert__body .usa-link{color:#01679d}.usa-site-alert--info .usa-alert .usa-alert__body .usa-link:visited{color:#54278f}.usa-site-alert--info .usa-alert .usa-alert__body .usa-link:hover,.usa-site-alert--info .usa-alert .usa-alert__body .usa-link:active{color:#004e7a}.usa-site-alert--emergency .usa-alert{background-color:#b60d43;border-left-color:#b60d43}.usa-site-alert--emergency .usa-alert .usa-alert__body{color:#fff;background-color:#b60d43;padding-left:2.9166666667rem}.usa-site-alert--emergency .usa-alert .usa-alert__body:before{background:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20height='24'%20viewBox='0%200%2024%2024'%20width='24'%3e%3cpath%20d='M0%200h24v24H0z'%20fill='none'/%3e%3cpath%20fill='%23fff'%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-2h2v2zm0-4h-2V7h2v6z'/%3e%3c/svgÃ¢â‚¬Â¦") no-repeat center/contain;display:inline-block;height:2rem;width:2rem;content:"";display:block;height:4;left:.5rem;position:absolute;top:.75rem}@supports ((-webkit-mask: url()) or (mask: url())){.usa-site-alert--emergency .usa-alert .usa-alert__body:before{background:none;background-color:#fff;-webkit-mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-2h2v2zm0-4h-2V7h2v6z'/%3e%3c/svg%3e") no-repeat center/contain;mask:url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%3e%3cpath%20d='M12%202C6.48%202%202%206.48%202%2012s4.48%2010%2010%2010%2010-4.48%2010-10S17.52%202%2012%202zm1%2015h-2v-2h2v2zm0-4h-2V7h2v6z'/%3e%3c/svg%3e") no-repeat center/contain}}@media all and (min-width: 64em){.usa-site-alert--emergency .usa-alert .usa-alert__body:before{left:1.5rem}}@media all and (min-width: 64em){.usa-site-alert--emergency .usa-alert .usa-alert__body{padding-left:4rem;padding-right:4rem}}.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link,.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link:visited{color:#dfe1e2}.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link:hover,.usa-site-alert--emergency .usa-alert .usa-alert__body .usa-link:active{color:#f0f0f0}.usa-site-alert--slim .usa-alert .usa-alert__body{padding-bottom:1.5rem;padding-top:1.5rem;padding-left:2.4166666667rem}.usa-site-alert--slim .usa-alert .usa-alert__body:before{background-size:1.5rem;height:1.5rem;top:1.55rem;width:1.5rem}@supports ((-webkit-mask: url()) or (mask: url())){.usa-site-alert--slim .usa-alert .usa-alert__body:before{-webkit-mask-size:1.5rem;mask-size:1.5rem}}@media all and (min-width: 64em){.usa-site-alert--slim .usa-alert .usa-alert__body{padding-left:3.5rem}}.usa-site-alert--no-icon .usa-alert .usa-alert__body{padding-left:.5rem}.usa-site-alert--no-icon .usa-alert .usa-alert__body:before{display:none}@media all and (min-width: 64em){.usa-site-alert--no-icon .usa-alert .usa-alert__body{padding-left:1.8333333333rem}}@media all and (min-width: 64em){.usa-site-alert.shutdown .usa-alert .usa-alert__body{padding-right:2rem;padding-left:2.75rem}}@media all and (min-width: 64em){.usa-site-alert.shutdown .usa-alert .usa-alert__body:before{left:0}}.usa-site-alert.shutdown .container{background:#d4e7f2!important} 
+ Share on Facebook 
+ Tweet 
+ Print 
+ Search SEER: 
+ Main Menu 
+ Main Menu 
+ Home 
+ Cancer Statistics
+ Cancer Statistics 
+ Reports on Cancer 
+ Annual Report to the Nation on the Status of Cancer 
+ Cancer Stat Facts 
+ Preliminary Cancer Incidence Rates and Trends 
+ SEER Publications 
+ Interactive Tools, Maps, & Graphs 
+ Cancer Statistics Explorer Network 
+ Understanding Statistics 
+ Did You Know? Video Series 
+ Defining Cancer Statistics 
+ Glossary of Statistical Terms 
+ SEER Data & Software
+ SEER Data & Software 
+ SEER Incidence Database 
+ Comparison of Data Products 
+ How to Request the Data 
+ Specialized Databases 
+ Documentation for Data 
+ SEER*Stat Database Details 
+ NCCR Databases in SEER*Stat 
+ Variable and Recode Definitions 
+ Oncology Toolbox 
+ U.S. Datasets 
+ U.S. Mortality 
+ U.S. Populations 
+ Standard Populations 
+ SEER Linked Databases 
+ Statistical Software 
+ SEER*Stat 
+ SEER*Prep 
+ Health Drivers Calculator (HD*Calc) 
+ Methods & Tools for Population-based Cancer Statistics 
+ Registry Operations
+ Registry Operations 
+ Reporting Guidelines 
+ SEER Program Coding Manual 
+ Hematopoietic Project 
+ Solid Tumor Rules 
+ Tools & Software 
+ Glossary for Registrars 
+ SEER*Rx - Drug Database 
+ SEER Abstracting Tool 
+ SEER Data Management System (SEER*DMS) 
+ Staging 
+ Registrar Staging Assistant (SEER*RSA) 
+ Summary Stage 2018 
+ Staging Resources 
+ Extent of Disease 2018 
+ Questions & Answers 
+ SEER Inquiry System 
+ Ask a SEER Registrar 
+ Data Collection Answers 
+ Cancer PathCHART 
+ Training 
+ News & Events 
+ About SEER
+ About SEER 
+ Program Overview 
+ Goals of the SEER Program 
+ Fact Sheets & Brochures 
+ Collaborating Organizations 
+ SEER Registries 
+ What is a Cancer Registry? 
+ List of Registries 
+ Registry Groupings 
+ Population Characteristics 
+ Research Activities 
+ Residual Tissue Repository Program 
+ SEER-Linked Virtual Tissue Repository Program 
+ SEER Data Quality Initiatives 
+ Section Menu 
+ Home SEER Data & Software U.S. Datasets U.S. Population Data U.S. County Population Data Download U.S. County Population Data SEER Data Dictionary for U.S. County Population Estimates - SEER Population Data County Population Data Dictionary - 1969-2024 
+ U.S. Datasets 
+ U.S. Mortality Data 
+ U.S. Population Data 
+ U.S. County Population Data 
+ Download U.S. County Population Data 
+ Single Year of Age County Population Estimates 
+ Modifications to the County Population Data 
+ U.S. Census Tract Population Data 
+ Census Tract Population Data Dictionary 
+ Request to Download Census Tract Population Estimates 
+ Standard Population Data 
+ U.S. Standard Population vs. Standard Million 
+ Age Standards for Survival 
+ Use of the 2000 U.S. Standard Population 
+ County/Tract Attributes 
+ Static County Attributes 
+ Time-dependent County Attributes 
+ Time-dependent Census Tract Attributes 
+ Data Dictionary 
+ Data Dictionary (2020 Tract Geographies) 
+ Expected Survival Life Tables 
+ SEER Linked Databases 
+ COVID-19 Real World Data Infrastructure (CRWDi) 
+ Helpful Links 
+ File Format 
+ Fixed length ASCII text records (26 bytes) 
+ One population per record/line 
+ Windows (CR/LF) line delimiters 
+ All numeric data is zero filled to the left 
+ Variable Name and Values 
+ Start Column 
+ Length 
+ Data Type 
+ Year 
+ (1969, 1970, 1971...) 
+ 1 
+ 4 
+ numeric 
+ State postal abbreviation 
+ "KR" is used for the dummy state created to represent hurricane Katrina/Rita evacuees 
+ 5 
+ 2 
+ character 
+ State FIPS code 
+ Field is 9-filled for dummy state created to represent hurricane Katrina/Rita evacuees 
+ 7 
+ 2 
+ numeric 
+ County FIPS code 
+ Field is 9-filled for dummy state created to represent hurricane Katrina/Rita evacuees 
+ 9 
+ 3 
+ numeric 
+ Race 
+ 1969+ data: 
+ 1 = White 
+ 2 = Black 
+ 3 = Other 
+ 1990+ data: 
+ 1 = White 
+ 2 = Black 
+ 3 = American Indian/Alaska Native 
+ 4 = Asian or Pacific Islander 
+ 14 
+ 1 
+ numeric 
+ Origin 
+ Applicable to 1990+ data: 
+ 0 = Non-Hispanic 
+ 1 = Hispanic 
+ 9 = Not applicable in 1969+ W,B,O files 
+ 15 
+ 1 
+ numeric 
+ Sex 
+ 1 = Male 
+ 2 = Female 
+ 16 
+ 1 
+ numeric 
+ Age 
+ 19 Age group data: 
+ 00 = 0 years 
+ 01 = 1-4 years 
+ 02 = 5-9 years 
+ 03 = 10-14 years 
+ 04 = 15-19 years 
+ … 
+ 17 = 80-84 years 
+ 18 = 85-89 years 
+ 19 = 90+ years 
+ Single age data: 
+ 00 = 0 years 
+ 01 = 1 years 
+ 02 = 2 years 
+ … 
+ 88 = 88 years 
+ 89 = 89 years 
+ 90 = 90+ years 
+ 17 
+ 2 
+ numeric 
+ Population 
+ 19 
+ 8 
+ numeric 
+ Return to Top 
+ SEER is supported by the Surveillance Research Program (SRP) in NCI's Division of Cancer Control and Population Sciences (DCCPS) . SRP provides national leadership in the science of cancer surveillance as well as analytical tools and methodological expertise in collecting, analyzing, interpreting, and disseminating reliable population-based statistics. 
+ Follow SEER 
+ Sign up for email updates 
+ Sign Up 
+ Contact Information 
+ Contact SEER 
+ NCI LiveHelp Online Chat 
+ More Information 
+ Careers 
+ Sitemap 
+ Using This Website 
+ Policies 
+ Accessibility 
+ Disclaimer 
+ FOIA 
+ HHS Vulnerability Disclosure 
+ Privacy & Security 
+ Reuse of Graphics and Text 
+ Website Linking 
+ U.S. Department of Health and Human Services 
+ National Institutes of Health 
+ National Cancer Institute 
+ USA.gov 
+ NIH... Turning Discovery Into Health ® 
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'UA-125238734-1');
+ var fb_page = window.location.href; //current page url
+ var page_title = $("title").text(); //current page title
+ fb_page = "https://www.facebook.com/sharer/sharer.php?u=" + fb_page + "&t=" + page_title; //insert url and title into the FB sharer
+ $(".facebook-share-button").attr('href', fb_page); //add sharer url to link
+ 

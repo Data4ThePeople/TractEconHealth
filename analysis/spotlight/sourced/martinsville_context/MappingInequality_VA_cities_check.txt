@@ -1,0 +1,18 @@
+URL: https://dsl.richmond.edu/panorama/redlining/static/mappinginequality.json | fetched 2026-12-09
+
+Derived from the Mapping Inequality (University of Richmond Digital Scholarship Lab) full HOLC polygon file. Count of HOLC-graded areas by Virginia city (state == 'VA'):
+
+Bristol: 14
+Danville: 17
+Harrisonburg: 11
+Lynchburg: 33
+Newport News: 17
+Norfolk: 100
+Petersburg: 32
+Phoebus: 5
+Richmond: 49
+Roanoke: 32
+Staunton: 10
+
+Features with city containing 'Martinsville' or 'Henry': 0
+Total features in file: 10154
