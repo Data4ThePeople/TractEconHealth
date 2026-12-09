@@ -71,11 +71,14 @@ chk("deaths 2001 (chart label)", a[2001]["d"], f"Deaths: {a[2001]['d']} in 2001"
 chk("deaths 2024 (chart label)", c[2024]["d"], f"{c[2024]['d']} in 2024")
 
 # population by race (99ff)
+_ch = {(r['measure'], r['area']): r for r in csv.DictReader(open(ROOT / 'analysis/spotlight/health_chr_pineridge.csv'))}
+CHO = (_ch[('drug_overdose_deaths_per_100k','Oglala Lakota County')]['ci_low'], _ch[('drug_overdose_deaths_per_100k','Oglala Lakota County')]['ci_high'], _ch[('drug_overdose_deaths_per_100k','United States')]['value'])
 RC = {int(r["year"]): r for r in csv.DictReader(open(ROOT / "analysis/spotlight/race_pineridge.csv"))}
 chk("AI 1920", int(RC[1920]["american_indian"]), f"In 1920 the census counted {int(RC[1920]['american_indian']):,} American Indian people")
 chk("AI 2020", int(RC[2020]["american_indian"]), f"in 2020 it counted {int(RC[2020]['american_indian']):,}")
 chk("everyone else max <= 1,250", max(int(r["everyone_else"]) for r in RC.values()), "never passed about 1,250")
-chk("AI share 1930", float(RC[1930]["ai_pct"]), f"from {r0(float(RC[1930]['ai_pct']))}% in 1930 to {r0(float(RC[2020]['ai_pct']))}% in 2020")
+chk("AI share 1920/1930/2020", float(RC[1930]["ai_pct"]), f"made up {r0(float(RC[1920]['ai_pct']))}% of the county in 1920, {r0(float(RC[1930]['ai_pct']))}% in 1930 and {r0(float(RC[2020]['ai_pct']))}% in 2020")
+chk("overdose CI includes U.S. rate", float(CHO[0]) <= float(CHO[2]) <= float(CHO[1]), "close to the U.S. rate, and may be lower")
 chk("everyone else 2020 (alt)", int(RC[2020]["everyone_else"]), f"and is {int(RC[2020]['everyone_else'])} in 2020")
 chk("ICT Star Comes Out quote", "We will never sell out our holy lands" in (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text(), "We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation")
 

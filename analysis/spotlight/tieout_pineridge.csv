@@ -25,7 +25,8 @@ deaths 2024 (chart label),193,193 in 2024,True
 AI 1920,1799,"In 1920 the census counted 1,799 American Indian people",True
 AI 2020,12822,"in 2020 it counted 12,822",True
 "everyone else max <= 1,250",1215,"never passed about 1,250",True
-AI share 1930,76.8,from 77% in 1930 to 94% in 2020,True
+AI share 1920/1930/2020,76.8,"made up 90% of the county in 1920, 77% in 1930 and 94% in 2020",True
+overdose CI includes U.S. rate,True,"close to the U.S. rate, and may be lower",True
 everyone else 2020 (alt),850,and is 850 in 2020,True
 ICT Star Comes Out quote,True,"We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation",True
 poverty 1990/2000/2020-24,59.45,"59% of people lived below the poverty line in 1990, 51% in 2000 and 55% in 2020 to 2024",True

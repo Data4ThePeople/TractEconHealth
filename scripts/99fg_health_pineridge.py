@@ -62,7 +62,7 @@ for i, sex in enumerate(("Female", "Male")):
         ax.annotate(f"{v:.1f}", (x, v), xytext=(0, 5), textcoords="offset points", ha="center", color=INK, fontsize=11)
 ax.set_xticks([0, 1]); ax.set_xticklabels(["Women", "Men"], color=INK, fontsize=12); ax.set_ylim(0, 260); style(ax)
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.08), ncol=3, frameon=False, labelcolor=INK, fontsize=10.5)
-titleblock(fig, "In 2014, deaths from liver disease were the highest of any U.S. county",
+titleblock(fig, "In 2014, the death rate from liver disease was the highest of any U.S. county",
            "Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014.\n"
            "Oglala Lakota County ranked last of 3,142 U.S. counties for both women and men.")
 credit(fig, "Source: Institute for Health Metrics and Evaluation (IHME), US County Profile: Oglala Lakota County, 2015.")
