@@ -79,6 +79,14 @@ M014,Fair or poor health (%),29.44,30.65,1.0,False
 M014,Diabetes (%),19.71,20.23,1.0,True
 M014,High blood pressure (%),48.78,49.18,1.0,True
 M014,Frequent mental distress (%),18.17,18.64,1.0,True
+T05,Poverty rate (%),24.0,24.0,0.05,True
+T05,Unemployment rate (%),3.6,3.6,0.05,True
+T05,Homes vacant (%),19.06,19.06,0.05,True
+T05,Median income inside tract range,43084.0,"22,750-48,421",,True
+T05,Fair or poor health (%),32.85,32.94,1.0,True
+T05,Diabetes (%),20.99,21.01,1.0,True
+T05,High blood pressure (%),48.48,48.42,1.0,True
+T05,Frequent mental distress (%),20.21,20.28,1.0,True
 U047,Life expectancy (USALEEP direct),69.3,69.34,0.05,True
 U034,Life expectancy (USALEEP direct),67.5,67.45,0.05,True
 U039,Life expectancy (USALEEP direct),68.9,68.91,0.05,True
@@ -87,6 +95,7 @@ U013,Life expectancy (USALEEP direct),69.9,69.87,0.05,True
 M016,Life expectancy (USALEEP direct),71.3,71.29,0.05,True
 R030,Life expectancy (USALEEP direct),70.6,70.64,0.05,True
 M014,Life expectancy (USALEEP direct),71.3,71.3,0.05,True
+T05,Life expectancy (USALEEP direct),73.0,73.02,0.05,True
 U047,Population drop since 1970 (%),74.0,73.81,0.5,True
 U034,Population drop since 1980 (%),67.0,67.21,0.5,True
 U039,Population drop since 1970 (%),59.0,59.03,0.5,True

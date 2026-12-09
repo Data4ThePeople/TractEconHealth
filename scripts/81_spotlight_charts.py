@@ -44,6 +44,11 @@ CFG = {
                  labels=[("Pine Ridge", 43.0255, -102.5563)]),
     "R030": dict(health4="LE", slug="spotlight-helena-elaine", name="Helena and Elaine", county="05107", county_name="Phillips County",
                  labels=[("Helena", 34.5293, -90.5918), ("Elaine", 34.3087, -90.8520)]),
+    "T05": dict(health4="DIABETES", slug="spotlight-martinsville-henry", name="Martinsville, Collinsville and Fieldale", county="51089", county_name="Henry County",
+                names_text="the city of Martinsville and Henry County", no_01b=True, plural=True, bar_name="The 8 tracts",
+                pop_title="The Martinsville area tracts have 27% fewer people than in 1980",
+                labels=[("Martinsville", 36.6915, -79.8725), ("Collinsville", 36.7215, -79.9153), ("Fieldale", 36.7060, -79.9417),
+                        ("Bassett", 36.7590, -80.0006)]),
     "M014": dict(health4="LE", slug="spotlight-clarksville-texas", name="Clarksville", county="48387", county_name="Red River County",
                  labels=[("Clarksville", 33.6107, -95.0527)]),
 }
@@ -124,8 +129,8 @@ def build(cid):
         ax.set_xlim(cx0 - px, cx1 + px); ax.set_ylim(cy0 - py, cy1 + py)
         leg = [Line2D([], [], color=INK, lw=2.4, label="The tracts in this story"),
                Line2D([], [], color=YELLOW, lw=1.0, ls=(0, (4, 3)), label="County line"), Line2D([], [], color=INK_DIM, lw=1.1, label="Main roads")]
-        title = f"Where {C['name']} is" if C["name"] != C["county_name"] else (f"{C['name']}: the tracts in this story")
-        names = C["county_name"] + (" and parts of Bennett and Jackson counties" if len(counties) > 1 else "")
+        title = f"Where {C['name']} are" if C.get("plural") else f"Where {C['name']} is" if C["name"] != C["county_name"] else (f"{C['name']}: the tracts in this story")
+        names = C.get("names_text") or (C["county_name"] + (" and parts of Bennett and Jackson counties" if len(counties) > 1 else ""))
         sub = f"The {n} census tracts in this story, shaded and outlined, in {names}."
         src = "Source: U.S. Census Bureau TIGER/Line 2024 roads and 2020 census tracts."
     outline.boundary.plot(ax=ax, color=INK, linewidth=2.4)
@@ -141,8 +146,8 @@ def build(cid):
     titleblock(fig, title, sub); credit(fig, src)
     fig.savefig(out / "01-map.png"); plt.close(fig)
 
-    # ---------- 01b county population (rural) ----------
-    if rural:
+    # ---------- 01b county population (rural; T05 builds its own city-plus-county chart in scripts/99ia) ----------
+    if rural and not C.get("no_01b"):
         cc = pd.read_csv(RAW / "county_pop" / "cencounts.csv", dtype={"fips": str}, na_values=".")
         cfips = C.get("od_fips", C["county"])  # Shannon County code before 2015
         old = cc[cc.fips == cfips].iloc[0]
@@ -309,7 +314,7 @@ def health_trend(cid, C, out, info):
     fig.savefig(out / "04-health-trend.png"); plt.close(fig)
 
 
-STATE = {"01": "Alabama", "48": "Texas", "28": "Mississippi", "46": "South Dakota", "54": "West Virginia", "21": "Kentucky", "05": "Arkansas"}
+STATE = {"01": "Alabama", "48": "Texas", "28": "Mississippi", "46": "South Dakota", "54": "West Virginia", "21": "Kentucky", "05": "Arkansas", "51": "Virginia"}
 PNAME = {"COPD": ("COPD", "Adults who have ever been told they have COPD (chronic obstructive pulmonary disease)"),
          "DIABETES": ("diabetes", "Adults who have ever been told they have diabetes")}
 
@@ -330,7 +335,7 @@ def health_bars(C, tracts, out, info):
         pl = pd.read_parquet(RAW / "places" / "places_tract_2025.parquet", columns=["locationname", "measureid", "data_value", "totalpop18plus"])
         pl = pl[pl.measureid == m].copy(); pl["v"] = pd.to_numeric(pl.data_value, errors="coerce"); pl["w"] = pd.to_numeric(pl.totalpop18plus, errors="coerce")
         def wa(d): d = d.dropna(subset=["v", "w"]); return float((d.v * d.w).sum() / d.w.sum())
-        rows = [(C["name"], wa(pl[pl.locationname.isin(tracts)])), (C["county_name"], wa(pl[pl.locationname.str[:5] == C["county"]])),
+        rows = [(C.get("bar_name", C["name"]), wa(pl[pl.locationname.isin(tracts)])), (C["county_name"], wa(pl[pl.locationname.str[:5] == C["county"]])),
                 (STATE[st], wa(pl[pl.locationname.str[:2] == st])), ("United States", wa(pl))]
         fmt = lambda v: f"{v:.0f}%"; fn = f"04-{PNAME[m][0].lower()}.png"
         title = f"{PNAME[m][0][0].upper() + PNAME[m][0][1:]} is far more common in {C['name']}"

@@ -1,0 +1,18 @@
+measure,value,note
+henry_le,71.2,CI 70.3-72.1
+henry_pct_at_or_below,10.8,330 of 3066 counties lower
+henry_rank_in_va_lowest_first,17,of 133 Virginia counties and cities
+henry_le_black,70.6,CI 68.0-73.2
+henry_le_white,70.6,CI 69.5-71.7
+martinsville_le,66.6,CI 65.2-68.0
+martinsville_pct_at_or_below,1.1,34 of 3066 counties lower
+martinsville_rank_in_va_lowest_first,3,of 133 Virginia counties and cities
+martinsville_le_black,65.7,CI 63.7-67.7
+martinsville_le_white,65.8,CI 63.6-68.0
+virginia_le,77.8,
+us_le,77.6,
+va_lowest_five,Petersburg city 65.1; Norton city 65.3; Martinsville city 66.6; Franklin city 67.0; Hopewell city 67.5,
+ihme_henry_le_2014_female,78.9,"Virginia 81.2, U.S. 81.5; national rank 2275 of 3,142 (1 = highest); change 1980-2014 +1.1%"
+ihme_henry_le_2014_male,72.5,"Virginia 77.1, U.S. 76.7; national rank 2646 of 3,142 (1 = highest); change 1980-2014 +3.9%"
+ihme_martinsville_le_2014_female,76.5,"Virginia 81.2, U.S. 81.5; national rank 3015 of 3,142 (1 = highest); change 1980-2014 +0.4%"
+ihme_martinsville_le_2014_male,69.7,"Virginia 77.1, U.S. 76.7; national rank 3074 of 3,142 (1 = highest); change 1980-2014 +5.1%"

@@ -37,7 +37,7 @@ K = pd.read_csv(ROOT / "analysis/spotlight/key_measures.csv")
 
 # Panel-only name overrides, where the values cover tracts rather than the place named in CFG.
 # McDowell: the values are the five coal-camp tracts, not the whole county (independent tie-out, 2026-12-06).
-PANEL_NAME = {"R007": "McDowell's coal camps"}
+PANEL_NAME = {"R007": "McDowell's coal camps", "T05": "The Martinsville area"}
 
 
 def build(cid):
