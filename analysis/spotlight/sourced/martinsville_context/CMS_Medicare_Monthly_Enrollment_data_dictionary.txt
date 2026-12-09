@@ -1,0 +1,144 @@
+URL: https://data.cms.gov/sites/default/files/2025-12/Medicare%20Monthly%20Enrollment%20Data%20Dictionary.pdf | fetched 2026-12-09
+Variable Name Term Name Definition 
+Year Year Indicates the calendar year of Medicare enrollment 
+Month Month Indicates the month of Medicare enrollment 
+Bene_Geo_Lvl Beneficiary Geography Level Indicates geography level that the data in the row has been aggregated (e.g. National, State, and County) 
+Bene_State_Abrvtn Beneficiary State Abbreviation State abbreviation of beneficiary residence 
+Bene_State_Desc Beneficiary State Area of beneficiary residence 
+Bene_County_Desc Beneficiary County County of beneficiary residence 
+Bene_FIPS_Cd Beneficiary FIPS Code State/County FIPS code of beneficiary residence 
+Tot_Benes Total Beneficiaries Count of all Medicare beneficiaries 
+Orgnl_Mdcr_Benes Original Medicare Beneficiaries Count of all Original Medicare beneficiaries 
+MA_and_Oth_Benes Medicare Advantage and Other Health Plan Beneficiaries Count of all Medicare Advantage and Other Health Plan Beneficiaries 
+Aged_Tot_Benes Total Aged Beneficiaries Count of Medicare aged beneficiaries 
+Aged_ESRD_Benes Aged ESRD Beneficiaries Count of Medicare aged beneficiaries with End Stage Renal Disease 
+Aged_No_ESRD_Benes Aged Beneficiaries Without ESRD Count of Medicare aged beneficiaries without End Stage Renal Disease 
+Dsbld_Tot_Benes Total Disabled Beneficiaries Count of Medicare disabled beneficiaries 
+Dsbld_ESRD_and_ESRD_Only_Benes Disabled Beneficiaries with ESRD and ESRD Only Beneficiaries Count of Medicare disabled beneficiaries with End Stage Renal Disease and beneficiaries with End Stage Renal Disease only 
+Dsbld_No_ESRD_Benes Disabled Beneficiaries Without ESRD Count of Medicare disabled beneficiaries without End Stage Renal Disease 
+Male_Tot_Benes Male Beneficiaries Count of male Medicare beneficiaries 
+Female_Tot_Benes Female Beneficiaries Count of female Medicare beneficiaries 
+White_Tot_Benes Non-Hispanic White Beneficiaries Count of Non-Hispanic white Medicare beneficiaries 
+Black_Tot_Benes Black or African American Beneficiaries Count of non-Hispanic black or African American beneficiaries. 
+API_Tot_Benes Asian Pacific Islander Beneficiaries Count of Asian or Pacific Islander Medicare beneficiaries 
+Hspnc_Tot_Benes Hispanic Beneficiaries Count of Hispanic Medicare beneficiaries 
+NatInd_Tot_Benes American Indian/Alaska Native Beneficiaries Count of American Indian or Alaska Native Medicare beneficiaries 
+Othr_Tot_Benes Beneficiaries with Race Not Elsewhere Classified Count of Medicare beneficiaries with race not elsewhere classified 
+Age_LT_25_Benes Beneficiaries Age Less than 25 Count of Medicare beneficiaries under the age of 25 
+Age_25_to_44_Benes Beneficiaries Age 25 to 44 Count of Medicare beneficiaries between the ages of 25 and 44 
+Age_45_to_64_Benes Beneficiaries Age 45 to 64 Count of Medicare beneficiaries between the ages of 45 and 64 
+Age_65_to_69_Benes Beneficiaries Age 65 to 69 Count of Medicare beneficiaries, between the ages of 65 and 69 
+Age_70_to_74_Benes Beneficiaries Age 70 to 74 Count of Medicare beneficiaries between the ages of 70 and 74 
+Age_75_to_79_Benes Beneficiaries Age 75 to 79 Count of Medicare beneficiaries between the ages of 75 and 79 
+Age_80_to_84_Benes Beneficiaries Age 80 to 84 Count of Medicare beneficiaries between the ages of 80 and 84 
+Age_85_to_89_Benes Beneficiaries Age 85 to 89 Count of Medicare beneficiaries between the ages of 85 and 89 
+Age_90_to_94_Benes Beneficiaries Age 90 to 94 Count of Medicare beneficiaries between the ages of 90 and 94 
+Age_GT_94_Benes Beneficiaries Age Greater than 94 Count of Medicare beneficiaries over the age of 94 
+Dual_Tot_Benes Medicare-Medicaid Enrolled Beneficiaries Count of all beneficiaries qualified to receive Medicare and Medicaid benefits 
+Medicare Monthly Enrollment 
+Data Dictionary 
+1 of 3 12/9/2025 
+Variable Name Term Name Definition 
+Medicare Monthly Enrollment 
+Data Dictionary 
+Full_Dual_Tot_Benes Full Medicare-Medicaid Enrolled Beneficiaries Count of beneficiaries qualified to receive Medicare and full Medicaid benefits 
+Part_Dual_Tot_Benes Partial Medicare-Medicaid Enrolled Beneficiaries Count of all beneficiaries qualified to receive Medicare and partial Medicaid benefits 
+NoDual_Tot_Benes Medicare Only Beneficiaries Count of beneficiaries qualified to receive Medicare only benefits 
+QMB_Only_Benes Qualified Medicare Beneficiaries Only Beneficiaries 
+Count of Qualified Medicare Beneficiaries who are entitled to 
+Medicare Part A, have income up to 100 percent of the federal 
+poverty level and resources that do not exceed three times 
+the limit for supplementary security income (SSI) eligibility 
+with adjustements for inflaction and are not otherwise eligible 
+for full-benefit Medicaid coverage.  Medicaid pays their Part A 
+premiums, if any, and Medicare Part B premiums. 
+QMB_Plus_Benes Qualified Medicare Beneficiaries with Full-Benefit Medicaid 
+Count of Qualified Medicare Beneficiaries with full-benefit 
+Medicaid that meet the QMB-related eligibility requirements 
+and the eligibility requirements for a separate categorical 
+Medicaid eligiblity group covered under the state plan.  These 
+individuals are entitled to all benefits available to a QMB, as 
+well as the full range of Medicaid benefits applicable to the 
+separate eligibility group for which they qualify. 
+SLMB_Only_Benes Specified Low-Income Medicare Beneficiaries Only Beneficiaries 
+Count of Specified Low-Income Medicare Beneficiaires without 
+other Medicaid who are entitled to Part A and have income 
+between 100 and 120 percent of the federal poverty level, and 
+resources that do not exceed three times the limit for 
+supplementary security income eligibility with adjustments for 
+inflation.  Medicaid pays only the Medicare Part B premiums. 
+SLMB_Plus_Benes 
+Specified Low-Income Medicare 
+Beneficiaries with Full-Benefit 
+Medicaid 
+Count of Specified Low-Income Medicare Beneficiaires with 
+full-benefit Medicaid who meet the SLMB-related eligibility 
+requirements and the eligibility requirements for a separate 
+categorical Medicaid eligibility group covered under the state 
+plan.  In addition to coverage for Medicare Part B premiums, 
+these individuals receive full-benefit Medicaid coverage. 
+QDWI_QI_Benes Qualified Disabled and Working Individuals/Qualifying Individuals 
+Qualified Disabled and Working Individuals are eligible for 
+premium-free Part A by virtue of qualifying for Social Security 
+Disability Insurance (SSDI) benefits, but lose those benefits 
+and subsequently premium-free Medicare Part A, after 
+returning to work.  QDWIs have income that does not exceed 
+200 percent of the federal poverty level, have resources that 
+do not exceed two times the SSI resource standard and are 
+not otherwise eligible for Medicaid.  Medicaid pays Medicare 
+Part A premiums only.  Qualifying Individuals are entitled to 
+Part A and have income of at least 120 but less than 135 
+percent of the federal poverty level, resources that do not 
+exceed three times the limit for SSI eligiblity with adjustments 
+for inflation and are not eligible for any other eligiblity group 
+under the state plan.  QIs receive coverage for their Meidcare 
+Part B premiums, to the extent their state Medicaid programs 
+have available slots. 
+2 of 3 12/9/2025 
+Variable Name Term Name Definition 
+Medicare Monthly Enrollment 
+Data Dictionary 
+Othr_Full_Dual_Mdcd_Benes Other Full-Benefit Medicaid Beneficiaries Other Full-Benefit Medicaid beneficiaries are entitled to Medicare Part A and/or entitled to Part B, and qualify for full Medicaid benefits, but not the QMB or SLMB groups. 
+A_B_Tot_Benes Total Medicare Part A and Part B Beneficiaries Count of Medicare beneficiaries enrolled in Hospital Insurance (or Part A) and Supplementary Medical Insurance (or Part B) 
+A_B_Orgnl_Mdcr_Benes Original Medicare Part A and Part B Beneficiaries Count of Original Medicare beneficiaries enrolled in Hospital Insurance (or Part A) and Supplementary Medical Insurance (or Part B) 
+A_B_MA_and_Oth_Benes 
+Medicare Advantage and Other 
+Health Plan Part A and Part B 
+Beneficiaries 
+Count of Medicare Advantage and Other Health Plan 
+Beneficiaries enrolled in Hospital Insurance (or Part A) and 
+Supplementary Medical Insurance (or Part B) 
+A_Tot_Benes Total Medicare Part A Beneficiaries Count of Medicare beneficiaries enrolled in Hospital Insurance (or Part A) 
+A_Orgnl_Mdcr_Benes Original Medicare Part A Beneficiaries Count of Original Medicare beneficiaries enrolled in Hospital Insurance (or Part A) 
+A_MA_and_Oth_Benes Medicare Advantage and Other Health Plan Part A Beneficiaries Count of Medicare Advantage and Other Health Plan Beneficiaries enrolled in Hospital Insurance (or Part A) 
+B_Tot_Benes Total Medicare Part B Beneficiaries Count of Medicare beneficiaries enrolled in Supplementary Medical Insurance (or Part B) 
+B_Orgnl_Mdcr_Benes Original Medicare Part B Beneficiaries Count of Original Medicare beneficiaries enrolled in Supplementary Medical Insurance (or Part B) 
+B_MA_and_Oth_Benes Medicare Advantage and Other Health Plan Part B Beneficiaries Count of Medicare Advantage and Other Health Plan Beneficiaries enrolled in Supplementary Medical Insurance (or Part B) 
+Prscrptn_Drug_Tot_Benes Total Medicare Part D Beneficiaries Count of all Medicare Prescription Drug (or Part D) beneficiaries 
+Prscrptn_Drug_PDP_Benes Total Medicare Prescription Drug Plan Beneficiaries Count of Medicare Prescription Drug (or Part D) beneficiaries enrolled in a Prescription Drug Plan 
+Prscrptn_Drug_MAPD_Benes Total Medicare Advantage Prescription Drug Plan Beneficiaries Count of Medicare Prescription Drug (or Part D) beneficiaries enrolled in a Medicare Advantage Prescription Drug plan 
+Prscrptn_Drug_Deemed_Eligible_LIS 
+_Benes 
+Total Part D Deemed Eligible Full LIS 
+Beneficiaries 
+Count of certain groups of Medicare beneficiaries who are 
+automatically deemed eligible for the low-income subsidy and 
+do not have to apply.  The following groups are deemed 
+eligible:  Full-benefit dual eligibles, that is, persons eligible for 
+both Medicare and full Medicaid benefits; Supplemental 
+Security Income (SSI) recipients, including SSI recipients who 
+do not qualify for Medicaid, and individuals deemed to be SSI 
+recipients; and Medicare beneficiaries who are participants in 
+the Medicare Savings Programs (MSP). 
+Prscrptn_Drug_Full_LIS_Benes Total Part D Full LIS Beneficiaries 
+Count of Medicare beneficiaries with limited income and 
+resources who do not fall into one of the deemed subsidy 
+groups and are enrolled for full subsidy.  These beneficiaries 
+successfully applied for low-income subsidy. 
+Prscrptn_Drug_Partial_LIS_Benes Total Part D Partial LIS Beneficiaries 
+Count of Medicare beneficiaries with limited income and 
+resources who do not fall into one of the deemed subsidy 
+groups and are enrolled for partial subsidy.  These 
+beneficiaries successfully applied for low-income subsidy. 
+Prscrptn_Drug_No LIS_Benes Total Part D Beneficiaries with No LIS Count of Medicare Part D beneficiaries with no low income subsidy. 
+3 of 3 12/9/2025 
