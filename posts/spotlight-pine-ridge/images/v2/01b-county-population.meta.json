@@ -1,0 +1,11 @@
+{
+  "title": "Oglala Lakota County has grown since 1920",
+  "caption": "People counted in each census, for the whole county.",
+  "source": "Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
+  "source_ids": [],
+  "alt": "Line chart of Oglala Lakota County's population in each census from 1920 to 2020. It rises from 2,003 in 1920 to about 11,300 in 1980, dips to about 9,900 in 1990, then rises to 13,672 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}

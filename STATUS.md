@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done 2026-12-09 (POST_v2.md is now POST.md; Claude's tie-out 71/71, independent tie-outs done). Now 2b: Terms set 2026-12-09: Oglala Lakota first, then Native American or Native; American Indian only for census, USDA and legal names; Sioux only in treaty, case and official tribe names. Eric's read-through and opinion section (one-time payment can't reverse years of negative compounding; connection to the land), then Claude's look-over.
+Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Back in Step 1 since 2026-12-09: rebuilding all charts in the new site design (~/.claude/d4tp-process/CHARTS.md). New charts go in images/v2/ beside the old ones; nothing replaced until Eric approves; then an independent tie-out of the rebuilt charts. Terms set 2026-12-09: Oglala Lakota first, then Native American or Native; American Indian only for census, USDA and legal names; Sioux only in treaty, case and official tribe names.
 Previous: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
 Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
@@ -38,7 +38,7 @@ Also open: community spotlight series (10 posts, `posts/spotlight-*`). Step 1 co
 
 ## Stale
 
-None.
+- spotlight-pine-ridge: step 1 (confirmed 2026-12-09) and 2b (in progress), stale 2026-12-09. Reason (Eric): rebuild every chart in the new design for the website redesign.
 
 ## Log
 
@@ -176,3 +176,5 @@ None.
 - 2026-12-09 spotlight-pine-ridge: terms aligned at Eric's request (Native American in place of American Indian outside source categories; charts 01d and 05 redrawn); tie-out 71/71.
 - 2026-12-09 spotlight-pine-ridge: "Sioux nations" now "Lakota, Dakota and Nakota nations" (Eric), sourced to the 2020 proposed Sioux Nation Black Hills Act; tie-out 71/71.
 - 2026-12-09 spotlight-pine-ridge: 1851 Senate change dated (May 24, 1852, eight months later; UNL Treaties Portal citing the Senate Journal). Tie-out 71/71.
+- 2026-12-09 spotlight-pine-ridge: back to Step 1 (Eric): rebuild all charts in the new design (CHARTS.md, d4tp_chart_style). Step 1 and 2b stale.
+- 2026-12-09 spotlight-pine-ridge: all 10 charts rebuilt in the new design (scripts/99fh_charts_v2_pineridge.py) into images/v2/ with CSV and meta.json each; old charts kept; waiting on Eric's review.

@@ -1,0 +1,11 @@
+{
+  "title": "The county's growth came from Native American residents",
+  "caption": "People counted in each census, 1920-2020. Before 1960, Native American = neither white nor Black; from 2000, the census category American Indian alone.",
+  "source": "Census Bureau decennial census county tables, via IPUMS NHGIS",
+  "source_ids": [],
+  "alt": "Line chart titled \"The county's growth came from Native American residents.\" People counted in each census in Oglala Lakota County, 1920 to 2020. Native American residents rise from 1,799 in 1920 to about 10,600 in 1980, dip to about 9,400 in 1990, and reach 12,822 in 2020. Everyone else stays between about 200 and 1,200 the whole time, and is 850 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}
