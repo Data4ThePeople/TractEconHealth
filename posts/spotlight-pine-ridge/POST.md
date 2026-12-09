@@ -206,7 +206,7 @@ But it also shows how resilient people can be. In the face of such injustice, th
 
 Their choice is a beautiful and inspiring example for me, and for all of us working to build a better future we may never live to see. We have to keep working toward these goals, ours being to help restore truth using data, even if the odds of success are slim. We are defined not by the outcome of our work, but by its intention.
 
-I am truly sorry that the Lakota people have had to suffer in this unimaginable way. Their refusal to be swayed by money, and their steadfast commitment to their land, should inspire everyone working to do the right thing against nearly impossible odds.
+I am truly sorry that the Lakota people have had to suffer, and continue to suffer, in this unimaginable way. Their refusal to be swayed by money, and their steadfast commitment to their land, should inspire everyone working to do the right thing against nearly impossible odds.
 
 ::: divider
 
