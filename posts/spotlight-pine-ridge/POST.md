@@ -1,14 +1,14 @@
 ---
-title: "Pine Ridge: Treaties, Taken Land and a Health Gap That Has Not Closed"
-prismic_label: "Pine Ridge: Treaties, Taken Land and a Health Gap That Has Not Closed"
-subtitle: On the Pine Ridge Reservation in South Dakota, home of the Oglala Lakota Oyate, the land base shrank step by step under acts of Congress, and life expectancy has stayed far below the U.S. figure for as long as county records go back.
+title: "Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them"
+prismic_label: "Pine Ridge: Two Promises in an 1868 Treaty, and What Became of Them"
+subtitle: The 1868 treaty set apart land for the Lakota and promised a physician paid for by the United States. On the Pine Ridge Reservation, home of the Oglala Lakota Oyate, this post follows each promise to today.
 slug: spotlight-pine-ridge
 date:
 time:
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-pine-ridge-hero-1680x1080.png
-hero_alt:
+hero_alt: "Black-and-white photo from November 1940 of the Pine Ridge area in southwestern South Dakota. Snow covers rolling grassland. Rows of pine trees run along the hills in the distance, and a line of bare trees follows a creek in the foreground, under a wide sky with thin clouds. Photo by John Vachon for the Farm Security Administration."
 meta_title:
 description:
 keywords:
@@ -37,14 +37,19 @@ Here is how Pine Ridge compares with the country today.
 ![Table comparing Pine Ridge with the United States. Economy: median household income $38,700 vs. $80,700; people in poverty 55% vs. 12%; unemployment 15% vs. 5%; households on SNAP 42% vs. 12%; homes vacant 16% vs. 10%. Health: life expectancy for the whole county 58.4 vs. 77.6 years; adults in fair or poor health 40% vs. 20%; diabetes 22% vs. 12%; high blood pressure 40% vs. 34%; frequent mental distress 25% vs. 17%.](images/00-key-measures.png)
 *Census Bureau, CDC PLACES and County Health Rankings. Life expectancy is for all of Oglala Lakota County, 2021-2023. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
-::: spacer 20px
+::: spacer 5px
 
 ::: dropcap
-Pine Ridge here is five census tracts on the Pine Ridge Reservation in southwestern South Dakota, with about 17,300 people. They cover all of Oglala Lakota County, including the village of Pine Ridge, the tribal seat, along with Wanblee in Jackson County and Allen in Bennett County. The Oglala Lakota Oyate, also called the Oglala Sioux Tribe, governs the reservation. More than half of the people in these tracts live below the poverty line. Life expectancy in Oglala Lakota County is 58.4 years, 19.2 years shorter than the U.S. figure from the same source. We use the county number because tract-level estimates cover only about a fifth of the people here.
+Pine Ridge here is five census tracts on the Pine Ridge Reservation in southwestern South Dakota, with about 17,300 people. They cover all of Oglala Lakota County, including the village of Pine Ridge, the tribal seat, along with Wanblee in Jackson County and Allen in Bennett County. The Oglala Lakota Oyate, also called the Oglala Sioux Tribe, governs the reservation. About 55% of the people in these tracts live below the poverty line, by the Census Bureau's survey. Life expectancy in Oglala Lakota County is 58.4 years, 19.2 years shorter than the U.S. figure from the same source.
 
-This is not a story of a place that fell from a high point. The records show Pine Ridge poor at every point where we have data. What they show over time is the land base shrinking, one federal act at a time, and a health gap that has stayed wide. This post walks through that record in order, with a link to the source for each step.
+Most other places in this series lost something they once had: a plant, a payroll, a neighborhood's homes. Pine Ridge is different. Its starting point was set by a treaty with the United States in 1868. That treaty made two promises this post follows. It set apart land "for the absolute and undisturbed use and occupation" of the Lakota and allied nations. And it promised a physician, paid for by the United States. This post follows the land first, then the care, with a link to the source for each step.
 
-## The treaties
+The map below shows where the five tracts sit on the reservation.
+
+![Map titled "The five tracts cover most of the Pine Ridge Reservation." The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded pink, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City is about 80 miles to the northwest.](images/00b-locator.png)
+*Census Bureau 2020 tracts and places, 2024 reservation boundary, roads and landmarks.*
+
+## Two promises in 1868
 
 ::: spacer 5px
 
@@ -52,78 +57,132 @@ On Sept. 17, 1851, at Fort Laramie, the United States signed a treaty with the S
 
 On April 29, 1868, a second Fort Laramie Treaty set apart the Great Sioux Reservation, about 25 million acres, "for the absolute and undisturbed use and occupation" of the Lakota and allied nations. Article XII said no part of it could be given up unless at least three-fourths of the adult men signed ([National Archives](https://www.archives.gov/milestone-documents/fort-laramie-treaty); [Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584)).
 
-## The land shrinks
+The same treaty made a second promise. In Article XIII, "The United States hereby agrees to furnish annually, to the Indians, the Physician, Teachers, Carpenter, Miller, Engineer, Farmer, and Blacksmiths" the treaty describes. Article IX let the United States withdraw the physician and the others after 10 years and spend $10,000 a year on education instead ([National Archives](https://www.archives.gov/milestone-documents/fort-laramie-treaty)).
+
+## The land is cut down
 
 ::: spacer 5px
 
-On Feb. 28, 1877, Congress took the Black Hills, about 7.5 million acres. The agreement behind the act was signed by only about 10% of adult Sioux men, not the three-fourths the treaty required ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)).
+Within nine years, Congress began to take the land. On Feb. 28, 1877, it took the Black Hills, about 7.5 million acres. The agreement behind the act was signed by only about 10% of adult Sioux men, not the three-fourths the treaty required ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371); [Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584)).
 
-On March 2, 1889, another act of Congress returned about half of the remaining reservation to the public domain and carved six separate reservations out of the rest. Pine Ridge was one of them ([Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html)).
+On March 2, 1889, another act of Congress returned about half of the remaining reservation to the public domain and carved six separate reservations out of the rest. Pine Ridge was one of them ([Rosebud Sioux Tribe v. Kneip, 1977](https://www.law.cornell.edu/supremecourt/text/430/584); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html)). The maps below show the 1868 reservation, what the 1877 and 1889 acts took and opened, and the Pine Ridge Reservation today.
+
+![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in yellow; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in pink, a small part of the original area.](images/01c-land-base.png)
+*Royce, Indian Land Cessions in the United States (1899), digitized by the U.S. Forest Service; Census Bureau 2024 boundary.*
 
 On Dec. 29, 1890, soldiers of the Seventh Cavalry killed Lakota people camped at Wounded Knee Creek, inside one of today's tracts in this story. More than 250 Lakota were killed, and possibly up to 300. Twenty-five soldiers died ([Encyclopedia of the Great Plains, University of Nebraska-Lincoln](http://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056)).
 
-On May 27, 1910, Congress opened unallotted Pine Ridge land in Bennett County to non-Indian settlers. Bennett County grew from 96 people in 1910 to 4,590 in 1930. The courts have not treated Bennett County the same way over time. In 1957 a federal appeals court treated it as inside the reservation. In 1975 the same court held that the 1910 act removed it, and a 2004 Interior Department board decision says the parties agreed it "was removed from the reservation" ([Cook v. Parkinson, 1975](https://law.resource.org/pub/us/case/reporter/F2/525/525.F2d.120.75-1306.html); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html); [Interior Board of Indian Appeals, 2004](https://www.oha.doi.gov/ibia/IbiaDecisions/39ibia/39ibia301.pdf)).
+On May 27, 1910, Congress opened unallotted Pine Ridge land in Bennett County to non-Indian settlers. Bennett County grew from 96 people in 1910 to 4,590 in 1930. The courts have not treated Bennett County the same way over time. In 1957 a federal appeals court treated it as inside the reservation. In 1975 the same court held that the 1910 act removed it, and a 2004 Interior Department board decision says the parties "do not dispute" that it was removed from the reservation ([Cook v. Parkinson, 1975](https://law.resource.org/pub/us/case/reporter/F2/525/525.F2d.120.75-1306.html); [Putnam v. United States, 1957](https://law.resource.org/pub/us/case/reporter/F2/248/248.F2d.292.15750.html); [Interior Board of Indian Appeals, 2004](https://www.oha.doi.gov/ibia/IbiaDecisions/39ibia/39ibia301.pdf)).
 
-Starting in 1942, the military took 341,726 acres of the reservation for an aerial gunnery range, and 125 families were moved off their farms and ranches ([National Park Service](https://www.nps.gov/articles/000/aerial-gunnery-range.htm)). In 1968 Congress returned 202,357 acres to the Oglala Lakota Nation and placed 136,882 acres in Badlands National Monument ([Meadows, American Indian magazine, Smithsonian, 2023](https://www.americanindianmagazine.org/story/Badlands-bombing-range); [16 U.S.C. 441m](https://www.law.cornell.edu/uscode/text/16/441m)). Those two figures add up to less than the land taken, and the sources we read do not explain the gap.
+In 1942, the military took 341,726 acres on the Pine Ridge Reservation for an aerial gunnery range ([Meadows, American Indian magazine, Smithsonian, 2023](https://www.americanindianmagazine.org/story/Badlands-bombing-range)), and 125 families were moved off their farms and ranches ([National Park Service](https://www.nps.gov/articles/000/aerial-gunnery-range.htm)). In 1968 Congress returned 202,357 acres to the Oglala Lakota Nation and placed 136,882 acres in Badlands National Monument. In 1978, the rest was declared excess except for 2,486 acres on Bouquet Table, which the Air Force kept ([Meadows, American Indian magazine, Smithsonian, 2023](https://www.americanindianmagazine.org/story/Badlands-bombing-range); [16 U.S.C. 441m](https://www.law.cornell.edu/uscode/text/16/441m)). Part of Badlands National Park lies inside the reservation today, as the first map shows.
 
-The map below shows where the five tracts sit.
+In 1980, the U.S. Supreme Court held that the 1877 act was a taking of tribal property that required payment. It upheld an award of $17.1 million plus 5% yearly interest from 1877 ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)). The Sioux nations have not taken the money. "We will never sell out our holy lands, the Black Hills, to the United States for monetary compensation," Oglala Sioux Tribe President Frank Star Comes Out said in 2025 ([ICT](https://ictnews.org/news/black-hills-still-not-for-sale-oglala-sioux-tribe-rejects-foia-request-to-unseal-value)). "The Sioux never wanted the money because the land was never for sale," PBS NewsHour reported in 2011, when the fund was worth more than $1 billion ([PBS NewsHour, 2011](https://www.pbs.org/newshour/show/why-the-sioux-are-refusing-1-3-billion); [ICT, 2025](https://ictnews.org/news/black-hills-still-not-for-sale-oglala-sioux-tribe-rejects-foia-request-to-unseal-value)).
 
-![Map of the five census tracts in this story, shaded blue and outlined in white. They cover all of Oglala Lakota County and reach into Jackson County to the north and Bennett County to the east. The village of Pine Ridge is marked near the southern edge. One small tract in the middle of the area is not part of the story.](images/01-map.png)
-*Tracts are 2020 census tracts. Roads are from the Census Bureau.*
+That leaves a question the record above does not answer: what does the land that is left do for the people who live on it?
 
-## Relocation and Wounded Knee, 1973
+## Who farms the land that is left
 
 ::: spacer 5px
+
+The U.S. Department of Agriculture counts farms on each reservation every five years. In 2022 it counted 271 farms on the Pine Ridge Reservation. Of those, 158 had at least one American Indian producer. We call these Native-run farms. Most farm sales here come from livestock ([USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv)).
+
+Native-run farms hold most of the reservation's farmland, 85% of it. But they made less than half of the money from farming, 39% of all sales. The chart below shows both shares.
+
+![Bar chart titled "Native-run farms hold most of the reservation's farmland, but less than half the sales." Share held by farms with at least one American Indian producer on the Pine Ridge Reservation, 2022: farms 58%, reservation acres in farms 85%, all farm sales 39%, livestock sales 45%, crop sales 8%.](images/05-land-farms.png)
+*Sales cover each farm's whole operation, including land it farms off the reservation.*
+
+Part of the gap is where the land is. Most of the other farms' land, 62%, is off the reservation, and their sales include all of it. But even acre for acre, the other farms sold far more: about $94 for every acre they farmed, compared with about $24 for Native-run farms ([USDA, 2022 Census of Agriculture](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv)). The census does not say who holds the leases on tribal and individual trust land, or how much lease money reaches Lakota landowners.
+
+Native-run farms paid $1.2 million for hired farm labor in 2022, in a place of about 17,300 people.
+
+## People stay, and people leave
+
+::: spacer 5px
+
+![Black-and-white photo from November 1940 of a wooden boardwalk in the village of Pine Ridge, South Dakota. The boards run past a fence, bare shrubs and an old frame building with snow on its roof. At the far end, two people stand near a parked car, under an arched sign for "The Evans Store," with a Standard Service gas station sign and a Coca-Cola sign beyond.](images/03b-boardwalk-1940.jpg)
+*The village of Pine Ridge, November 1940. John Vachon, Farm Security Administration, Library of Congress.*
 
 From 1952 to 1973, under the federal relocation program, an estimated 100,000 Native Americans moved from reservations to cities such as Chicago, Los Angeles, Denver and Seattle. By the late 1990s, Rapid City had 10,000 to 12,000 Native residents, mainly Lakota ([Fixico, Encyclopedia of the Great Plains](https://plainshumanities.unl.edu/encyclopedia/doc/egp.na.122.html)).
 
-In 1973, Wounded Knee was occupied for 71 days. The occupation ended on May 8, 1973 ([United States v. Means, 1975](https://law.resource.org/pub/us/case/reporter/F2/513/513.F2d.1329.74-1787.74-1784.html)). [Eric: the number of occupiers (about 200) and the deaths of Frank Clearwater and Lawrence "Buddy" Lamont rest only on Wikipedia until the New York Times story of May 9, 1973, is pulled. I left them out.]
-
-In 1980, the U.S. Supreme Court held that the 1877 act was a taking of tribal property that required payment. It upheld an award of $17.1 million plus 5% yearly interest from 1877 ([United States v. Sioux Nation of Indians, 1980](https://www.law.cornell.edu/supremecourt/text/448/371)).
-
-## People stay
-
-::: spacer 5px
-
-Unlike most places in this series, the population here has grown. The chart below shows the county's census counts since 1920. Census counts on reservations carry extra risk: the Census Bureau estimates it missed 5.64% of American Indian people living on reservations in 2020 ([Census Bureau](https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html)). The dip in 1990 may be a counting problem rather than a real loss.
+Even so, the county's population grew for most of the last century. The chart below shows its census counts since 1920. Census counts on reservations carry extra risk: the Census Bureau estimates it missed 5.64% of American Indian and Alaska Native people living on reservations in 2020 ([Census Bureau](https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html)). We did not find a source that explains the dip in 1990.
 
 ![Line chart of Oglala Lakota County's population in each census from 1920 to 2020. It rises from 2,003 in 1920 to about 11,300 in 1980, dips to about 9,900 in 1990, then rises to 13,672 in 2020.](images/01b-county-population.png)
 *The county was named Shannon County until 2015. Counts are for the whole county.*
 
-The five tracts in this story follow the same pattern. The chart below counts the people inside today's tract lines in each census since 1990.
+The growth came from American Indian residents. In 1920 the census counted 1,799 American Indian people in the county; in 2020 it counted 12,822. Everyone else together never passed about 1,250. American Indian residents made up 90% of the county in 1920, 77% in 1930 and 94% in 2020 ([Census Bureau county tables, via IPUMS NHGIS](https://www.nhgis.org/)). The chart below shows both groups.
 
-![Line chart of the number of people living in the five census tracts: 13,089 in 1990, 15,994 in 2000, 17,211 in 2010 and 17,335 in 2020-2024.](images/02-population.png)
-*Earlier counts are fitted to today's tract lines. 2020-2024 is a five-year survey estimate.*
+![Line chart titled "The county's growth came from American Indian residents." People counted in each census in Oglala Lakota County, 1920 to 2020. American Indian residents rise from 1,799 in 1920 to about 10,600 in 1980, dip to about 9,400 in 1990, and reach 12,822 in 2020. Everyone else stays between about 200 and 1,200 the whole time, and is 850 in 2020.](images/01d-race.png)
+*Before 1960, the county tables we used do not show American Indians separately; here they are people counted as neither white nor Black. From 2000, American Indian alone.*
 
-## Poverty
+Of the 10 places in this series, Pine Ridge is the only one where the population grew. It stayed poor as it grew. In the five tracts, 59% of people lived below the poverty line in 1990, 51% in 2000 and 55% in 2020 to 2024 ([Census Bureau, via IPUMS NHGIS](https://www.nhgis.org/); [American Community Survey](https://www.census.gov/programs-surveys/acs)).
 
-::: spacer 5px
+Since at least 2001, the growth has come from births, not from people moving in. The Census Bureau's yearly estimates show more people moving away than arriving in all but two of the years with estimates since 2001. From 2001 to 2009, the county averaged about 376 births, 123 deaths and 116 more people moving out than in each year. From 2021 to 2024, it averaged about 243 births, 203 deaths and 112 more people moving out than in ([Census Bureau, county population estimates, Vintages 2009, 2020 and 2024](https://www2.census.gov/programs-surveys/popest/datasets/)). Births fell 35%, and deaths rose 66%. The estimate for the county fell from 13,671 in April 2020 to 13,360 in July 2024. The chart below shows each year.
 
-In 2000, 52.3% of the people in what was then Shannon County lived below the poverty line, and median household income was $20,916 ([Census 2000, via the Census API](https://api.census.gov/data/2000/dec/sf3?get=NAME,P053001,P087001,P087002&for=county:113&in=state:46)). The chart below shows the share of people with low incomes, meaning below 200% of the poverty line, and the share of homes vacant in the five tracts. About four in five people here have low incomes, compared with 28% nationwide.
+![Chart titled "Fewer births, more deaths, and more people moving away than arriving." Oglala Lakota County, 2001 to 2024. Births: 335 in 2001, about 410 in 2006 and 2007, falling to 250 in 2024. Deaths: 114 in 2001, rising to about 220 in 2021 and 193 in 2024. Bars for people moving in minus people moving out are below zero in all but two years.](images/02b-births-deaths.png)
+*Yearly estimates from July to June. Breaks in the lines mark where one set of estimates ends and the next begins.*
 
-![Line chart of three shares for Pine Ridge tracts. People below 200% of the poverty line: 84% in 1990, 77% in 2000, 74% in 2008-2012 and 79% in 2020-2024. Homes vacant: 20% in 1990, 11% in 2000, 13% in 2010 and 16% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024.](images/03-low-income-vacancy.png)
-*Low income here means below 200% of the federal poverty line. Income for 2010 is from the 2008-2012 survey.*
+These are estimates built from records, and they may miss people here for the same reasons the census does. The next part of the record follows the treaty's second promise.
 
-Just south of the reservation, in Whiteclay, Nebraska, four stores sold about 4.9 million 12-ounce cans of beer in 2010, by the tribe's lawyer's count. That is about 13,400 a day. Whiteclay had 10 residents in the 2010 census. Alcohol is banned on the reservation. In February 2012, the tribe sued the stores, distributors and brewers for $500 million ([Associated Press, via Salon, 2012](https://www.salon.com/2012/02/09/tribe_suing_beer_companies_for_alcohol_problems_3/); [Census API](https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for=place:52855&in=state:31)). In April 2017, the Nebraska Liquor Control Commission voted not to renew the four licenses, citing inadequate law enforcement, and sales stopped at the end of the month ([KETV, 2017](https://www.ketv.com/article/license-renewal-denied-for-whiteclay-liquor-stores/9527984); [Indianz.com, 2017](https://indianz.com/News/2017/05/01/whiteclay-goes-quiet-as-liquor-stores-ne.asp)). On Sept. 29, 2017, the Nebraska Supreme Court ended the stores' appeal ([Kozal v. Nebraska Liquor Control Commission](https://nebraskasupremecourtopinions.justia.com/2017/09/29/kozal-v-nebraska-liquor-control-commission)).
-
-## Health
+## The second promise: care
 
 ::: spacer 5px
 
-Life expectancy in this county has been far below the U.S. figure for as long as the county records we found go back. Researchers estimate it was 61.3 years in 1980 and 66.8 years in 2014, the lowest of any U.S. county in 2014. Over the same years, the U.S. figure rose from 73.8 to 79.1. The gap was about 12 years at both ends ([Indian Country Today, 2017](https://ictnews.org/archive/life-expectancy-falling-us-tribal-communities-not-much/); [Dwyer-Lindgren et al., JAMA Internal Medicine, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5543324/)). The latest county figure, 58.4 years for 2021-2023, comes from a different source and covers the pandemic years, so it should not be read as a straight continuation of that series.
+Today, federal health care on the reservation comes mainly through the Indian Health Service. The U.S. Commission on Civil Rights says Native American health care "has been chronically underfunded." In 2016, the Indian Health Service spent $2,834 per person on health care, compared with $9,990 per person for federal health spending nationwide, about 72% less. In 2017 the figures were $3,332 and $9,207 ([U.S. Commission on Civil Rights, Broken Promises, 2018, pp. 66-67](https://www.usccr.gov/files/pubs/2018/12-20-Broken-Promises.pdf)).
 
-The U.S. Commission on Civil Rights says Native American health care "has been chronically underfunded." In 2016, the Indian Health Service spent $2,834 per person on health care, compared with $9,990 per person for federal health spending nationwide, about 72% less. In 2017 the figures were $3,332 and $9,207 ([U.S. Commission on Civil Rights, Broken Promises, 2018, pp. 66-67](https://www.usccr.gov/files/pubs/2018/12-20-Broken-Promises.pdf)). The timing lines up with the gap in life expectancy, but neither source shows that one caused the other.
+The Indian Health Service is not insurance. The Census Bureau says, "People whose only health coverage is Indian Health Service are uninsured as IHS is not considered comprehensive coverage" ([Census Bureau, Health Insurance Glossary](https://www.census.gov/topics/health/health-insurance/about/glossary.html)). So in the Census Bureau's survey for 2020 to 2024, 56% of adults ages 19 to 64 in these tracts show as uninsured, compared with 12% in South Dakota and the country. Many of them likely get care through the Indian Health Service, but the survey cannot say how many ([Census Bureau, American Community Survey 2020-2024, table B27010](https://data.census.gov/table/ACSDT5Y2024.B27010)).
 
-The chart below compares life expectancy in Oglala Lakota County with South Dakota and the country.
+Medicaid fills part of the gap. South Dakota's Medicaid agency says that while the Indian Health Service "is responsible for providing health care to American Indians," South Dakota Medicaid "serves as the safety net for this population," and it pays for care people get through the Indian Health Service. South Dakota expanded Medicaid to more adults on July 1, 2023, under Constitutional Amendment D, after most of those survey years. In the year ending June 2025, an average of 7,998 people in Oglala Lakota County were enrolled in South Dakota Medicaid each month, 60% of the county's estimated population. Statewide, the share was 16% ([South Dakota Department of Social Services, Medicaid Report, 2025](https://dss.sd.gov/docs/medicaid/reports/2025_Medicaid_Report.pdf)). The chart below shows both measures.
+
+![Two bar charts titled "The survey counts most adults here as uninsured. State records show most residents on Medicaid." Left: adults 19 to 64 the Census Bureau's survey counts as uninsured, 2020-2024: Pine Ridge 56%, South Dakota 12%, United States 12%. Right: people of all ages enrolled in South Dakota Medicaid in an average month: Oglala Lakota County 55% in July 2023 to June 2024 and 60% in July 2024 to June 2025; South Dakota 14% and 16%.](images/06-coverage.png)
+*The two measures cover different people and years. The survey counts people with only Indian Health Service care as uninsured.*
+
+The 2025 federal law that adds work requirements for some adults on Medicaid does not apply to people who are Indians under federal health law. It lists them among those excluded from the requirement ([Public Law 119-21, section 71119](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). The same law exempts them from new SNAP work rules (section 10102). So the work requirement the [Flint post](https://www.data4thepeople.com/p/spotlight-north-flint) describes does not apply to adults here who are Indians under federal law.
+
+Coverage on paper is not the same as health. The last part of the record is the one the treaty's second promise was meant to change.
+
+## A gap that has not closed
+
+::: spacer 5px
+
+Life expectancy in this county has been far below the U.S. figure for as long as the county records we found go back. Researchers estimate it was 61.3 years in 1980 and 66.8 years in 2014, the lowest of any U.S. county in 2014. Over the same years, the U.S. figure rose from 73.8 to 79.1. The gap was about 12 years at both ends ([Indian Country Today, 2017](https://ictnews.org/archive/life-expectancy-falling-us-tribal-communities-not-much/); [Dwyer-Lindgren et al., JAMA Internal Medicine, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5543324/)). The latest county figure, 58.4 years for 2021-2023, comes from a different source and covers the pandemic years, so it should not be read as a straight continuation of that series. The chart below compares it with South Dakota and the country.
 
 ![Bar chart of life expectancy at birth, 2021 to 2023: Oglala Lakota County 58.4 years, South Dakota 77.4 years, United States 77.6 years.](images/04-life-expectancy.png)
 *Life expectancy from County Health Rankings & Roadmaps, based on death records, for the whole county.*
+
+The timing of low funding lines up with the gap in life expectancy, but neither source shows that one caused the other.
+
+## The liver disease death rate here was the highest in the country
+
+::: spacer 5px
+
+Researchers at the University of Washington's Institute for Health Metrics and Evaluation estimate death rates for every U.S. county. In 2014, Oglala Lakota County had the highest death rate from cirrhosis and other chronic liver disease of all 3,142 counties, for both women and men. For women, the rate was 158.0 deaths per 100,000 people, compared with 11.8 for the U.S. For men, it was 231.0, compared with 22.2. From 1980 to 2014, the rate rose 26% for women and 32% for men ([IHME, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf)). The chart below compares the county with South Dakota and the U.S.
+
+![Bar chart titled "In 2014, the death rate from liver disease was the highest of any U.S. county." Deaths from cirrhosis and other chronic liver disease per 100,000 people, age-standardized, 2014. Women: Oglala Lakota County 158.0, South Dakota 14.8, United States 11.8. Men: Oglala Lakota County 231.0, South Dakota 21.6, United States 22.2.](images/07-liver.png)
+*Rates are age-standardized, so places with older and younger populations can be compared.*
+
+In 2012, 26.8% of men in the county drank heavily, compared with 9.9% for the U.S. For women, it was 8.6%, compared with 6.7% ([IHME, 2015](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf)). From 2019 to 2023, 20 of the 30 driving deaths in the county involved alcohol, 67%, compared with 26% for the U.S. ([County Health Rankings](https://www.countyhealthrankings.org/)).
+
+Drug overdose deaths here are close to the U.S. rate, and may be lower. From 2021 to 2023, the county had 11 overdose deaths, a rate of 27.1 per 100,000 people. The U.S. rate was 32.0 and South Dakota's was 10.8. With so few deaths, the county's rate is uncertain. County Health Rankings gives a range of 13.5 to 48.6 ([County Health Rankings](https://www.countyhealthrankings.org/)).
+
+## The tribe has turned to the treaty for help with drugs and crime
+
+::: spacer 5px
+
+The tribe has asked the federal government for help with drugs and crime more than once. In January 2020, Oglala Sioux Tribe President Julian Bear Runner declared a state of emergency over methamphetamine. He wrote that several recent homicides were related to meth use ([AP, via Hub City Radio](https://hubcityradio.com/?p=21947)). In 2022 the tribe sued the federal government over funding for police. In May 2023, Chief U.S. District Judge Roberto Lange ruled that treaties from 1825, 1851 and 1868 put some responsibility on the U.S. to provide law enforcement. "The passage of time and previous disregard of such treaty provisions as those establishing the Great Sioux Reservation does not render the treaty meaningless," he said ([SDPB, 2023](https://listen.sdpb.org/crime-courts/2023-06-02/court-rules-in-favor-of-oglala-sioux-tribe-for-law-enforcement-funding)). The tribe declared states of emergency over crime again in November 2023 and January 2025 ([SDPB, 2023](https://sdpb.org/politics/2023-11-20/oglala-sioux-tribe-declares-emergency-as-it-seeks-federal-support); [Prism, 2025](https://prismreports.org/2025/04/02/pine-ridge-reservation-meth-violence/)).
 
 ## What has changed
 
 ::: spacer 5px
 
-Some of the record has been contested and partly answered. The Supreme Court found in 1980 that the Black Hills taking required payment. Congress returned most of the gunnery range land in 1968. The tribe kept its alcohol ban, sued the Whiteclay stores and brewers in 2012, and the stores lost their licenses in 2017. The gap in life expectancy has not closed.
+Parts of the record have been contested and partly answered. The Supreme Court found in 1980 that the Black Hills taking required payment, and the tribes have not taken the money. Congress returned most of the gunnery range land in 1968. South Dakota expanded Medicaid in 2023, and most people in the county are now enrolled. The land base is still a fraction of what the 1868 treaty set apart, and the gap in life expectancy has not closed.
+
+## [Eric's opinion section: heading]
+
+::: spacer 5px
+
+Note: This section switches to my opinion.
+
+[Eric's opinion section]
 
 ::: divider
 
@@ -131,6 +190,12 @@ Some of the record has been contested and partly answered. The Supreme Court fou
 
 ::: spacer 5px
 
-- **The area.** Pine Ridge here is five 2020 census tracts: 46102941000, 46102941100 and 46102941200 (all of Oglala Lakota County), 46071941200 (Jackson County, Wanblee) and 46007941200 (Bennett County, Allen). All five are on the Pine Ridge Reservation. Tracts on the nearby Rosebud Reservation, home of a separate nation, are left out. Bennett County's legal status has been decided both ways by the courts, as described above.
-- **Then and now.** Census tract counts from 1990 to 2010 come from [NHGIS (IPUMS)](https://www.nhgis.org/) and are fitted to today's tract lines. 2020-2024 numbers are from the Census Bureau's [American Community Survey](https://www.census.gov/programs-surveys/acs) five-year estimates. County counts from 1920 to 1990 are from the [Census Bureau's county file, as copied by NBER](https://data.nber.org/census/population/cencounts/cencounts.csv), and 2000 to 2020 from the Census API. Survey estimates for small areas here carry wide margins of error.
-- **The table at the top.** Rates are computed from counts summed across the five tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are [CDC PLACES](https://www.cdc.gov/places/) model estimates for adults, weighted by each tract's adult population. Life expectancy is for all of Oglala Lakota County, 2021-2023, from [County Health Rankings](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation), with the U.S. figure from the same source. Tract estimates from the [U.S. Small-Area Life Expectancy Estimates Project](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html) cover only about 21% of the people here, so we do not use them.
+- **The area.** Pine Ridge here is five 2020 census tracts: 46102941000, 46102941100 and 46102941200 (all of Oglala Lakota County), 46071941200 (Jackson County, Wanblee) and 46007941200 (Bennett County, Allen). All five are on the Pine Ridge Reservation. One tract on the reservation, around the city of Martin in Bennett County (46007941000), is left out because it was not in the group of tracts our screen found. Tracts on the nearby Rosebud Reservation, home of a separate nation, are left out. Bennett County's legal status has been decided both ways by the courts, as described above.
+- **Maps.** The locator map uses Census Bureau 2020 tracts and places and the 2024 boundary of the Pine Ridge Reservation. The land base maps use the U.S. Forest Service's digital copy of Royce, [Indian Land Cessions in the United States (1899)](https://catalog.data.gov/dataset/tribal-lands-ceded-to-the-united-states-feature-layer): areas 598 and 599 (the 1877 act), 699 (land opened in 1889) and 700 to 705 (the six reservations made in 1889). The 1868 outline is the area those later acts divided, as Royce mapped it.
+- **Farms.** [USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv). "Native-run" means farms with at least one American Indian or Alaska Native producer. Sales and total acres cover each farm's whole operation; "reservation acres in farms" is the part on the reservation. Sales per acre divide sales by all land in farms.
+- **People.** County census counts from 1920 to 1990 are from the [Census Bureau's county file, as copied by NBER](https://data.nber.org/census/population/cencounts/cencounts.csv), and 2000 to 2020 from the Census API. Births, deaths and moves are from the Census Bureau's county population estimates, Vintages 2009 (2001-2009), 2020 (2011-2020) and 2024 (2021-2024), for Shannon County (FIPS 46113) and Oglala Lakota County (46102). Each year runs July to June. Each set of estimates is reported as published; they are not adjusted to each other.
+- **Population by race.** County counts by race in each census from 1920 to 2020 are from the [Census Bureau's county tables, via IPUMS NHGIS](https://www.nhgis.org/). Before 1960 the tables do not count American Indians separately, so we count everyone listed as neither white nor Black. In 1960, the first year with a separate count, everyone in that group was counted as Indian. From 2000 on, the counts are American Indian alone, so "everyone else" includes people of more than one race.
+- **Alcohol and drugs.** Liver disease deaths (2014) and heavy drinking (2012) are from the [IHME county profile for Oglala Lakota County](https://www.healthdata.org/sites/default/files/files/county_profiles/US/2015/County_Report_Oglala_Lakota_County_South_Dakota.pdf). These are model estimates, age-standardized. Drug overdose deaths (2021-2023) and driving deaths that involved alcohol (2019-2023) are from the [County Health Rankings](https://www.countyhealthrankings.org/) 2026 release, which counts deaths from death records. Driving deaths are counted where the crash happened and include people on foot; a death involved alcohol if any driver or person on foot had any alcohol in their blood. We did not use CDC's county overdose model. It puts this county about 37% below the U.S. rate in every year from 2003 to 2021, so its trend matches the national one and tells us little about the county.
+- **Coverage.** Uninsured adults ages 19 to 64 are from the [American Community Survey](https://www.census.gov/programs-surveys/acs) 2020-2024, table B27010, with counts summed across the five tracts. Medicaid enrollment is the average monthly count by county in South Dakota's [Medicaid Reports](https://dss.sd.gov/docs/medicaid/reports/2025_Medicaid_Report.pdf) for the state fiscal years ending June 2024 and June 2025, over the Census Bureau's county estimate.
+- **Photos.** Both by John Vachon for the Farm Security Administration, November 1940, from the Library of Congress, with no known restrictions on publication, as each item's record states: the hero, ["The Pine Ridge area. Southwest South Dakota"](https://www.loc.gov/pictures/item/2017811356/), and ["Boardwalk. Pine Ridge, South Dakota"](https://www.loc.gov/pictures/item/2017746443/). Both cropped.
+- **The table at the top.** Rates are computed from counts summed across the five tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are [CDC PLACES](https://www.cdc.gov/places/) model estimates for adults, weighted by each tract's adult population. Life expectancy is for all of Oglala Lakota County, 2021-2023, from [County Health Rankings](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation), with the U.S. figure from the same source. Tract estimates from the [U.S. Small-Area Life Expectancy Estimates Project](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html) cover only about 21% of the people here, so we do not use them. Survey estimates for small areas here carry wide margins of error; the uninsured share for the five tracts is 56%, plus or minus about 5 points.

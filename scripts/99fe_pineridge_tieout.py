@@ -1,6 +1,6 @@
 """Claude's tie-out for the Pine Ridge story-first numbers (2026-12-06).
 
-Recomputes each new number in posts/spotlight-pine-ridge/POST_v2.md from the raw files with separate parsing (csv module,
+Recomputes each new number in posts/spotlight-pine-ridge/POST.md from the raw files with separate parsing (csv module,
 pypdf text, a second Census API query, the treaty and law text), then checks that the rounded value appears in the post.
 Output: analysis/spotlight/tieout_pineridge.csv
 """
@@ -10,7 +10,7 @@ import requests, pypdf
 sys.path.insert(0, str(Path.home() / ".claude/d4tp-process"))
 from d4tp_env import read_env_file
 ROOT = Path(__file__).resolve().parents[1]; R = ROOT / "data/raw/pineridge"
-POST = (ROOT / "posts/spotlight-pine-ridge/POST_v2.md").read_text()
+POST = (ROOT / "posts/spotlight-pine-ridge/POST.md").read_text()
 KEY = read_env_file(Path.home() / ".claude/d4tp-process/.env")["CENSUS_API_KEY"]
 rows = []
 
