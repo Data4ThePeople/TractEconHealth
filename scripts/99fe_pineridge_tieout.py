@@ -166,7 +166,7 @@ chk("IBIA do not dispute", "do not dispute that the Pine Ridge Reservation was j
 vf = (ROOT / "analysis/spotlight/sourced/pineridge_verify.md").read_text()
 chk("PBS 2011 quote verbatim", "The Sioux never wanted the money because the land was never for sale." in vf, "The Sioux never wanted the money because the land was never for sale")
 chk("PBS 2011 fund over $1 billion", "worth more than a billion dollars" in vf, "the fund was worth more than $1 billion")
-chk("ICT 2025 not accepted", "have informed the United States since 1980" in vf, "The Sioux nations have not taken the money")
+chk("ICT 2025 not accepted", "have informed the United States since 1980" in vf, "The Lakota, Dakota and Nakota nations have not taken the money")
 
 # maps
 import geopandas as gpd

@@ -38,3 +38,9 @@ ICT, April 30, 2025 (https://ictnews.org/news/black-hills-still-not-for-sale-ogl
 - "the Oglala Nation never agreed to any settlement of the Black Hills Claim" (narration; sentence continues)
 - "to find innovative ways to resolve the Sioux land claims without having to sell out our homelands" (Star Comes Out)
 - Neither page says as a legal finding that accepting the award would end the land claim.
+
+## Who the Sioux nations are (2026-12-09)
+Source: proposed Sioux Nation Black Hills Act, 2020 draft bill (not law), https://www.indianz.com/News/2020/07/13/siouxnationblackhillsact.pdf
+- Section 2(5), verbatim: "the Lakota, Dakota and Nakota bands who were members of the alliance referred to as the Seven Council Fires."
+- Section 2(6), verbatim: "Cheyenne River Sioux Nation, Crow Creek Sioux Tribe, Lower Brule Sioux Tribe, Oglala Sioux Tribe, Rosebud Sioux Tribe, Standing Rock Sioux Tribe, Santee Sioux Tribe of Nebraska, and he Sioux Tribe of the Fort Peck Reservation." (typo "he" in original)
+- Not found: an official per-tribe distribution list for the 1980 award (Court of Claims judgment or Federal Register).
