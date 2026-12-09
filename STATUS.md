@@ -199,3 +199,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: step 2d done (Eric; hero kept as the 1940 Vachon photo). 2e opened.
 - 2026-12-09 spotlight-pine-ridge: 2e SEO accepted and written (meta title with Eric's comma, description, 8 keywords, Article schema, link to West Baltimore post).
 - 2026-12-09 spotlight-pine-ridge: step 2e done (Eric). 2f opened.
+- 2026-12-09 spotlight-pine-ridge: 2f: pushed to Prismic as draft axlnDBIAAC0AqNBc in the Migration Release (91 slices, 11 images incl. hero; tags and author empty). --verify needs a read token not in .env.
