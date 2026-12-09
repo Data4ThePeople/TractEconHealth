@@ -179,3 +179,4 @@ Also open: community spotlight series (10 posts, `posts/spotlight-*`). Step 1 co
 - 2026-12-09 spotlight-pine-ridge: back to Step 1 (Eric): rebuild all charts in the new design (CHARTS.md, d4tp_chart_style). Step 1 and 2b stale.
 - 2026-12-09 spotlight-pine-ridge: all 10 charts rebuilt in the new design (scripts/99fh_charts_v2_pineridge.py) into images/v2/ with CSV and meta.json each; old charts kept; waiting on Eric's review.
 - 2026-12-09 spotlight-pine-ridge: Eric approved the new charts and accepted edits 1-2 (alt-text colors; titles under 60 characters). New charts moved into images/ with CSV and meta.json; bold title line above each chart in POST.md until the site has a chart-title field; old scripts now draw to images/old-style (ignored). Tie-out 71/71. Independent tie-out of the rebuilt charts next.
+- 2026-12-09 spotlight-pine-ridge: chart titles switched from bold lines to #### headings (heading4 in Prismic), Eric's call. Check the look in the 2f preview.
