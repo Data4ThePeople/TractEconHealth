@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 since 2026-12-09: merged onto main from the worktree branch; Claude's tie-out 157/157, independent tie-out done 2026-12-07. Still to do before Step 1 closes: charts rebuilt in the new design (CHARTS.md), the "why" check, and Eric's calls on the photo, the life expectancy figure in the table, the publish date and its slot in the series.
+Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 since 2026-12-09. Done: charts in the new design, why-check edits 1-16, combined age chart, Medicare and duals; Claude's tie-out 186/186; independent tie-out of the new numbers all pass (CMS split date fixed). Eric's calls (2026-12-09): replaces Clarksville as pick 10; table keeps tract life expectancy 73.0; no body photo, hero in 2d; publish 2026-12-14. Waiting on Eric to close Step 1. Opinion section still a placeholder.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
@@ -210,3 +210,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: step 4b done (Eric). Post complete.
 - 2026-12-09 spotlight-martinsville-henry: Eric picked it as the next post. Branch squash-merged onto main (conflicts in .gitignore, DATASETS.md, TIEOUT.md resolved); tie-outs after merge: Martinsville 157/157, Pine Ridge 90/90, Helena 149/149. Step 1 continues.
 - 2026-12-09 spotlight-martinsville-henry: Eric approved the new chart designs; 11 charts swapped in, titles as #### headings, locator alt colors updated; old scripts draw into images/old-style. Tie-out 157/157. Why-check research running (data agent done: labor force drop mostly population loss and aging; 2020 crossing of payments over wages depends on pandemic relief; earlier unemployment peak 10.5% in 2002).
+- 2026-12-09 spotlight-martinsville-henry: Eric accepted why-check edits 1-16 and the combined age chart; applied. Tie-out 186/186; independent tie-out all pass, one fix (CMS city/county split starts January 2023). Eric accepted: replaces Clarksville as pick 10 (Clarksville to backups as L), keep tract life expectancy 73.0, no body photo, publish 2026-12-14.

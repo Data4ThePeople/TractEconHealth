@@ -362,7 +362,48 @@ The 2010 poverty, unemployment and owner-occupied values are from the 2008-2012 
 - This is the series' second Delta story, next to Clarksdale. Helena is the story of organizing and the massacre; Clarksdale is the story of the machine.
 - The 1980 tract fit is 0.023, so tract history starts in 1990.
 
-### 10. Clarksville, Texas (M014)
+### 10. Martinsville and Henry County, Virginia (T05)
+
+Replaced Clarksville on 2026-12-09 (Eric). Post: `posts/spotlight-martinsville-henry/`.
+
+**Tracts:** 8 tracts, cluster 768, in Martinsville city (51690) and Henry County (51089).
+
+**Summary.** This is the story of a textile and furniture town after its factories closed.
+- **Factories:** DuPont nylon, Tultex and Pannill sweatshirts, and Bassett, Hooker and Stanley furniture. The losses began before NAFTA and continued through China's entry into the WTO and the end of import quotas in 2005.
+- **Unemployment:** 15.0% in 2009 for the city and county together. The rate later fell mostly because the working-age population shrank and aged, not because more people worked.
+- **People:** ages 25 to 54 fell 35% from 1995 to 2024. People 65 and older went from 6% of residents in 1969 to 24%.
+- **Income:** government payments were 40% of personal income in 2025, compared with 19% for the country.
+- **Coverage:** about 30% of residents have Medicare, and 21% of them also have Medicaid.
+
+**Sources:** history checked word for word against saved texts in `analysis/spotlight/sourced/martinsville_context/`. Numbers tied out by Claude (186/186) and an independent agent.
+
+---
+
+## Backups
+
+**Urban**
+- **A. Woodlawn, Chicago (5 tracts).**
+  - Why it's here: the 1928 racial covenant behind *Hansberry v. Lee* (1940) covered exactly two of these tracts, and the Hansberry house at 6140 S. Rhodes is inside them. The 1939 federal map notes quote the Illinois ruling that upheld the covenant. University of Chicago records show it helped pay for the covenant's defense. All five tracts are 75% to 100% grade D. 16 of 16 entries are well sourced.
+  - Why it's a backup: the redlining slot went to Baltimore, whose population loss (59% vs. 52%) and life expectancy gap are larger. The university renewal, transit and Obama Center chapters sit just east of these tracts.
+- **B. North St. Louis: Greater Ville, JeffVanderLou, St. Louis Place, Carr Square (7 tracts).**
+  - Why it's here: the *Shelley v. Kraemer* house (1948) is inside the set. The neighborhood lost 84% of its people since 1970, the largest drop of any candidate. Pruitt-Igoe and Homer G. Phillips Hospital are in the set. 16 of 16 entries are well sourced.
+  - Why it's a backup: it would be a second redlining story. It is the strongest alternative if you would rather tell redlining through the Supreme Court case.
+- **C. North Side Milwaukee, ZIP 53206 (4 tracts).**
+  - Why it's here: the former A.O. Smith frame plant inside the area, and the incarceration research.
+  - Why it's a backup: it moved out to make room for Baltimore. It was rated "declining" (C), not redlined, and its factory chapter overlaps with West Dayton and Flint. 7 of 20 entries are tier A.
+- **D. Englewood and Fuller Park, Chicago.** Strong numbers, but 9 of 15 entries rest on Wikipedia. Not given a sourcing pass.
+- **E. Seventh Ward and Desire, New Orleans.** The layers before Katrina are there, but sources are weak, and the outline is just under our 0.8 rule.
+- **F. Nubian Square, Boston.** The city's headline life expectancy gap. About two-thirds of homes are subsidized.
+
+**Rural**
+- **G. Rocky Ford, Colorado.** The clearest 1980s farm-town story, but weak sources.
+- **I. Black Mesa, Navajo Nation.** It would repeat the tribal and coal stories.
+- **J. Uptown Butte, Montana.** It no longer passes the health screen when drawn to match its old tract.
+- **K. Harlan County, Kentucky.** McDowell is deeper and better documented.
+
+#### L. Clarksville, Texas (M014)
+
+Moved from pick 10 to backups on 2026-12-09, when Martinsville took the slot. `posts/spotlight-clarksville/` stays in Step 1.
 
 **Tracts:**
 - Two tracts: 48387950501 and 48387950502.
@@ -400,29 +441,6 @@ County life expectancy (Red River County): 70.6 years.
 - ACS poverty is low for this list (15%, down from 29% in 1990). The income estimate has a margin of about $20,000, so the pick rests partly on noisy survey and model numbers.
 - The wording of the 1985 ruling still needs the opinion text.
 
----
-
-## Backups
-
-**Urban**
-- **A. Woodlawn, Chicago (5 tracts).**
-  - Why it's here: the 1928 racial covenant behind *Hansberry v. Lee* (1940) covered exactly two of these tracts, and the Hansberry house at 6140 S. Rhodes is inside them. The 1939 federal map notes quote the Illinois ruling that upheld the covenant. University of Chicago records show it helped pay for the covenant's defense. All five tracts are 75% to 100% grade D. 16 of 16 entries are well sourced.
-  - Why it's a backup: the redlining slot went to Baltimore, whose population loss (59% vs. 52%) and life expectancy gap are larger. The university renewal, transit and Obama Center chapters sit just east of these tracts.
-- **B. North St. Louis: Greater Ville, JeffVanderLou, St. Louis Place, Carr Square (7 tracts).**
-  - Why it's here: the *Shelley v. Kraemer* house (1948) is inside the set. The neighborhood lost 84% of its people since 1970, the largest drop of any candidate. Pruitt-Igoe and Homer G. Phillips Hospital are in the set. 16 of 16 entries are well sourced.
-  - Why it's a backup: it would be a second redlining story. It is the strongest alternative if you would rather tell redlining through the Supreme Court case.
-- **C. North Side Milwaukee, ZIP 53206 (4 tracts).**
-  - Why it's here: the former A.O. Smith frame plant inside the area, and the incarceration research.
-  - Why it's a backup: it moved out to make room for Baltimore. It was rated "declining" (C), not redlined, and its factory chapter overlaps with West Dayton and Flint. 7 of 20 entries are tier A.
-- **D. Englewood and Fuller Park, Chicago.** Strong numbers, but 9 of 15 entries rest on Wikipedia. Not given a sourcing pass.
-- **E. Seventh Ward and Desire, New Orleans.** The layers before Katrina are there, but sources are weak, and the outline is just under our 0.8 rule.
-- **F. Nubian Square, Boston.** The city's headline life expectancy gap. About two-thirds of homes are subsidized.
-
-**Rural**
-- **G. Rocky Ford, Colorado.** The clearest 1980s farm-town story, but weak sources.
-- **I. Black Mesa, Navajo Nation.** It would repeat the tribal and coal stories.
-- **J. Uptown Butte, Montana.** It no longer passes the health screen when drawn to match its old tract.
-- **K. Harlan County, Kentucky.** McDowell is deeper and better documented.
 
 ## Finalists dropped after deep research
 
