@@ -230,6 +230,44 @@ E = pd.read_csv(A / "epop_martinsville.csv").set_index(["period", "area"]); Q = 
 check("tract unemp MOE (99ic output)", E.loc[("2020-2024", "The 8 tracts"), "unemp_moe"], 1.8, "plus or minus 1.8 points", 0.05)
 check("Medicaid MOE (99ig output)", Q.loc[("The 8 tracts", "medicaid_19_64_pct"), "moe_pts"], 4, "margin of error of about 4 points")
 
+# ---------- why-check edits (2026-12-09): new numbers, from the 99ii, 99ik and 99il outputs and the fresh LAUS pull ----------
+r02 = 100 * tot("u", 2002) / tot("lf", 2002)
+check("LAUS 2002 combined rate (fresh)", r02, 10.5, "reached 10.5%, compared with 5.8% for the country", 0.05)
+check("LAUS 2002 U.S. rate (fresh)", L[(("us", "r"), 2002)], 5.8, "reached 10.5%, compared with 5.8% for the country", 0.05)
+jb = pd.read_csv(A / "jobs_martinsville.csv").set_index("year")
+check("factory jobs 1987-1993 (BEA)", -pct(jb.manufacturing[1987], jb.manufacturing[1993]), 23, "Factory jobs fell 23% from 1987 to 1993")
+W = pd.read_csv(A / "why_martinsville.csv"); w = lambda g, y, m: float(W[(W.geography.str.startswith(g)) & (W.year.astype(str) == str(y)) & (W.measure == m)].value.iloc[0])
+H_ = "Henry County + Martinsville (BEA"
+check("2020 transfers w/o pandemic lines", w(H_, 2020, "transfers_pct_PI_drop_all_2400_2700"), 37.4, "government payments were 37.4% of 2020 income", 0.05)
+check("2020 wages w/o pandemic lines", w(H_, 2020, "wages_pct_PI_drop_all_2400_2700"), 38.6, "and wages 38.6%", 0.05)
+check("wages ahead 1969 (pts)", -w(H_, 1969, "transfers_minus_wages_pts"), 81, "wages were 81 percentage points ahead")
+check("wages ahead 2019 (pts)", -w(H_, 2019, "transfers_minus_wages_pts"), 3, "and in 2019, 3 points")
+check("U.S. transfers 1969", w("United States", 1969, "transfers_pct_of_personal_income"), 8, "government payments made up 8% of income in 1969 and 19% in 2025")
+check("U.S. transfers 2025", w("United States", 2025, "transfers_pct_of_personal_income"), 19, "government payments made up 8% of income in 1969 and 19% in 2025")
+AG = pd.read_csv(A / "age_martinsville.csv").set_index("year")
+check("25-54 peak year", AG.age_25_54.idxmax(), 1995, "People ages 25 to 54 peaked at 32,259 in 1995", 0)
+check("25-54 peak", AG.age_25_54.max(), 32259, "People ages 25 to 54 peaked at 32,259 in 1995", 0)
+check("25-54 2024", AG.age_25_54[2024], 20968, "By 2024 there were 20,968, 35% fewer", 0)
+check("25-54 change", -pct(AG.age_25_54.max(), AG.age_25_54[2024]), 35, "By 2024 there were 20,968, 35% fewer")
+check("65+ 1969", AG.age_65_plus[1969], 4085, "People 65 and older rose from 4,085 in 1969 to 14,945 in 2024", 0)
+check("65+ 2024", AG.age_65_plus[2024], 14945, "People 65 and older rose from 4,085 in 1969 to 14,945 in 2024", 0)
+check("65+ share 1969", AG.share_65_plus[1969], 6, "from 6% of residents to 24%")
+check("65+ share 2024", AG.share_65_plus[2024], 24, "from 6% of residents to 24%")
+MD = pd.read_csv(A / "medicare_duals_martinsville.csv"); md = lambda a, m: float(MD[(MD.area == a) & (MD.measure == m)].value.iloc[0])
+MH = "Martinsville + Henry"
+check("CMS Medicare 2025", md(MH, "cms_tot_benes"), 19100, "about 19,100 people in Martinsville and Henry County together had Medicare", 50)
+check("CMS Medicare share", md(MH, "cms_medicare_pct_of_population"), 30, "about 30% of residents")
+for g, v in (("Virginia", 20), ("United States", 20)):
+    check(f"CMS Medicare share {g}", md(g, "cms_medicare_pct_of_population"), v, "compared with about 20% for Virginia and the country", 0.6)
+check("duals 2025", md(MH, "cms_dual_tot_benes"), 4000, "About 4,000 of them, or 21%", 50)
+check("dual share", md(MH, "cms_dual_pct_of_medicare"), 21, "About 4,000 of them, or 21%")
+check("dual share VA", md("Virginia", "cms_dual_pct_of_medicare"), 12, "compared with 12% statewide and 17% nationwide")
+check("dual share US", md("United States", "cms_dual_pct_of_medicare"), 17, "compared with 12% statewide and 17% nationwide")
+check("full duals", md(MH, "cms_full_dual_tot_benes"), 2400, "For about 2,400 of them", 50)
+check("partial duals", md(MH, "cms_part_dual_tot_benes"), 1600, "For about 1,600", 50)
+check("tract Medicare share (ACS)", md("The 8 tracts", "medicare_pct_all_people"), 26, "puts the share of people with Medicare at 26%, compared with 18% nationwide")
+check("U.S. Medicare share (ACS)", md("United States", "medicare_pct_all_people"), 18, "puts the share of people with Medicare at 26%, compared with 18% nationwide")
+
 # ---------- coverage: numbers in the body that no check covers ----------
 body = POST.split("::: blurb")[1].split(":::", 1)[1]
 body = re.sub(r"\]\([^)]*\)", "]", body)  # drop link URLs

@@ -156,3 +156,32 @@ table Life expectancy (years),73.0,73.0,73.0 vs. 78.7 years,True,True
 table Life expectancy (years) US,78.7,78.7,73.0 vs. 78.7 years,True,True
 tract unemp MOE (99ic output),1.77,1.8,plus or minus 1.8 points,True,True
 Medicaid MOE (99ig output),3.63,4.0,margin of error of about 4 points,True,True
+LAUS 2002 combined rate (fresh),10.542,10.5,"reached 10.5%, compared with 5.8% for the country",True,True
+LAUS 2002 U.S. rate (fresh),5.8,5.8,"reached 10.5%, compared with 5.8% for the country",True,True
+factory jobs 1987-1993 (BEA),23.236,23.0,Factory jobs fell 23% from 1987 to 1993,True,True
+2020 transfers w/o pandemic lines,37.418,37.4,government payments were 37.4% of 2020 income,True,True
+2020 wages w/o pandemic lines,38.594,38.6,and wages 38.6%,True,True
+wages ahead 1969 (pts),81.265,81.0,wages were 81 percentage points ahead,True,True
+wages ahead 2019 (pts),3.011,3.0,"and in 2019, 3 points",True,True
+U.S. transfers 1969,7.877,8.0,government payments made up 8% of income in 1969 and 19% in 2025,True,True
+U.S. transfers 2025,18.665,19.0,government payments made up 8% of income in 1969 and 19% in 2025,True,True
+25-54 peak year,1995.0,1995.0,"People ages 25 to 54 peaked at 32,259 in 1995",True,True
+25-54 peak,32259.0,32259.0,"People ages 25 to 54 peaked at 32,259 in 1995",True,True
+25-54 2024,20968.0,20968.0,"By 2024 there were 20,968, 35% fewer",True,True
+25-54 change,35.001,35.0,"By 2024 there were 20,968, 35% fewer",True,True
+65+ 1969,4085.0,4085.0,"People 65 and older rose from 4,085 in 1969 to 14,945 in 2024",True,True
+65+ 2024,14945.0,14945.0,"People 65 and older rose from 4,085 in 1969 to 14,945 in 2024",True,True
+65+ share 1969,5.856,6.0,from 6% of residents to 24%,True,True
+65+ share 2024,23.64,24.0,from 6% of residents to 24%,True,True
+CMS Medicare 2025,19145.0,19100.0,"about 19,100 people in Martinsville and Henry County together had Medicare",True,True
+CMS Medicare share,30.35,30.0,about 30% of residents,True,True
+CMS Medicare share Virginia,19.47,20.0,compared with about 20% for Virginia and the country,True,True
+CMS Medicare share United States,20.33,20.0,compared with about 20% for Virginia and the country,True,True
+duals 2025,3981.0,4000.0,"About 4,000 of them, or 21%",True,True
+dual share,20.79,21.0,"About 4,000 of them, or 21%",True,True
+dual share VA,11.94,12.0,compared with 12% statewide and 17% nationwide,True,True
+dual share US,17.34,17.0,compared with 12% statewide and 17% nationwide,True,True
+full duals,2373.0,2400.0,"For about 2,400 of them",True,True
+partial duals,1608.0,1600.0,"For about 1,600",True,True
+tract Medicare share (ACS),26.37,26.0,"puts the share of people with Medicare at 26%, compared with 18% nationwide",True,True
+U.S. Medicare share (ACS),18.38,18.0,"puts the share of people with Medicare at 26%, compared with 18% nationwide",True,True
