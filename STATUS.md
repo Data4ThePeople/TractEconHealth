@@ -192,3 +192,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: context edits 21-27 accepted and applied (1876 rations law and 1877 taking; 1889 act and ration cut; Wounded Knee lead-up and 1990 resolution; allotment; gunnery range notice and pay; Whiteclay; physician promise). Source texts saved in analysis/spotlight/sourced/pineridge_context/. Tie-out 87/87.
 - 2026-12-09 spotlight-pine-ridge: edits 28-32 accepted and applied (Babbitt in place of $12.30; Bennett County 1910 wording; 'Sioux' as a plain noun replaced; opinion section readability pass). Tie-out 87/87.
 - 2026-12-09 spotlight-pine-ridge: Eric's line 'and continue to suffer' added to the opinion close.
+- 2026-12-09 spotlight-pine-ridge: edit 33 applied (why the agent asked for troops: Ghost Dance not a war dance). Tie-out 90/90.

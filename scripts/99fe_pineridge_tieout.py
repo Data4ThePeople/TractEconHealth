@@ -117,7 +117,7 @@ for q in ("there shall be no appropriation made for the subsistence", "no longer
           "A more ripe and rank case of dishonorable dealings will never, in all probability, be found in our history",
           "Without our assurances to this effect it would have been impossible to have secured their consent to the cession of their lands",
           "1,000,000 pounds", "suffering poor conditions on reservations", "deep regret on behalf of the United States to the descendants of the victims and survivors",
-          "each male Sioux head of household took 320 acres of land and most other individuals 160 acres", "dozens of owners",
+          "preached peaceful coexistence", "The Ghost Dance was not a war dance, but many whites characterized it as such", "about 600 or 700 troops would be necessary", "each male Sioux head of household took 320 acres of land and most other individuals 160 acres", "dozens of owners",
           "were not able to buy substitute land with the compensation they had been paid", "only 10 days to leave",
           "nine residents", "3.5 million cans of beer", "one physician", "competent physician-led healthcare"):
     chk("context edits 21-27: " + q[:40], q in V, q.replace("only 10 days to leave", "given only 10 days to leave").replace("3.5 million cans of beer", "about 3.5 million cans of beer a year"))
