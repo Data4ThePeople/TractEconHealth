@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done again 2026-12-09 (charts rebuilt in the new design; independent chart tie-out 179/179; Claude's tie-out 71/71). Back in Step 1 since 2026-12-09 (Eric's 2b brackets ask for new analysis: poverty and below-200% chart 08 by scripts/99fi_poverty_pineridge.py, jobs by industry from ACS C24050, farm land-mix and per-acre breakdown from the USDA reservation table, dropping charts 01d and 02b). Stays in Step 1 until a fresh independent tie-out checks the new work; 2b look-over list sent to Eric. Terms set 2026-12-09: Oglala Lakota first, then Native American or Native; American Indian only for census, USDA and legal names; Sioux only in treaty, case and official tribe names.
+Post: spotlight-pine-ridge (R046, Pine Ridge Reservation, 5 tracts). Step 1 done again 2026-12-09 (charts rebuilt in the new design; independent chart tie-out 179/179; Claude's tie-out 71/71). Step 1 done again 2026-12-09 (independent tie-out of the 2b edits: all numbers match). Now 2b: Eric's reread; edit 20 (how the tribes' assent to the 1851 amendment was obtained) pending research. Terms set 2026-12-09: Oglala Lakota first, then Native American or Native; American Indian only for census, USDA and legal names; Sioux only in treaty, case and official tribe names.
 Previous: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
 Also in Step 1 (2026-12-07): spotlight-martinsville-henry (textile/furniture town, note T05), built on a separate branch by a background agent; Eric's angle: the unemployment rate fell because people left the labor force. Not yet placed in the series (own slot or a swap is Eric's call).
@@ -38,7 +38,6 @@ Also open: community spotlight series (10 posts, `posts/spotlight-*`). Step 1 co
 
 ## Stale
 
-- 2b (spotlight-pine-ridge), 2026-12-09: new analysis requested in Eric's brackets; Step 1 reopened until independent tie-out.
 
 None.
 
@@ -188,3 +187,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: 2b edit 4 accepted and applied (Senate 'unilaterally'; tribes asked to accept, all but the Crow did; Dictionary of American History added).
 - 2026-12-09: spotlight-pine-ridge: Eric's 2b edits and opinion section in; his look-over edits 1-16 accepted and applied (farm jobs intro, chart 05 cut to three rows, per-acre gap explained, hired-labor line cut, charts 01d and 02b cut, poverty chart 08 added, life expectancy comparability note, police funding follow-up, opinion blanks filled). Claude's tie-out 69/69. Independent tie-out of the new work started; post stays in Step 1 until it is done.
 - 2026-12-09 spotlight-pine-ridge: tie-out wording edits 17-18 accepted and applied ($105 million; simple-interest source link). Claude's tie-out 69/69.
+- 2026-12-09 spotlight-pine-ridge: edit 19 applied (heading 'The land is taken'). Step 1 done (Eric), cleared from Stale; back to 2b.

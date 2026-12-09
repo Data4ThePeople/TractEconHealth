@@ -63,7 +63,7 @@ On April 29, 1868, a second Fort Laramie Treaty set apart the Great Sioux Reserv
 
 The same treaty made a second promise. In Article XIII, "The United States hereby agrees to furnish annually, to the Indians, the Physician, Teachers, Carpenter, Miller, Engineer, Farmer, and Blacksmiths" the treaty describes. Article IX let the United States withdraw the physician and the others after 10 years and spend $10,000 a year on education instead ([National Archives](https://www.archives.gov/milestone-documents/fort-laramie-treaty)).
 
-## The land is cut down
+## The land is taken
 
 ::: spacer 5px
 
