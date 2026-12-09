@@ -1,0 +1,11 @@
+{
+  "title": "More people with low incomes, more homes empty",
+  "caption": "Share of people below 200% of the poverty line and share of homes vacant, the eight tracts, with the U.S. share below 200% for comparison (dashed). Income for 2010 is from the 2008-2012 survey; vacancy is from the 2010 census.",
+  "source": "NHGIS (IPUMS) decennial census, 1990-2010; ACS 2008-2012 and 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart titled \"More people with low incomes, more homes empty.\" The eight tracts. People below 200% of the poverty line: 40% in 1990, 44% in 2000, 55% in 2008-2012 and 56% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024. Homes vacant: 7% in 1990, 9% in 2000, 15% in 2010 and 19% in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

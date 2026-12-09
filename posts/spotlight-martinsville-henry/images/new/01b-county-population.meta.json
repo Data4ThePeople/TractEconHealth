@@ -1,0 +1,11 @@
+{
+  "title": "Martinsville and Henry County peaked at 75,803 people in 1980",
+  "caption": "People counted in each census, 1900-2020, Martinsville city and Henry County together.",
+  "source": "Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
+  "source_ids": [],
+  "alt": "Line chart titled \"Martinsville and Henry County peaked at 75,803 people in 1980.\" People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}

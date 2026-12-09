@@ -1,0 +1,11 @@
+{
+  "title": "Wages fell as a share of income, and government payments rose",
+  "caption": "Share of personal income in Henry County and Martinsville, 1969-2025. Government payments include Social Security, Medicare, Medicaid, SSI, SNAP and unemployment benefits. Wages are counted where the jobs are.",
+  "source": "U.S. Bureau of Economic Analysis, CAINC4, lines 47 and 50 divided by line 10, area 51929",
+  "source_ids": [],
+  "alt": "Line chart titled \"Wages fell as a share of income, and government payments rose.\" Share of personal income in Henry County and Martinsville. Wages and salaries from jobs in the area: 87.0% in 1969, 64.9% in 1990, 40.4% in 2010 and 37.5% in 2025. Government payments to people: 5.7% in 1969, 14.2% in 1990, 33.4% in 2010 and 40.0% in 2025. The lines cross in 2020 and stay close after that.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": null
+}
