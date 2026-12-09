@@ -113,7 +113,8 @@ for nm, q in (("Two Bulls quote", "We accept the money, then we don't have the t
     chk(nm, q in V, q.replace("around 150 officers", "about 150 officers").replace("around 30 tribal police", "about 30 in 2025"))
 comp = 17.1e6 * 1.05 ** (1980 - 1877) / 1e9
 chk("compound 5% 1877-1980 ($B)", comp, f"about ${comp:.1f} billion by 1980")
-chk("simple-interest award ($M)", 105994430.52 / 1e6, f"roughly ${105994430.52 / 1e6:.0f} million awarded")
+land_simple = 17.1 * (1 + 0.05 * (1980 - 1877))  # land value plus 5% simple interest, $M (PBS: $105 million)
+chk("simple-interest award ($M)", land_simple, f"roughly ${land_simple:.0f} million awarded")
 
 # coverage: second query, group-free, tract by tract
 T = ["46102941000", "46102941100", "46102941200", "46071941200", "46007941200"]

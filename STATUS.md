@@ -187,3 +187,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: step 1 done (Eric), cleared from Stale. 2b opened: Eric's read-through.
 - 2026-12-09 spotlight-pine-ridge: 2b edit 4 accepted and applied (Senate 'unilaterally'; tribes asked to accept, all but the Crow did; Dictionary of American History added).
 - 2026-12-09: spotlight-pine-ridge: Eric's 2b edits and opinion section in; his look-over edits 1-16 accepted and applied (farm jobs intro, chart 05 cut to three rows, per-acre gap explained, hired-labor line cut, charts 01d and 02b cut, poverty chart 08 added, life expectancy comparability note, police funding follow-up, opinion blanks filled). Claude's tie-out 69/69. Independent tie-out of the new work started; post stays in Step 1 until it is done.
+- 2026-12-09 spotlight-pine-ridge: tie-out wording edits 17-18 accepted and applied ($105 million; simple-interest source link). Claude's tie-out 69/69.
