@@ -1,0 +1,11 @@
+{
+  "title": "Most people here live below twice the poverty line",
+  "caption": "Share of people in the five tracts, by the Census Bureau's measure of income compared with the poverty line. 2008-12 and 2020-24 are five-year survey averages.",
+  "source": "Census Bureau, 1990 and 2000 censuses via IPUMS NHGIS; American Community Survey 2008-2012 and 2020-2024, table C17002",
+  "source_ids": [],
+  "alt": "Line chart titled \"Most people here live below twice the poverty line.\" Share of people in the five Pine Ridge tracts. Below twice the poverty line: 84% in 1990, 77% in 2000, 74% in 2008-12 and 79% in 2020-24. Below the poverty line: 59%, 51%, 47% and 55%. For the U.S., the share below twice the poverty line stays between 28% and 34%.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": "every census; yearly five-year survey",
+  "method_link": null
+}
