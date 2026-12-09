@@ -50,7 +50,7 @@ The map below shows where the five tracts sit on the reservation.
 
 #### The five tracts cover most of the Pine Ridge Reservation
 
-![Map titled "The five tracts cover most of the Pine Ridge Reservation." The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded blue, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City is about 80 miles to the northwest.](images/00b-locator.png)
+![Map titled "The five tracts cover most of the Pine Ridge Reservation." The reservation, outlined with a dashed line, sits in southwestern South Dakota on the Nebraska border. The five tracts, shaded blue, fill nearly all of it. Villages marked: Pine Ridge, Wounded Knee, Kyle, Allen and Wanblee. Badlands National Park is on the northern edge, partly inside the reservation. Rapid City, off the edge of the map, is about 80 miles to the northwest.](images/00b-locator.png)
 *Census Bureau 2020 tracts and places, 2024 reservation boundary, roads and landmarks.*
 
 ## Two promises in 1868
@@ -94,9 +94,9 @@ The U.S. Department of Agriculture counts farms on each reservation every five y
 
 Native-run farms hold most of the reservation's farmland, 85% of it. But they made less than half of the money from farming, 39% of all sales. The chart below shows both shares.
 
-#### Native-run farms hold 85% of farmland but 39% of sales
+#### Native-run farms: 85% of reservation farmland, 39% of sales
 
-![Bar chart titled "Native-run farms hold 85% of farmland but 39% of sales." Share held by farms with at least one Native American producer on the Pine Ridge Reservation, 2022: farms 58%, reservation acres in farms 85%, all farm sales 39%, livestock sales 45%, crop sales 8%.](images/05-land-farms.png)
+![Bar chart titled "Native-run farms: 85% of reservation farmland, 39% of sales." Share held by farms with at least one Native American producer on the Pine Ridge Reservation, 2022: farms 58%, reservation acres in farms 85%, all farm sales 39%, livestock sales 45%, crop sales 8%.](images/05-land-farms.png)
 *Sales cover each farm's whole operation, including land it farms off the reservation.*
 
 Part of the gap is where the land is. Most of the other farms' land, 62%, is off the reservation, and their sales include all of it. But even acre for acre, the other farms sold far more: about $94 for every acre they farmed, compared with about $24 for Native-run farms ([USDA, 2022 Census of Agriculture](https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/American_Indian_Reservations/AMINDIAN.csv)). The census does not say who holds the leases on tribal and individual trust land, or how much lease money reaches Lakota landowners.
@@ -130,9 +130,9 @@ Of the 10 places in this series, Pine Ridge is the only one where the population
 
 Since at least 2001, the growth has come from births, not from people moving in. The Census Bureau's yearly estimates show more people moving away than arriving in all but two of the years with estimates since 2001. From 2001 to 2009, the county averaged about 376 births, 123 deaths and 116 more people moving out than in each year. From 2021 to 2024, it averaged about 243 births, 203 deaths and 112 more people moving out than in ([Census Bureau, county population estimates, Vintages 2009, 2020 and 2024](https://www2.census.gov/programs-surveys/popest/datasets/)). Births fell 35%, and deaths rose 66%. The estimate for the county fell from 13,671 in April 2020 to 13,360 in July 2024. The chart below shows each year.
 
-#### Fewer births, more deaths and more people moving away
+#### Fewer births, more deaths, more leaving than arriving
 
-![Chart titled "Fewer births, more deaths and more people moving away." Oglala Lakota County, 2001 to 2024. Births: 335 in 2001, about 410 in 2006 and 2007, falling to 250 in 2024. Deaths: 114 in 2001, rising to about 220 in 2021 and 193 in 2024. Bars for people moving in minus people moving out are below zero in all but two years.](images/02b-births-deaths.png)
+![Chart titled "Fewer births, more deaths, more leaving than arriving." Oglala Lakota County, 2001 to 2024. Births: 335 in 2001, about 410 in 2006 and 2007, falling to 250 in 2024. Deaths: 114 in 2001, rising to about 220 in 2021 and 193 in 2024. Bars for people moving in minus people moving out are below zero in all but two years.](images/02b-births-deaths.png)
 *Yearly estimates from July to June. Breaks in the lines mark where one set of estimates ends and the next begins.*
 
 These are estimates built from records, and they may miss people here for the same reasons the census does. The next part of the record follows the treaty's second promise.

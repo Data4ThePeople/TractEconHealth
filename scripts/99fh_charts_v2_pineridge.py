@@ -165,7 +165,7 @@ for yy, (k, lab) in zip(ys, items):
     rows.append(("2022", v, lab.replace("\n", " ")))
 ax.set_yticks(ys); ax.set_yticklabels([i[1] for i in items], color=d4.TEXT, fontsize=d4.LABEL_PT); ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100])
 ax.xaxis.set_major_formatter(pct); ax.grid(axis="y", visible=False); ax.grid(axis="x", visible=True)
-out(fig, "05-land-farms", rows, title="Native-run farms hold 85% of farmland but 39% of sales",
+out(fig, "05-land-farms", rows, title="Native-run farms: 85% of reservation farmland, 39% of sales",
     caption="Share that farms with at least one Native American producer hold, Pine Ridge Reservation, 2022. Sales cover each farm's whole operation, including land it farms off the reservation.",
     source="USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1", width="column", data_through="2022", cadence="every five years")
 
@@ -224,7 +224,7 @@ ax.text(2001.5, 455, "Births", fontsize=d4.LABEL_PT, fontweight="semibold", colo
 ax.text(2002.3, 190, "Deaths", fontsize=d4.LABEL_PT, fontweight="semibold", color=OT, va="top")
 ax.text(2009.5, -300, "Moving in minus moving out", fontsize=d4.LABEL_PT, fontweight="semibold", color=TT, va="top")
 ax.set_xlim(2000, 2025.5); ax.set_ylim(-350, 470); ax.set_xticks(range(2001, 2025, 4))
-out(fig, "02b-births-deaths", rows, title="Fewer births, more deaths and more people moving away",
+out(fig, "02b-births-deaths", rows, title="Fewer births, more deaths, more leaving than arriving",
     caption="Oglala Lakota County, yearly estimates from July to June, 2001-2024. Breaks in the lines mark where one set of estimates ends and the next begins. These are estimates, not counts.",
     source="Census Bureau, county population estimates and components of change, Vintages 2009, 2020 and 2024",
     width="column", data_through="2024", cadence="yearly")
