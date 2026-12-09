@@ -77,7 +77,7 @@ titleblock(fig, f"About {q.loc['The 8 tracts', 'pct']:.0f}% of working-age adult
            f"People ages 19 to 64 with Medicaid or other means-tested public coverage, 2020-2024. For the 8 tracts,\n"
            f"the margin of error is plus or minus {q.loc['The 8 tracts', 'moe_pts']:.0f} points.")
 credit(fig, "Source: U.S. Census Bureau, American Community Survey 2020-2024, table C27007.")
-fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/09-medicaid.png"); plt.close(fig)
+fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/old-style/09-medicaid.png"); plt.close(fig)
 
 pd.set_option("display.width", 200)
 print(o.pivot(index="measure", columns="area", values="pct")[[a for a, _ in areas]].round(1).to_string())

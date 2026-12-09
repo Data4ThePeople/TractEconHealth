@@ -209,3 +209,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: 4a done (Eric confirmed 1-7, 10-14). 4b: 12 Gmail drafts saved; 10-14 carry Eric's corrections line.
 - 2026-12-09 spotlight-pine-ridge: step 4b done (Eric). Post complete.
 - 2026-12-09 spotlight-martinsville-henry: Eric picked it as the next post. Branch squash-merged onto main (conflicts in .gitignore, DATASETS.md, TIEOUT.md resolved); tie-outs after merge: Martinsville 157/157, Pine Ridge 90/90, Helena 149/149. Step 1 continues.
+- 2026-12-09 spotlight-martinsville-henry: Eric approved the new chart designs; 11 charts swapped in, titles as #### headings, locator alt colors updated; old scripts draw into images/old-style. Tie-out 157/157. Why-check research running (data agent done: labor force drop mostly population loss and aging; 2020 crossing of payments over wages depends on pandemic relief; earlier unemployment peak 10.5% in 2002).

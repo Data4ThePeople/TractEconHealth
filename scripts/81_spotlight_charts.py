@@ -74,7 +74,7 @@ def xlabels(ax, xs):
     ax.set_xticks(list(xs)); ax.set_xticklabels([("2020-24" if x == 2022 else str(int(x))) for x in xs])
 
 
-NEW_DESIGN = {"R046"}  # charts rebuilt in the new site design (99fh); old-style output goes to images/old-style
+NEW_DESIGN = {"R046", "T05"}  # charts rebuilt in the new site design (99fh); old-style output goes to images/old-style
 
 
 def build(cid):

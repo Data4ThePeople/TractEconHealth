@@ -62,4 +62,4 @@ titleblock(fig, "The Martinsville area, on the Smith River",
            "The 8 census tracts in this story (pink): most of the city of Martinsville and the Henry County land west of it,\n"
            "including Fieldale and part of Collinsville. Dashed lines are town limits. Solid lines are U.S. 220 and U.S. 58.")
 credit(fig, "Source: Census Bureau 2020 tracts and places, TIGER/Line roads and water.")
-fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/00b-locator.png"); plt.close(fig)
+fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/old-style/00b-locator.png"); plt.close(fig)

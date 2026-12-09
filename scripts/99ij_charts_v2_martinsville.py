@@ -15,7 +15,7 @@ from common import ROOT, RAW
 import d4tp_chart_style as d4
 
 d4.use()
-A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-martinsville-henry/images/new"; OUT.mkdir(parents=True, exist_ok=True)
+A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-martinsville-henry/images"; OUT.mkdir(parents=True, exist_ok=True)
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
 pct = plt.FuncFormatter(lambda v, _: f"{v:.0f}%"); com = plt.FuncFormatter(lambda v, _: f"{v:,.0f}")

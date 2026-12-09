@@ -95,6 +95,33 @@
       }
     },
     {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "The Martinsville area by the numbers",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
       "slice_type": "blog_body_content_image",
       "slice_label": null,
       "variation": "default",
@@ -172,6 +199,33 @@
       }
     },
     {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "The Martinsville area, on the Smith River",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
       "slice_type": "blog_body_content_image",
       "slice_label": null,
       "variation": "default",
@@ -179,7 +233,7 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Map titled \"The Martinsville area, on the Smith River.\" Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded pink cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A blue line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.",
+          "alt": "Map titled \"The Martinsville area, on the Smith River.\" Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded blue cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A green line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.",
           "copyright": null
         },
         "source_text": [
@@ -310,6 +364,33 @@
           {
             "type": "paragraph",
             "text": "The chart below shows the area's population over the past century.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Martinsville and Henry County peaked at 75,803 people in 1980",
             "spans": [],
             "direction": "ltr"
           }
@@ -451,6 +532,33 @@
                 }
               }
             ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Factory jobs fell 81% from 1987 to 2022",
+            "spans": [],
             "direction": "ltr"
           }
         ]
@@ -669,6 +777,33 @@
       }
     },
     {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "U.S. apparel jobs fell 91% from 1990 to 2025",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
       "slice_type": "blog_body_content_image",
       "slice_label": null,
       "variation": "default",
@@ -804,6 +939,33 @@
           {
             "type": "paragraph",
             "text": "The chart below shows the unemployment rate on top, and the number of people working and in the labor force below it.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Unemployment fell after 2009, but fewer people were working",
             "spans": [],
             "direction": "ltr"
           }
@@ -980,6 +1142,33 @@
       }
     },
     {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Wages fell as a share of income, and government payments rose",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
       "slice_type": "blog_body_content_image",
       "slice_label": null,
       "variation": "default",
@@ -1116,6 +1305,33 @@
       }
     },
     {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "The Martinsville area tracts have 27% fewer people than in 1980",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
       "slice_type": "blog_body_content_image",
       "slice_label": null,
       "variation": "default",
@@ -1163,6 +1379,33 @@
           {
             "type": "paragraph",
             "text": "As the population fell, the share of people with low incomes rose. The chart below shows the share of people living below 200% of the poverty line, and the share of homes standing empty.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "More people with low incomes, more homes empty",
             "spans": [],
             "direction": "ltr"
           }
@@ -1310,6 +1553,33 @@
       }
     },
     {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Diabetes is far more common in Martinsville, Collinsville and Fieldale",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
       "slice_type": "blog_body_content_image",
       "slice_label": null,
       "variation": "default",
@@ -1434,6 +1704,33 @@
                 }
               }
             ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "About 34% of working-age adults here have Medicaid",
+            "spans": [],
             "direction": "ltr"
           }
         ]

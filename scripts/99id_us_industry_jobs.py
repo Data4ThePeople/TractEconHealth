@@ -43,6 +43,6 @@ ax.yaxis.set_major_formatter(lambda v, _: f"{v:,.0f}k")
 titleblock(fig, f"U.S. apparel jobs fell {abs(100 * (J['Apparel'][last] / J['Apparel'][1990] - 1)):.0f}% from 1990 to {last}",
            f"Jobs in the United States, in thousands, yearly averages. Apparel, furniture and textile mills, 1990-{last}.")
 credit(fig, "Source: U.S. Bureau of Labor Statistics, Current Employment Statistics (national), series CEU3231500001, CEU3133700001, CEU3231300001.")
-fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/06-us-jobs.png"); plt.close(fig)
+fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/old-style/06-us-jobs.png"); plt.close(fig)
 print(J.loc[[1990, 1994, 2000, 2001, 2005, 2007, 2010, last]].round(1).to_string())
 for col in J: print(col, f"{100 * (J[col][last] / J[col][1990] - 1):.1f}% 1990-{last}", f"peak {J[col].idxmax()}")

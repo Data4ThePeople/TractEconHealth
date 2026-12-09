@@ -34,6 +34,8 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how the Martinsville area compares with the country today.
 
+#### The Martinsville area by the numbers
+
 ![Table comparing the Martinsville area with the United States. Economy: median household income $43,100 vs. $80,700; people in poverty 24% vs. 12%; unemployment 4% vs. 5%; households on SNAP 24% vs. 12%; homes vacant 19% vs. 10%. Health: life expectancy 73.0 vs. 78.7 years; adults in fair or poor health 33% vs. 20%; diabetes 21% vs. 12%; high blood pressure 48% vs. 34%; frequent mental distress 20% vs. 17%.](images/00-key-measures.png)
 *Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Life expectancy is a 2010-2015 tract estimate; the county figures in the health section are lower. Unemployment is from the Census Bureau's 2020-2024 survey. It is below the U.S. rate, and this post explains why that number is misleading.*
 
@@ -46,7 +48,9 @@ For most of the 1900s, this area made knit sweatshirts, nylon and wood furniture
 
 The map below shows where the eight tracts sit.
 
-![Map titled "The Martinsville area, on the Smith River." Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded pink cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A blue line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.](images/00b-locator.png)
+#### The Martinsville area, on the Smith River
+
+![Map titled "The Martinsville area, on the Smith River." Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded blue cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A green line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.](images/00b-locator.png)
 *Tract, place, road and water lines from the Census Bureau.*
 
 ## Sweatshirts, nylon and furniture
@@ -59,6 +63,8 @@ DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith Riv
 
 The chart below shows the area's population over the past century.
 
+#### Martinsville and Henry County peaked at 75,803 people in 1980
+
 ![Line chart titled "Martinsville and Henry County peaked at 75,803 people in 1980." People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020.](images/01b-county-population.png)
 *Martinsville city and Henry County together, not just the eight tracts in this story.*
 
@@ -69,6 +75,8 @@ Martinsville and Henry County together had 19,265 people in 1900, 48,470 in 1950
 ::: spacer 5px
 
 In 1987, 28,994 jobs in Henry County and Martinsville were in manufacturing, the most in any year on record. By 2000 there were 15,438, and by 2022 there were 5,395, 81% fewer than in 1987 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). All jobs in the area fell from 49,408 in 1990 to 33,334 in 2022, a drop of 33%. The chart below shows factory jobs and all other jobs.
+
+#### Factory jobs fell 81% from 1987 to 2022
 
 ![Line chart titled "Factory jobs fell 81% from 1987 to 2022." Jobs located in Henry County and Martinsville together. Manufacturing jobs: 23,136 in 1969, a peak of 28,994 in 1987, 24,880 in 1990, 15,438 in 2000 and 5,395 in 2022. All other jobs: 16,170 in 1969 and 27,939 in 2022. All jobs: 49,408 in 1990 and 33,334 in 2022. The lines break in 2001, when industry codes changed.](images/07-jobs.png)
 *Jobs located in the area, including the self-employed. Industry codes changed in 2001, so the years before and after are not an exact match.*
@@ -85,6 +93,8 @@ That year, Stanley said it would lay off 530 workers at its Henry County plant. 
 
 Martinsville was not alone. Across the country, the same industries shrank. The chart below shows U.S. jobs in each one.
 
+#### U.S. apparel jobs fell 91% from 1990 to 2025
+
 ![Line chart titled "U.S. apparel jobs fell 91% from 1990 to 2025." U.S. jobs in thousands, yearly averages. Apparel: 902.8 thousand in 1990 and 79.0 thousand in 2025. Textile mills: 491.8 thousand in 1990 and 82.0 thousand in 2025. Furniture: 601.7 thousand in 1990, a peak of 680.1 thousand in 2000, and 337.8 thousand in 2025.](images/06-us-jobs.png)
 *U.S. totals, not Martinsville.*
 
@@ -99,6 +109,8 @@ Unemployment was high in the years the plants were cutting jobs. In 2009, during
 By 2025, the rate for the two together was 4.9%, close to the U.S. rate of 4.3%. That looks like a recovery. But the unemployment rate counts only people who are working or looking for work. Together, those people are called the labor force. A person who stops looking, retires early or moves away is no longer counted as unemployed.
 
 The chart below shows the unemployment rate on top, and the number of people working and in the labor force below it.
+
+#### Unemployment fell after 2009, but fewer people were working
 
 ![Two-panel line chart titled "Unemployment fell after 2009, but fewer people were working." Top panel: unemployment rate, Martinsville and Henry County together, 8.1% in 1990, a peak of 15.0% in 2009 and 4.9% in 2025; U.S. rate dashed, 9.3% in 2009 and 4.3% in 2025. Bottom panel: labor force, 40,340 in 1990, 32,367 in 2009 and 26,423 in 2025; people working, 37,091 in 1990, 27,525 in 2009 and 25,118 in 2025.](images/05-unemployment.png)
 *Yearly averages for people who live in Martinsville and Henry County, wherever they work.*
@@ -117,6 +129,8 @@ The Census Bureau's population estimates show part of it. In the 2000s, about 4,
 
 As the factory jobs left, the makeup of the area's income changed. The chart below shows the share of personal income from wages and from government payments.
 
+#### Wages fell as a share of income, and government payments rose
+
 ![Line chart titled "Wages fell as a share of income, and government payments rose." Share of personal income in Henry County and Martinsville. Wages and salaries from jobs in the area: 87.0% in 1969, 64.9% in 1990, 40.4% in 2010 and 37.5% in 2025. Government payments to people: 5.7% in 1969, 14.2% in 1990, 33.4% in 2010 and 40.0% in 2025. The lines cross in 2020 and stay close after that.](images/08-income.png)
 *Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, SSI, SNAP and unemployment benefits.*
 
@@ -130,10 +144,14 @@ In the eight tracts, 64% of households have income from work, compared with 77% 
 
 The eight tracts have lost people too. The chart below shows how many people lived there in each census since 1980.
 
+#### The Martinsville area tracts have 27% fewer people than in 1980
+
 ![Line chart titled "The Martinsville area tracts have 27% fewer people than in 1980." People living in the eight census tracts, on today's tract lines: 32,700 in 1980, 29,949 in 1990, 29,543 in 2000, 26,358 in 2010 and 23,837 in 2020-2024.](images/02-population.png)
 *Census counts from 1980 to 2010; the last point is the Census Bureau's 2020-2024 survey estimate.*
 
 As the population fell, the share of people with low incomes rose. The chart below shows the share of people living below 200% of the poverty line, and the share of homes standing empty.
+
+#### More people with low incomes, more homes empty
 
 ![Line chart titled "More people with low incomes, more homes empty." The eight tracts. People below 200% of the poverty line: 40% in 1990, 44% in 2000, 55% in 2008-2012 and 56% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024. Homes vacant: 7% in 1990, 9% in 2000, 15% in 2010 and 19% in 2020-2024.](images/03-low-income-vacancy.png)
 *Income for 2010 is from the 2008-2012 survey. Vacancy for 2010 is from the census, and for 2020-2024 from the survey. The 2020 census count was 16%.*
@@ -146,6 +164,8 @@ In 1990, 40% of people in the tracts lived below 200% of the poverty line. By 20
 
 In the eight tracts, 33% of adults say their health is fair or poor, compared with 20% nationwide. And 48% have high blood pressure, compared with 34% ([CDC PLACES](https://www.cdc.gov/places/)). The chart below compares diabetes rates.
 
+#### Diabetes is far more common in Martinsville, Collinsville and Fieldale
+
 ![Bar chart titled "Diabetes is far more common in Martinsville, Collinsville and Fieldale." Adults who have ever been told they have diabetes, CDC model estimates for 2023: the eight tracts 21%, Henry County 18%, Virginia 12%, United States 12%.](images/04-diabetes.png)
 *CDC model estimates for adults, averaged across census tracts and weighted by adult population.*
 
@@ -156,6 +176,8 @@ For 2021 to 2023, County Health Rankings put life expectancy in the city of Mart
 ::: spacer 5px
 
 Virginia expanded Medicaid to more low-income adults in January 2019 ([Inquiry, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9134455/)). The chart below shows the share of working-age adults with Medicaid.
+
+#### About 34% of working-age adults here have Medicaid
 
 ![Bar chart titled "About 34% of working-age adults here have Medicaid." People ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the eight tracts 34%, Martinsville city 31%, Henry County 27%, Virginia 12%, United States 16%.](images/09-medicaid.png)
 *The eight tracts' figure has a margin of error of about 4 points.*

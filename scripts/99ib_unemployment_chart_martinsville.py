@@ -45,7 +45,7 @@ titleblock(fig, "Unemployment fell after 2009, but fewer people were working",
            "Martinsville and Henry County combined, yearly averages, by where people live. People who stop looking\n"
            "for work, or move away, drop out of the labor force and out of the unemployment rate.")
 credit(fig, "Source: U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics (Martinsville city and Henry County, summed); U.S. rate LNU04000000.")
-fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/05-unemployment.png"); plt.close(fig)
+fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/old-style/05-unemployment.png"); plt.close(fig)
 
 if __name__ == "__main__":
     print(C.loc[[1990, 1997, 2000, 2007, 2009, 2010, 2015, 2019, 2024, 2025]].round(1).to_string())

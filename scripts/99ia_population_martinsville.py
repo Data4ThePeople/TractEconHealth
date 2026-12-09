@@ -48,7 +48,7 @@ ax.set_xticks(range(1900, 2021, 20))
 titleblock(fig, f"Martinsville and Henry County peaked at {P.total[pk]:,.0f} people in {pk}",
            "People counted in each census, 1900-2020, Martinsville city and Henry County together.")
 credit(fig, "Source: U.S. Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API).")
-fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/01b-county-population.png"); plt.close(fig)
+fig.savefig(ROOT / "posts/spotlight-martinsville-henry/images/old-style/01b-county-population.png"); plt.close(fig)
 
 if __name__ == "__main__":
     print(P.to_string()); print(C.to_string(index=False))

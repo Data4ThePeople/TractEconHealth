@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, RAW
 from plot_style import use_house_style, titleblock, credit, INK, INK_DIM, GRID, BLUE, MAGENTA
 
-A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-martinsville-henry/images"; F = "51929"
+A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-martinsville-henry/images/old-style"; F = "51929"
 
 
 def bea(zname, member, fips, lines):
