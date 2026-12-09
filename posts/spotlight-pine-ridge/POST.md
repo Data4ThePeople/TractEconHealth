@@ -73,7 +73,7 @@ On March 2, 1889, another act of Congress returned about half of the remaining r
 
 #### Acts of Congress cut the Great Sioux Reservation into pieces
 
-![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in orange; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in pink, a small part of the original area.](images/01c-land-base.png)
+![Three maps titled "Acts of Congress cut the Great Sioux Reservation into pieces." Left: the Great Sioux Reservation in blue, covering western South Dakota from the Missouri River to the Wyoming line and reaching into North Dakota. Middle: the Black Hills, taken in 1877, and a wide band opened to settlement in 1889, in orange; six reservations made in 1889, in blue. Right: the Pine Ridge Reservation today, in blue, a small part of the original area.](images/01c-land-base.png)
 *Royce, Indian Land Cessions in the United States (1899), digitized by the U.S. Forest Service; Census Bureau 2024 boundary.*
 
 On Dec. 29, 1890, soldiers of the Seventh Cavalry killed Lakota people camped at Wounded Knee Creek, inside one of today's tracts in this story. More than 250 Lakota were killed, and possibly up to 300. Twenty-five soldiers died ([Encyclopedia of the Great Plains, University of Nebraska-Lincoln](http://plainshumanities.unl.edu/encyclopedia/doc/egp.war.056)).

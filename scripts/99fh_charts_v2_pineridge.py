@@ -69,7 +69,8 @@ for side, head in (("economic", "Economy"), ("health", "Health")):
         mx = max(r.value, r.us_value); bw = 0.52
         for j, (v, c) in enumerate(((r.value, d4.ACCENT), (r.us_value, d4.CONTEXT))):
             fig.add_artist(plt.Rectangle((x0, yc - 0.028 - j * 0.011), bw * v / mx, 0.007, color=c, lw=0, transform=fig.transFigure))
-        rows += [("2020-2024", r.value, f"Pine Ridge: {r.measure}"), ("2020-2024", r.us_value, f"United States: {r.measure}")]
+        dt = "2021-2023" if r.measure.startswith("Life") else ("2023" if side == "health" else "2020-2024")
+        rows += [(dt, r.value, f"Pine Ridge: {r.measure}"), (dt, r.us_value, f"United States: {r.measure}")]
         y -= 0.082
     y -= 0.05
 out(fig, "00-key-measures", rows, title="Pine Ridge by the numbers",
@@ -100,10 +101,10 @@ rd.clip(frame).plot(ax=ax, color=d4.GRID, lw=1.2)
 tr.plot(ax=ax, color=B, alpha=0.35, lw=0)
 pr.boundary.plot(ax=ax, color=d4.TEXT, lw=1.8, ls="--")
 fx0, fy0, fx1, fy1 = frame.bounds; ax.set_xlim(fx0, fx1); ax.set_ylim(fy0, fy1); ax.set_axis_off(); ax.set_aspect("equal")
-for n, (dx, dy) in {"Rapid City": (10, 0), "Pine Ridge": (10, 0), "Wanblee": (10, 0), "Kyle": (10, 0), "Wounded Knee": (10, 0), "Allen": (10, 0)}.items():
+for n, (dx, dy) in {"Rapid City": (10, 0), "Pine Ridge": (10, 0), "Wanblee": (10, 0), "Kyle": (10, 0), "Wounded Knee": (-10, 0), "Allen": (10, 0)}.items():
     p = P[n]; ax.plot([p.x], [p.y], marker="o", ms=6, color=d4.TEXT, mec=d4.BG, mew=1.2)
     ax.annotate("Pine Ridge village" if n == "Pine Ridge" else n, (p.x, p.y), xytext=(dx, dy), textcoords="offset points",
-                fontsize=d4.NOTE_PT, color=d4.TEXT, va="center")
+                fontsize=d4.NOTE_PT, color=d4.TEXT, va="center", ha="right" if dx < 0 else "left")
 bc = bad.union_all().centroid
 ax.annotate("Badlands\nNational Park", (bc.x - 20000, bc.y + 6000), ha="center", fontsize=d4.NOTE_PT, color=TT, fontweight="semibold")
 ax.annotate("Pine Ridge\nReservation", (c.x - 45000, c.y - 8000), ha="center", fontsize=d4.LABEL_PT, fontweight="bold", color=d4.TEXT)
@@ -119,7 +120,7 @@ for sp in ia.spines.values(): sp.set_visible(True); sp.set_color(d4.GRID)
 out(fig, "00b-locator", [("2020", round(dist, 1), "Pine Ridge village to Rapid City, straight-line miles")],
     title="The five tracts cover most of the Pine Ridge Reservation",
     caption=f"The five census tracts in this story (blue) and the reservation's boundary (dashed). Rapid City is about {dist:.0f} miles "
-            "from the village of Pine Ridge in a straight line. The small white square near Allen is a tract left out of the story.",
+            "from the village of Pine Ridge in a straight line. The small white square is a tract left out of the story.",
     source="Census Bureau 2020 tracts and places, 2024 reservation boundary, roads and landmarks", width="column", data_through="2024")
 
 g = gpd.read_file(R / "royce_sioux.geojson"); g.columns = [x.split(".")[-1] for x in g.columns]; g = g.to_crs(CRS); g["cessnum"] = g.cessnum.astype(str)
@@ -136,19 +137,19 @@ for i, a in enumerate(axs):
     if i == 1:
         hills.plot(ax=a, color=O, alpha=0.75, lw=0); opened.plot(ax=a, color=O, alpha=0.35, lw=0)
         six.plot(ax=a, color=B, alpha=0.55, lw=0); six.boundary.plot(ax=a, color=d4.BG, lw=0.8)
-        hc = hills.union_all().centroid; a.annotate("Black Hills,\n1877", (hc.x - 15000, hc.y - 110000), ha="center", va="center", fontsize=d4.NOTE_PT - 2, color=d4.TEXT, bbox=dict(boxstyle="round,pad=0.2", fc=d4.BG, ec="none", alpha=0.85))
-        fb = frame.bounds; a.annotate("Opened,\n1889", (fb[0] + 0.62 * (fb[2] - fb[0]), fb[1] + 0.30 * (fb[3] - fb[1])), ha="center", va="center", fontsize=d4.NOTE_PT - 2, color=d4.TEXT, bbox=dict(boxstyle="round,pad=0.2", fc=d4.BG, ec="none", alpha=0.85))
+        hp = hills.union_all().representative_point(); a.annotate("Black Hills, 1877", (hp.x, hp.y), xytext=(0.0, -0.05), textcoords="axes fraction", ha="left", va="top", fontsize=d4.NOTE_PT - 1, color=OT, fontweight="semibold", arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=0.9))
+        fb = frame.bounds; fw, fh = fb[2] - fb[0], fb[3] - fb[1]; op = opened.union_all().intersection(box(fb[0] + 0.55 * fw, fb[1], fb[2], fb[1] + 0.45 * fh)).representative_point(); a.annotate("Opened, 1889", (op.x, op.y), xytext=(1.0, -0.20), textcoords="axes fraction", ha="right", va="top", fontsize=d4.NOTE_PT - 1, color=OT, fontweight="semibold", arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=0.9))
     if i == 2:
         pr.plot(ax=a, color=B, alpha=0.9, lw=0)
         pc = pr.union_all().centroid; a.annotate("Pine Ridge", (pc.x, pc.y - 55000), ha="center", va="top", fontsize=d4.NOTE_PT - 2, color=BT, fontweight="semibold")
     a.set_xlim(frame.bounds[0], frame.bounds[2]); a.set_ylim(frame.bounds[1], frame.bounds[3]); a.set_axis_off(); a.set_aspect("equal")
     a.set_title(heads[i], loc="left", fontsize=d4.NOTE_PT, fontweight="semibold", color=d4.TEXT)
 ac = lambda gg: round(gg.area.sum() / 4046.8564224)
-out(fig, "01c-land-base", [("1877", ac(hills), "Black Hills and land west, acres (Royce 598-599)"), ("1889", ac(opened), "Opened to settlement, acres (Royce 699)"),
-                           ("1889", ac(six), "Six reservations, acres (Royce 700-705)"), ("2024", round(pr.ALAND.sum() / 4046.8564224), "Pine Ridge Reservation land area, acres")],
+out(fig, "01c-land-base", [("1877", 598, "Royce area number: Black Hills and land west"), ("1877", 599, "Royce area number: Black Hills and land west"),
+                           ("1889", 699, "Royce area number: opened to settlement")] + [("1889", n, "Royce area number: one of the six reservations") for n in range(700, 706)],
     title="Acts of Congress cut the Great Sioux Reservation into pieces",
     caption="Left: the land later divided by the 1877 and 1889 acts, as mapped by Royce in 1899. Middle: the Black Hills, taken in 1877, "
-            "and land opened in 1889 (orange); the six reservations made in 1889 (blue). Right: the reservation today.",
+            "and land opened in 1889 (orange); the six reservations made in 1889 (blue). Right: the reservation today. The 1868 reservation also reached into what is now North Dakota.",
     source="Royce, Indian Land Cessions in the United States (1899), digitized by the U.S. Forest Service; Census Bureau 2024 boundary",
     width="wide", data_through="2024")
 
@@ -165,7 +166,7 @@ for yy, (k, lab) in zip(ys, items):
 ax.set_yticks(ys); ax.set_yticklabels([i[1] for i in items], color=d4.TEXT, fontsize=d4.LABEL_PT); ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100])
 ax.xaxis.set_major_formatter(pct); ax.grid(axis="y", visible=False); ax.grid(axis="x", visible=True)
 out(fig, "05-land-farms", rows, title="Native-run farms hold 85% of farmland but 39% of sales",
-    caption="Share that farms with at least one Native American producer hold, Pine Ridge Reservation, 2022. Sales cover each farm's whole operation.",
+    caption="Share that farms with at least one Native American producer hold, Pine Ridge Reservation, 2022. Sales cover each farm's whole operation, including land it farms off the reservation.",
     source="USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1", width="column", data_through="2022", cadence="every five years")
 
 # ---------- 01b county population ----------
@@ -196,11 +197,11 @@ for col, slot, lab in (("american_indian", 0, "Native American"), ("everyone_els
     ax.plot(RC.year, RC[col], color=d4.SERIES[slot], marker="o", mec=d4.BG, mew=1.5)
     for yr in (1920, 2020):
         v = RC.set_index("year").loc[yr, col]
-        ax.annotate(f"{v:,.0f}", (yr, v), xytext=(0, 12), textcoords="offset points", ha="center", fontsize=d4.NOTE_PT, fontweight="semibold", color=d4.SERIES_TEXT[slot])
+        ax.annotate(f"{v:,.0f}", (yr, v), xytext=(-10, 6) if yr == 1920 else (0, 12), textcoords="offset points", ha="right" if yr == 1920 else "center", fontsize=d4.NOTE_PT, fontweight="semibold", color=d4.SERIES_TEXT[slot])
     d4.label_end(ax, 2020, RC[col].iloc[-1], lab, slot, dx_pt=10)
     rows += [(str(yr), int(v), lab) for yr, v in zip(RC.year, RC[col])]
-ax.set_xlim(1915, 2040); ax.set_ylim(0, 14500); ax.set_xticks(range(1920, 2021, 20)); ax.yaxis.set_major_formatter(com)
-ax.spines["bottom"].set_bounds(1915, 2025)
+ax.set_xlim(1905, 2036); ax.set_ylim(0, 14500); ax.set_xticks(range(1920, 2021, 20)); ax.yaxis.set_major_formatter(com)
+ax.spines["bottom"].set_bounds(1905, 2025)
 out(fig, "01d-race", rows, title="The county's growth came from Native American residents",
     caption="People counted in each census, 1920-2020. Before 1960, Native American = neither white nor Black; from 2000, the census category American Indian alone.",
     source="Census Bureau decennial census county tables, via IPUMS NHGIS", width="column", data_through="2020", cadence="every 10 years")
@@ -220,11 +221,11 @@ for col, slot in (("births", 0), ("deaths", 1)):
 for col, lab in (("births", "Births"), ("deaths", "Deaths"), ("net_moves", "Moving in minus moving out")):
     rows += [(str(yr), v, lab) for yr, v in zip(PF.year, PF[col])]
 ax.text(2001.5, 455, "Births", fontsize=d4.LABEL_PT, fontweight="semibold", color=BT, va="top")
-ax.text(2012.3, 80, "Deaths", fontsize=d4.LABEL_PT, fontweight="semibold", color=OT, va="top")
-ax.text(2009.5, -285, "Moving in minus moving out", fontsize=d4.LABEL_PT, fontweight="semibold", color=TT, va="top")
+ax.text(2002.3, 190, "Deaths", fontsize=d4.LABEL_PT, fontweight="semibold", color=OT, va="top")
+ax.text(2009.5, -300, "Moving in minus moving out", fontsize=d4.LABEL_PT, fontweight="semibold", color=TT, va="top")
 ax.set_xlim(2000, 2025.5); ax.set_ylim(-350, 470); ax.set_xticks(range(2001, 2025, 4))
 out(fig, "02b-births-deaths", rows, title="Fewer births, more deaths and more people moving away",
-    caption="Oglala Lakota County, yearly estimates from July to June, 2001-2024. Breaks in the lines mark where one set of estimates ends and the next begins.",
+    caption="Oglala Lakota County, yearly estimates from July to June, 2001-2024. Breaks in the lines mark where one set of estimates ends and the next begins. These are estimates, not counts.",
     source="Census Bureau, county population estimates and components of change, Vintages 2009, 2020 and 2024",
     width="column", data_through="2024", cadence="yearly")
 
@@ -247,13 +248,13 @@ for j, (yr, colr, tcol) in enumerate(((2024, d4.CONTEXT, d4.TEXT_MUTED), (2025, 
         a2.bar(x, sv[k], width=0.34, color=colr)
         a2.annotate(f"{sv[k]:.0f}%", (x, sv[k]), xytext=(0, 6), textcoords="offset points", ha="center", fontsize=d4.NOTE_PT, fontweight="semibold", color=d4.TEXT)
         rows.append((f"SFY {yr}", sv[k], f"Medicaid enrolled, all ages: {k}"))
-    a2.text(1.55, 74 - j * 7, f"{yr - 1}-{str(yr)[2:]}", ha="right", va="top", fontsize=d4.NOTE_PT, fontweight="semibold", color=tcol)
+    a2.text(1.55, 69 - j * 7, f"{yr - 1}-{str(yr)[2:]}", ha="right", va="top", fontsize=d4.NOTE_PT, fontweight="semibold", color=tcol)
 a2.set_xticks([0, 1]); a2.set_xticklabels(["Oglala Lakota\nCounty", "South\nDakota"], color=d4.TEXT)
 a2.set_title("People of all ages enrolled in S.D.\nMedicaid in an average month", loc="left", fontsize=d4.NOTE_PT, fontweight="semibold", color=d4.TEXT)
 for a in (a1, a2):
-    a.set_ylim(0, 75); a.set_yticks([0, 25, 50, 75]); a.yaxis.set_major_formatter(pct)
+    a.set_ylim(0, 70); a.set_yticks([0, 20, 40, 60]); a.yaxis.set_major_formatter(pct)
 out(fig, "06-coverage", rows, title="The survey says uninsured; state records say Medicaid",
-    caption="Left: the survey counts people with only Indian Health Service care as uninsured. Right: state records; 2023-24 means July 2023 to June 2024.",
+    caption="Left: the survey counts people with only Indian Health Service care as uninsured. Right: state records; 2023-24 means July 2023 to June 2024. Most survey years came before South Dakota expanded Medicaid on July 1, 2023.",
     source="Census Bureau, ACS 2020-2024, table B27010; South Dakota Department of Social Services, Medicaid Reports, SFY 2024 and 2025",
     width="column", data_through="2025")
 
@@ -281,7 +282,9 @@ for i, sex in enumerate(("Female", "Male")):
     for j, (k, nm, colr) in enumerate(areas):
         x = i * 1.3 + (j - 1) * 0.36; v = Lv.loc[sex, k]
         ax.bar(x, v, width=0.32, color=colr)
-        ax.annotate(f"{v:.1f}", (x, v), xytext=(0, 6), textcoords="offset points", ha="center", fontsize=d4.LABEL_PT, fontweight="semibold", color=d4.TEXT)
+        inside = v > 100
+        ax.annotate(f"{v:.1f}", (x, v), xytext=(0, -10 if inside else 6), textcoords="offset points", ha="center", va="top" if inside else "bottom",
+                    fontsize=d4.LABEL_PT, fontweight="semibold", color=d4.BG if inside else d4.TEXT)
         ticks.append(x); tl.append(nm); rows.append(("2014", v, f"{'Women' if sex == 'Female' else 'Men'}: {nm.replace(chr(10), ' ')}"))
     ax.text(i * 1.3, -0.20, "Women" if sex == "Female" else "Men", transform=ax.get_xaxis_transform(), ha="center", va="top",
             fontsize=d4.LABEL_PT, fontweight="bold", color=d4.TEXT)
