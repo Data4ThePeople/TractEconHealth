@@ -194,3 +194,4 @@ None.
 - 2026-12-09 spotlight-pine-ridge: Eric's line 'and continue to suffer' added to the opinion close.
 - 2026-12-09 spotlight-pine-ridge: edit 33 applied (why the agent asked for troops: Ghost Dance not a war dance). Tie-out 90/90.
 - 2026-12-09 spotlight-pine-ridge: step 2b done (Eric). 2c opened: slice markup; Eric asked for a careful check of the new chart layout.
+- 2026-12-09 spotlight-pine-ridge: 2c check: 108 blocks; all 9 chart titles and alt texts match their meta files; chart 08 CSV now stores two decimals (independent tie-out note). PNG unchanged.

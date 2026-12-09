@@ -29,7 +29,7 @@ for name, s, col, tcol, ls in series:
     v = [float(s[y]) for y in YEARS]
     ax.plot(X, v, color=col, ls=ls, marker="o", mec=d4.BG, mew=1.5)
     for x, y, yy in zip(X, v, YEARS):
-        rows.append((yy, round(y, 1), name))
+        rows.append((yy, round(y, 2), name))  # 2 decimals so 1990 (59.45) does not read as 60
         if name.startswith("U.S.") and x not in (X[0], X[-1]):
             continue
         ax.annotate(f"{y:.0f}%", (x, y), xytext=(0, 11), textcoords="offset points", ha="center",
