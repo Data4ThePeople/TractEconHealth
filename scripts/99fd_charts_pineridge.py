@@ -35,7 +35,7 @@ for y, (k, lab) in zip(ys, items):
 ax.set_yticks(ys); ax.set_yticklabels([i[1] for i in items], color=INK, fontsize=11); ax.set_xlim(0, 100)
 ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:.0f}%")); style(ax, "x")
 titleblock(fig, "Native-run farms hold most of the reservation's farmland, but less than half the sales",
-           "Share that farms with at least one American Indian producer hold of all farms on the Pine Ridge Reservation, 2022.\n"
+           "Share that farms with at least one Native American producer hold of all farms on the Pine Ridge Reservation, 2022.\n"
            "Sales cover each farm's whole operation, including land it farms off the reservation.")
 credit(fig, "Source: USDA, 2022 Census of Agriculture, American Indian Reservations, Table 1.")
 fig.savefig(OUT / "05-land-farms.png"); plt.close(fig)

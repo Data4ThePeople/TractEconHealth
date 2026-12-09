@@ -56,7 +56,7 @@ print(P.to_string(index=False))
 
 use_house_style()
 fig, ax = plt.subplots(figsize=(10, 6.2)); fig.subplots_adjust(left=0.09, right=0.84, top=0.74, bottom=0.12)
-for col, c, lab in (("american_indian", BLUE, "American Indian"), ("everyone_else", YELLOW, "Everyone else")):
+for col, c, lab in (("american_indian", BLUE, "Native American"), ("everyone_else", YELLOW, "Everyone else")):
     ax.plot(P.year, P[col], color=c, lw=2.6, marker="o", ms=5, mec=SURFACE)
     for y in (1920, 2020):
         v = P.set_index("year").loc[y, col]
@@ -66,8 +66,8 @@ ax.set_xlim(1915, 2025); ax.set_ylim(0, 14500); ax.set_xticks(range(1920, 2021, 
 ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}"))
 ax.grid(axis="y", color=GRID, linewidth=0.6); ax.tick_params(length=0); ax.set_axisbelow(True)
 for sp in ("left", "bottom"): ax.spines[sp].set_color(GRID)
-titleblock(fig, "The county's growth came from American Indian residents",
+titleblock(fig, "The county's growth came from Native American residents",
            "People counted in each census, Oglala Lakota County (Shannon County until 2015), 1920-2020.\n"
-           "Before 1960, American Indian = people counted as neither white nor Black. From 2000, American Indian alone.")
+           "Before 1960, Native American = people counted as neither white nor Black. From 2000, census category American Indian alone.")
 credit(fig, "Source: Census Bureau decennial census county tables, via IPUMS NHGIS.")
 fig.savefig(ROOT / "posts/spotlight-pine-ridge/images/01d-race.png"); plt.close(fig)
