@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done 2026-12-10. Next: 2a (Eric's opinion section, using the Warsh quote from the Sept. 16, 2026 press conference). Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
+Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done 2026-12-10. Step 2a since 2026-12-10: waiting on Eric's opinion section draft (, using the Warsh quote from the Sept. 16, 2026 press conference). Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
@@ -213,3 +213,4 @@ None.
 - 2026-12-09 spotlight-martinsville-henry: Eric accepted why-check edits 1-16 and the combined age chart; applied. Tie-out 186/186; independent tie-out all pass, one fix (CMS city/county split starts January 2023). Eric accepted: replaces Clarksville as pick 10 (Clarksville to backups as L), keep tract life expectancy 73.0, no body photo, publish 2026-12-14.
 - 2026-12-09 spotlight-martinsville-henry: Eric accepted edits 17-19 (care jobs, aide charts 10-aides and 10b-aide-pay, nursing homes) and the edit 17 wording change ("Jobs in services for..." instead of "businesses"). Tie-out 211/211; independent tie-out of the care numbers running.
 - 2026-12-10 spotlight-martinsville-henry: OEWS link fixed with the URL Eric supplied (data.bls.gov/oes/#/area/5100001/2025); area list confirmed by Eric. Step 1 done (Eric). Next: 2a.
+- 2026-12-10 spotlight-martinsville-henry: step 2a opened. POST.md already in the series layout from Step 1; waiting on Eric's opinion section draft.
