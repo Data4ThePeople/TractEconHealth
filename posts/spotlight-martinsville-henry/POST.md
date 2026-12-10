@@ -44,7 +44,15 @@ Here is how the Martinsville area compares with the country today.
 ::: dropcap
 Martinsville is a small city in southern Virginia, on the Smith River, a few miles north of the North Carolina line. Henry County surrounds it. This story covers eight census tracts: most of the city of Martinsville and the Henry County land just north, south and west of it, including Fieldale and part of Collinsville. About 23,800 people live there. Median household income is about $43,100, 53% of the U.S. figure.
 
-For most of the 1900s, this area made knit sweatshirts, nylon and wood furniture. This post follows what happened as those industries shrank across the country, as trade rules changed and as the area's own companies moved production overseas. Most of the factory jobs went away and did not come back. Today, the area's unemployment rate is close to the national rate. But that rate leaves out people who are no longer working or looking for work, and there are far fewer people of working age here than there were 30 years ago. Fewer people in Martinsville and Henry County work now than in 2009, and far fewer than in 1990. Each step below has a link to its source.
+For most of the 1900s, this area made knit sweatshirts, nylon and wood furniture. This post follows what happened as those industries shrank across the country, as trade rules changed and as the area's own companies moved production overseas. Most of the factory jobs went away and did not come back. 
+
+Today, the area's unemployment rate is close to the national rate. On Dec. 9, 2026, the chairman of the Federal Reserve said this about the national rate:
+
+"Last Friday's report shows a jobless rate that remains around 4 percent, a testament to economic strength." ([Federal Reserve, press conference transcript, page 2](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf))
+
+As you are reading the story of Martinsville, keep this quote in mind. Is this a place that is brimming with economic strength? Spoiler alert: it's not. But then why does the unemployment rate mislead us on Martinsville? And does it make sense to keep using this as a proxy for economic strength in the job market as America ages and loses workers?
+
+As usual, each step below has a link to its source.
 
 The map below shows where the eight tracts sit.
 
@@ -91,9 +99,9 @@ The losses started before the big trade deals. Factory jobs fell 23% from 1987 t
 
 DuPont's nylon plant shrank too. By 1996, it was down to about 600 workers. That year, the plant manager told workers that DuPont had concluded the plant would be "driven out of business by lower-priced foreign-made nylon" ([Roanoke Times, June 27, 1996](https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9606/960627/06270044.htm)). DuPont left the 55-year-old plant out of a $750 million upgrade of its nylon business ([Roanoke Times, Nov. 15, 1996](https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9611/961115/11150029.htm)). The plant stopped making nylon in June 1998 ([EPA](https://19january2021snapshot.epa.gov/sites/static/files/2015-11/documents/dupontmartinsville_sb.pdf)). That year, the Labor Department found the plant's workers were "adversely affected by imports of nylon yarn" ([Federal Register, 1998](https://www.govinfo.gov/content/pkg/FR-1998-06-22/html/98-16558.htm)). The site is still under a federal hazardous-waste cleanup (same EPA source).
 
-The furniture companies also chose to buy more of what they sold from factories overseas, mostly in China. Hooker had imported furniture since 1988. "Since 2003, Hooker closed a domestic wood furniture plant each year as its product mix increasingly shifted toward imported wood and metal furniture," it reported, and in 2007 it closed its last one, in Martinsville ([Hooker Furniture annual report, 2007](https://www.sec.gov/Archives/edgar/data/1077688/000119312507042876/d10k.htm)). In 2003, a group of U.S. furniture makers and unions asked for duties on wooden bedroom furniture from China. Starting in January 2005, most Chinese exporters paid 198% ([Federal Register, 2005](https://www.federalregister.gov/documents/full_text/text/2005/01/04/E4-3926.txt)). Bassett supported the case ([Bassett annual report, 2008](https://www.sec.gov/Archives/edgar/data/10329/000119312508023087/d10k.htm)). Hooker backed it at first, then withdrew ([Hooker annual report, 2004](https://www.sec.gov/Archives/edgar/data/1077688/000119312504031835/d10k.htm)). Under a 2000 law, the duties were paid to the companies that backed the case. Stanley reported about $80 million from 2005 to 2012, our sum of its yearly figures ([Stanley Furniture annual report, 2013](https://www.sec.gov/Archives/edgar/data/797465/000151316213000105/stanley_10k.htm)).
+The furniture companies also chose to buy more of what they sold from factories overseas, mostly in China. Hooker had imported furniture since 1988. "Since 2003, Hooker closed a domestic wood furniture plant each year as its product mix increasingly shifted toward imported wood and metal furniture," it reported, and in 2007 it closed its last one, in Martinsville ([Hooker Furniture annual report, 2007](https://www.sec.gov/Archives/edgar/data/1077688/000119312507042876/d10k.htm)). 
 
-That year, Stanley said it would lay off 530 workers at its Henry County plant. Sen. Mark Warner called it "devastating news for more than 500 families in Southside Virginia" ([Office of Sen. Mark Warner, May 13, 2010](https://www.warner.senate.gov/newsroom/in-the-news/statement-on-stanley-furniture-lay-off-announcement/)). Stanley moved that production to suppliers overseas. "We ceased manufacturing operations at the Stanleytown facility in December 2010," it reported ([Stanley Furniture annual report, 2011](https://www.sec.gov/Archives/edgar/data/797465/000095012311008470/c11726e10vk.htm)).
+Stanley also collected money from duties on Chinese furniture. After U.S. furniture makers and unions brought a case in 2003, most Chinese exporters of wooden bedroom furniture paid duties of 198% starting in January 2005 ([Federal Register, 2005](https://www.federalregister.gov/documents/full_text/text/2005/01/04/E4-3926.txt)). Under a 2000 law, the money went to the companies that backed the case. Stanley reported about $80 million from 2005 to 2012, our sum of its yearly figures ([Stanley Furniture annual report, 2013](https://www.sec.gov/Archives/edgar/data/797465/000151316213000105/stanley_10k.htm)). In 2010, Stanley said it would lay off 530 workers at its Henry County plant. Sen. Mark Warner called it "devastating news for more than 500 families in Southside Virginia" ([Office of Sen. Mark Warner, May 13, 2010](https://www.warner.senate.gov/newsroom/in-the-news/statement-on-stanley-furniture-lay-off-announcement/)). Stanley moved that production to suppliers overseas. "We ceased manufacturing operations at the Stanleytown facility in December 2010," it reported ([Stanley Furniture annual report, 2011](https://www.sec.gov/Archives/edgar/data/797465/000095012311008470/c11726e10vk.htm)).
 
 Martinsville was not alone. Across the country, the same industries shrank. The chart below shows U.S. jobs in each one.
 
@@ -104,7 +112,7 @@ Martinsville was not alone. Across the country, the same industries shrank. The 
 
 From 1990 to 2025, U.S. apparel jobs fell 91% and textile mill jobs fell 83%. Furniture jobs fell 44% from 1990 to 2025, and 50% from their peak in 2000. All U.S. manufacturing jobs fell 29% over the same years ([U.S. Bureau of Labor Statistics, Current Employment Statistics](https://www.bls.gov/ces/)).
 
-Clothing got cheaper compared with everything else. From 1990 to 2025, U.S. prices for clothing rose 6%, while prices for all goods and services rose 146% ([U.S. Bureau of Labor Statistics, Consumer Price Index](https://www.bls.gov/cpi/)). The chart below shows both.
+Hundreds of thousands of U.S. apparel jobs went away as production moved overseas. Shoppers gained: clothing got cheaper compared with everything else. From 1990 to 2025, U.S. prices for clothing rose 6%, while prices for all goods and services rose 146% ([U.S. Bureau of Labor Statistics, Consumer Price Index](https://www.bls.gov/cpi/)). The chart below shows both.
 
 #### Since 1990, clothing prices rose 6%; all prices rose 146%
 
@@ -128,7 +136,7 @@ Martinsville and Henry County together had 19,265 people in 1900, 48,470 in 1950
 
 Unemployment rose as the plants closed. In 2002, after Tultex shut down, the rate in Martinsville and Henry County together reached 10.5%, compared with 5.8% for the country. In 2009, during a national recession, the rate for the two together was 15.0%, compared with 9.3% for the country. In the city of Martinsville alone, it was 19.5% ([U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics](https://data.bls.gov/timeseries/LAUCN516900000000003)).
 
-By 2025, the rate for the two together was 4.9%, close to the U.S. rate of 4.3%. That looks like a recovery. But the unemployment rate counts only people who are working or looking for work. Together, those people are called the labor force. A person who stops looking, retires early or moves away is no longer counted as unemployed.
+However, by 2025, the rate for the two together had declined to 4.9%, close to the U.S. rate of 4.3%. That looks like a recovery. The problem is that the unemployment rate counts only people who are working or looking for work. Together, those people are called the labor force. A person who stops looking, retires early or moves away is no longer counted as unemployed.
 
 The chart below shows the unemployment rate on top, and the number of people working and in the labor force below it.
 
@@ -139,14 +147,12 @@ The chart below shows the unemployment rate on top, and the number of people wor
 
 From 2009 to 2025, the number of unemployed people fell by 3,537. But the number of people working did not go up. It fell by 2,407, or 9%. The labor force fell by 5,944, or 18%. The drop in the unemployment rate came from a smaller labor force, not from more people working. Compared with 1990, 32% fewer people in Martinsville and Henry County were working in 2025 ([U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics, Martinsville](https://data.bls.gov/timeseries/LAUCN516900000000003); [Henry County](https://data.bls.gov/timeseries/LAUCN510890000000003)).
 
-Most of the smaller labor force comes from fewer people of working age and more older residents. People ages 25 to 54 peaked at 32,259 in 1995. By 2024 there were 20,968, 35% fewer. People 65 and older rose from 4,085 in 1969 to 14,945 in 2024, from 6% of residents to 24% ([National Cancer Institute, SEER county population estimates](https://seer.cancer.gov/popdata/)). The chart below shows both age groups.
+Most of the smaller labor force comes from fewer people of working age and more older residents, not from people in each age group dropping out ([Census Bureau, American Community Survey, table B23001](https://api.census.gov/data/2024/acs/acs5)). People ages 25 to 54 peaked at 32,259 in 1995. By 2024 there were 20,968, 35% fewer. People 65 and older rose from 4,085 in 1969 to 14,945 in 2024, from 6% of residents to 24% ([National Cancer Institute, SEER county population estimates](https://seer.cancer.gov/popdata/)). The chart below shows both age groups.
 
 #### Fewer people of working age, more people 65 and older
 
 ![Line chart titled "Fewer people of working age, more people 65 and older." Martinsville and Henry County together. People ages 25 to 54: 26,969 in 1969, a peak of 32,259 in 1995 and 20,968 in 2024, 35% below the peak. People 65 and older: 4,085 in 1969, 10,286 in 1990 and 14,945 in 2024.](images/05b-age.png)
 *People living in Martinsville city and Henry County together, July of each year, 1969-2024. People 65 and older were 6% of residents in 1969 and 24% in 2024.*
-
-In the Census Bureau's survey, the share of people in each age group who were working or looking for work changed little from 2008-2012 to 2020-2024. The exception was people ages 16 to 24, whose share fell ([Census Bureau, American Community Survey, table B23001](https://api.census.gov/data/2024/acs/acs5)).
 
 The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2012, the survey put unemployment at 15%. In 2020-2024, it put the rate at 4%, below the U.S. rate of 5%. Over those years, the number of people 16 and older fell 13%, and the labor force fell 15%. The number of people working fell slightly, by about 3%, a change within the survey's margin of error. Today, about 51% of people 16 and older in the tracts are in the labor force, and about 49% are working. For the country, those shares are 63% and 60% ([Census Bureau, American Community Survey, table B23025](https://api.census.gov/data/2024/acs/acs5)).
 
@@ -154,9 +160,9 @@ These numbers cannot tell us what happened to each person who left the labor for
 
 The Census Bureau's population estimates show part of it. In the 2000s, about 4,700 more people moved out of Martinsville and Henry County to other parts of the U.S. than moved in. In the 2010s, the number was about 2,400. In both decades, more people died than were born, and in the 2010s, deaths outnumbered births by 3,182 ([Census Bureau, county population estimates](https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/)).
 
-Some of the work that has grown is care for older and disabled people. Jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)).
+Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)).
 
-The government's survey of jobs and pay is not detailed enough to show Martinsville and Henry County alone. The closest area is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://data.bls.gov/oes/#/area/5100001/2025)).
+The government's survey of pay by occupation covers a larger area: a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. ([Bureau of Labor Statistics, Occupational Employment and Wage Statistics](https://data.bls.gov/oes/#/area/5100001/2025)).
 
 #### Home health aides are more common in this region
 
@@ -220,7 +226,7 @@ In the eight tracts, 33% of adults say their health is fair or poor, compared wi
 
 For 2021 to 2023, County Health Rankings put life expectancy in the city of Martinsville at 66.6 years. That is the third lowest of Virginia's 133 counties and cities, after Petersburg and Norton. Only about 1% of U.S. counties were lower. In Henry County, life expectancy was 71.2 years. Virginia's figure was 77.8, and the country's was 77.6 ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)).
 
-The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20. About 70% of the beds here were filled, compared with 87% statewide ([Centers for Medicare & Medicaid Services, nursing home provider data](https://data.cms.gov/provider-data/dataset/4pq5-n9py)).
+The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20 per 1,000. About 70% of the beds here were filled, compared with 87% statewide ([Centers for Medicare & Medicaid Services, nursing home provider data](https://data.cms.gov/provider-data/dataset/4pq5-n9py)).
 
 ## Who pays for care
 
@@ -237,7 +243,7 @@ In the eight tracts, 38% of people ages 19 to 64 have health coverage only throu
 
 Medicare is also unusually common here. In 2025, about 19,100 people in Martinsville and Henry County together had Medicare, about 30% of residents, compared with about 20% for Virginia and the country. About 4,000 of them, or 21%, also had Medicaid, compared with 12% statewide and 17% nationwide ([Centers for Medicare & Medicaid Services, Medicare Monthly Enrollment](https://data.cms.gov/summary-statistics-on-beneficiary-enrollment/medicare-and-medicaid-reports/medicare-monthly-enrollment)). People with both are called dual eligibles. For about 2,400 of them, Medicaid adds full benefits, such as long-term care. For about 1,600, Medicaid pays only some Medicare costs, such as premiums, through what are called Medicare Savings Programs ([CMS, dual eligibility categories](https://www.cms.gov/files/document/dual-eligible-categories-01152026.pdf)). In the eight tracts, the Census Bureau's survey puts the share of people with Medicare at 26%, compared with 18% nationwide ([Census Bureau, American Community Survey, table C27006](https://api.census.gov/data/2024/acs/acs5)).
 
-A federal law signed July 4, 2025, requires states to tie Medicaid expansion coverage to work ([Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older ([Virginia Department of Medical Assistance Services](https://www.dmas.virginia.gov/media/cyvdt2wd/hr1-work-requirement-faqs-09-15-26.pdf)).
+A federal law signed July 4, 2025, requires states to tie Medicaid expansion coverage to work ([Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Before this law, Medicaid enrollees were not subject to work requirements, except in Georgia ([Congressional Research Service](https://www.everycrsreport.com/reports/R48633.html)). Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older ([Virginia Department of Medical Assistance Services](https://www.dmas.virginia.gov/media/cyvdt2wd/hr1-work-requirement-faqs-09-15-26.pdf)). In the eight tracts, about 34% of adults ages 19 to 64 have Medicaid or other public coverage based on income, as the chart above shows. Not all of them are in the expansion group, so that is the most the rule could reach here.
 
 ## People are not Percentages
 
@@ -245,9 +251,21 @@ A federal law signed July 4, 2025, requires states to tie Medicaid expansion cov
 
 Note: This section switches to my opinion.
 
-On Dec. 9, 2026, Federal Reserve Chairman Kevin Warsh said: "We observe a labor market that's close to full employment. Last Friday's report shows a jobless rate that remains around 4 percent, a testament to economic strength" ([Federal Reserve, press conference transcript, page 2](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf)).
+Remember those questions we asked at the start of this post? Well, it's test time! 
 
-[Eric's opinion section]
+Q: Is it fair to conflate the unemployment rate with a "strong economy"?
+
+A: Based on Martinsville's story, that would be a hard no. 
+
+Q: Why is the unemployment rate misleading?
+
+A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, which has largely been true for 100 years in America. But with the surge in the elderly population, the crackdown on immigration, and the decline in the birth rate [i have links to D4TP reports on all of these that I will provide], this may no longer be true for America going forward. Workers also pay the payroll taxes that fund Social Security and Medicare ([Internal Revenue Service](https://www.irs.gov/taxtopics/tc751)). 
+
+But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. These places are also showing us a glimpse of what happens to places that have been disrupted by major changes in industries. We saw that in coal mining in McDowell, cotton farming in the Mississippi Delta, and now outsourcing of textile production in Martinsville. These were all places purpose built to serve America that were have not been able to replace what they lost after disruption hit. 
+
+The question now is whether we will adapt in time to prevent a greater crisis. Will we accept that how we measure strength in our economy needs to change as the demographics of our economy change? Will we ignore the lessons of the places whose economics have been so disrupted by economic change (in Martinsville's case, global trade) before AI leads to the same fate?
+
+As long as places like Martinsville remain forgotten, I have little hope for either.
 
 ::: divider
 

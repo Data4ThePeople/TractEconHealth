@@ -185,7 +185,42 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "For most of the 1900s, this area made knit sweatshirts, nylon and wood furniture. This post follows what happened as those industries shrank across the country, as trade rules changed and as the area's own companies moved production overseas. Most of the factory jobs went away and did not come back. Today, the area's unemployment rate is close to the national rate. But that rate leaves out people who are no longer working or looking for work, and there are far fewer people of working age here than there were 30 years ago. Fewer people in Martinsville and Henry County work now than in 2009, and far fewer than in 1990. Each step below has a link to its source.",
+            "text": "For most of the 1900s, this area made knit sweatshirts, nylon and wood furniture. This post follows what happened as those industries shrank across the country, as trade rules changed and as the area's own companies moved production overseas. Most of the factory jobs went away and did not come back.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Today, the area's unemployment rate is close to the national rate. On Dec. 9, 2026, the chairman of the Federal Reserve said this about the national rate:",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Last Friday's report shows a jobless rate that remains around 4 percent, a testament to economic strength.\" (Federal Reserve, press conference transcript, page 2)",
+            "spans": [
+              {
+                "start": 110,
+                "end": 162,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "As you are reading the story of Martinsville, keep this quote in mind. Is this a place that is brimming with economic strength? Spoiler alert: it's not. But then why does the unemployment rate mislead us on Martinsville? And does it make sense to keep using this as a proxy for economic strength in the job market as America ages and loses workers?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "As usual, each step below has a link to its source.",
             "spans": [],
             "direction": "ltr"
           },
@@ -900,7 +935,7 @@
           },
           {
             "type": "paragraph",
-            "text": "The furniture companies also chose to buy more of what they sold from factories overseas, mostly in China. Hooker had imported furniture since 1988. \"Since 2003, Hooker closed a domestic wood furniture plant each year as its product mix increasingly shifted toward imported wood and metal furniture,\" it reported, and in 2007 it closed its last one, in Martinsville (Hooker Furniture annual report, 2007). In 2003, a group of U.S. furniture makers and unions asked for duties on wooden bedroom furniture from China. Starting in January 2005, most Chinese exporters paid 198% (Federal Register, 2005). Bassett supported the case (Bassett annual report, 2008). Hooker backed it at first, then withdrew (Hooker annual report, 2004). Under a 2000 law, the duties were paid to the companies that backed the case. Stanley reported about $80 million from 2005 to 2012, our sum of its yearly figures (Stanley Furniture annual report, 2013).",
+            "text": "The furniture companies also chose to buy more of what they sold from factories overseas, mostly in China. Hooker had imported furniture since 1988. \"Since 2003, Hooker closed a domestic wood furniture plant each year as its product mix increasingly shifted toward imported wood and metal furniture,\" it reported, and in 2007 it closed its last one, in Martinsville (Hooker Furniture annual report, 2007).",
             "spans": [
               {
                 "start": 367,
@@ -911,10 +946,17 @@
                   "url": "https://www.sec.gov/Archives/edgar/data/1077688/000119312507042876/d10k.htm",
                   "target": "_blank"
                 }
-              },
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Stanley also collected money from duties on Chinese furniture. After U.S. furniture makers and unions brought a case in 2003, most Chinese exporters of wooden bedroom furniture paid duties of 198% starting in January 2005 (Federal Register, 2005). Under a 2000 law, the money went to the companies that backed the case. Stanley reported about $80 million from 2005 to 2012, our sum of its yearly figures (Stanley Furniture annual report, 2013). In 2010, Stanley said it would lay off 530 workers at its Henry County plant. Sen. Mark Warner called it \"devastating news for more than 500 families in Southside Virginia\" (Office of Sen. Mark Warner, May 13, 2010). Stanley moved that production to suppliers overseas. \"We ceased manufacturing operations at the Stanleytown facility in December 2010,\" it reported (Stanley Furniture annual report, 2011).",
+            "spans": [
               {
-                "start": 576,
-                "end": 598,
+                "start": 223,
+                "end": 245,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -923,45 +965,18 @@
                 }
               },
               {
-                "start": 629,
-                "end": 656,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.sec.gov/Archives/edgar/data/10329/000119312508023087/d10k.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 701,
-                "end": 727,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.sec.gov/Archives/edgar/data/1077688/000119312504031835/d10k.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 893,
-                "end": 930,
+                "start": 405,
+                "end": 442,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.sec.gov/Archives/edgar/data/797465/000151316213000105/stanley_10k.htm",
                   "target": "_blank"
                 }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "That year, Stanley said it would lay off 530 workers at its Henry County plant. Sen. Mark Warner called it \"devastating news for more than 500 families in Southside Virginia\" (Office of Sen. Mark Warner, May 13, 2010). Stanley moved that production to suppliers overseas. \"We ceased manufacturing operations at the Stanleytown facility in December 2010,\" it reported (Stanley Furniture annual report, 2011).",
-            "spans": [
+              },
               {
-                "start": 176,
-                "end": 216,
+                "start": 619,
+                "end": 659,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -970,8 +985,8 @@
                 }
               },
               {
-                "start": 368,
-                "end": 405,
+                "start": 811,
+                "end": 848,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1082,11 +1097,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Clothing got cheaper compared with everything else. From 1990 to 2025, U.S. prices for clothing rose 6%, while prices for all goods and services rose 146% (U.S. Bureau of Labor Statistics, Consumer Price Index). The chart below shows both.",
+            "text": "Hundreds of thousands of U.S. apparel jobs went away as production moved overseas. Shoppers gained: clothing got cheaper compared with everything else. From 1990 to 2025, U.S. prices for clothing rose 6%, while prices for all goods and services rose 146% (U.S. Bureau of Labor Statistics, Consumer Price Index). The chart below shows both.",
             "spans": [
               {
-                "start": 156,
-                "end": 209,
+                "start": 256,
+                "end": 309,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1394,7 +1409,7 @@
           },
           {
             "type": "paragraph",
-            "text": "By 2025, the rate for the two together was 4.9%, close to the U.S. rate of 4.3%. That looks like a recovery. But the unemployment rate counts only people who are working or looking for work. Together, those people are called the labor force. A person who stops looking, retires early or moves away is no longer counted as unemployed.",
+            "text": "However, by 2025, the rate for the two together had declined to 4.9%, close to the U.S. rate of 4.3%. That looks like a recovery. The problem is that the unemployment rate counts only people who are working or looking for work. Together, those people are called the labor force. A person who stops looking, retires early or moves away is no longer counted as unemployed.",
             "spans": [],
             "direction": "ltr"
           },
@@ -1508,11 +1523,21 @@
           },
           {
             "type": "paragraph",
-            "text": "Most of the smaller labor force comes from fewer people of working age and more older residents. People ages 25 to 54 peaked at 32,259 in 1995. By 2024 there were 20,968, 35% fewer. People 65 and older rose from 4,085 in 1969 to 14,945 in 2024, from 6% of residents to 24% (National Cancer Institute, SEER county population estimates). The chart below shows both age groups.",
+            "text": "Most of the smaller labor force comes from fewer people of working age and more older residents, not from people in each age group dropping out (Census Bureau, American Community Survey, table B23001). People ages 25 to 54 peaked at 32,259 in 1995. By 2024 there were 20,968, 35% fewer. People 65 and older rose from 4,085 in 1969 to 14,945 in 2024, from 6% of residents to 24% (National Cancer Institute, SEER county population estimates). The chart below shows both age groups.",
             "spans": [
               {
-                "start": 274,
-                "end": 333,
+                "start": 145,
+                "end": 199,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 379,
+                "end": 438,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1600,23 +1625,6 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In the Census Bureau's survey, the share of people in each age group who were working or looking for work changed little from 2008-2012 to 2020-2024. The exception was people ages 16 to 24, whose share fell (Census Bureau, American Community Survey, table B23001).",
-            "spans": [
-              {
-                "start": 208,
-                "end": 262,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://api.census.gov/data/2024/acs/acs5",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
             "text": "The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2012, the survey put unemployment at 15%. In 2020-2024, it put the rate at 4%, below the U.S. rate of 5%. Over those years, the number of people 16 and older fell 13%, and the labor force fell 15%. The number of people working fell slightly, by about 3%, a change within the survey's margin of error. Today, about 51% of people 16 and older in the tracts are in the labor force, and about 49% are working. For the country, those shares are 63% and 60% (Census Bureau, American Community Survey, table B23025).",
             "spans": [
               {
@@ -1657,11 +1665,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Some of the work that has grown is care for older and disabled people. Jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 (Bureau of Labor Statistics, Quarterly Census of Employment and Wages).",
+            "text": "Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 (Bureau of Labor Statistics, Quarterly Census of Employment and Wages).",
             "spans": [
               {
-                "start": 340,
-                "end": 408,
+                "start": 374,
+                "end": 442,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1674,11 +1682,11 @@
           },
           {
             "type": "paragraph",
-            "text": "The government's survey of jobs and pay is not detailed enough to show Martinsville and Henry County alone. The closest area is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
+            "text": "The government's survey of pay by occupation covers a larger area: a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
             "spans": [
               {
-                "start": 424,
-                "end": 495,
+                "start": 363,
+                "end": 434,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2421,11 +2429,11 @@
           },
           {
             "type": "paragraph",
-            "text": "The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20. About 70% of the beds here were filled, compared with 87% statewide (Centers for Medicare & Medicaid Services, nursing home provider data).",
+            "text": "The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20 per 1,000. About 70% of the beds here were filled, compared with 87% statewide (Centers for Medicare & Medicaid Services, nursing home provider data).",
             "spans": [
               {
-                "start": 184,
-                "end": 252,
+                "start": 194,
+                "end": 262,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2632,7 +2640,7 @@
           },
           {
             "type": "paragraph",
-            "text": "A federal law signed July 4, 2025, requires states to tie Medicaid expansion coverage to work (Public Law 119-21). In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older (Virginia Department of Medical Assistance Services).",
+            "text": "A federal law signed July 4, 2025, requires states to tie Medicaid expansion coverage to work (Public Law 119-21). In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Before this law, Medicaid enrollees were not subject to work requirements, except in Georgia (Congressional Research Service). Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older (Virginia Department of Medical Assistance Services). In the eight tracts, about 34% of adults ages 19 to 64 have Medicaid or other public coverage based on income, as the chart above shows. Not all of them are in the expansion group, so that is the most the rule could reach here.",
             "spans": [
               {
                 "start": 95,
@@ -2645,8 +2653,18 @@
                 }
               },
               {
-                "start": 713,
-                "end": 763,
+                "start": 326,
+                "end": 356,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.everycrsreport.com/reports/R48633.html",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 840,
+                "end": 890,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2713,15 +2731,39 @@
           },
           {
             "type": "paragraph",
-            "text": "On Dec. 9, 2026, Federal Reserve Chairman Kevin Warsh said: \"We observe a labor market that's close to full employment. Last Friday's report shows a jobless rate that remains around 4 percent, a testament to economic strength\" (Federal Reserve, press conference transcript, page 2).",
+            "text": "Remember those questions we asked at the start of this post? Well, it's test time!",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Q: Is it fair to conflate the unemployment rate with a \"strong economy\"?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "A: Based on Martinsville's story, that would be a hard no.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Q: Why is the unemployment rate misleading?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, which has largely been true for 100 years in America. But with the surge in the elderly population, the crackdown on immigration, and the decline in the birth rate [i have links to D4TP reports on all of these that I will provide], this may no longer be true for America going forward. Workers also pay the payroll taxes that fund Social Security and Medicare (Internal Revenue Service).",
             "spans": [
               {
-                "start": 228,
-                "end": 280,
+                "start": 485,
+                "end": 509,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+                  "url": "https://www.irs.gov/taxtopics/tc751",
                   "target": "_blank"
                 }
               }
@@ -2730,7 +2772,19 @@
           },
           {
             "type": "paragraph",
-            "text": "[Eric's opinion section]",
+            "text": "But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. These places are also showing us a glimpse of what happens to places that have been disrupted by major changes in industries. We saw that in coal mining in McDowell, cotton farming in the Mississippi Delta, and now outsourcing of textile production in Martinsville. These were all places purpose built to serve America that were have not been able to replace what they lost after disruption hit.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The question now is whether we will adapt in time to prevent a greater crisis. Will we accept that how we measure strength in our economy needs to change as the demographics of our economy change? Will we ignore the lessons of the places whose economics have been so disrupted by economic change (in Martinsville's case, global trade) before AI leads to the same fate?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "As long as places like Martinsville remain forgotten, I have little hope for either.",
             "spans": [],
             "direction": "ltr"
           }
