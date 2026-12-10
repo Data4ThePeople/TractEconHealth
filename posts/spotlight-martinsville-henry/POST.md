@@ -3,12 +3,12 @@ title: "Martinsville and Henry County: A Case Study in What the Unemployment Rat
 prismic_label: "Martinsville and Henry County: A Case Study in What the Unemployment Rate Leaves Out"
 subtitle: How a Virginia town that made sweatshirts, nylon and furniture lost most of its factory jobs, and why its low unemployment rate today does not mean the jobs came back.
 slug: spotlight-martinsville-henry
-date: 2026-12-14
-time: 07:30:00-06:00
+date: 2026-12-10
+time: 14:00:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-martinsville-henry-hero-1680x1080.png
-hero_alt: "Line chart of jobs located in Martinsville and Henry County, 1969 to 2022. Manufacturing jobs rose to a peak of 28,994 in 1987, then fell to 15,438 in 2000 and 5,395 in 2022, a drop of 81% from the peak. All other jobs rose from 16,170 in 1969 to 27,939 in 2022. The lines break in 2001, when industry codes changed."
+hero_alt: "A street corner in uptown Martinsville, Virginia, on a summer day. A two-story stone building with arched windows and stone urns along its roofline stands across the street. A traffic signal hangs over the empty road, and a street sign on its arm reads \"Main St.\" A brick building on the right has a sign for the Public Defender's Office. Trees and older brick buildings line the street beyond."
 meta_title: "Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment"
 description: "Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work."
 keywords: Martinsville VA history, Henry County Virginia, sweatshirt capital of the world, Tultex Martinsville, Martinsville unemployment rate, labor force participation, Virginia furniture industry, Virginia Medicaid work requirements 2027
@@ -291,3 +291,4 @@ As long as places like Martinsville stay forgotten, I have little hope for eithe
 - **Life expectancy ranks.** County Health Rankings & Roadmaps 2026 data, measure v147 (2021-2023), counting Virginia's independent cities as counties. The ranks are our own count of the 3,066 U.S. counties and the 133 Virginia counties and cities with a value.
 - **History.** Company dates and the Walker quote are from Stokes's 2015 Virginia Tech dissertation, which cites the Bassett Historical Center and other published sources. DuPont's dates are from the EPA's statement of basis for the plant site. Company decisions are in the companies' own annual reports to the Securities and Exchange Commission, linked in the text. Roanoke Times articles from 1996 are linked through the Internet Archive, because the Virginia Tech archive that held them is no longer online. Where Stokes and the 1996 Roanoke Times differ on when Sara Lee's last Martinsville-area factory closed, we use the newspaper's report from that week.
 - **What the data cannot show.** The labor numbers count people, not paths. They cannot say how many people who left the labor force moved away, retired, went on disability or gave up looking.
+- **Top photo.** [Uptown Martinsville](https://commons.wikimedia.org/wiki/File:Uptown_Martinsville_VA.jpg), 2010, by David Reynolds, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons, cropped.

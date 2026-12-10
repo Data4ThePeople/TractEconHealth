@@ -1,8 +1,8 @@
 {
   "page_title": "Martinsville and Henry County: A Case Study in What the Unemployment Rate Leaves Out",
   "page_subtitle": "How a Virginia town that made sweatshirts, nylon and furniture lost most of its factory jobs, and why its low unemployment rate today does not mean the jobs came back.",
-  "published_date": "2026-12-14",
-  "updated_date": "2026-12-14",
+  "published_date": "2026-12-10",
+  "updated_date": "2026-12-10",
   "meta_title": "Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment",
   "meta_description": "Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work.",
   "meta_keywords": "Martinsville VA history, Henry County Virginia, sweatshirt capital of the world, Tultex Martinsville, Martinsville unemployment rate, labor force participation, Virginia furniture industry, Virginia Medicaid work requirements 2027",
@@ -129,8 +129,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "29iRQlux52eFhXNN",
           "alt": "Table comparing the Martinsville area with the United States. Economy: median household income $43,100 vs. $80,700; people in poverty 24% vs. 12%; unemployment 4% vs. 5%; households on SNAP 24% vs. 12%; homes vacant 19% vs. 10%. Health: life expectancy 73.0 vs. 78.7 years; adults in fair or poor health 33% vs. 20%; diabetes 21% vs. 12%; high blood pressure 48% vs. 34%; frequent mental distress 20% vs. 17%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 2000
+          }
         },
         "source_text": [
           {
@@ -268,8 +273,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "Amqk6X45oNTK5DlX",
           "alt": "Map titled \"The Martinsville area, on the Smith River.\" Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded blue cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A green line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1500
+          }
         },
         "source_text": [
           {
@@ -627,8 +637,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "4SFMhUxuM5PDHCHW",
           "alt": "Line chart titled \"Factory jobs fell 81% from 1987 to 2022.\" Jobs located in Henry County and Martinsville together. Manufacturing jobs: 23,136 in 1969, a peak of 28,994 in 1987, 24,880 in 1990, 15,438 in 2000 and 5,395 in 2022. All other jobs: 16,170 in 1969 and 27,939 in 2022. All jobs: 49,408 in 1990 and 33,334 in 2022. The lines break in 2001, when industry codes changed.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1041,8 +1056,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "vBHh5NETCyzKtUoG",
           "alt": "Line chart titled \"U.S. apparel jobs fell 91% from 1990 to 2025.\" U.S. jobs in thousands, yearly averages. Apparel: 902.8 thousand in 1990 and 79.0 thousand in 2025. Textile mills: 491.8 thousand in 1990 and 82.0 thousand in 2025. Furniture: 601.7 thousand in 1990, a peak of 680.1 thousand in 2000, and 337.8 thousand in 2025.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1150,8 +1170,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "vie_3fYIvBkxEjM8",
           "alt": "Line chart titled \"Since 1990, clothing prices rose 6%; all prices rose 146%.\" U.S. consumer prices, 1990 = 100. Clothing: 100 in 1990, a high of 108 in 1993 and 106 in 2025. All prices: 100 in 1990, 132 in 2000 and 246 in 2025.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1278,8 +1303,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "Wb55UNbhpNnMivWN",
           "alt": "Line chart titled \"Martinsville and Henry County peaked at 75,803 people in 1980.\" People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020. A dotted line marks 1987, the year factory jobs in the area peaked.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1457,8 +1487,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "PpzVaGNqMx_-WZY1",
           "alt": "Two-panel line chart titled \"Unemployment fell after 2009, but fewer people were working.\" Top panel: unemployment rate, Martinsville and Henry County together, 8.1% in 1990, a peak of 15.0% in 2009 and 4.9% in 2025; U.S. rate dashed, 9.3% in 2009 and 4.3% in 2025. Bottom panel: labor force, 40,340 in 1990, 32,367 in 2009 and 26,423 in 2025; people working, 37,091 in 1990, 27,525 in 2009 and 25,118 in 2025.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1500
+          }
         },
         "source_text": [
           {
@@ -1586,8 +1621,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "lmFSSqbn6SM6P3aK",
           "alt": "Line chart titled \"Fewer people of working age, more people 65 and older.\" Martinsville and Henry County together. People ages 25 to 54: 26,969 in 1969, a peak of 32,259 in 1995 and 20,968 in 2024, 35% below the peak. People 65 and older: 4,085 in 1969, 10,286 in 1990 and 14,945 in 2024.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -1766,8 +1806,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "zuYoJymIRA2--nJD",
           "alt": "Bar chart titled \"Care jobs here pay about half of factory pay.\" Average yearly pay at private employers in Martinsville and Henry County in 2025: $55,838 in factory jobs and $28,344 in services for the elderly and people with disabilities.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 620
+          }
         },
         "source_text": [
           {
@@ -1858,8 +1903,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "LvDstwbHUiVc3ZiZ",
           "alt": "Bar chart titled \"Home health aides are more common in this region.\" Home health and personal care aides for every 1,000 jobs in May 2025: 34 in the Southwest Virginia region, which includes Martinsville and Henry County, 17 in Virginia and 28 in the United States. The region had about 3,950 aides.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          }
         },
         "source_text": [
           {
@@ -2004,8 +2054,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "PN0CL7brAPnUE9dJ",
           "alt": "Line chart titled \"Wages fell as a share of income, and government payments rose.\" Share of personal income in Henry County and Martinsville. Wages and salaries from jobs in the area: 87.0% in 1969, 64.9% in 1990, 40.4% in 2010 and 37.5% in 2025. Government payments to people: 5.7% in 1969, 14.2% in 1990, 33.4% in 2010 and 40.0% in 2025. The lines cross in 2020 and stay close after that.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -2167,8 +2222,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "C6417bPGVydKDOY9",
           "alt": "Line chart titled \"The Martinsville area tracts have 27% fewer people than in 1980.\" People living in the eight census tracts, on today's tract lines: 32,700 in 1980, 29,949 in 1990, 29,543 in 2000, 26,358 in 2010 and 23,837 in 2020-2024.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -2248,8 +2308,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "rmg_xPgK3ZCDkhYS",
           "alt": "Line chart titled \"More people with low incomes, more homes empty.\" The eight tracts. People below 200% of the poverty line: 40% in 1990, 44% in 2000, 55% in 2008-2012 and 56% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024. Homes vacant: 7% in 1990, 9% in 2000, 15% in 2010 and 19% in 2020-2024.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -2442,8 +2507,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "0mWcjEFwwTmkvqsH",
           "alt": "Bar chart titled \"Diabetes is far more common in Martinsville, Collinsville and Fieldale.\" Adults who have ever been told they have diabetes, CDC model estimates for 2023: the eight tracts 21%, Henry County 18%, Virginia 12%, United States 12%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 900
+          }
         },
         "source_text": [
           {
@@ -2599,8 +2669,13 @@
       "items": [],
       "primary": {
         "image": {
+          "id": "_WFExEn6ggEu2xUT",
           "alt": "Bar chart titled \"About 34% of working-age adults here have Medicaid.\" People ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the eight tracts 34%, Martinsville city 31%, Henry County 27%, Virginia 12%, United States 16%.",
-          "copyright": null
+          "copyright": null,
+          "dimensions": {
+            "width": 1600,
+            "height": 1000
+          }
         },
         "source_text": [
           {
@@ -3238,10 +3313,60 @@
               }
             ],
             "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Top photo. Uptown Martinsville, 2010, by David Reynolds, CC BY-SA 3.0, via Wikimedia Commons, cropped.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 10,
+                "type": "strong"
+              },
+              {
+                "start": 11,
+                "end": 30,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://commons.wikimedia.org/wiki/File:Uptown_Martinsville_VA.jpg",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 57,
+                "end": 69,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
           }
         ]
       }
     }
   ],
-  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Martinsville and Henry County: A Case Study in What the Unemployment Rate Leaves Out\",\n  \"description\": \"Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work.\",\n  \"datePublished\": \"2026-12-14T07:30:00-06:00\",\n  \"dateModified\": \"2026-12-14T07:30:00-06:00\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"Martinsville VA history\",\n    \"Henry County Virginia\",\n    \"sweatshirt capital of the world\",\n    \"Tultex Martinsville\",\n    \"Martinsville unemployment rate\",\n    \"labor force participation\",\n    \"Virginia furniture industry\",\n    \"Virginia Medicaid work requirements 2027\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-martinsville-henry\"\n  }\n}"
+  "featured_image": {
+    "id": "JnZ-JPwXwRjO9i_Z",
+    "alt": "A street corner in uptown Martinsville, Virginia, on a summer day. A two-story stone building with arched windows and stone urns along its roofline stands across the street. A traffic signal hangs over the empty road, and a street sign on its arm reads \\\"Main St.\\\" A brick building on the right has a sign for the Public Defender's Office. Trees and older brick buildings line the street beyond.",
+    "copyright": null,
+    "dimensions": {
+      "width": 1680,
+      "height": 1080
+    }
+  },
+  "meta_image": {
+    "id": "JnZ-JPwXwRjO9i_Z",
+    "alt": "A street corner in uptown Martinsville, Virginia, on a summer day. A two-story stone building with arched windows and stone urns along its roofline stands across the street. A traffic signal hangs over the empty road, and a street sign on its arm reads \\\"Main St.\\\" A brick building on the right has a sign for the Public Defender's Office. Trees and older brick buildings line the street beyond.",
+    "copyright": null,
+    "dimensions": {
+      "width": 1680,
+      "height": 1080
+    }
+  },
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Martinsville and Henry County: A Case Study in What the Unemployment Rate Leaves Out\",\n  \"description\": \"Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work.\",\n  \"image\": \"https://images.prismic.io/data4thepeople/JnZ-JPwXwRjO9i_Z_spotlight-martinsville-henry-hero-1680x1080.png?auto=format,compress\",\n  \"datePublished\": \"2026-12-10T14:00:00-05:00\",\n  \"dateModified\": \"2026-12-10T14:00:00-05:00\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"Martinsville VA history\",\n    \"Henry County Virginia\",\n    \"sweatshirt capital of the world\",\n    \"Tultex Martinsville\",\n    \"Martinsville unemployment rate\",\n    \"labor force participation\",\n    \"Virginia furniture industry\",\n    \"Virginia Medicaid work requirements 2027\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-martinsville-henry\"\n  }\n}"
 }
