@@ -162,6 +162,8 @@ The Census Bureau's population estimates show part of it. In the 2000s, about 4,
 
 ## Care jobs grew, but they pay less
 
+::: spacer 5px
+
 Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838. These numbers come from the government's count of jobs and pay at each business, which sorts jobs by the type of business, not by the work each person does. The chart below compares the two ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)).
 
 #### Care jobs here pay about half of factory pay
