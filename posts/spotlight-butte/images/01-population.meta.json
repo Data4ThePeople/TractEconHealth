@@ -1,0 +1,11 @@
+{
+  "title": "Silver Bow County has 42% fewer people than in 1920",
+  "caption": "People living in Silver Bow County, which includes Butte, at each census, 1900 to 2020.",
+  "source": "Census Bureau decennial counts (NBER county file, 1900-1990; Census 2000-2020)",
+  "source_ids": [],
+  "alt": "Line chart of Silver Bow County population at each census. It rose from 47,635 in 1900 to a peak of 60,313 in 1920, then fell almost every decade to 33,941 in 1990. It has stayed near 34,000 to 35,000 since, at 35,133 in 2020, 42% below the 1920 peak.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": null,
+  "method_link": null
+}
