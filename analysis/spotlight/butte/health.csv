@@ -1,0 +1,36 @@
+area,measure,value
+Tract 1.01,copd,6.6
+Tract 1.01,diabetes,9.5
+Tract 1.01,fair_poor_health,18.2
+Tract 1.01,smoking,12.7
+Tract 1.01,high_bp,30.3
+Tract 1.01,mental_distress,18.4
+Tract 1.01,obesity,31.9
+Tract 1.02,copd,13.9
+Tract 1.02,diabetes,14.7
+Tract 1.02,fair_poor_health,35.7
+Tract 1.02,smoking,27.8
+Tract 1.02,high_bp,37.3
+Tract 1.02,mental_distress,25.3
+Tract 1.02,obesity,41.4
+Matched U.S. tracts (n=300),copd,13.9
+Matched U.S. tracts (n=300),diabetes,22.799999999999997
+Matched U.S. tracts (n=300),fair_poor_health,41.2
+Matched U.S. tracts (n=300),smoking,27.7
+Matched U.S. tracts (n=300),high_bp,49.95
+Matched U.S. tracts (n=300),mental_distress,23.9
+Matched U.S. tracts (n=300),obesity,50.2
+"Matched tracts, share with a higher value than 1.02",copd,47.0
+"Matched tracts, share with a higher value than 1.02",diabetes,97.0
+"Matched tracts, share with a higher value than 1.02",fair_poor_health,90.0
+"Matched tracts, share with a higher value than 1.02",smoking,46.666666666666664
+"Matched tracts, share with a higher value than 1.02",high_bp,93.0
+"Matched tracts, share with a higher value than 1.02",mental_distress,17.0
+"Matched tracts, share with a higher value than 1.02",obesity,95.0
+U.S. tract median,copd,6.5
+U.S. tract median,diabetes,11.9
+U.S. tract median,fair_poor_health,19.4
+U.S. tract median,smoking,13.0
+U.S. tract median,high_bp,34.4
+U.S. tract median,mental_distress,16.8
+U.S. tract median,obesity,34.1
