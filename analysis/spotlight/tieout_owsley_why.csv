@@ -1,0 +1,21 @@
+check,post,recomputed,pass
+"59 Social Security per person 2022, Owsley",3849.0,3848.769,True
+"59 Social Security per person 2022, Kentucky",3969.0,3969.095,True
+"59 SSI per person 2022, Owsley",1379.0,1378.838,True
+"59 SSI per person 2022, Kentucky",262.0,261.533,True
+"59 Medicaid per person 2022, Owsley",14334.0,14334.433,True
+"59 Medicaid per person 2022, Kentucky",3378.0,3377.874,True
+"59 1969 payments per person, Owsley vs KY (ratio, 'about 50% higher')",1.5,1.5,True
+"59 1969 other income per person, Owsley as % of KY",31.0,31.022,True
+60 first year Medicaid > residents' net earnings,2021.0,2021.0,True
+60 Medicaid 2021 ($M),55.3,55.254,True
+60 Residents' net earnings 2021 ($M),51.1,51.141,True
+"61 2019-2020 change, All payments to people ($M)",21.2,21.248,True
+"61 2019-2020 change, Medicaid ($M)",8.2,8.246,True
+"61 2019-2020 change, Other transfers incl. stimulus ($M)",3.2,3.246,True
+"61 2019-2020 change, Unemployment ($M)",3.0,3.021,True
+"61 2019-2020 change, SNAP ($M)",2.1,2.082,True
+70 farm government payments 2004 ($K),65.0,65.0,True
+70 farm government payments 2015 ($K),45.0,45.0,True
+70 farm government payments 2005-2014 min ($K),271.0,271.0,True
+70 farm government payments 2005-2014 max ($K),540.0,540.0,True

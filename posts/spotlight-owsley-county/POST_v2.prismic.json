@@ -1,0 +1,1813 @@
+{
+  "page_title": "Owsley County Grew Tobacco Under a Federal Quota. Now Medicaid Pays More Than All Its Work Earns.",
+  "page_subtitle": "For most of a century, federal rules have shaped the money that reaches this small county in eastern Kentucky, from the tobacco quota on its hillside farms to the Medicaid rules that change in 2027.",
+  "make_this_main_post": false,
+  "slices": [
+    {
+      "slice_type": "highlited_page_blurb",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "title": "Stories of a Forgotten American Community",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The connection between a community's economy and its health seems logical, and our recent work shows the two are closely linked. Yet, in the policy world, we tend to treat a community's economy and its physical and mental health as separate goals.",
+            "spans": [
+              {
+                "start": 83,
+                "end": 94,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/income-health-viz",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Maybe we do this because we rarely learn how communities end up in this position. This series tries to fill that gap. We selected 10 communities, out of thousands across the country with low incomes and poor health, five in cities and five in rural areas. And we have gone back over the past century to tell the story of how they got here.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "What we have found challenges the way you may think about America. If you tend to believe that people's circumstances are mostly the result of their own choices, this series may challenge that view. What you will see is that decisions made decades ago, some of them openly racist, set these communities on a path that has been very hard to leave. Just like a good investment can compound wealth over many years, a decision, like redlining a neighborhood or tying a county's jobs to a single industry, can compound the other way.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "When you read this series, try to put yourself in the shoes of people in these communities. If you don't live here, or in an area like this, you may not live in the shadow of past decisions. But people in these communities do.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ask yourself one question: What would your life be like if you had grown up here?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask a second: Is it fair to ignore what this community faces now? Or should we do something about decisions made decades ago that held this community back?",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Here is how Owsley County compares with the country today.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Owsley County by the numbers",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Table comparing Owsley County with the United States. Economy: median household income $22,200 vs. $80,700; people in poverty 36% vs. 12%; unemployment 13% vs. 5%; households on SNAP 38% vs. 12%; homes vacant 24% vs. 10%. Health: life expectancy 72.4 vs. 78.7 years; adults in fair or poor health 33% vs. 19%; diabetes 18% vs. 12%; high blood pressure 47% vs. 33%; frequent mental distress 20% vs. 17%.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Census Bureau, CDC PLACES 2024 and USALEEP. Health figures are model estimates for adults, and both columns come from the 2024 PLACES release. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 331,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "drop_cap",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "drop_cap_text": [
+          {
+            "type": "paragraph",
+            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, 27% of the U.S. figure. Life expectancy is 72.4 years, 6.3 years shorter than for the country as a whole. In 2000, Owsley's median household income was the third lowest of 3,141 U.S. counties (Census 2000, via the Census API).",
+            "spans": [
+              {
+                "start": 413,
+                "end": 444,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2000/dec/sf3?get=NAME,P053001&for=county:*",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Owsley never had a big plant or a company town to lose. The county's agriculture council says it has no large manufacturing plants, and many people who live here drive 25 minutes or more to work (Owsley County Agriculture Development Council, 2025, p. 2). What shaped the money here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.",
+            "spans": [
+              {
+                "start": 196,
+                "end": 253,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The map below shows the county and its neighbors. Its two census tracts make up the whole county.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Owsley County, in the hills of eastern Kentucky",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Map of Owsley County, Kentucky, shaded blue, with a dotted line between its two census tracts. Booneville sits near the center, where state highways KY 11, 28 and 30 meet. The South Fork of the Kentucky River runs north through the county. Neighboring Lee, Breathitt, Perry, Clay and Jackson counties are labeled. An inset shows the county's place in eastern Kentucky.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Tract, county, road and water lines from the Census Bureau.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 59,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "A crop the government set",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds (USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price (Federal Register, April 4, 2005). Quotas took effect only when two-thirds of growers voting approved them (USDA ERS, 1984).",
+            "spans": [
+              {
+                "start": 148,
+                "end": 225,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://ageconsearch.umn.edu/record/305760/files/aib485.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 404,
+                "end": 435,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 511,
+                "end": 525,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://ageconsearch.umn.edu/record/305760/files/aib485.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Each quota was assigned to a farm, so the right to grow and sell tobacco went with the land (Federal Register, April 4, 2005; Pub. L. 108-357). An owner who did not grow could rent the quota to another grower, but only in the same county. Starting with the 1991 crop, burley quota could also be sold, again only within the county (Snell and Chambers, University of Kentucky Cooperative Extension). In Kentucky in the 1990s, a quarter to a third of the burley quota was rented out each year (Snell and Green, 2000). For a small hillside farm like those in Owsley, the quota meant a cash crop with a federal price support. The county's agriculture council says tobacco \"has been the mainstay of agriculture in the county\" (Owsley County Agriculture Development Council, 2025).",
+            "spans": [
+              {
+                "start": 93,
+                "end": 124,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 126,
+                "end": 141,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ357/html/PLAW-108publ357.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 331,
+                "end": 395,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec76.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 491,
+                "end": 512,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://govinfo.library.unt.edu/tobacco/BriefingDoc1.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 721,
+                "end": 772,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Owsley's population peaked at 8,957 in the 1940 census. By 1970 it was 5,023, 44% lower (Census Bureau county counts, 1900-1990). Al Jazeera reported that the drop came as people left Appalachia in search of work after World War II (Al Jazeera, 2016). The chart below shows the county's population in every census since 1900.",
+            "spans": [
+              {
+                "start": 89,
+                "end": 127,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://web.archive.org/web/2019/https://www.census.gov/population/cencounts/ky190090.txt",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 233,
+                "end": 249,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.aljazeera.com/features/2016/11/8/inside-owsley-americas-poorest-white-county",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Owsley County peaked at 8,957 people in 1940",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart of Owsley County's population in each census from 1900 to 2020. It starts at 6,874 in 1900, peaks at 8,957 in 1940, falls to about 5,000 by 1970, rises to about 5,700 in 1980, and falls to 4,051 in 2020.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Counts are for the whole county.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 32,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Starting in the 1960s and 1970s, many Owsley men found work in coal mines in neighboring counties (Al Jazeera, 2016). In the 1970s, new rules and the OPEC oil embargo \"drove up the price of coal and generated an enormous boom in the coal economy\" in Kentucky and nearby states. By 1983, oil prices had fallen, new mines had opened in the West, and new machines needed fewer miners, so the boom turned to a bust (Black, McKinnish and Sanders, Economic Journal, 2005). Owsley's population grew back for one decade, to 5,709 in 1980, then fell again to 5,036 in 1990 (Census Bureau county counts).",
+            "spans": [
+              {
+                "start": 99,
+                "end": 115,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.aljazeera.com/features/2016/11/8/inside-owsley-americas-poorest-white-county",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 412,
+                "end": 464,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://spot.colorado.edu/~mckinnis/PyramidFinal031904.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 565,
+                "end": 592,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://web.archive.org/web/2019/https://www.census.gov/population/cencounts/ky190090.txt",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Tobacco on most farms, but a small share of income",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "From 1972, the first year of the federal county estimates, through 1999, Owsley's burley tobacco crop stayed between about 1.2 million and 2.6 million pounds a year. It was 2.0 million pounds in 1972, 2.6 million in 1982 and 1.6 million in 1999 (USDA NASS Quick Stats, county survey estimates). In the 1997 farm census, 222 of the county's 260 farms grew tobacco, 85% (USDA NASS Quick Stats, Census of Agriculture). The chart below shows the crop each year and the number of farms that grew it.",
+            "spans": [
+              {
+                "start": 246,
+                "end": 292,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 369,
+                "end": 413,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Most of Owsley's farms grew tobacco until the quota ended",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Two-panel chart. Top panel: burley tobacco grown in Owsley County, in pounds, from federal survey estimates: about 2.0 million in 1972, 2.6 million in 1982, 1.6 million in 1999, 205,000 in 2005 and 215,000 in 2014. Bottom panel: farms in each Census of Agriculture. All farms: 260 in 1997, 227 in 2002, 195 in 2007, 163 in 2012, 153 in 2017, 84 in 2022. Farms that grew tobacco: 222 in 1997, 163 in 2002, 26 in 2007, 15 in 2012. A dotted line marks 2004, when the quota ended.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "The county survey estimates in Quick Stats end in 2014. The 2017 and 2022 farm censuses report no tobacco for the county.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 121,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "On a small hillside farm, a few acres of burley earned more than anything else the land could grow. University of Kentucky crop budgets from 1997 found that a farmer would need about 100 acres of corn, or about 50 acres of hay, to earn what 5 acres of burley earned. The authors said other crops \"do not offer a viable alternative to most small Kentucky farms\" (Snell and Goetz, University of Kentucky Cooperative Extension, 1997). Owsley's agriculture council says vegetables and cattle on its farms were almost always added to tobacco, not grown in its place (Owsley County Agriculture Development Council, 2025).",
+            "spans": [
+              {
+                "start": 362,
+                "end": 429,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 562,
+                "end": 613,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tobacco was on most farms, but farming was never most of the county's income. In 1969, all crop sales together came to 14% of the personal income of everyone in the county. By 1990 it was 6%, and by 2000 it was 3% (U.S. Bureau of Economic Analysis, county farm income and personal income). In 1997, tobacco sales were $2.4 million, about 3% of the county's personal income (USDA NASS Quick Stats; BEA).",
+            "spans": [
+              {
+                "start": 215,
+                "end": 287,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 374,
+                "end": 395,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 397,
+                "end": 400,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "So where did the rest of the money come from? A growing part of it came from federal payments to people.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Payments to people grow",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In 1969, payments to people such as Social Security, Medicare, Medicaid and food aid made up 34% of all personal income in Owsley. In Kentucky as a whole they made up 10%, and in the U.S. 8%. By 1990, Owsley's share was 48%. By 2004, the year the tobacco quota ended, it was 50% (U.S. Bureau of Economic Analysis, county economic profiles). The share was high partly because other income was so low. In 1969, payments per person in Owsley were about 50% higher than in Kentucky, but income per person from work and other sources was 31% of the state's. The gap is not mainly Social Security. In 2022, Social Security paid $3,849 per Owsley resident, about the same as the $3,969 for Kentucky. Supplemental Security Income, which goes to low-income people who are disabled, blind or 65 and older, paid $1,379 per resident, compared with $262 statewide, and Medicaid paid $14,334 per resident, compared with $3,378 (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles). The chart below shows the share each year from 1969 to 2025.",
+            "spans": [
+              {
+                "start": 280,
+                "end": 338,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 914,
+                "end": 994,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Government payments grew from a third of Owsley's income to nearly two thirds",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart of payments to people as a share of personal income, 1969 to 2025. Owsley County: 34% in 1969, 48% in 1990, 50% in 2004, 59% in 2014 and 64% in 2025. Kentucky: 10% in 1969 and 27% in 2025. United States: 8% in 1969 and 19% in 2025. Dotted lines mark 2004, when the tobacco quota ended, and 2014, when Medicaid expanded.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Almost all of these payments come from government. Medicare and Medicaid are mostly paid to doctors, hospitals and nursing homes for residents' care.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 149,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "These payments are not only cash. Much of the money is health care: Medicare and Medicaid pay doctors, clinics, hospitals and nursing homes for care that residents get. The chart also shows that Owsley's share was already 50% before the quota ended. It jumped in 2014, the year Kentucky expanded Medicaid, from 54% to 59%, and again in 2020, from 59% to 65%. In 2020, payments to Owsley residents rose $21.2 million. Medicaid rose $8.2 million. Pandemic aid added most of the rest: stimulus checks and other new payments ($3.2 million), unemployment benefits ($3.0 million) and food aid ($2.1 million) (U.S. Bureau of Economic Analysis). At the start of the pandemic, Congress gave states extra federal money if they kept people enrolled in Medicaid through the end of the public health emergency (KFF).",
+            "spans": [
+              {
+                "start": 603,
+                "end": 635,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 798,
+                "end": 801,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/medicaid/issue-brief/10-things-to-know-about-the-unwinding-of-the-medicaid-continuous-enrollment-provision/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "The quota ends",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "By then the program was shrinking on its own. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. Under the 1938 formulas, quotas were cut to match, and they fell 50% from 1997 to 2002. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion. The money came from assessments on tobacco manufacturers and importers, not from taxpayers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
+            "spans": [
+              {
+                "start": 506,
+                "end": 537,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 722,
+                "end": 747,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ357/html/PLAW-108publ357.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 900,
+                "end": 931,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 933,
+                "end": 973,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "On the farms, the change started before the quota ended. Each year, the national burley quota was set mostly from how much leaf cigarette makers said they planned to buy, plus exports. In early 2000, a federal economist wrote, \"Quotas dropped substantially in 1999 as manufacturers lowered purchase intentions in response to declining cigarette consumption in the U.S. and lower export volume\" (USDA Economic Research Service, Agricultural Outlook, January-February 2000). The national basic quota for burley fell from 704.5 million pounds in 1997 to 247.4 million in 2000, 65% lower (USDA ERS, Tobacco Situation and Outlook Yearbook, December 2001, Table 12). Owsley's burley crop fell from 1.6 million pounds in 1999 to 0.9 million in 2000, and to 205,000 pounds in 2005, the first crop without a quota. Farms that grew tobacco fell from 163 in 2002 to 26 in 2007 and 15 in 2012 (USDA NASS Quick Stats). The county's agriculture council now says Owsley \"was one of the most tobacco dependent counties but now has no Tobacco on record being produced\" (Owsley County Agriculture Development Council, 2025). All farms fell from 260 in 1997 to 84 in 2022 (USDA NASS Quick Stats, Census of Agriculture).",
+            "spans": [
+              {
+                "start": 395,
+                "end": 470,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/agoutlook/jan2000/ao268d.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 585,
+                "end": 658,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://esmis.nal.usda.gov/sites/default/release-files/z603qx40z/jm214s34d/zc77st13d/TBS-yearbook-12-12-2001.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 882,
+                "end": 903,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1053,
+                "end": 1104,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1154,
+                "end": 1198,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In the county's income totals, the change was small, because crop sales were already 3% of personal income in 2000, and under 1% in 2005 (BEA). For the farms, it was most of what they lost: the county's agriculture council says the loss of tobacco accounts for most of the county's loss of farm income (Owsley County Agriculture Development Council, 2025). The buyout payments to farms appear in the federal figures as government payments to farms. Owsley farms received $271,000 to $540,000 a year in government payments from 2005 to 2014, compared with $65,000 in 2004 and $45,000 in 2015 (U.S. Bureau of Economic Analysis; Will Snell, University of Kentucky, 2025).",
+            "spans": [
+              {
+                "start": 138,
+                "end": 141,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 303,
+                "end": 354,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 592,
+                "end": 624,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 626,
+                "end": 666,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The next big change came through a health program.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Medicaid becomes the biggest payer",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "On Jan. 1, 2014, Kentucky expanded Medicaid to nearly all adults with incomes up to 138% of the poverty line, with the federal government paying a higher share of the cost for these adults (KFF State Health Facts; KFF, Status of State Medicaid Expansion Decisions). In Owsley, Medicaid payments for residents' care went from $22.3 million in 2013 to $32.4 million in 2014. That year, for the first time in the federal series, they were larger than all the earnings from work located in the county, $30.1 million. They have been larger every year since. Many residents work outside the county, so this is not everything residents earn. Counting residents' own earnings wherever they work, after payroll taxes for Social Security and Medicare, Medicaid first paid more in 2021: $55.3 million, compared with $51.1 million (U.S. Bureau of Economic Analysis). In 2022, Medicaid paid $56.5 million for residents' care, 30% of all personal income in the county, while work in the county earned $39.8 million (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles). The chart below shows both from 1969 to 2022.",
+            "spans": [
+              {
+                "start": 190,
+                "end": 212,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 214,
+                "end": 263,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 820,
+                "end": 852,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1002,
+                "end": 1082,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Since 2014, Medicaid has paid more than all work located in Owsley earns",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart, Owsley County, in dollars of each year. Earnings from all work located in the county: $12.8 million in 1990, $30.1 million in 2014 and $39.8 million in 2022. Medicaid payments for residents' care: $4.4 million in 1990, $32.4 million in 2014 and $56.5 million in 2022. A dotted line marks 2014, when Medicaid expanded.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Dollars are not adjusted for inflation. Earnings include wages, benefits and business owners' income from work located in the county, wherever the worker lives.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 160,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Today, 57% of Owsley adults ages 19 to 64 are on Medicaid or other public coverage based on income. In Kentucky the figure is 24%, and in the U.S. 16%. Only 8% of Owsley adults in that age range have no health insurance, about the same as Kentucky (Census Bureau, American Community Survey 2020-2024). The chart below shows those shares, along with the share of adults ages 25 to 54 who have a job.",
+            "spans": [
+              {
+                "start": 249,
+                "end": 299,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.census.gov/programs-surveys/acs",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "More than half of Owsley's working-age adults are on Medicaid",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Survey estimates for a small county. The margin of error is about 8 points for Medicaid and 11 points for having a job.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 119,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Kentucky tried a work rule first",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Medicaid has its own rules, and Kentucky has already tried to change them once. In January 2018, Kentucky became the first state to win federal approval for a plan that tied Medicaid to work (PBS NewsHour, Associated Press, Nov. 21, 2018). The plan, Kentucky HEALTH, also included monthly premiums and coverage lockouts. State officials predicted it would save more than $2 billion over five years, and estimated that at least 95,000 people would lose coverage, either by not following the rules or by earning too much to qualify (PBS NewsHour, Associated Press, Nov. 21, 2018). On June 29, 2018, a federal court found the approval unlawful. It ruled that federal officials had not considered how many people would lose coverage, even though the state had estimated 95,000, and sent the plan back to them (KFF, July 2, 2018).",
+            "spans": [
+              {
+                "start": 192,
+                "end": 237,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.pbs.org/newshour/health/trump-administration-approves-kentuckys-medicaid-work-requirement-waiver",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 531,
+                "end": 576,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.pbs.org/newshour/health/trump-administration-approves-kentuckys-medicaid-work-requirement-waiver",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 806,
+                "end": 823,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/medicaid/issue-brief/explaining-stewart-v-azar-implications-of-the-courts-decision-on-kentuckys-medicaid-waiver/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Federal officials approved it again in November 2018. That version would have required adults ages 19 to 64, with some exceptions, to complete at least 80 hours a month of \"community engagement,\" such as a job, a job search, school or volunteering (PBS NewsHour, Associated Press, Nov. 21, 2018). Federal courts blocked it again, and federal officials appealed. In December 2019, a newly elected governor ended the requirement in his first weeks in office, before it took effect, which also ended the court case (American Hospital Association, Dec. 17, 2019).",
+            "spans": [
+              {
+                "start": 249,
+                "end": 294,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.pbs.org/newshour/health/trump-administration-approves-kentuckys-medicaid-work-requirement-waiver",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 513,
+                "end": 557,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.aha.org/news/headline/2019-12-17-kentucky-drops-medicaid-work-requirement",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "What changes in 2027",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work starting Jan. 1, 2027. The date is set in the law, which gives states the option to start sooner and lets federal officials give a state until the end of 2028 if it is making a good-faith effort. The Congressional Budget Office estimated the work rule would cut federal Medicaid spending by $326 billion over 10 years, the largest savings in the law (KFF, 2025). In Kentucky, it applies to adults ages 19 to 64 who qualify for Medicaid based only on their income. They must show at least 80 hours a month of work or community engagement, unless they are exempt. People who apply must show it for the month before they apply. Current members must show it for at least three of the six months before they renew. Starting the same day, these adults will also renew their coverage every six months instead of once a year (Kentucky Health Benefit Exchange).",
+            "spans": [
+              {
+                "start": 439,
+                "end": 448,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 906,
+                "end": 938,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In Owsley, 57% of adults ages 25 to 54 had a job in 2020-2024, compared with 76% in Kentucky (Census Bureau, American Community Survey 2020-2024). Kentucky's exemptions include people who receive disability benefits from Social Security or SSI, people who are medically frail, and parents or caregivers of a child 13 or younger or of a person with a disability. The state also lists a short-term exception for people who live in an area with very high unemployment (Kentucky Health Benefit Exchange). We do not know how many adults here without a job would qualify for an exemption.",
+            "spans": [
+              {
+                "start": 94,
+                "end": 144,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.census.gov/programs-surveys/acs",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 466,
+                "end": 498,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year (KFF, 2019). A Harvard study found that more than 95% of the people the rule targeted appeared to meet it or qualify for an exemption, and found no significant change in employment. The authors wrote that lack of awareness and confusion about reporting were common and may explain why thousands lost coverage anyway (Sommers et al., New England Journal of Medicine, 2019).",
+            "spans": [
+              {
+                "start": 147,
+                "end": 156,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 463,
+                "end": 516,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nejm.org/doi/full/10.1056/NEJMsr1901772",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "For most of a century, a federal rule set what Owsley's farms could grow. Today, the largest single source of money for residents' care is Medicaid, and its rules change on Jan. 1, 2027.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "divider_dots",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {}
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "How we built this",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "list-item",
+            "text": "The area. Owsley County, Kentucky: its two 2020 census tracts, 21189930100 and 21189930200, which make up the whole county.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 9,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "The table at the top. Rates are computed from counts summed across the two tracts. Because the two tracts make up the whole county, median household income is the Census Bureau's published figure for the county. Health measures are CDC PLACES 2024 model estimates for adults, weighted by population, and the U.S. values come from the same 2024 release. The 2025 release left Kentucky out, so these are not directly comparable with other posts in the series. Life expectancy is from the U.S. Small-Area Life Expectancy Estimates Project, 2010-2015.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 21,
+                "type": "strong"
+              },
+              {
+                "start": 232,
+                "end": 242,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/places/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 486,
+                "end": 535,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Population. County counts from 1900 to 1990 are from the Census Bureau's county file, as copied by NBER, and 2000 to 2020 from the Census API.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 11,
+                "type": "strong"
+              },
+              {
+                "start": 57,
+                "end": 103,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Income by source. U.S. Bureau of Economic Analysis county tables: CAINC30 (personal income, personal current transfer receipts and earnings by place of work, 1969-2025), CAINC35 (Medicaid, listed as public assistance medical care benefits, 1969-2022) and CAINC45 (crop sales, 1969-2022). Shares are of personal income, which counts everyone who lives in the county. Earnings by place of work count work located in the county, wherever the worker lives. Dollars are in dollars of each year, not adjusted for inflation. Transfer receipts also include small payments from nonprofits and businesses; in 2022, 98% came from government.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 17,
+                "type": "strong"
+              },
+              {
+                "start": 18,
+                "end": 50,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Tobacco and farms. USDA NASS Quick Stats. Pounds of burley tobacco are NASS county survey estimates, 1972-2014, the years Quick Stats has for Owsley. Farms and farms that grew tobacco are from the Census of Agriculture, 1997-2022.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 18,
+                "type": "strong"
+              },
+              {
+                "start": 19,
+                "end": 40,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Coverage and work. Census Bureau, American Community Survey 2020-2024, tables C27007 (Medicaid or other public coverage based on income), B27010 (no health insurance) and B23001 (employment by age). With about 4,000 people, survey estimates carry wide margins of error.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 18,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    }
+  ],
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Owsley County Grew Tobacco Under a Federal Quota. Now Medicaid Pays More Than All Its Work Earns.\",\n  \"description\": \"\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-owsley-county\"\n  }\n}"
+}
