@@ -299,6 +299,19 @@ check("beds per 1,000 65+ VA", cj("Virginia", 2026, "cms_certified_beds_per_1000
 check("occupancy", cj(MHc, 2026, "cms_occupancy_pct"), 70, "About 70% of the beds here were filled, compared with 87% statewide")
 check("occupancy VA", cj("Virginia", 2026, "cms_occupancy_pct"), 87, "About 70% of the beds here were filled, compared with 87% statewide")
 
+# ---------- heyday employers (2026-12-10): fact present in the saved source text and in the post ----------
+SRC = A / "sourced/martinsville_context"
+def srcfact(item, fname, src_text, post_text):
+    t = re.sub(r"\s+", " ", (SRC / fname).read_text())
+    ok = src_text in t and post_text in POST
+    rows.append(dict(item=item, computed=1.0 if src_text in t else 0.0, shown=1, text=post_text, in_post=post_text in POST, ok=ok))
+srcfact("American plant 1906-2010", "CardinalNews_2025-09-29_AmericanOfMartinsville_Plant10.txt", "The plant opened in 1906 and closed in 2010", "opened in 1906 and closed in 2010")
+srcfact("Marshall Field mill 1916", "EdWeek_2002-11-13_ASmallWorld_HenryCounty.txt", "Marshall Field, who in 1916 started to build a mill on a rough stretch of land along the Smith River", "In 1916, Marshall Field started building a mill on the Smith River")
+srcfact("Fieldcrest towels", "EdWeek_2002-11-13_ASmallWorld_HenryCounty.txt", "would later become Fieldcrest Cannon, began churning out towels", "It made towels and later became Fieldcrest Cannon")
+srcfact("Tultex 1937", "RoanokeTimes_1996-02-04_TultexTale.txt", "founded in 1937", "sweatshirt maker founded in 1937")
+srcfact("Bassett 3,500 at 10 plants 1974", "MHCHistoricalSociety_LookingBack_Oct28.txt", "50 years ago – 1974 Bassett Furniture Industries employed 3,500 at 10 manufacturing plants in Martinsville and Henry County", "In 1974, it employed 3,500 people at 10 plants in Martinsville and Henry County")
+srcfact("DuPont 4,600 largest", "RoanokeTimes_1996-06-27_DuPontPlantInDanger.txt", "largest work force ever at the plant totaled 4,600 people about 20 years ago", "the plant employed 4,600 people")
+
 # ---------- coverage: numbers in the body that no check covers ----------
 body = POST.split("::: blurb")[1].split(":::", 1)[1]
 body = re.sub(r"\]\([^)]*\)", "]", body)  # drop link URLs

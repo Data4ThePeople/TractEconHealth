@@ -299,11 +299,66 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Pannill Knitting Company started in Martinsville in 1925. Bassett Knitting Corporation, later Bassett-Walker, started in 1936 in Bassett, a town in Henry County (Stokes, Virginia Tech dissertation, 2015). In 1987, Martinsville was labeled \"the sweatshirt capital of the world.\" L. Dudley Walker, a retired president and chairman of Bassett-Walker, was quoted as saying: \"We [Pannill Knitting Co. and Bassett-Walker, Inc.] made 80 to 85 percent of the sweatshirts made in the world\" (same source).",
+            "text": "The area did not depend on one company. Knitting mills, a towel mill, a nylon plant and furniture factories all grew up in and around Martinsville. Among them:",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "American of Martinsville. A furniture plant on Lester Street that opened in 1906 and closed in 2010 (Cardinal News, 2025).",
             "spans": [
               {
-                "start": 162,
-                "end": 202,
+                "start": 0,
+                "end": 25,
+                "type": "strong"
+              },
+              {
+                "start": 101,
+                "end": 120,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://cardinalnews.org/2025/09/29/million-dollar-grant-will-help-breathe-new-life-into-historic-martinsville-furniture-plant/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Fieldcrest. In 1916, Marshall Field started building a mill on the Smith River outside Martinsville. It made towels and later became Fieldcrest Cannon (Education Week, 2002).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 11,
+                "type": "strong"
+              },
+              {
+                "start": 152,
+                "end": 172,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.edweek.org/leadership/a-small-world/2002/11",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Pannill Knitting. A knitting company that started in Martinsville in 1925 (Stokes, Virginia Tech dissertation, 2015).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 17,
+                "type": "strong"
+              },
+              {
+                "start": 75,
+                "end": 115,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -315,12 +370,51 @@
             "direction": "ltr"
           },
           {
-            "type": "paragraph",
-            "text": "DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city. The plant started making nylon in 1941 (U.S. Environmental Protection Agency, statement of basis). At its largest, around the mid-1970s, the plant employed 4,600 people, according to its manager (Roanoke Times, June 27, 1996). Furniture makers, including Bassett, Hooker and Stanley, ran plants in and around Martinsville, Bassett and Stanleytown (Federal Register, 2001; 2002; 2010). As the factories grew, so did the area: Martinsville and Henry County together went from 19,265 people in 1900 to 75,803 in 1980 (Census Bureau county counts, via NBER).",
+            "type": "list-item",
+            "text": "Bassett-Walker. Started in 1936 as Bassett Knitting Corporation in Bassett, a town in Henry County (same source).",
             "spans": [
               {
-                "start": 142,
-                "end": 198,
+                "start": 0,
+                "end": 15,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Tultex. A Martinsville sweatshirt maker founded in 1937 (Roanoke Times, Feb. 4, 1996).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 7,
+                "type": "strong"
+              },
+              {
+                "start": 57,
+                "end": 84,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9602/960204/02020045.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "DuPont. Made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city, starting in 1941 (U.S. Environmental Protection Agency, statement of basis). At its largest, around the mid-1970s, the plant employed 4,600 people, according to its manager (Roanoke Times, June 27, 1996).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 7,
+                "type": "strong"
+              },
+              {
+                "start": 121,
+                "end": 177,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -329,28 +423,52 @@
                 }
               },
               {
-                "start": 298,
-                "end": 326,
+                "start": 277,
+                "end": 305,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9606/960627/06270044.htm",
                   "target": "_blank"
                 }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Bassett Furniture. In 1974, it employed 3,500 people at 10 plants in Martinsville and Henry County (Martinsville-Henry County Historical Society).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 18,
+                "type": "strong"
               },
               {
-                "start": 450,
-                "end": 472,
+                "start": 100,
+                "end": 144,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://www.federalregister.gov/documents/2001/06/27/01-16072/notice-of-determinations-regarding-eligibility-to-apply-for-worker-adjustment-assistance-and-nafta",
+                  "url": "https://www.mhchistoricalsociety.org/looking-back/t7ku9zar36gm34m9myueqy9znjn0l7-yhydl",
                   "target": "_blank"
                 }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Hooker and Stanley. Furniture makers with plants in Martinsville and Stanleytown (Federal Register, 2002; 2010).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 19,
+                "type": "strong"
               },
               {
-                "start": 474,
-                "end": 478,
+                "start": 82,
+                "end": 104,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -359,18 +477,35 @@
                 }
               },
               {
-                "start": 480,
-                "end": 484,
+                "start": 106,
+                "end": 110,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.federalregister.gov/documents/2010/05/28/2010-12889/stanley-furniture-company-inc-including-on-site-leased-workers-from-ameristaff-employment-and",
                   "target": "_blank"
                 }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In 1987, Martinsville was labeled \"the sweatshirt capital of the world.\" L. Dudley Walker, a retired president and chairman of Bassett-Walker, was quoted as saying: \"We [Pannill Knitting Co. and Bassett-Walker, Inc.] made 80 to 85 percent of the sweatshirts made in the world\" (Stokes, 2015). As the factories grew, so did the area: Martinsville and Henry County together went from 19,265 people in 1900 to 75,803 in 1980 (Census Bureau county counts, via NBER).",
+            "spans": [
+              {
+                "start": 278,
+                "end": 290,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/edf4fb36-f679-49a2-bc19-12cf3488eba4/content",
+                  "target": "_blank"
+                }
               },
               {
-                "start": 617,
-                "end": 654,
+                "start": 423,
+                "end": 460,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
