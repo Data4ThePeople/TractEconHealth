@@ -222,3 +222,25 @@ out(fig, "06-medicaid", [("2020-2024", round(MD.loc[k, "pct_19_64"], 1), l) for 
     source="Census Bureau, American Community Survey 2020-2024, table C27007", data_through="2024",
     alt=f"Bar chart of the share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024. Tract 1.02 {v[0]:.0f}%. Both Butte tracts together "
         f"{v[1]:.0f}%. Silver Bow County {v[2]:.0f}%. Montana {v[3]:.0f}%. U.S. {v[4]:.0f}%.")
+
+# ---------- 07 timeline: mines close, cleanup ----------
+EV = [(1955, "Berkeley Pit opens", 0), (1975, "Underground mining ends", 0), (1980, "Anaconda smelter closes", 0),
+      (1982, "Pumps shut off; pit begins to fill", 0), (1983, "Last company mine stops", 0), (1983, "Silver Bow Creek put on Superfund list", 1),
+      (1987, "Butte area added to\nSuperfund site", 1), (1988, "Yard and attic cleanup begins", 1),
+      (2019, "3,495 homes checked; 795 attics,\n484 yards cleaned", 1), (2026, "Stricter lead level adds\nmore than 7,000 properties", 1)]
+fig, ax = d4.figure(1600, 1300); ax.set_axis_off()
+n = len(EV); ax.plot([0.16, 0.16], [0, n - 1], color=d4.GRID, lw=3)
+for i, (y, t, k) in enumerate(EV):
+    yy = n - 1 - i; c = d4.SERIES[1] if k == 0 else d4.ACCENT; tc = d4.SERIES_TEXT[1] if k == 0 else d4.SERIES_TEXT[0]
+    ax.text(0.12, yy, str(y), ha="right", va="center", fontsize=d4.LABEL_PT, fontweight="bold", color=d4.TEXT)
+    ax.plot([0.16], [yy], marker="o", ms=12, color=c, mec="white")
+    ax.text(0.20, yy, t.replace("\n", " "), ha="left", va="center", fontsize=d4.LABEL_PT, color=tc)
+ax.text(0.20, n - 0.1, "Orange: mines and smelter close.  Blue: Superfund cleanup.", fontsize=d4.NOTE_PT, color=d4.TEXT_MUTED, va="bottom")
+ax.set_xlim(0, 1); ax.set_ylim(-0.6, n + 0.4)
+out(fig, "07-timeline", [(y, 1, t.replace("\n", " ")) for y, t, k in EV], title="From open pit to cleanup, 1955 to 2026",
+    caption="Mine and smelter closings (orange, above the line) and Superfund cleanup steps (blue, below).",
+    source="Montana Bureau of Mines and Geology; EPA; BPSOU", width="column",
+    alt="Timeline from 1955 to 2026. First, mine closings: Berkeley Pit opens 1955, underground mining ends 1975, Anaconda smelter "
+        "closes 1980, pumps shut off and the pit begins to fill 1982, last company mine stops 1983. Then cleanup: Silver Bow Creek goes on "
+        "the Superfund list 1983, Butte area added 1987, yard and attic cleanup begins 1988, 3,495 homes checked and 795 attics and 484 yards "
+        "cleaned by 2019, and a stricter lead level adds more than 7,000 properties in 2026.")

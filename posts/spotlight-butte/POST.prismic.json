@@ -1,0 +1,1644 @@
+{
+  "page_title": "Uptown Butte: [title for Eric]",
+  "page_subtitle": "How a Montana copper town lost its mines, gained a toxic lake, and is still cleaning lead out of its homes.",
+  "published_date": "2026-12-11",
+  "updated_date": "2026-12-11",
+  "meta_title": "[set in 2e]",
+  "meta_description": "[set in 2e]",
+  "meta_keywords": "[set in 2e]",
+  "make_this_main_post": false,
+  "slices": [
+    {
+      "slice_type": "highlited_page_blurb",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "title": "Stories of a Forgotten American Community",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "[Shared series blurb, same as the other posts.]",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Here is how Uptown and South Central Butte compare with the country today.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Uptown and South Central Butte by the numbers",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Table comparing two Butte census tracts with the U.S. Median household income $34,300 vs. $80,700. Poverty 29% vs. 12%. Unemployment 4% vs. 5%. SNAP 32% vs. 12%. Vacant homes 20% vs. 10%. Life expectancy 70.4 vs. 78.7 years. Fair or poor health 29% vs. 20%. Diabetes 13% vs. 12%. High blood pressure 35% vs. 34%. Frequent mental distress 23% vs. 17%.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Life expectancy is a 2010-2015 tract estimate.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 132,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "drop_cap",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "drop_cap_text": [
+          {
+            "type": "paragraph",
+            "text": "Butte sits high in the mountains of southwest Montana. This story covers two census tracts: Uptown Butte, the old business district on the hill, and the blocks south of it. About 4,800 people live there. Median household income is about $34,300, 43% of the U.S. figure. In the western of the two tracts, 40% of people live in poverty.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "For most of the 1900s, Butte mined copper, and one company, Anaconda, came to own most of the mines. This post follows what happened as the company dug an open pit next to Uptown, lost its foreign mines, and then shut down. When the pumps stopped in 1982, the pit began to fill with acid water. The cleanup of the town's yards and attics is still going on.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "As usual, each step below has a link to its source.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The map below shows where the two tracts sit.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Uptown and South Central Butte, next to the Berkeley Pit",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Map of Butte, Montana. Two census tracts shaded blue cover Uptown Butte and the neighborhoods south of it. An orange dot just east of the shaded area marks the Berkeley Pit. Interstates 15 and 90 run along the south edge. A small inset map of Montana marks Butte in the southwest part of the state.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "The orange dot marks the pit's location; it is not drawn to scale.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 66,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "A city built on copper",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Copper production and Butte's population both peaked during World War I (National Park Service, Butte-Anaconda Historic District nomination, page 18). The city counted 41,611 people in 1920, more than in any census from 1870 to 1950 (Census Bureau, 1950 Census of Population, Montana, page 26-7). Silver Bow County, which holds Butte, grew from 47,635 people in 1900 to 60,313 in 1920 (NBER copy of Census Bureau county counts).",
+            "spans": [
+              {
+                "start": 73,
+                "end": 148,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://npgallery.nps.gov/pdfhost/docs/nrhp/text/66000438.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 234,
+                "end": 294,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www2.census.gov/library/publications/decennial/1950/population-volume-1/vol-01-29.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 386,
+                "end": 426,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nber.org/research/data/census-us-decennial-county-population-data-1900-1990",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The work was dangerous. On June 8, 1917, the Granite Mountain-Speculator Mine fire killed an estimated 168 miners (Montana Historical Society). Within days, miners across the city walked off the job (University of Montana, Mansfield Library archives).",
+            "spans": [
+              {
+                "start": 115,
+                "end": 141,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mths.mt.gov/education/StoriesOfTheLand/Part3/Chapter16/HistoricalDocCh163",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 200,
+                "end": 249,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://archiveswest.orbiscascade.org/ark:80444/xv75881",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "On July 1, 1955, the company began mining copper from an open pit, the Berkeley Pit, at the east edge of Uptown (Duaime and Smith, Montana Bureau of Mines and Geology, 2018, plate 1). The pit mined the upper part of Butte's ore body until 1982 (Gammons and Duaime, Montana Bureau of Mines and Geology, 2020). To make room for it, Anaconda bought and tore down \"thousands of houses and hundreds of commercial buildings\" in the neighborhoods of Meaderville, East Butte, Finntown and McQueen (Verdigris Project, Life Underground, episode 5).",
+            "spans": [
+              {
+                "start": 113,
+                "end": 181,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 245,
+                "end": 306,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 490,
+                "end": 536,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.verdigrisproject.org/life-underground-blog/life-underground-episode-5-get-off-the-hill",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The chart below shows the county's population over time.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Silver Bow County has 42% fewer people than in 1920",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart of Silver Bow County population at each census. It rose from 47,635 in 1900 to a peak of 60,313 in 1920, then fell almost every decade to 33,941 in 1990. It has stayed near 34,000 to 35,000 since, at 35,133 in 2020, 42% below the 1920 peak.",
+          "copyright": null
+        },
+        "source_text": []
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "The company loses its mines",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "In 1971, Chile took over American-owned copper mines, \"causing a financial crisis\" for Anaconda (Montana Historical Society). Underground mining in Butte ended in 1975 (Gammons and Duaime, 2020). In 1977, the oil company Atlantic Richfield (ARCO) bought Anaconda (Montana Historical Society). On Sept. 29, 1980, ARCO closed the company's smelter in Anaconda, 25 miles west (KXLF; EPA, Anaconda Co. Smelter site). It employed nearly 1,000 people (High Country News, Nov. 14, 1980). On April 22, 1982, the pumps that kept water out of the mines were turned off, and mining at the Berkeley Pit ended that May. The company's last Butte mine, the Continental Pit, stopped on June 30, 1983 (Duaime and Smith, 2018, plate 1). That February, Butte-Silver Bow's chief executive told a state Senate committee that about 700 jobs would be affected that day and about 1,500 would be lost in all (Montana Senate Taxation Committee minutes, Feb. 18, 1983).",
+            "spans": [
+              {
+                "start": 97,
+                "end": 123,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mths.mt.gov/education/StoriesOfTheLand/Part2/Chapter10/Ch10Educators/ACCompany",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 169,
+                "end": 193,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 264,
+                "end": 290,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mths.mt.gov/education/StoriesOfTheLand/Part2/Chapter10/Ch10Educators/ACCompany",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 374,
+                "end": 378,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kxlf.com/news/local-news/anacondas-famed-smelter-stack-closed-45-years-ago",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 380,
+                "end": 410,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0800403",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 446,
+                "end": 478,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.hcn.org/issues/12-22/anaconda-the-smelter-shuts-down-and-so-does-the-town/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 685,
+                "end": 716,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 884,
+                "end": 940,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://courts.mt.gov/external/leg/1983/senate/02-18-stax.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Why check: the national driver, why U.S. copper moved away from Butte's mines, needs a named source.]",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The chart below shows mining jobs in the county from 1969, the first year the data cover.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Mining jobs fell 94% from 1974 to 1984",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of 3,563 in 1974, then falling to 1,314 in 1980, 985 in 1982 and 201 in 1984. The count recovered to about 500 to 600 in the late 1980s and 1990s and was 586 in 2022. Some years are missing because the government withheld them.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Jobs located in the county, including the self-employed. Industry codes changed in 2001, so the two parts of the line are not exactly the same measure.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 151,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Mining came back on a smaller scale. Montana Resources reopened mining at the Continental Pit in July 1986 (Duaime and Smith, 2018, plate 1), and stopped from July 2000 to November 2003 (Gammons and Duaime, 2020).",
+            "spans": [
+              {
+                "start": 108,
+                "end": 139,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 187,
+                "end": 211,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "A toxic lake next to town",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Once the pumps stopped, groundwater flooded the old mines and began filling the pit with acid water (EPA, March 25, 2002). EPA added Silver Bow Creek to its Superfund list in 1983, and added the Butte area to the site in 1987 (EPA, site milestones). In November 1995, 342 snow geese were found dead in the pit (High Country News, Dec. 11, 1995).",
+            "spans": [
+              {
+                "start": 101,
+                "end": 120,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/746732fc9e0255f185256b88005adc40.html",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 227,
+                "end": 247,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.epa.gov/butte/site-milestones",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 311,
+                "end": 343,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.hcn.org/issues/49/1520",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cleanup in Butte started in 1988. By August 2019, the county's Residential Metals Abatement Program had checked 3,495 homes and cleaned 795 attics, 484 yards and 150 homes with lead paint (BPSOU, history). Among Butte children who were tested, the share with elevated blood lead (above 5 micrograms per deciliter) fell from 33% in 2003 to 5% in 2017. That was still above the national average, and rates stayed higher in Uptown than in the Flats, the lower part of town to the south. The most common remaining risk was living in an older home with lead paint (Second Butte RMAP Medical Monitoring Study, March 2020). Atlantic Richfield paid for the study, and a working group that included EPA and the county health department oversaw it. The report says many results were not confirmed by a second test, so the rates are not precise.",
+            "spans": [
+              {
+                "start": 189,
+                "end": 203,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://bpsou.com/history/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 560,
+                "end": 614,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://semspub.epa.gov/work/08/100008059.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "On Sept. 21, 2026, EPA cut the lead level that triggers a yard cleanup from 1,200 to 456 parts per million. That adds more than 7,000 properties and about 15 years of work (EPA, news release).",
+            "spans": [
+              {
+                "start": 173,
+                "end": 190,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.epa.gov/newsreleases/epa-announces-record-decision-amendment-implement-stricter-lead-cleanup-level-and",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The timeline below puts the mine closings and the cleanup together. The 2019 cleanup counts come from the Butte Priority Soils cleanup's history page.",
+            "spans": [
+              {
+                "start": 137,
+                "end": 149,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://bpsou.com/history/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "From open pit to cleanup, 1955 to 2026",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Timeline from 1955 to 2026. First, mine closings: Berkeley Pit opens 1955, underground mining ends 1975, Anaconda smelter closes 1980, pumps shut off and the pit begins to fill 1982, last company mine stops 1983. Then cleanup: Silver Bow Creek goes on the Superfund list 1983, Butte area added 1987, yard and attic cleanup begins 1988, 3,495 homes checked and 795 attics and 484 yards cleaned by 2019, and a stricter lead level adds more than 7,000 properties in 2026.",
+          "copyright": null
+        },
+        "source_text": []
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Poverty that has not moved",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "The chart below shows the share of people in poverty in the two tracts, which together match the old tract 1, since 1990.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "About one in three people here has been poor since 1990",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart of the poverty rate, 1990 to 2020-2024. The Butte tracts were at 34% in 1990, 34% in 2000, 32% in 2008-2012 and 29% in 2020-2024. Silver Bow County stayed between 15% and 17%, and the U.S. between 12% and 15%. Tract 1.02 alone was at 40% in 2020-2024.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Tract 1.02 is the western of the two tracts.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 44,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Tract 1.02 also has 359 households using federal housing vouchers, 37% of its rented homes and the most of any tract in the county (HUD, Housing Choice Vouchers by Tract). The county has no public housing projects in HUD's current data.",
+            "spans": [
+              {
+                "start": 132,
+                "end": 169,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Housing_Choice_Vouchers_by_Tract/FeatureServer/0",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Health",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Old tract 1 had the shortest lives in Silver Bow County in 2010-2015, as the chart below shows.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Old tract 1 had the shortest lives in the county",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart of life expectancy at birth, 2010-2015, for Silver Bow County's eight census tracts. Tract 1, the area in this story, is lowest at 70.4 years. The other seven range from 74.7 to 79.2 years.",
+          "copyright": null
+        },
+        "source_text": []
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "For the whole county, the death rate in 2020-2024, adjusted for age, was 1,023 per 100,000 people. That is higher than in 70% of U.S. counties and the eighth highest of Montana's 56 counties (CDC WONDER; Census Bureau population estimates).",
+            "spans": [
+              {
+                "start": 192,
+                "end": 202,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://wonder.cdc.gov/mcd-icd10-provisional.html",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 204,
+                "end": 238,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.census.gov/programs-surveys/popest.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In tract 1.02, 28% of adults smoke and 14% have COPD, a lung disease. In the typical U.S. tract, 13% smoke and 6.5% have COPD. With a toxic lake next door, it is natural to ask whether the mining legacy shows up in these numbers. The chart below compares tract 1.02 with the 300 U.S. tracts that have about the same smoking rate and the same share of people with low incomes.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Tract 1.02 matches tracts with the same smoking and income",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "CDC PLACES estimates come from a model that uses smoking, age and other inputs. This comparison can show whether tract 1.02 stands out from places like it. It cannot show what causes any person's illness.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 204,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Tract 1.02 is no sicker than other places with the same smoking and income. These data cannot rule out harm from mine waste, but they do not show any beyond what poverty and smoking would predict.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Who pays for care",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Montana expanded Medicaid to adults with incomes up to about 138% of the poverty line under the 2015 HELP Act (Montana DPHHS). [Lead: coverage started Jan. 1, 2016; confirm on a state or CMS page.] The chart below shows the share of working-age adults with Medicaid.",
+            "spans": [
+              {
+                "start": 111,
+                "end": 124,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://dphhs.mt.gov/HELPPlan/Policymakers",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "About 42% of working-age adults here have Medicaid",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart of the share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024. Tract 1.02 53%. Both Butte tracts together 42%. Silver Bow County 22%. Montana 17%. U.S. 16%.",
+          "copyright": null
+        },
+        "source_text": []
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "A federal law signed July 4, 2025, requires states to tie Medicaid expansion coverage to work (Public Law 119-21). Montana started early. Its rule took effect July 1, 2026 (Montana DPHHS, June 30, 2026). Most expansion members ages 19 to 64 must spend at least 80 hours a month working or in other approved activities, unless they are excluded, for example because they are pregnant, medically frail or caring for a child under 14. People were not dropped for missing the rule from July through September 2026; that could start in October. Beginning in January 2027, most people must renew their coverage every six months (Montana DPHHS, frequently asked questions). In the two tracts, 42% of adults ages 19 to 64 have Medicaid or other public coverage based on income. Not all of them are in the expansion group, so that is the most the rule could reach here.",
+            "spans": [
+              {
+                "start": 95,
+                "end": 112,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 173,
+                "end": 201,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://dphhs.mt.gov/News/2026/June/MT-Medicaid-Community-Engagement-July-1",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 623,
+                "end": 664,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://dphhs.mt.gov/medicaidchanges/faqs",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "[Eric's section]",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "[Eric writes this section.]",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "divider_dots",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {}
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "How we built this",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "list-item",
+            "text": "The neighborhood. The story covers two 2020 census tracts in Butte-Silver Bow, Montana: 30093000101 and 30093000102. Together they make up 2010 tract 1, and they match 1990 tract 1 closely (the NHGIS crosswalk sends 94.9% of its people there). Tract 1.02 is in the bottom 20% of U.S. tracts on both median household income and our health index. Tract 1.01 is better off; we add it so the place can be followed from 1990.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 17,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Group quarters. In the 2020 census, tract 1.02 had 100 people in a correctional facility, the Butte Prerelease Center, which has since moved out of the tracts, and 186 in other group housing. They are included in population counts. People in correctional facilities are not counted in poverty rates.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 15,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "The table at the top. Rates are computed from counts summed across the two tracts. Median household income is estimated from income ranges, the Census Bureau's method for combined areas. Health measures are CDC PLACES 2025 model estimates for adults, weighted by each tract's adult population. Life expectancy is the 2010-2015 estimate for 2010 tract 1 from USALEEP.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 21,
+                "type": "strong"
+              },
+              {
+                "start": 207,
+                "end": 217,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/places/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 358,
+                "end": 365,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Population. County counts are from the census, 1900-1990 (NBER copy of the Census Bureau file) and 2000-2020 (Census API).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 11,
+                "type": "strong"
+              },
+              {
+                "start": 58,
+                "end": 93,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 110,
+                "end": 120,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2020/dec/pl",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Mining jobs. Jobs located in Silver Bow County, including the self-employed, from the Bureau of Economic Analysis tables CAEMP25S (1969-2000, SIC industry codes) and CAEMP25N (2001-2022, NAICS codes). BEA withholds the count in some years to protect company data. The 94% drop compares 1974 and 1984, both SIC years.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 12,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Poverty. 1990 and 2000 tract and county figures are from the census, through NHGIS (IPUMS); the 1990 tract is fitted to 2010 tract lines. 2008-2012 and 2020-2024 figures are from the Census Bureau's American Community Survey, table B17001.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 8,
+                "type": "strong"
+              },
+              {
+                "start": 77,
+                "end": 90,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nhgis.org/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 199,
+                "end": 224,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.census.gov/programs-surveys/acs",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Similar tracts. We picked every U.S. tract whose adult smoking rate in CDC PLACES 2025 is within 2 points of tract 1.02's (27.8%) and whose share of people at or above twice the poverty line is within 5 points of tract 1.02's. That gave 300 tracts. The chart shows their median for each measure.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 15,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Death rate. Deaths by county and age group for 2020-2024 from CDC WONDER provisional mortality, divided by Census Bureau population estimates by age (vintage 2024) and adjusted to the 2000 U.S. standard population. Where CDC hides small counts, we filled them using national rates for that age group. Ranks are our own count of 3,131 U.S. counties.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 11,
+                "type": "strong"
+              },
+              {
+                "start": 62,
+                "end": 94,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://wonder.cdc.gov/mcd-icd10-provisional.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Medicaid. Census Bureau, American Community Survey 2020-2024, table C27007, people ages 19 to 64 with Medicaid or other means-tested public coverage.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 9,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "What the data cannot show. Tract health figures cannot link any person's illness to lead, arsenic or other mine waste.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 26,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    }
+  ],
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Uptown Butte: [title for Eric]\",\n  \"description\": \"[set in 2e]\",\n  \"datePublished\": \"2026-12-11T07:00:00-04:00\",\n  \"dateModified\": \"2026-12-11T07:00:00-04:00\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"[set in 2e]\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-butte\"\n  }\n}"
+}

@@ -48,9 +48,11 @@ The map below shows where the two tracts sit.
 
 ::: spacer 5px
 
-Silver Bow County, which holds Butte, grew from 47,635 people in 1900 to 60,313 in 1920 ([NBER copy of Census Bureau county counts](https://www.nber.org/research/data/census-us-decennial-county-population-data-1900-1990)). [Sourcing pass: 1917 Speculator fire and strike, and the 1920 city count, once confirmed.]
+Copper production and Butte's population both peaked during World War I ([National Park Service, Butte-Anaconda Historic District nomination, page 18](https://npgallery.nps.gov/pdfhost/docs/nrhp/text/66000438.pdf)). The city counted 41,611 people in 1920, more than in any census from 1870 to 1950 ([Census Bureau, 1950 Census of Population, Montana, page 26-7](https://www2.census.gov/library/publications/decennial/1950/population-volume-1/vol-01-29.pdf)). Silver Bow County, which holds Butte, grew from 47,635 people in 1900 to 60,313 in 1920 ([NBER copy of Census Bureau county counts](https://www.nber.org/research/data/census-us-decennial-county-population-data-1900-1990)).
 
-In July 1955, the company began mining copper from an open pit, the Berkeley Pit, at the east edge of Uptown. The pit mined the upper part of Butte's ore body until 1982 ([Gammons and Duaime, Montana Bureau of Mines and Geology, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)). To make room for it, Anaconda bought and tore down "thousands of houses and hundreds of commercial buildings" in the neighborhoods of Meaderville, East Butte, Finntown and McQueen ([Verdigris Project, Life Underground, episode 5](https://www.verdigrisproject.org/life-underground-blog/life-underground-episode-5-get-off-the-hill)).
+The work was dangerous. On June 8, 1917, the Granite Mountain-Speculator Mine fire killed an estimated 168 miners ([Montana Historical Society](https://mths.mt.gov/education/StoriesOfTheLand/Part3/Chapter16/HistoricalDocCh163)). Within days, miners across the city walked off the job ([University of Montana, Mansfield Library archives](https://archiveswest.orbiscascade.org/ark:80444/xv75881)).
+
+On July 1, 1955, the company began mining copper from an open pit, the Berkeley Pit, at the east edge of Uptown ([Duaime and Smith, Montana Bureau of Mines and Geology, 2018, plate 1](https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133)). The pit mined the upper part of Butte's ore body until 1982 ([Gammons and Duaime, Montana Bureau of Mines and Geology, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)). To make room for it, Anaconda bought and tore down "thousands of houses and hundreds of commercial buildings" in the neighborhoods of Meaderville, East Butte, Finntown and McQueen ([Verdigris Project, Life Underground, episode 5](https://www.verdigrisproject.org/life-underground-blog/life-underground-episode-5-get-off-the-hill)).
 
 The chart below shows the county's population over time.
 
@@ -62,7 +64,7 @@ The chart below shows the county's population over time.
 
 ::: spacer 5px
 
-In 1971, Chile took over American-owned copper mines, "causing a financial crisis" for Anaconda ([Montana Historical Society](https://mths.mt.gov/education/StoriesOfTheLand/Part2/Chapter10/Ch10Educators/ACCompany)). Underground mining in Butte ended in 1975 ([Gammons and Duaime, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)). In 1977, the oil company Atlantic Richfield (ARCO) bought Anaconda ([Montana Historical Society](https://mths.mt.gov/education/StoriesOfTheLand/Part2/Chapter10/Ch10Educators/ACCompany)). The company's smelter in Anaconda, 25 miles west, closed in 1980 ([EPA, Anaconda Co. Smelter site](https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0800403)). On April 22, 1982, the mine pumps were turned off and mining at the Berkeley Pit stopped ([Gammons and Duaime, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)).
+In 1971, Chile took over American-owned copper mines, "causing a financial crisis" for Anaconda ([Montana Historical Society](https://mths.mt.gov/education/StoriesOfTheLand/Part2/Chapter10/Ch10Educators/ACCompany)). Underground mining in Butte ended in 1975 ([Gammons and Duaime, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)). In 1977, the oil company Atlantic Richfield (ARCO) bought Anaconda ([Montana Historical Society](https://mths.mt.gov/education/StoriesOfTheLand/Part2/Chapter10/Ch10Educators/ACCompany)). On Sept. 29, 1980, ARCO closed the company's smelter in Anaconda, 25 miles west ([KXLF](https://www.kxlf.com/news/local-news/anacondas-famed-smelter-stack-closed-45-years-ago); [EPA, Anaconda Co. Smelter site](https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0800403)). It employed nearly 1,000 people ([High Country News, Nov. 14, 1980](https://www.hcn.org/issues/12-22/anaconda-the-smelter-shuts-down-and-so-does-the-town/)). On April 22, 1982, the pumps that kept water out of the mines were turned off, and mining at the Berkeley Pit ended that May. The company's last Butte mine, the Continental Pit, stopped on June 30, 1983 ([Duaime and Smith, 2018, plate 1](https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133)). That February, Butte-Silver Bow's chief executive told a state Senate committee that about 700 jobs would be affected that day and about 1,500 would be lost in all ([Montana Senate Taxation Committee minutes, Feb. 18, 1983](https://courts.mt.gov/external/leg/1983/senate/02-18-stax.pdf)).
 
 [Why check: the national driver, why U.S. copper moved away from Butte's mines, needs a named source.]
 
@@ -73,7 +75,7 @@ The chart below shows mining jobs in the county from 1969, the first year the da
 ![Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of 3,563 in 1974, then falling to 1,314 in 1980, 985 in 1982 and 201 in 1984. The count recovered to about 500 to 600 in the late 1980s and 1990s and was 586 in 2022. Some years are missing because the government withheld them.](images/02-mining-jobs.png)
 *Jobs located in the county, including the self-employed. Industry codes changed in 2001, so the two parts of the line are not exactly the same measure.*
 
-Mining came back on a smaller scale. Montana Resources reopened mining at the nearby Continental Pit in 1986, and stopped from July 2000 to November 2003 ([Gammons and Duaime, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)).
+Mining came back on a smaller scale. Montana Resources reopened mining at the Continental Pit in July 1986 ([Duaime and Smith, 2018, plate 1](https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133)), and stopped from July 2000 to November 2003 ([Gammons and Duaime, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)).
 
 ## A toxic lake next to town
 
@@ -81,11 +83,15 @@ Mining came back on a smaller scale. Montana Resources reopened mining at the ne
 
 Once the pumps stopped, groundwater flooded the old mines and began filling the pit with acid water ([EPA, March 25, 2002](https://www.epa.gov/archive/epapages/newsroom_archive/newsreleases/746732fc9e0255f185256b88005adc40.html)). EPA added Silver Bow Creek to its Superfund list in 1983, and added the Butte area to the site in 1987 ([EPA, site milestones](https://www.epa.gov/butte/site-milestones)). In November 1995, 342 snow geese were found dead in the pit ([High Country News, Dec. 11, 1995](https://www.hcn.org/issues/49/1520)).
 
-Cleanup in Butte started in 1988. By August 2019, the county's Residential Metals Abatement Program had checked 3,495 homes and cleaned 795 attics, 484 yards and 150 homes with lead paint ([BPSOU, history](https://bpsou.com/history/)). The share of Butte children with high blood lead fell more than 80% over about 20 years, but it was still above the national rate, and lead paint in older homes was the main remaining source ([Montana Public Radio, March 2, 2023](https://www.mtpr.org/montana-news/2023-03-02/study-finds-fewer-children-with-elevated-blood-lead-levels-in-butte)).
+Cleanup in Butte started in 1988. By August 2019, the county's Residential Metals Abatement Program had checked 3,495 homes and cleaned 795 attics, 484 yards and 150 homes with lead paint ([BPSOU, history](https://bpsou.com/history/)). Among Butte children who were tested, the share with elevated blood lead (above 5 micrograms per deciliter) fell from 33% in 2003 to 5% in 2017. That was still above the national average, and rates stayed higher in Uptown than in the Flats, the lower part of town to the south. The most common remaining risk was living in an older home with lead paint ([Second Butte RMAP Medical Monitoring Study, March 2020](https://semspub.epa.gov/work/08/100008059.pdf)). Atlantic Richfield paid for the study, and a working group that included EPA and the county health department oversaw it. The report says many results were not confirmed by a second test, so the rates are not precise.
 
 On Sept. 21, 2026, EPA cut the lead level that triggers a yard cleanup from 1,200 to 456 parts per million. That adds more than 7,000 properties and about 15 years of work ([EPA, news release](https://www.epa.gov/newsreleases/epa-announces-record-decision-amendment-implement-stricter-lead-cleanup-level-and)).
 
-[Cleanup timeline chart, once the sourcing pass confirms the counts.]
+The timeline below puts the mine closings and the cleanup together. The 2019 cleanup counts come from the Butte Priority Soils cleanup's [history page](https://bpsou.com/history/).
+
+#### From open pit to cleanup, 1955 to 2026
+
+![Timeline from 1955 to 2026. First, mine closings: Berkeley Pit opens 1955, underground mining ends 1975, Anaconda smelter closes 1980, pumps shut off and the pit begins to fill 1982, last company mine stops 1983. Then cleanup: Silver Bow Creek goes on the Superfund list 1983, Butte area added 1987, yard and attic cleanup begins 1988, 3,495 homes checked and 795 attics and 484 yards cleaned by 2019, and a stricter lead level adds more than 7,000 properties in 2026.](images/07-timeline.png)
 
 ## Poverty that has not moved
 
@@ -97,6 +103,8 @@ The chart below shows the share of people in poverty in the two tracts, which to
 
 ![Line chart of the poverty rate, 1990 to 2020-2024. The Butte tracts were at 34% in 1990, 34% in 2000, 32% in 2008-2012 and 29% in 2020-2024. Silver Bow County stayed between 15% and 17%, and the U.S. between 12% and 15%. Tract 1.02 alone was at 40% in 2020-2024.](images/03-poverty.png)
 *Tract 1.02 is the western of the two tracts.*
+
+Tract 1.02 also has 359 households using federal housing vouchers, 37% of its rented homes and the most of any tract in the county ([HUD, Housing Choice Vouchers by Tract](https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Housing_Choice_Vouchers_by_Tract/FeatureServer/0)). The county has no public housing projects in HUD's current data.
 
 ## Health
 
