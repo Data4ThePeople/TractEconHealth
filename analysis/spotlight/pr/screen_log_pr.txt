@@ -1,0 +1,10 @@
+Puerto Rico tracts in ACS 2020-2024: 981
+after population 500+, group quarters under 50%, income published: 914
+bottom 20% nationally on median household income: 860 of 914 (94%)
+all screened tracts by kind: {'urban': 798, 'rural': 74, 'micro': 42}
+qualifying by kind: {'urban': 744, 'rural': 74, 'micro': 42}
+neighborhoods: 34; with 1,500+ people: 30
+        n  people
+kind             
+micro  10  145573
+rural  20  228269
