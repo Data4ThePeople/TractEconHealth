@@ -6,6 +6,7 @@ needs it. Rebuilt or merged sets:
   U062   Watts rebuilt from 8 tracts (Jordan Downs and Nickerson Gardens tracts left out)
   U062X  the same without tract 2431 (Imperial Courts is about a third of its homes), as a check
   R030   Helena-West Helena and Elaine: the four Phillips County, AR tracts for Helena-West Helena and Elaine (Lee County, Mississippi and 480201, half of 2010 tract 4802, dropped, 2026-12-07)
+  R004   both Owsley County tracts, so the tracts equal the county and match county series (restored 2026-12-10)
   T05    Martinsville and Henry County, VA: screen cluster 768 as is, 4 Martinsville city and 4 Henry County tracts
          (group quarters: nursing homes and the city jail, under 9% of any tract; textile check note research/T05.md, 2026-12-07)
   U027   North St. Louis, plus The Ville (1113) and Carr Square/Pruitt-Igoe (1275), which pass the screen on their own
@@ -30,6 +31,7 @@ cand = pd.read_csv(OUT / "candidates.csv", dtype={"tracts": str}).set_index("can
 sets = {k: v["keep_tracts"] for k, v in deep.items()}
 sets["U062X"] = [t for t in sets["U062"] if t != "06037243100"]
 sets["R030"] = ["05107480300", "05107480400", "05107480500", "05107480600"]
+sets["R004"] = ["21189930100", "21189930200"]
 sets["T05"] = ["51089010100", "51089010800", "51089011000", "51089011200", "51690000100", "51690000200", "51690000300", "51690000400"]
 # redlining candidates: adjacent tracts that pass the screen on their own and hold the places the story is about
 sets["U027"] = sets["U027"] + ["29510111300", "29510127500"]   # The Ville and Homer G. Phillips; Carr Square and the Pruitt-Igoe site

@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import RAW, ROOT, PROC
 
 OUT = ROOT / "analysis" / "spotlight"
-PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014", "T05", "M002"]
+PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014", "T05", "M002", "R004"]
 sets = pd.read_csv(OUT / "final_sets.csv", dtype={"tracts": str}).set_index("cand_id").loc[PICKS]
 km = pd.read_csv(OUT / "key_measures.csv").set_index(["cand_id", "measure"]).value
 a24 = pd.read_parquet(RAW / "acs" / "acs2024_tract_history.parquet")

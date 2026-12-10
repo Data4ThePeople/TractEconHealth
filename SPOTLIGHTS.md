@@ -380,7 +380,7 @@ Replaced Clarksville on 2026-12-09 (Eric). Post: `posts/spotlight-martinsville-h
 
 ### 11. Uptown and South Central Butte, Montana (M002)
 
-Picked 2026-12-10 (Eric) as the last rural spotlight, after Puerto Rico was set aside. Post: `posts/spotlight-butte/`. In Step 1.
+Picked 2026-12-10 (Eric) as the last rural spotlight, after Puerto Rico was set aside, then set aside the same day (Eric: "something feels missing in this story"). Post draft, charts and tie-outs stay in `posts/spotlight-butte/`.
 
 **Tracts:** 30093000101 and 30093000102 (old tract 1), Butte-Silver Bow.
 
@@ -390,6 +390,43 @@ Picked 2026-12-10 (Eric) as the last rural spotlight, after Puerto Rico was set 
 - **Poverty:** about one in three since 1990; tract 1.02 at 40% today.
 - **Health:** tract 1.02 matches U.S. tracts with the same smoking and income.
 - **Coverage:** 42% of adults 19-64 have Medicaid; Montana's work rule began July 1, 2026.
+
+
+### 12. Owsley County, Kentucky (R004)
+
+Back as the last rural spotlight on 2026-12-10 (Eric), replacing Butte, which is set aside. Post: `posts/spotlight-owsley-county/`. Step 1 reopened to rebuild the charts in the site design and run the why check.
+
+**Tracts:**
+- Both of the county's tracts: 21189930100 and 21189930200.
+- Together they are the whole county, so tract and county data describe the same place.
+
+**Where it ranks today:** both tracts pass the screen using CDC PLACES 2024. The 2025 release left out Kentucky.
+
+**Sources:** 13 of 15 timeline entries rest on primary or scholarly sources (10) or established reference and news (3); 2 rest only on Wikipedia or a weak source.
+
+**Summary.** This is the tobacco story. Small burley tobacco farms and coal wages earned by commuting to nearby counties carried Owsley County for decades.
+- After 1940, the county lost 55% of its people.
+- In 2004, the federal tobacco quota program ended with a buyout. The county then reported no tobacco, 84 farms and farm income below zero.
+- Poverty has stayed above 30% for 35 years; it is 36% today.
+- Life expectancy differs by 11 years between the county's two tracts: 77.3 and 66.5.
+
+**Main causes:** the loss of a federal crop program; small farms; a long population drain.
+
+| Measure | 1990 | 2000 | 2010 | 2020-2024 |
+|---|---:|---:|---:|---:|
+| People | 5,036 | 4,858 | 4,755 | 3,971 |
+| Black (%) | 0 | 0 | 0 | 0 |
+| In poverty (%) | 52 | 45 |  | 36 |
+| Unemployed (%) | 17 | 9 |  | 13 |
+| Homes vacant (%) | 14 | 16 | 18 | 24 |
+| Owner-occupied (%) | 75 | 78 | 73 | 70 |
+
+Life expectancy, 2010-2015 (USALEEP): 72.4 years (U.S. 78.7).
+
+**Caveats:**
+- The decline started in the 1940s, not the 1980s. The 2004 buyout is the last cut, not the first.
+- Health numbers come from the 2024 PLACES release.
+- The long tobacco acreage series still needs to be pulled.
 
 ---
 
