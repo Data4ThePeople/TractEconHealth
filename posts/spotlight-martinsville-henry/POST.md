@@ -239,11 +239,13 @@ Medicare is also unusually common here. In 2025, about 19,100 people in Martinsv
 
 A federal law signed July 4, 2025, requires states to tie Medicaid expansion coverage to work ([Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). In Virginia, the rule applies to adults ages 19 to 64 in the expansion group, which covers about 550,000 Virginians. Unless they qualify for an exemption, they must work, volunteer or be in a work or education program at least 80 hours a month, be in school at least half time, or have household income of at least $580 a month. Their coverage will be reviewed every 6 months instead of every 12. The changes phase in starting in January 2027. The rule does not apply to other Medicaid coverage, such as for children, pregnant or postpartum people, or adults with a disability or age 65 and older ([Virginia Department of Medical Assistance Services](https://www.dmas.virginia.gov/media/cyvdt2wd/hr1-work-requirement-faqs-09-15-26.pdf)).
 
-## [Eric's opinion section heading]
+## People are not Percentages
 
 ::: spacer 5px
 
 Note: This section switches to my opinion.
+
+On Sept. 16, 2026, Federal Reserve Chairman Kevin Warsh said: "That doesn't mean that individuals aren't searching for a job, but in aggregate, we're running more or less at full employment" ([Federal Reserve, press conference transcript, page 10](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260916.pdf)).
 
 [Eric's opinion section]
 

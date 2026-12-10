@@ -2680,7 +2680,7 @@
         "paragraph_text": [
           {
             "type": "heading2",
-            "text": "[Eric's opinion section heading]",
+            "text": "People are not Percentages",
             "spans": [],
             "direction": "ltr"
           }
@@ -2709,6 +2709,23 @@
             "type": "paragraph",
             "text": "Note: This section switches to my opinion.",
             "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "On Sept. 16, 2026, Federal Reserve Chairman Kevin Warsh said: \"That doesn't mean that individuals aren't searching for a job, but in aggregate, we're running more or less at full employment\" (Federal Reserve, press conference transcript, page 10).",
+            "spans": [
+              {
+                "start": 192,
+                "end": 245,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260916.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
             "direction": "ltr"
           },
           {

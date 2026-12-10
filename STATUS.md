@@ -225,3 +225,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 4 (clothing prices paragraph and chart 06b-prices after the U.S. jobs chart). Tie-out checks added.
 - 2026-12-10 spotlight-martinsville-henry: Step 1 done again (Eric). Next: 2a.
 - 2026-12-10 spotlight-martinsville-henry: step 2a opened (again). POST.md already in the series layout; waiting on Eric's opinion section draft.
+- 2026-12-10 spotlight-martinsville-henry: opinion heading set to "People are not Percentages" (Eric); Warsh page 10 quote placed at the top of the section, verbatim against the transcript. Rest of the section waits on Eric's text.
