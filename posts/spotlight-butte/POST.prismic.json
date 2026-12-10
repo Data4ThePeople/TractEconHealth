@@ -450,11 +450,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In 1971, Chile took over American-owned copper mines, \"causing a financial crisis\" for Anaconda (Montana Historical Society). Underground mining in Butte ended in 1975 (Gammons and Duaime, 2020). In 1977, the oil company Atlantic Richfield (ARCO) bought Anaconda (Montana Historical Society). On Sept. 29, 1980, ARCO closed the company's smelter in Anaconda, 25 miles west (KXLF; EPA, Anaconda Co. Smelter site). It employed nearly 1,000 people (High Country News, Nov. 14, 1980). On April 22, 1982, the pumps that kept water out of the mines were turned off, and mining at the Berkeley Pit ended that May. The company's last Butte mine, the Continental Pit, stopped on June 30, 1983 (Duaime and Smith, 2018, plate 1). That February, Butte-Silver Bow's chief executive told a state Senate committee that about 700 jobs would be affected that day and about 1,500 would be lost in all (Montana Senate Taxation Committee minutes, Feb. 18, 1983).",
+            "text": "In 1971, Chile took over American-owned copper mines, \"bringing about a financial crisis for the Anaconda Company\" (Montana Historical Society). Underground mining in Butte ended in 1975 (Gammons and Duaime, 2020). In 1977, the oil company Atlantic Richfield (ARCO) bought Anaconda (Montana Historical Society). On Sept. 29, 1980, ARCO closed the company's smelter in Anaconda, 25 miles west (KXLF; EPA, Anaconda Co. Smelter site). It employed nearly 1,000 people (High Country News, Nov. 14, 1980). On April 22, 1982, the pumps that kept water out of the mines were turned off, and mining at the Berkeley Pit ended that May. The company's last Butte mine, the Continental Pit, stopped on June 30, 1983 (Duaime and Smith, 2018, plate 1). That February, Butte-Silver Bow's chief executive told a state Senate committee that about 700 jobs would be affected that day and about 1,500 would be lost in all (Montana Senate Taxation Committee minutes, Feb. 18, 1983).",
             "spans": [
               {
-                "start": 97,
-                "end": 123,
+                "start": 116,
+                "end": 142,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -463,8 +463,8 @@
                 }
               },
               {
-                "start": 169,
-                "end": 193,
+                "start": 188,
+                "end": 212,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -473,8 +473,8 @@
                 }
               },
               {
-                "start": 264,
-                "end": 290,
+                "start": 283,
+                "end": 309,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -483,8 +483,8 @@
                 }
               },
               {
-                "start": 374,
-                "end": 378,
+                "start": 393,
+                "end": 397,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -493,8 +493,8 @@
                 }
               },
               {
-                "start": 380,
-                "end": 410,
+                "start": 399,
+                "end": 429,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -503,8 +503,8 @@
                 }
               },
               {
-                "start": 446,
-                "end": 478,
+                "start": 465,
+                "end": 497,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -513,8 +513,8 @@
                 }
               },
               {
-                "start": 685,
-                "end": 716,
+                "start": 704,
+                "end": 735,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -523,8 +523,8 @@
                 }
               },
               {
-                "start": 884,
-                "end": 940,
+                "start": 903,
+                "end": 959,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -585,7 +585,7 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of 3,563 in 1974, then falling to 1,314 in 1980, 985 in 1982 and 201 in 1984. The count recovered to about 500 to 600 in the late 1980s and 1990s and was 586 in 2022. Some years are missing because the government withheld them.",
+          "alt": "Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of 3,563 in 1974, then falling to 1,314 in 1980, 985 in 1982 and 201 in 1984. The count recovered to about 500 to 650 from the late 1980s through the late 1990s, fell to 375 in 2000 and was 586 in 2022. Some years are missing because the government withheld them.",
           "copyright": null
         },
         "source_text": [
@@ -1107,7 +1107,7 @@
           },
           {
             "type": "paragraph",
-            "text": "In tract 1.02, 28% of adults smoke and 14% have COPD, a lung disease. In the typical U.S. tract, 13% smoke and 6.5% have COPD. With a toxic lake next door, it is natural to ask whether the mining legacy shows up in these numbers. The chart below compares tract 1.02 with the 300 U.S. tracts that have about the same smoking rate and the same share of people with low incomes.",
+            "text": "In tract 1.02, 28% of adults smoke and 14% have COPD, a lung disease. In the typical U.S. tract, 13% smoke and 6.5% have COPD. With a toxic lake next door, it is natural to ask whether the mining legacy shows up in these numbers. The chart below compares tract 1.02 with the 299 other U.S. tracts that have about the same smoking rate and the same share of people with low incomes.",
             "spans": [],
             "direction": "ltr"
           }
@@ -1149,7 +1149,7 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.",
+          "alt": "Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6.5%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.",
           "copyright": null
         },
         "source_text": [
@@ -1580,7 +1580,7 @@
           },
           {
             "type": "list-item",
-            "text": "Similar tracts. We picked every U.S. tract whose adult smoking rate in CDC PLACES 2025 is within 2 points of tract 1.02's (27.8%) and whose share of people at or above twice the poverty line is within 5 points of tract 1.02's. That gave 300 tracts. The chart shows their median for each measure.",
+            "text": "Similar tracts. We picked every other U.S. tract with at least 500 people and fewer than half of them in group housing, whose adult smoking rate in CDC PLACES 2025 is within 2 points of tract 1.02's (27.8%) and whose share of people at or above twice the poverty line is within 5 points of tract 1.02's. That gave 299 tracts. The chart shows their median for each measure.",
             "spans": [
               {
                 "start": 0,

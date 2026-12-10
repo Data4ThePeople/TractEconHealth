@@ -13,20 +13,20 @@ Tract 1.02,smoking,27.8
 Tract 1.02,high_bp,37.3
 Tract 1.02,mental_distress,25.3
 Tract 1.02,obesity,41.4
-Matched U.S. tracts (n=300),copd,13.9
-Matched U.S. tracts (n=300),diabetes,22.799999999999997
-Matched U.S. tracts (n=300),fair_poor_health,41.2
-Matched U.S. tracts (n=300),smoking,27.7
-Matched U.S. tracts (n=300),high_bp,49.95
-Matched U.S. tracts (n=300),mental_distress,23.9
-Matched U.S. tracts (n=300),obesity,50.2
-"Matched tracts, share with a higher value than 1.02",copd,47.0
-"Matched tracts, share with a higher value than 1.02",diabetes,97.0
-"Matched tracts, share with a higher value than 1.02",fair_poor_health,90.0
-"Matched tracts, share with a higher value than 1.02",smoking,46.666666666666664
-"Matched tracts, share with a higher value than 1.02",high_bp,93.0
-"Matched tracts, share with a higher value than 1.02",mental_distress,17.0
-"Matched tracts, share with a higher value than 1.02",obesity,95.0
+Matched U.S. tracts (n=299),copd,13.9
+Matched U.S. tracts (n=299),diabetes,22.9
+Matched U.S. tracts (n=299),fair_poor_health,41.2
+Matched U.S. tracts (n=299),smoking,27.7
+Matched U.S. tracts (n=299),high_bp,50.0
+Matched U.S. tracts (n=299),mental_distress,23.9
+Matched U.S. tracts (n=299),obesity,50.2
+"Matched tracts, share with a higher value than 1.02",copd,47.15719063545151
+"Matched tracts, share with a higher value than 1.02",diabetes,97.32441471571906
+"Matched tracts, share with a higher value than 1.02",fair_poor_health,90.3010033444816
+"Matched tracts, share with a higher value than 1.02",smoking,46.82274247491639
+"Matched tracts, share with a higher value than 1.02",high_bp,93.31103678929766
+"Matched tracts, share with a higher value than 1.02",mental_distress,17.05685618729097
+"Matched tracts, share with a higher value than 1.02",obesity,95.31772575250837
 U.S. tract median,copd,6.5
 U.S. tract median,diabetes,11.9
 U.S. tract median,fair_poor_health,19.4

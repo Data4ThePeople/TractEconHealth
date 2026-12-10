@@ -139,8 +139,8 @@ out(fig, "02-mining-jobs", [(int(y), v, "Mining jobs in Silver Bow County") for 
     caption="Mining jobs located in Silver Bow County, 1969 to 2022. Gaps are years the Bureau of Economic Analysis did not publish the number to protect company data.",
     source="Bureau of Economic Analysis, CAEMP25 employment by industry", data_through="2022",
     alt=f"Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of {m[pk]:,.0f} in {pk}, then falling to "
-        f"{m[1980]:,.0f} in 1980, {m[1982]:,.0f} in 1982 and {m[lo]:,.0f} in {lo}. The count recovered to about 500 to 600 in the late 1980s "
-        f"and 1990s and was {m[2022]:,.0f} in 2022. Some years are missing because the government withheld them.")
+        f"{m[1980]:,.0f} in 1980, {m[1982]:,.0f} in 1982 and {m[lo]:,.0f} in {lo}. The count recovered to about 500 to 650 from the late 1980s "
+        f"through the late 1990s, fell to 375 in 2000 and was {m[2022]:,.0f} in 2022. Some years are missing because the government withheld them.")
 
 # ---------- 03 poverty ----------
 PV = pd.read_csv(B / "poverty.csv"); X = {"1990": 1990, "2000": 2000, "2008-2012": 2010, "2020-2024": 2022}
@@ -181,10 +181,10 @@ ax.legend(frameon=False, loc="upper left", fontsize=d4.NOTE_PT)
 out(fig, "04-health-matched", [("2023", round(hm.loc[k, c], 1), f"{c}: {l}") for k, l in MS for c in ("Tract 1.02", mcol, "U.S. tract median")],
     title="Tract 1.02 matches tracts with the same smoking and income",
     caption=(f"Share of adults, model estimates. The middle bar is the median of the {n} U.S. tracts whose smoking rate is within 2 points of tract 1.02's "
-             "and whose share of people above twice the poverty line is within 5 points."),
+             "and whose share of people at or above twice the poverty line is within 5 points."),
     source="CDC PLACES 2025; Census Bureau, American Community Survey 2020-2024", data_through="2023",
     alt=(f"Bar chart of four adult health measures. Smoking: tract 1.02 {hm.loc['smoking','Tract 1.02']:.0f}%, similar tracts {hm.loc['smoking',mcol]:.0f}%, all tracts {hm.loc['smoking','U.S. tract median']:.0f}%. "
-         f"COPD: {hm.loc['copd','Tract 1.02']:.0f}%, {hm.loc['copd',mcol]:.0f}%, {hm.loc['copd','U.S. tract median']:.0f}%. "
+         f"COPD: {hm.loc['copd','Tract 1.02']:.0f}%, {hm.loc['copd',mcol]:.0f}%, {hm.loc['copd','U.S. tract median']:.1f}%. "
          f"Fair or poor health: {hm.loc['fair_poor_health','Tract 1.02']:.0f}%, {hm.loc['fair_poor_health',mcol]:.0f}%, {hm.loc['fair_poor_health','U.S. tract median']:.0f}%. "
          f"Diabetes: {hm.loc['diabetes','Tract 1.02']:.0f}%, {hm.loc['diabetes',mcol]:.0f}%, {hm.loc['diabetes','U.S. tract median']:.0f}%. "
          "Tract 1.02 is close to or below the similar tracts on each."))

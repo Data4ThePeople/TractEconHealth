@@ -66,7 +66,7 @@ for y, v in (("1990", 33.5), ("2000", 33.9), ("2008-2012", 32.0)): chk(f"poverty
 
 # matched health: recompute the match from tracts.parquet
 t = pd.read_parquet(PROC / "tracts.parquet"); x = t.loc["30093000102"]
-m = t[((t.smoking - x.smoking).abs() <= 2) & ((t.pct_above_200fpl - x.pct_above_200fpl).abs() <= 5)]
+m = t[((t.smoking - x.smoking).abs() <= 2) & ((t.pct_above_200fpl - x.pct_above_200fpl).abs() <= 5) & (t.index != "30093000102")]
 c = csv("04-health-matched")
 for k, lab in (("smoking", "Smoking"), ("copd", "COPD"), ("fair_poor_health", "Fair or poor health"), ("diabetes", "Diabetes")):
     s = c[c.series.str.endswith(": " + lab)].value.tolist()

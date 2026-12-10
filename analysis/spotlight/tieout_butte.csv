@@ -34,9 +34,9 @@ fair_poor_health 1.02,35.7,35.7,0.051,True
 fair_poor_health matched median,41.2,41.2,0.051,True
 fair_poor_health US tract median,19.4,19.4,0.051,True
 diabetes 1.02,14.7,14.7,0.051,True
-diabetes matched median,22.8,22.8,0.051,True
+diabetes matched median,22.9,22.9,0.051,True
 diabetes US tract median,11.9,11.9,0.051,True
-matched n,300,300,0.0,True
+matched n,299,299,0.0,True
 1.02 copd vs US median (deep file 13.9/6.5),13.9,13.9,0.051,True
 LE tract 1,70.4,70.4,0.0,True
 LE tract 2,75.2,75.2,0.0,True
@@ -85,3 +85,5 @@ alt length 05-life-expectancy.meta,True,True,0.0,True
 title length 05-life-expectancy.meta,True,True,0.0,True
 alt length 06-medicaid.meta,True,True,0.0,True
 title length 06-medicaid.meta,True,True,0.0,True
+alt length 07-timeline.meta,True,True,0.0,True
+title length 07-timeline.meta,True,True,0.0,True

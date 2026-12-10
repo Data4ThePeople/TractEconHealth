@@ -72,7 +72,7 @@ The chart below shows mining jobs in the county from 1969, the first year the da
 
 #### Mining jobs fell 94% from 1974 to 1984
 
-![Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of 3,563 in 1974, then falling to 1,314 in 1980, 985 in 1982 and 201 in 1984. The count recovered to about 500 to 600 in the late 1980s and 1990s and was 586 in 2022. Some years are missing because the government withheld them.](images/02-mining-jobs.png)
+![Line chart of mining jobs in Silver Bow County. About 2,800 in 1969, rising to a peak of 3,563 in 1974, then falling to 1,314 in 1980, 985 in 1982 and 201 in 1984. The count recovered to about 500 to 650 from the late 1980s through the late 1990s, fell to 375 in 2000 and was 586 in 2022. Some years are missing because the government withheld them.](images/02-mining-jobs.png)
 *Jobs located in the county, including the self-employed. Industry codes changed in 2001, so the two parts of the line are not exactly the same measure.*
 
 Mining came back on a smaller scale. Montana Resources reopened mining at the Continental Pit in July 1986 ([Duaime and Smith, 2018, plate 1](https://mbmg.mtech.edu/mbmgcat/public/FileDirector.asp?fn=3133)), and stopped from July 2000 to November 2003 ([Gammons and Duaime, 2020](https://mbmg.mtech.edu/pdf/geologyvolume/GammonsDuaimeMineWatersFinal.pdf)).
@@ -118,11 +118,11 @@ Old tract 1 had the shortest lives in Silver Bow County in 2010-2015, as the cha
 
 For the whole county, the death rate in 2020-2024, adjusted for age, was 1,023 per 100,000 people. That is higher than in 70% of U.S. counties and the eighth highest of Montana's 56 counties ([CDC WONDER](https://wonder.cdc.gov/mcd-icd10-provisional.html); [Census Bureau population estimates](https://www.census.gov/programs-surveys/popest.html)).
 
-In tract 1.02, 28% of adults smoke and 14% have COPD, a lung disease. In the typical U.S. tract, 13% smoke and 6.5% have COPD. With a toxic lake next door, it is natural to ask whether the mining legacy shows up in these numbers. The chart below compares tract 1.02 with the 300 U.S. tracts that have about the same smoking rate and the same share of people with low incomes.
+In tract 1.02, 28% of adults smoke and 14% have COPD, a lung disease. In the typical U.S. tract, 13% smoke and 6.5% have COPD. With a toxic lake next door, it is natural to ask whether the mining legacy shows up in these numbers. The chart below compares tract 1.02 with the 299 other U.S. tracts that have about the same smoking rate and the same share of people with low incomes.
 
 #### Tract 1.02 matches tracts with the same smoking and income
 
-![Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.](images/04-health-matched.png)
+![Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6.5%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.](images/04-health-matched.png)
 *CDC PLACES estimates come from a model that uses smoking, age and other inputs. This comparison can show whether tract 1.02 stands out from places like it. It cannot show what causes any person's illness.*
 
 Tract 1.02 is no sicker than other places with the same smoking and income. These data cannot rule out harm from mine waste, but they do not show any beyond what poverty and smoking would predict.
@@ -157,7 +157,7 @@ A federal law signed July 4, 2025, requires states to tie Medicaid expansion cov
 - **Population.** County counts are from the census, 1900-1990 ([NBER copy of the Census Bureau file](https://data.nber.org/census/population/cencounts/cencounts.csv)) and 2000-2020 ([Census API](https://api.census.gov/data/2020/dec/pl)).
 - **Mining jobs.** Jobs located in Silver Bow County, including the self-employed, from the Bureau of Economic Analysis tables CAEMP25S (1969-2000, SIC industry codes) and CAEMP25N (2001-2022, NAICS codes). BEA withholds the count in some years to protect company data. The 94% drop compares 1974 and 1984, both SIC years.
 - **Poverty.** 1990 and 2000 tract and county figures are from the census, through [NHGIS (IPUMS)](https://www.nhgis.org/); the 1990 tract is fitted to 2010 tract lines. 2008-2012 and 2020-2024 figures are from the Census Bureau's [American Community Survey](https://www.census.gov/programs-surveys/acs), table B17001.
-- **Similar tracts.** We picked every U.S. tract whose adult smoking rate in CDC PLACES 2025 is within 2 points of tract 1.02's (27.8%) and whose share of people at or above twice the poverty line is within 5 points of tract 1.02's. That gave 300 tracts. The chart shows their median for each measure.
+- **Similar tracts.** We picked every other U.S. tract with at least 500 people and fewer than half of them in group housing, whose adult smoking rate in CDC PLACES 2025 is within 2 points of tract 1.02's (27.8%) and whose share of people at or above twice the poverty line is within 5 points of tract 1.02's. That gave 299 tracts. The chart shows their median for each measure.
 - **Death rate.** Deaths by county and age group for 2020-2024 from [CDC WONDER provisional mortality](https://wonder.cdc.gov/mcd-icd10-provisional.html), divided by Census Bureau population estimates by age (vintage 2024) and adjusted to the 2000 U.S. standard population. Where CDC hides small counts, we filled them using national rates for that age group. Ranks are our own count of 3,131 U.S. counties.
 - **Medicaid.** Census Bureau, American Community Survey 2020-2024, table C27007, people ages 19 to 64 with Medicaid or other means-tested public coverage.
 - **What the data cannot show.** Tract health figures cannot link any person's illness to lead, arsenic or other mine waste.

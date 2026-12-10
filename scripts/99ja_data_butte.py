@@ -85,7 +85,7 @@ PV = pd.DataFrame(pv); PV.to_csv(OUT / "poverty.csv", index=False); print(PV.piv
 t = pd.read_parquet(PROC / "tracts.parquet")
 HM = ["copd", "diabetes", "fair_poor_health", "smoking", "high_bp", "mental_distress", "obesity"]
 x = t.loc["30093000102"]
-m = t[(t.smoking - x.smoking).abs().le(2) & (t.pct_above_200fpl - x.pct_above_200fpl).abs().le(5)]
+m = t[(t.smoking - x.smoking).abs().le(2) & (t.pct_above_200fpl - x.pct_above_200fpl).abs().le(5) & (t.index != "30093000102")]
 hr = []
 for g in TR: hr += [{"area": f"Tract {g[-4:-2].lstrip('0')}.{g[-2:]}", "measure": k, "value": t.loc[g, k]} for k in HM]
 hr += [{"area": f"Matched U.S. tracts (n={len(m)})", "measure": k, "value": m[k].median()} for k in HM]

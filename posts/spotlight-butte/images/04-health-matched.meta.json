@@ -1,9 +1,9 @@
 {
   "title": "Tract 1.02 matches tracts with the same smoking and income",
-  "caption": "Share of adults, model estimates. The middle bar is the median of the 300 U.S. tracts whose smoking rate is within 2 points of tract 1.02's and whose share of people above twice the poverty line is within 5 points.",
+  "caption": "Share of adults, model estimates. The middle bar is the median of the 299 U.S. tracts whose smoking rate is within 2 points of tract 1.02's and whose share of people at or above twice the poverty line is within 5 points.",
   "source": "CDC PLACES 2025; Census Bureau, American Community Survey 2020-2024",
   "source_ids": [],
-  "alt": "Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.",
+  "alt": "Bar chart of four adult health measures. Smoking: tract 1.02 28%, similar tracts 28%, all tracts 13%. COPD: 14%, 14%, 6.5%. Fair or poor health: 36%, 41%, 19%. Diabetes: 15%, 23%, 12%. Tract 1.02 is close to or below the similar tracts on each.",
   "width": "column",
   "data_through": "2023",
   "cadence": null,
