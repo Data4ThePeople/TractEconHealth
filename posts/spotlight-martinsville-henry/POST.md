@@ -245,7 +245,7 @@ A federal law signed July 4, 2025, requires states to tie Medicaid expansion cov
 
 Note: This section switches to my opinion.
 
-On Sept. 16, 2026, Federal Reserve Chairman Kevin Warsh said: "That doesn't mean that individuals aren't searching for a job, but in aggregate, we're running more or less at full employment" ([Federal Reserve, press conference transcript, page 10](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260916.pdf)).
+On Dec. 9, 2026, Federal Reserve Chairman Kevin Warsh said: "We observe a labor market that's close to full employment. Last Friday's report shows a jobless rate that remains around 4 percent, a testament to economic strength" ([Federal Reserve, press conference transcript, page 2](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf)).
 
 [Eric's opinion section]
 
