@@ -232,3 +232,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: Eric's three D4TP report links added in the opinion section; no brackets left.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted closing readability edits 26-32 (includes fix of "that were have not been").
 - 2026-12-10 spotlight-martinsville-henry: closing links to the McDowell and Helena-Elaine posts (Clarksdale not yet published).
+- 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 33, new section header "Care jobs grew, but they pay less" before the care jobs paragraph.

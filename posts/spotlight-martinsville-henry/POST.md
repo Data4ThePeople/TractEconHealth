@@ -50,7 +50,7 @@ Today, the area's unemployment rate is close to the national rate. On Dec. 9, 20
 
 "Last Friday's report shows a jobless rate that remains around 4 percent, a testament to economic strength." ([Federal Reserve, press conference transcript, page 2](https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf))
 
-As you are reading the story of Martinsville, keep this quote in mind. Is this a place that is brimming with economic strength? Spoiler alert: it's not. But then why does the unemployment rate mislead us on Martinsville? And does it make sense to keep using this as a proxy for economic strength in the job market as America ages and loses workers?
+As you are reading the story of Martinsville, keep this quote in mind. Is this a place that is brimming with economic strength? Spoiler alert: it's not. But then why does the unemployment rate mislead us on Martinsville? 
 
 As usual, each step below has a link to its source.
 
@@ -159,6 +159,8 @@ The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2
 These numbers cannot tell us what happened to each person who left the labor force. The age data suggest many retired or moved away. Some went on disability or stopped looking. The data does not follow people, so it cannot say how many did each.
 
 The Census Bureau's population estimates show part of it. In the 2000s, about 4,700 more people moved out of Martinsville and Henry County to other parts of the U.S. than moved in. In the 2010s, the number was about 2,400. In both decades, more people died than were born, and in the 2010s, deaths outnumbered births by 3,182 ([Census Bureau, county population estimates](https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/)).
+
+## Care jobs grew, but they pay less
 
 Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 ([Bureau of Labor Statistics, Quarterly Census of Employment and Wages](https://www.bls.gov/cew/)).
 
