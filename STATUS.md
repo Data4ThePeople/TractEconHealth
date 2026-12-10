@@ -214,3 +214,4 @@ None.
 - 2026-12-09 spotlight-martinsville-henry: Eric accepted edits 17-19 (care jobs, aide charts 10-aides and 10b-aide-pay, nursing homes) and the edit 17 wording change ("Jobs in services for..." instead of "businesses"). Tie-out 211/211; independent tie-out of the care numbers running.
 - 2026-12-10 spotlight-martinsville-henry: OEWS link fixed with the URL Eric supplied (data.bls.gov/oes/#/area/5100001/2025); area list confirmed by Eric. Step 1 done (Eric). Next: 2a.
 - 2026-12-10 spotlight-martinsville-henry: step 2a opened. POST.md already in the series layout from Step 1; waiting on Eric's opinion section draft.
+- 2026-12-10 spotlight-martinsville-henry: Eric cut the "Not everyone could get these jobs" paragraph (1920 mill workers, Gov. Stanley, school integration) from the sweatshirt section; it broke the flow. Its four sources removed from DATASETS.md. Tie-out 211/211.
