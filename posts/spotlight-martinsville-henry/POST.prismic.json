@@ -316,11 +316,11 @@
           },
           {
             "type": "paragraph",
-            "text": "DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city. The plant started making nylon in 1941 and stopped in June 1998 (U.S. Environmental Protection Agency, statement of basis). In 1996, the plant manager told workers that DuPont had concluded the plant would be \"driven out of business by lower-priced foreign-made nylon\" (Roanoke Times, June 27, 1996). The plant had employed as many as 4,600 people about 20 years earlier and was down to about 600. DuPont left the 55-year-old plant out of a $750 million upgrade of its nylon business (Roanoke Times, Nov. 15, 1996). In 1998, the Labor Department found the plant's workers were \"adversely affected by imports of nylon yarn\" (Federal Register, 1998). The site is still under a federal hazardous-waste cleanup (same EPA source). Furniture makers, including Bassett, Hooker and Stanley, ran plants in and around Martinsville, Bassett and Stanleytown (Federal Register, 2001; 2002; 2010).",
+            "text": "DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city. The plant started making nylon in 1941 (U.S. Environmental Protection Agency, statement of basis). At its largest, around the mid-1970s, the plant employed 4,600 people, according to its manager (Roanoke Times, June 27, 1996). Furniture makers, including Bassett, Hooker and Stanley, ran plants in and around Martinsville, Bassett and Stanleytown (Federal Register, 2001; 2002; 2010).",
             "spans": [
               {
-                "start": 167,
-                "end": 223,
+                "start": 142,
+                "end": 198,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -329,8 +329,8 @@
                 }
               },
               {
-                "start": 372,
-                "end": 400,
+                "start": 298,
+                "end": 326,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -339,28 +339,8 @@
                 }
               },
               {
-                "start": 587,
-                "end": 615,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9611/961115/11150029.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 726,
-                "end": 748,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.govinfo.gov/content/pkg/FR-1998-06-22/html/98-16558.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 949,
-                "end": 971,
+                "start": 450,
+                "end": 472,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -369,8 +349,8 @@
                 }
               },
               {
-                "start": 973,
-                "end": 977,
+                "start": 474,
+                "end": 478,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -379,120 +359,12 @@
                 }
               },
               {
-                "start": 979,
-                "end": 983,
+                "start": 480,
+                "end": 484,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.federalregister.gov/documents/2010/05/28/2010-12889/stanley-furniture-company-inc-including-on-site-leased-workers-from-ameristaff-employment-and",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "The chart below shows the area's population over the past century.",
-            "spans": [],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "spacer",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "spacer_value": "20px"
-      }
-    },
-    {
-      "slice_type": "paragarph_text",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "paragraph_text": [
-          {
-            "type": "heading4",
-            "text": "Martinsville and Henry County peaked at 75,803 people in 1980",
-            "spans": [],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "blog_body_content_image",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "image": {
-          "alt": "Line chart titled \"Martinsville and Henry County peaked at 75,803 people in 1980.\" People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020.",
-          "copyright": null
-        },
-        "source_text": [
-          {
-            "type": "paragraph",
-            "text": "Martinsville city and Henry County together, not just the eight tracts in this story.",
-            "spans": [
-              {
-                "start": 0,
-                "end": 85,
-                "type": "em"
-              }
-            ],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "spacer",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "spacer_value": "20px"
-      }
-    },
-    {
-      "slice_type": "paragarph_text",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "paragraph_text": [
-          {
-            "type": "paragraph",
-            "text": "Martinsville and Henry County together had 19,265 people in 1900, 48,470 in 1950 and 75,803 in 1980, the peak. By 2020, the count was 64,433, 15% below the peak (Census Bureau county counts, via NBER; Census API).",
-            "spans": [
-              {
-                "start": 162,
-                "end": 199,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 201,
-                "end": 211,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://api.census.gov/data/2020/dec/pl",
                   "target": "_blank"
                 }
               }
@@ -863,6 +735,53 @@
           },
           {
             "type": "paragraph",
+            "text": "DuPont's nylon plant shrank too. By 1996, it was down to about 600 workers. That year, the plant manager told workers that DuPont had concluded the plant would be \"driven out of business by lower-priced foreign-made nylon\" (Roanoke Times, June 27, 1996). DuPont left the 55-year-old plant out of a $750 million upgrade of its nylon business (Roanoke Times, Nov. 15, 1996). The plant stopped making nylon in June 1998 (EPA). That year, the Labor Department found the plant's workers were \"adversely affected by imports of nylon yarn\" (Federal Register, 1998). The site is still under a federal hazardous-waste cleanup (same EPA source).",
+            "spans": [
+              {
+                "start": 224,
+                "end": 252,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9606/960627/06270044.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 342,
+                "end": 370,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://web.archive.org/web/2019/https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1996/rt9611/961115/11150029.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 418,
+                "end": 421,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://19january2021snapshot.epa.gov/sites/static/files/2015-11/documents/dupontmartinsville_sb.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 534,
+                "end": 556,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-1998-06-22/html/98-16558.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
             "text": "The furniture companies also chose to buy more of what they sold from factories overseas, mostly in China. Hooker had imported furniture since 1988. \"Since 2003, Hooker closed a domestic wood furniture plant each year as its product mix increasingly shifted toward imported wood and metal furniture,\" it reported, and in 2007 it closed its last one, in Martinsville (Hooker Furniture annual report, 2007). In 2003, a group of U.S. furniture makers and unions asked for duties on wooden bedroom furniture from China. Starting in January 2005, most Chinese exporters paid 198% (Federal Register, 2005). Bassett supported the case (Bassett annual report, 2008). Hooker backed it at first, then withdrew (Hooker annual report, 2004). Under a 2000 law, the duties were paid to the companies that backed the case. Stanley reported about $80 million from 2005 to 2012, our sum of its yearly figures (Stanley Furniture annual report, 2013).",
             "spans": [
               {
@@ -1084,6 +1003,114 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://web.archive.org/web/2021id_/https://www.governor.virginia.gov/newsroom/all-releases/2021/january/headline-891720-en.html",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The chart below shows the area's population over the past century.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Martinsville and Henry County peaked at 75,803 people in 1980",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"Martinsville and Henry County peaked at 75,803 people in 1980.\" People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Martinsville city and Henry County together, not just the eight tracts in this story.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 85,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Martinsville and Henry County together had 19,265 people in 1900, 48,470 in 1950 and 75,803 in 1980, the peak. By 2020, the count was 64,433, 15% below the peak (Census Bureau county counts, via NBER; Census API).",
+            "spans": [
+              {
+                "start": 162,
+                "end": 199,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 201,
+                "end": 211,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2020/dec/pl",
                   "target": "_blank"
                 }
               }

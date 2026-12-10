@@ -215,3 +215,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: OEWS link fixed with the URL Eric supplied (data.bls.gov/oes/#/area/5100001/2025); area list confirmed by Eric. Step 1 done (Eric). Next: 2a.
 - 2026-12-10 spotlight-martinsville-henry: step 2a opened. POST.md already in the series layout from Step 1; waiting on Eric's opinion section draft.
 - 2026-12-10 spotlight-martinsville-henry: Eric cut the "Not everyone could get these jobs" paragraph (1920 mill workers, Gov. Stanley, school integration) from the sweatshirt section; it broke the flow. Its four sources removed from DATASETS.md. Tie-out 211/211.
+- 2026-12-10 spotlight-martinsville-henry: Eric: first section is the heyday only. DuPont paragraph split (start and 1970s peak of 4,600 workers stay; 1996-1998 decline moved to "The factory jobs left"); county population chart and paragraph moved to the end of "The factory jobs left".
