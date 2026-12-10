@@ -212,13 +212,13 @@ order = [("Tract 1.02", "Tract 1.02"), ("Uptown and South Central Butte", "Butte
          ("Montana", "Montana"), ("United States", "U.S.")]
 fig, ax = d4.figure(1600, 900); ax.grid(axis="x", color=d4.GRID, lw=1); ax.tick_params(length=0)
 for s in ("top", "right", "bottom"): ax.spines[s].set_visible(False)
-v = [MD.loc[k, "pct"] for k, _ in order]
+v = [MD.loc[k, "pct_19_64"] for k, _ in order]
 ax.barh([l for _, l in order], v, color=[d4.ACCENT, d4.ACCENT, d4.CONTEXT, d4.CONTEXT, d4.CONTEXT]); ax.invert_yaxis()
 for i, vv in enumerate(v): ax.text(vv + 0.8, i, f"{vv:.0f}%", va="center", fontsize=d4.LABEL_PT)
 ax.xaxis.set_major_formatter(pct); ax.set_xlim(0, 65)
-out(fig, "06-medicaid", [("2020-2024", round(MD.loc[k, "pct"], 1), l) for k, l in order],
-    title="About half the people in tract 1.02 have Medicaid",
-    caption="Share of all people, any age, with Medicaid or other means-tested public health coverage.",
+out(fig, "06-medicaid", [("2020-2024", round(MD.loc[k, "pct_19_64"], 1), l) for k, l in order],
+    title=f"About {round(v[1])}% of working-age adults here have Medicaid",
+    caption="People ages 19 to 64 with Medicaid or other public coverage based on income.",
     source="Census Bureau, American Community Survey 2020-2024, table C27007", data_through="2024",
-    alt=f"Bar chart of the share of people with Medicaid or similar public coverage, 2020-2024. Tract 1.02 {v[0]:.0f}%. Both Butte tracts together "
+    alt=f"Bar chart of the share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024. Tract 1.02 {v[0]:.0f}%. Both Butte tracts together "
         f"{v[1]:.0f}%. Silver Bow County {v[2]:.0f}%. Montana {v[3]:.0f}%. U.S. {v[4]:.0f}%.")

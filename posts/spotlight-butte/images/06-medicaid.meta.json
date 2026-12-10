@@ -1,9 +1,9 @@
 {
-  "title": "About half the people in tract 1.02 have Medicaid",
-  "caption": "Share of all people, any age, with Medicaid or other means-tested public health coverage.",
+  "title": "About 42% of working-age adults here have Medicaid",
+  "caption": "People ages 19 to 64 with Medicaid or other public coverage based on income.",
   "source": "Census Bureau, American Community Survey 2020-2024, table C27007",
   "source_ids": [],
-  "alt": "Bar chart of the share of people with Medicaid or similar public coverage, 2020-2024. Tract 1.02 54%. Both Butte tracts together 45%. Silver Bow County 24%. Montana 21%. U.S. 21%.",
+  "alt": "Bar chart of the share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024. Tract 1.02 53%. Both Butte tracts together 42%. Silver Bow County 22%. Montana 17%. U.S. 16%.",
   "width": "column",
   "data_through": "2024",
   "cadence": null,

@@ -112,14 +112,16 @@ D = pd.DataFrame([
 D.to_csv(OUT / "deaths.csv", index=False); print(D.round(1).to_string(index=False))
 
 # ---------- Medicaid ----------
-lab = requests.get("https://api.census.gov/data/2024/acs/acs5/groups/C27007.json", timeout=60).json()["variables"]
-mv = sorted(k for k, v in lab.items() if k.endswith("E") and v["label"].endswith("With Medicaid/means-tested public coverage"))
-assert len(mv) == 6, mv
-g = ",".join(["C27007_001E"] + mv)
+# all ages (C27007 "with" cells) and ages 19 to 64 (the group the 2027 federal work rule can reach)
+ALL = [f"C27007_{i:03d}E" for i in (4, 7, 10, 14, 17, 20)]; WK = ["C27007_007E", "C27007_017E"]; WD = ["C27007_006E", "C27007_016E"]
+g = ",".join(["C27007_001E"] + ALL + WD)
 md = []
+def add(nm, d):
+    md.append({"area": nm, "num": d[ALL].sum().sum(), "den": d.C27007_001E.sum(), "num_19_64": d[WK].sum().sum(), "den_19_64": d[WD].sum().sum()})
 d = api(2024, "acs/acs5", g, "tract:000101,000102", "state:30 county:093")
-for _, row in d.iterrows(): md.append({"area": f"Tract 1.{row.tract[-2:]}", "num": row[mv].sum(), "den": row.C27007_001E})
-md.append({"area": "Uptown and South Central Butte", "num": d[mv].sum().sum(), "den": d.C27007_001E.sum()})
+for _, row in d.iterrows(): add(f"Tract 1.{row.tract[-2:]}", d[d.tract == row.tract])
+add("Uptown and South Central Butte", d)
 for nm, gf, gi in (("Silver Bow County", "county:093", "state:30"), ("Montana", "state:30", None), ("United States", "us:1", None)):
-    d = api(2024, "acs/acs5", g, gf, gi); md.append({"area": nm, "num": d[mv].sum().sum(), "den": d.C27007_001E.sum()})
-MD = pd.DataFrame(md); MD["pct"] = 100 * MD.num / MD.den; MD.to_csv(OUT / "medicaid.csv", index=False); print(MD.round(1).to_string(index=False))
+    add(nm, api(2024, "acs/acs5", g, gf, gi))
+MD = pd.DataFrame(md); MD["pct"] = 100 * MD.num / MD.den; MD["pct_19_64"] = 100 * MD.num_19_64 / MD.den_19_64
+MD.to_csv(OUT / "medicaid.csv", index=False); print(MD.round(1).to_string(index=False))
