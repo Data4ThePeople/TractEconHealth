@@ -244,3 +244,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: step 2d done (Eric confirmed). Next: 2e.
 - 2026-12-10 spotlight-martinsville-henry: 2e opened. Description numbers checked against the post; keywords 8; schema Article. Eric accepted edit 39 (meta title "Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment", 57 characters).
 - 2026-12-10 spotlight-martinsville-henry: step 2e done (Eric). 2f: Warsh quote matches the Dec. 9 transcript verbatim (still PRELIMINARY). Dry run clean (151 blocks, 117 slices, 16 images); created draft axr0TxEAACsAbe6H in the Migration Release, tags and author empty, date 2026-12-14.
+- 2026-12-10 spotlight-martinsville-henry: step 2e done (Eric confirmed). 2f opened.
