@@ -1,0 +1,11 @@
+{
+  "title": "Owsley County peaked at 8,957 people in 1940",
+  "caption": "People counted in each census, 1900-2020, for the whole county.",
+  "source": "Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
+  "source_ids": [],
+  "alt": "Line chart of Owsley County's population in each census from 1900 to 2020. It starts at 6,874 in 1900, peaks at 8,957 in 1940, falls to about 5,000 by 1970, rises to about 5,700 in 1980, and falls to 4,051 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": null,
+  "method_link": null
+}
