@@ -291,12 +291,6 @@ check("care pay about half (chart 10a title)", 100 * cj(MHc, 2025, "qcew_private
 check("chart 10a factory bar", cj(MHc, 2025, "qcew_private_31-33_avg_annual_pay"), 55838, "$55,838 in factory jobs", 0)
 check("chart 10a care bar", cj(MHc, 2025, "qcew_private_62412_avg_annual_pay"), 28344, "$28,344 in services for the elderly", 0)
 check("region aides count (alt)", cj(RGc, 2025, "oews_home_health_and_personal_care_aides_employment"), 3950, "The region had about 3,950 aides", 0)
-check("nursing homes", cj(MHc, 2026, "cms_nursing_homes"), 4, "four nursing homes with 592 beds", 0)
-check("beds", cj(MHc, 2026, "cms_certified_beds"), 592, "four nursing homes with 592 beds", 0)
-check("beds per 1,000 65+", cj(MHc, 2026, "cms_certified_beds_per_1000_age65plus"), 37, "37 beds for every 1,000 residents 65 and older")
-check("beds per 1,000 65+ VA", cj("Virginia", 2026, "cms_certified_beds_per_1000_age65plus"), 20, "Virginia has 20 per 1,000.")
-check("occupancy", cj(MHc, 2026, "cms_occupancy_pct"), 70, "About 70% of the beds here were filled, compared with 87% statewide")
-check("occupancy VA", cj("Virginia", 2026, "cms_occupancy_pct"), 87, "About 70% of the beds here were filled, compared with 87% statewide")
 
 # ---------- heyday employers (2026-12-10): fact present in the saved source text and in the post ----------
 SRC = A / "sourced/martinsville_context"

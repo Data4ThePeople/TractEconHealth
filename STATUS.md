@@ -235,3 +235,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 33, new section header "Care jobs grew, but they pay less" before the care jobs paragraph.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 34 (local QCEW pay chart 10a-care-pay after the first care paragraph, replacing regional OEWS chart 10b-aide-pay) and edits 35-37 (text explaining QCEW counts by business type, OEWS by occupation, regional medians vs. local averages). Tie-out 222/222.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 38 (income paragraph: "But the gap had been closing for decades..."). Tie-out 222/222.
+- 2026-12-10 spotlight-martinsville-henry: Eric removed the nursing home paragraph (CMS beds and occupancy); its 6 checks, the How we built this note and the DATASETS CMS nursing home source removed. Tie-out 216/216.
