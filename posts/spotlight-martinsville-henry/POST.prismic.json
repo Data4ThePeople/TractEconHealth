@@ -2731,19 +2731,19 @@
           },
           {
             "type": "paragraph",
-            "text": "Remember those questions we asked at the start of this post? Well, it's test time!",
+            "text": "Remember the questions from the start of this post? It's test time!",
             "spans": [],
             "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "Q: Is it fair to conflate the unemployment rate with a \"strong economy\"?",
+            "text": "Q: Is a low unemployment rate the same as a \"strong economy\"?",
             "spans": [],
             "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "A: Based on Martinsville's story, that would be a hard no.",
+            "text": "A: Based on Martinsville's story, that's a hard no.",
             "spans": [],
             "direction": "ltr"
           },
@@ -2755,11 +2755,11 @@
           },
           {
             "type": "paragraph",
-            "text": "A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, which has largely been true for 100 years in America. But with the surge in the elderly population, the crackdown on immigration, and the decline in the birth rate, this may no longer be true for America going forward. Workers also pay the payroll taxes that fund Social Security and Medicare (Internal Revenue Service).",
+            "text": "A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, as it has for most of the last 100 years. But with the surge in the elderly population, the crackdown on immigration and the decline in the birth rate, that may not hold going forward. And fewer workers means fewer people paying the payroll taxes that fund Social Security and Medicare (Internal Revenue Service).",
             "spans": [
               {
-                "start": 191,
-                "end": 222,
+                "start": 179,
+                "end": 210,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2768,8 +2768,8 @@
                 }
               },
               {
-                "start": 228,
-                "end": 252,
+                "start": 216,
+                "end": 240,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2778,8 +2778,8 @@
                 }
               },
               {
-                "start": 262,
-                "end": 287,
+                "start": 249,
+                "end": 274,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2788,8 +2788,8 @@
                 }
               },
               {
-                "start": 418,
-                "end": 442,
+                "start": 411,
+                "end": 435,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2802,19 +2802,19 @@
           },
           {
             "type": "paragraph",
-            "text": "But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. These places are also showing us a glimpse of what happens to places that have been disrupted by major changes in industries. We saw that in coal mining in McDowell, cotton farming in the Mississippi Delta, and now outsourcing of textile production in Martinsville. These were all places purpose built to serve America that were have not been able to replace what they lost after disruption hit.",
+            "text": "But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. They also show us what happens when a major industry leaves. We saw it with coal mining in McDowell, cotton farming in the Mississippi Delta, and now textile production in Martinsville. Each was built to serve America, and none has been able to replace what it lost.",
             "spans": [],
             "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "The question now is whether we will adapt in time to prevent a greater crisis. Will we accept that how we measure strength in our economy needs to change as the demographics of our economy change? Will we ignore the lessons of the places whose economics have been so disrupted by economic change (in Martinsville's case, global trade) before AI leads to the same fate?",
+            "text": "The question now is whether we will adapt in time to prevent a bigger crisis. Will we accept that the way we measure economic strength has to change as our population changes? Or will we ignore the lessons of places like Martinsville, disrupted by global trade, until AI does the same to other places?",
             "spans": [],
             "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "As long as places like Martinsville remain forgotten, I have little hope for either.",
+            "text": "As long as places like Martinsville stay forgotten, I have little hope for either.",
             "spans": [],
             "direction": "ltr"
           }

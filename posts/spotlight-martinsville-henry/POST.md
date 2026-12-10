@@ -251,21 +251,21 @@ A federal law signed July 4, 2025, requires states to tie Medicaid expansion cov
 
 Note: This section switches to my opinion.
 
-Remember those questions we asked at the start of this post? Well, it's test time! 
+Remember the questions from the start of this post? It's test time! 
 
-Q: Is it fair to conflate the unemployment rate with a "strong economy"?
+Q: Is a low unemployment rate the same as a "strong economy"?
 
-A: Based on Martinsville's story, that would be a hard no. 
+A: Based on Martinsville's story, that's a hard no. 
 
 Q: Why is the unemployment rate misleading?
 
-A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, which has largely been true for 100 years in America. But with the [surge in the elderly population](https://www.data4thepeople.com/p/america-is-older-than-we-thought), the [crackdown on immigration](https://www.data4thepeople.com/p/the-men-who-vanished), and the [decline in the birth rate](https://www.data4thepeople.com/p/rural-fertility-gap), this may no longer be true for America going forward. Workers also pay the payroll taxes that fund Social Security and Medicare ([Internal Revenue Service](https://www.irs.gov/taxtopics/tc751)). 
+A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, as it has for most of the last 100 years. But with the [surge in the elderly population](https://www.data4thepeople.com/p/america-is-older-than-we-thought), the [crackdown on immigration](https://www.data4thepeople.com/p/the-men-who-vanished) and the [decline in the birth rate](https://www.data4thepeople.com/p/rural-fertility-gap), that may not hold going forward. And fewer workers means fewer people paying the payroll taxes that fund Social Security and Medicare ([Internal Revenue Service](https://www.irs.gov/taxtopics/tc751)). 
 
-But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. These places are also showing us a glimpse of what happens to places that have been disrupted by major changes in industries. We saw that in coal mining in McDowell, cotton farming in the Mississippi Delta, and now outsourcing of textile production in Martinsville. These were all places purpose built to serve America that were have not been able to replace what they lost after disruption hit. 
+But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. They also show us what happens when a major industry leaves. We saw it with coal mining in McDowell, cotton farming in the Mississippi Delta, and now textile production in Martinsville. Each was built to serve America, and none has been able to replace what it lost. 
 
-The question now is whether we will adapt in time to prevent a greater crisis. Will we accept that how we measure strength in our economy needs to change as the demographics of our economy change? Will we ignore the lessons of the places whose economics have been so disrupted by economic change (in Martinsville's case, global trade) before AI leads to the same fate?
+The question now is whether we will adapt in time to prevent a bigger crisis. Will we accept that the way we measure economic strength has to change as our population changes? Or will we ignore the lessons of places like Martinsville, disrupted by global trade, until AI does the same to other places?
 
-As long as places like Martinsville remain forgotten, I have little hope for either.
+As long as places like Martinsville stay forgotten, I have little hope for either.
 
 ::: divider
 
