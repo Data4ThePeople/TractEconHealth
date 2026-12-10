@@ -9,7 +9,7 @@ section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-martinsville-henry-hero-1680x1080.png
 hero_alt: "Line chart of jobs located in Martinsville and Henry County, 1969 to 2022. Manufacturing jobs rose to a peak of 28,994 in 1987, then fell to 15,438 in 2000 and 5,395 in 2022, a drop of 81% from the peak. All other jobs rose from 16,170 in 1969 to 27,939 in 2022. The lines break in 2001, when industry codes changed."
-meta_title: "Martinsville, VA: Lost Factory Jobs and a Misleading Unemployment Rate"
+meta_title: "Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment"
 description: "Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work."
 keywords: Martinsville VA history, Henry County Virginia, sweatshirt capital of the world, Tultex Martinsville, Martinsville unemployment rate, labor force participation, Virginia furniture industry, Virginia Medicaid work requirements 2027
 drop_cap: false

@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done again 2026-12-10 (clothing prices chart added; tie-outs 223/223 and independent 17/17). Step 2a done 2026-12-10. Step 2b done 2026-12-10. Step 2c done 2026-12-10. Step 2d done 2026-12-10 (hero is chart 07-jobs padded to 1680x1080). Next: 2e (SEO). Warsh Dec. 9 quote is from a PRELIMINARY transcript: recheck wording before 2f. Hero in 2d; publish 2026-12-14. Claude's tie-out 216/216; all independent tie-outs pass.
+Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done again 2026-12-10 (clothing prices chart added; tie-outs 223/223 and independent 17/17). Step 2a done 2026-12-10. Step 2b done 2026-12-10. Step 2c done 2026-12-10. Step 2d done 2026-12-10 (hero is chart 07-jobs padded to 1680x1080). Step 2e since 2026-12-10 (SEO; awaiting Eric's confirm). Warsh Dec. 9 quote is from a PRELIMINARY transcript: recheck wording before 2f. Hero in 2d; publish 2026-12-14. Claude's tie-out 216/216; all independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
@@ -242,3 +242,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: step 2d opened. loc.gov returned a bot check, so no fetch; Wikimedia Commons searched, no strong public-domain fit (DuPont postcard 1500px and CC BY; Novelty factory photo is a renovated building). Asked Eric to download a Highsmith photo from LOC.
 - 2026-12-10 spotlight-martinsville-henry: 2d hero. Eric's LOC photo (LCCN 2015632127) is New Martinsville, WV, not Martinsville, VA; deleted at his request. Hero is chart 07-jobs via hero pad (1680x1080, 8% padding); source kept as images/spotlight-martinsville-henry-hero-source.png; hero_alt 316 characters; hero check ok.
 - 2026-12-10 spotlight-martinsville-henry: step 2d done (Eric confirmed). Next: 2e.
+- 2026-12-10 spotlight-martinsville-henry: 2e opened. Description numbers checked against the post; keywords 8; schema Article. Eric accepted edit 39 (meta title "Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment", 57 characters).
