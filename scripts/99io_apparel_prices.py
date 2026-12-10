@@ -5,8 +5,8 @@ BLS Consumer Price Index for All Urban Consumers (CPI-U), U.S. city average, not
   CUUR0000SAA  apparel
   CUUR0000SA0  all items
 Both are rebased to 1990 = 100 for the chart. The apparel index starts in 1913; the chart starts in 1990 to match
-the U.S. industry jobs chart (06-us-jobs) it sits under. The CPI adjusts for quality changes, so the index tracks the
-price of comparable clothing, not total spending on clothes.
+the U.S. industry jobs chart (06-us-jobs) it sits under. The CPI adjusts some apparel items for quality changes (hedonic adjustment;
+bls.gov/cpi/quality-adjustment/), so the index is closer to the price of comparable clothing than to total spending on clothes.
 
 Writes analysis/spotlight/apparel_prices.csv (year, series id, annual average, 1913-2025) and
 posts/spotlight-martinsville-henry/images/06b-prices.png (+ .csv, .meta.json).
@@ -49,13 +49,13 @@ ax.set_xlim(B0, LAST); ax.set_ylim(0)
 t = f"Since {B0}, clothing prices rose {ch['Clothing']:.0f}%; all prices rose {ch['All items']:.0f}%"
 alt = (f"Line chart titled \"{t}.\" U.S. consumer prices, {B0} = 100. Clothing: 100 in {B0}, a high of "
        f"{I['Clothing'].max():.0f} in {int(I['Clothing'].idxmax())} and {I['Clothing'][LAST]:.0f} in {LAST}. "
-       f"All items: 100 in {B0}, {I['All items'][2000]:.0f} in 2000 and {I['All items'][LAST]:.0f} in {LAST}.")
+       f"All prices: 100 in {B0}, {I['All items'][2000]:.0f} in 2000 and {I['All items'][LAST]:.0f} in {LAST}.")
 assert len(alt) < 500
 d4.save(fig, OUT / "06b-prices.png"); plt.close(fig)
 pd.DataFrame(crow, columns=["date", "value", "series"]).to_csv(OUT / "06b-prices.csv", index=False)
 d4.write_meta(OUT / "06b-prices", title=t, alt=alt,
               caption=f"U.S. consumer prices for clothing and for all goods and services, yearly averages, {B0} = 100. "
-                      "The index adjusts for changes in quality.",
+                      "The index adjusts for some changes in quality.",
               source="U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers, series CUUR0000SAA and CUUR0000SA0",
               width="column", data_through=str(LAST), cadence="yearly")
 print(t); print(alt); print({k: round(v, 1) for k, v in ch.items()})
