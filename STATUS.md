@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done 2026-12-10. Step 2a since 2026-12-10: waiting on Eric's opinion section draft (, using the Warsh quote from the Sept. 16, 2026 press conference). Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
+Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done 2026-12-10. Step 2a since 2026-12-10: waiting on Eric's opinion section draft, using the Warsh quote from the Sept. 16, 2026 press conference. Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).

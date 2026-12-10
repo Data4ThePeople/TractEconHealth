@@ -1464,6 +1464,186 @@
               }
             ],
             "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Some of the work that has grown is care for older and disabled people. Jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 (Bureau of Labor Statistics, Quarterly Census of Employment and Wages).",
+            "spans": [
+              {
+                "start": 340,
+                "end": 408,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.bls.gov/cew/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The government's survey of jobs and pay is not detailed enough to show Martinsville and Henry County alone. The closest area is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
+            "spans": [
+              {
+                "start": 424,
+                "end": 495,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.bls.gov/oes/#/area/5100001/2025",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Home health aides are more common in this region",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart titled \"Home health aides are more common in this region.\" Home health and personal care aides for every 1,000 jobs in May 2025: 34 in the Southwest Virginia region, which includes Martinsville and Henry County, 17 in Virginia and 28 in the United States. The region had about 3,950 aides.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Home health and personal care aides for every 1,000 jobs, May 2025. The region is the 16 counties and cities of the Southwest Virginia nonmetropolitan area, from Lee County to Henry County, the smallest area with these figures. Martinsville and Henry County hold 18% of its people.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 281,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "The median aide in the region earned $27,780 a year in May 2025, $17,180 less than the median factory production worker. The chart below compares the two (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
+            "spans": [
+              {
+                "start": 155,
+                "end": 226,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.bls.gov/oes/#/area/5100001/2025",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Home health aides here earn 38% less than factory workers",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart titled \"Home health aides here earn 38% less than factory workers.\" Median yearly pay in the Southwest Virginia region, which includes Martinsville and Henry County, May 2025: $44,960 for factory production workers and $27,780 for home health and personal care aides.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Median yearly pay in the Southwest Virginia region, May 2025. Factory production workers are all production occupations. For comparison, the median aide earned $30,300 in Virginia and $35,800 in the U.S.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 203,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
           }
         ]
       }
@@ -2048,6 +2228,23 @@
               }
             ],
             "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20. About 70% of the beds here were filled, compared with 87% statewide (Centers for Medicare & Medicaid Services, nursing home provider data).",
+            "spans": [
+              {
+                "start": 184,
+                "end": 252,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
           }
         ]
       }
@@ -2598,7 +2795,19 @@
           },
           {
             "type": "list-item",
-            "text": "Medicare. Counts of people with Medicare, and with both Medicare and Medicaid, are from the Centers for Medicare & Medicaid Services' Medicare Monthly Enrollment data for 2025, counted as person-years. We add Martinsville city and Henry County together, because from 2022 on the data assign many Henry County residents to the city: the city's count of enrollees 65 and older is larger than its population 65 and older. Full and partial dual eligibility follow CMS's definitions. Shares use the Census Bureau's 2025 population estimates. The tract share with Medicare is from the American Community Survey, table C27006.",
+            "text": "Care jobs. Jobs and average pay by industry are from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages, private employers, Martinsville city and Henry County added together. Services for the elderly and people with disabilities is industry 62412; factory jobs are industries 31-33. BLS withholds counts for small industries in some years, so we use only years it published for both places. Aides per 1,000 jobs and median pay are from BLS's Occupational Employment and Wage Statistics, May 2025, for the Southwest Virginia nonmetropolitan area (home health and personal care aides, 31-1120; production occupations, 51-0000). Nursing homes and beds are from CMS's nursing home provider data (November 2026), and residents 65 and older from the Census Bureau's 2025 estimates.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 10,
+                "type": "strong"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Medicare. Counts of people with Medicare, and with both Medicare and Medicaid, are from the Centers for Medicare & Medicaid Services' Medicare Monthly Enrollment data for 2025, counted as person-years. We add Martinsville city and Henry County together, because from 2023 on the data assign many Henry County residents to the city: the city's count of enrollees 65 and older is larger than its population 65 and older. Full and partial dual eligibility follow CMS's definitions. Shares use the Census Bureau's 2025 population estimates. The tract share with Medicare is from the American Community Survey, table C27006.",
             "spans": [
               {
                 "start": 0,
