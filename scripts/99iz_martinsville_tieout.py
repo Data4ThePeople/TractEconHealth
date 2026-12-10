@@ -286,11 +286,10 @@ for g, mm, vv in ((RGc, "", 34), ("Virginia", "", 17), ("United States", "_deriv
 check("aide median pay", cj(RGc, 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"), 27780, "earned $27,780 a year in May 2025", 0)
 check("aide vs production gap", cj(RGc, 2025, "oews_production_occupations_annual_median_wage") - cj(RGc, 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"),
       17180, "$17,180 less than the median factory production worker", 0)
-check("aide 38% less (chart title)", 100 * (1 - cj(RGc, 2025, "oews_home_health_and_personal_care_aides_annual_median_wage") / cj(RGc, 2025, "oews_production_occupations_annual_median_wage")),
-      38, "Home health aides here earn 38% less than factory workers")
-check("production median (chart)", cj(RGc, 2025, "oews_production_occupations_annual_median_wage"), 44960, "$44,960 for factory production workers", 0)
-check("aide median VA", cj("Virginia", 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"), 30300, "$30,300 in Virginia", 0)
-check("aide median US", cj("United States", 2025, "oews_home_health_and_personal_care_aides_annual_median_wage"), 35800, "$35,800 in the U.S.", 0)
+check("care pay about half (chart 10a title)", 100 * cj(MHc, 2025, "qcew_private_62412_avg_annual_pay") / cj(MHc, 2025, "qcew_private_31-33_avg_annual_pay"),
+      50, "Care jobs here pay about half of factory pay", 2)
+check("chart 10a factory bar", cj(MHc, 2025, "qcew_private_31-33_avg_annual_pay"), 55838, "$55,838 in factory jobs", 0)
+check("chart 10a care bar", cj(MHc, 2025, "qcew_private_62412_avg_annual_pay"), 28344, "$28,344 in services for the elderly", 0)
 check("region aides count (alt)", cj(RGc, 2025, "oews_home_health_and_personal_care_aides_employment"), 3950, "The region had about 3,950 aides", 0)
 check("nursing homes", cj(MHc, 2026, "cms_nursing_homes"), 4, "four nursing homes with 592 beds", 0)
 check("beds", cj(MHc, 2026, "cms_certified_beds"), 592, "four nursing homes with 592 beds", 0)

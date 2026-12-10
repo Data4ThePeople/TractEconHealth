@@ -214,7 +214,7 @@
           },
           {
             "type": "paragraph",
-            "text": "As you are reading the story of Martinsville, keep this quote in mind. Is this a place that is brimming with economic strength? Spoiler alert: it's not. But then why does the unemployment rate mislead us on Martinsville? And does it make sense to keep using this as a proxy for economic strength in the job market as America ages and loses workers?",
+            "text": "As you are reading the story of Martinsville, keep this quote in mind. Is this a place that is brimming with economic strength? Spoiler alert: it's not. But then why does the unemployment rate mislead us on Martinsville?",
             "spans": [],
             "direction": "ltr"
           },
@@ -1662,14 +1662,41 @@
               }
             ],
             "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Care jobs grew, but they pay less",
+            "spans": [],
+            "direction": "ltr"
           },
           {
             "type": "paragraph",
-            "text": "Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838 (Bureau of Labor Statistics, Quarterly Census of Employment and Wages).",
+            "text": "Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838. These numbers come from the government's count of jobs and pay at each business, which sorts jobs by the type of business, not by the work each person does. The chart below compares the two (Bureau of Labor Statistics, Quarterly Census of Employment and Wages).",
             "spans": [
               {
-                "start": 374,
-                "end": 442,
+                "start": 565,
+                "end": 633,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1679,14 +1706,89 @@
               }
             ],
             "direction": "ltr"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Care jobs here pay about half of factory pay",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Bar chart titled \"Care jobs here pay about half of factory pay.\" Average yearly pay at private employers in Martinsville and Henry County in 2025: $55,838 in factory jobs and $28,344 in services for the elderly and people with disabilities.",
+          "copyright": null
+        },
+        "source_text": [
           {
             "type": "paragraph",
-            "text": "The government's survey of pay by occupation covers a larger area: a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
+            "text": "Average yearly pay at private employers in Martinsville city and Henry County, 2025. Care jobs are those at businesses that provide services for the elderly and people with disabilities. Factory jobs are all manufacturing.",
             "spans": [
               {
-                "start": 363,
-                "end": 434,
+                "start": 0,
+                "end": 222,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "A second source, the government's survey of pay by occupation, counts workers by the work they do, such as home health aides, wherever they work. It does not publish numbers for Martinsville and Henry County alone. Its smallest area here is a region of 16 counties and cities in Southwest Virginia, from Lee County to Henry County. Martinsville and Henry County hold 18% of its people. The chart below shows how many home health and personal care aides there are for every 1,000 jobs in that region, compared with Virginia and the U.S. (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
+            "spans": [
+              {
+                "start": 537,
+                "end": 608,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1774,71 +1876,17 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "The median aide in the region earned $27,780 a year in May 2025, $17,180 less than the median factory production worker. The chart below compares the two (Bureau of Labor Statistics, Occupational Employment and Wage Statistics).",
+            "text": "The median aide in the region earned $27,780 a year in May 2025, $17,180 less than the median factory production worker (Bureau of Labor Statistics, Occupational Employment and Wage Statistics). These figures differ from the ones above because they cover the whole region and use the median, the middle wage, rather than the average.",
             "spans": [
               {
-                "start": 155,
-                "end": 226,
+                "start": 121,
+                "end": 192,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://data.bls.gov/oes/#/area/5100001/2025",
                   "target": "_blank"
                 }
-              }
-            ],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "spacer",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "spacer_value": "20px"
-      }
-    },
-    {
-      "slice_type": "paragarph_text",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "paragraph_text": [
-          {
-            "type": "heading4",
-            "text": "Home health aides here earn 38% less than factory workers",
-            "spans": [],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "blog_body_content_image",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "image": {
-          "alt": "Bar chart titled \"Home health aides here earn 38% less than factory workers.\" Median yearly pay in the Southwest Virginia region, which includes Martinsville and Henry County, May 2025: $44,960 for factory production workers and $27,780 for home health and personal care aides.",
-          "copyright": null
-        },
-        "source_text": [
-          {
-            "type": "paragraph",
-            "text": "Median yearly pay in the Southwest Virginia region, May 2025. Factory production workers are all production occupations. For comparison, the median aide earned $30,300 in Virginia and $35,800 in the U.S.",
-            "spans": [
-              {
-                "start": 0,
-                "end": 203,
-                "type": "em"
               }
             ],
             "direction": "ltr"

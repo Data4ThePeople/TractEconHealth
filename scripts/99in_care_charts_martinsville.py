@@ -6,7 +6,9 @@ The smallest OEWS area holding Martinsville and Henry County is the Southwest Vi
 "Martinsville", for these figures.
 
 10-aides:    home health and personal care aides (SOC 31-1120) per 1,000 jobs: region, Virginia, U.S. (U.S. derived).
-10b-aide-pay: median annual pay in the region: aides vs. production occupations (SOC 51-0000, factory production work).
+10a-care-pay: average annual pay in Martinsville + Henry County, 2025, from BLS QCEW (private): services for the elderly and
+             persons with disabilities (NAICS 62412) vs. manufacturing (31-33). Replaced the regional OEWS median pay chart
+             (10b-aide-pay, Eric edit 34, 2026-12-10) so the chart shows the local numbers the paragraph before it quotes.
 """
 import os, sys
 from pathlib import Path
@@ -30,7 +32,7 @@ share = v(RG, "pct_of_population_in_martinsville_plus_henry")
 SRC = "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025"
 
 
-def bars(stem, names, vals, labels, hi, xmax, rows, **meta):
+def bars(stem, names, vals, labels, hi, xmax, rows, src=SRC, data_through="2025-05", **meta):
     fig, ax = d4.figure(1600, 260 + 180 * len(names)); ys = list(range(len(names)))[::-1]
     for yy, n, val, lab in zip(ys, names, vals, labels):
         ax.barh(yy, val, height=0.6, color=d4.ACCENT if n == hi else d4.CONTEXT)
@@ -41,7 +43,7 @@ def bars(stem, names, vals, labels, hi, xmax, rows, **meta):
     d4.save(fig, OUT / f"{stem}.png"); plt.close(fig)
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     assert len(meta["alt"]) < 500, (stem, len(meta["alt"]))
-    d4.write_meta(OUT / stem, source=SRC, width="column", data_through="2025-05", cadence="yearly", **meta)
+    d4.write_meta(OUT / stem, source=src, width="column", data_through=data_through, cadence="yearly", **meta)
     print("wrote", stem)
 
 
@@ -59,17 +61,20 @@ bars("10-aides", list(per), list(per.values()), [f"{x:.0f}" for x in per.values(
          f"in the Southwest Virginia region, which includes Martinsville and Henry County, {per['Virginia']:.0f} in Virginia and "
          f"{per['United States']:.0f} in the United States. The region had about {n_rg:,.0f} aides.")
 
-# ---------- 10b aide pay vs. factory production pay ----------
-aide = v(RG, "oews_home_health_and_personal_care_aides_annual_median_wage")
-prod = v(RG, "oews_production_occupations_annual_median_wage")
-less = 100 * (1 - aide / prod)
-t2 = f"Home health aides here earn {less:.0f}% less than factory workers"
-pay = {"Factory production workers": prod, "Home health and personal care aides": aide}
-bars("10b-aide-pay", list(pay), list(pay.values()), [f"${x:,.0f}" for x in pay.values()], "Home health and personal care aides", 60000,
-     [("2025-05", x, k) for k, x in pay.items()], title=t2,
-     caption=f"Median yearly pay in the Southwest Virginia region, May 2025. Factory production workers are all production occupations. "
-             f"For comparison, the median aide earned ${v('Virginia', 'oews_home_health_and_personal_care_aides_annual_median_wage'):,.0f} "
-             f"in Virginia and ${v('United States', 'oews_home_health_and_personal_care_aides_annual_median_wage'):,.0f} in the U.S.",
-     alt=f"Bar chart titled \"{t2}.\" Median yearly pay in the Southwest Virginia region, which includes Martinsville and Henry County, "
-         f"May 2025: ${prod:,.0f} for factory production workers and ${aide:,.0f} for home health and personal care aides.")
-print(f"aides per 1,000: {per}; pay: prod {prod:,.0f} aide {aide:,.0f} less {less:.1f}%")
+# ---------- 10a local care pay vs. factory pay (QCEW) ----------
+MH = "Martinsville + Henry County"
+care = v(MH, "qcew_private_62412_avg_annual_pay"); fac = v(MH, "qcew_private_31-33_avg_annual_pay")
+assert (care, fac) == (28344, 55838), (care, fac)
+pct = 100 * care / fac
+t3 = "Care jobs here pay about half of factory pay"
+pay3 = {"Factory jobs": fac, "Care for older and disabled people": care}
+bars("10a-care-pay", list(pay3), list(pay3.values()), [f"${x:,.0f}" for x in pay3.values()], "Care for older and disabled people", 70000,
+     [("2025", x, k) for k, x in pay3.items()], title=t3,
+     src="U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages, 2025", data_through="2025",
+     caption="Average yearly pay at private employers in Martinsville city and Henry County, 2025. Care jobs are those at businesses "
+             "that provide services for the elderly and people with disabilities. Factory jobs are all manufacturing.",
+     alt=f"Bar chart titled \"{t3}.\" Average yearly pay at private employers in Martinsville and Henry County in 2025: "
+         f"${fac:,.0f} in factory jobs and ${care:,.0f} in services for the elderly and people with disabilities.")
+for ext in ("png", "csv", "meta.json"):
+    (OUT / f"10b-aide-pay.{ext}").unlink(missing_ok=True)
+print(f"aides per 1,000: {per}; care pay {care:,.0f} = {pct:.1f}% of factory {fac:,.0f}")
