@@ -70,7 +70,7 @@ Other factories grew up in and around Martinsville too:
 
 As the factories grew, so did the area: Martinsville and Henry County together went from 19,265 people in 1900 to 75,803 in 1980 ([Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)).
 
-## The factory jobs left
+## Made cheaper overseas
 
 ::: spacer 5px
 
