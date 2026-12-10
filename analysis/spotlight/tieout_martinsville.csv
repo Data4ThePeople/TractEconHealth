@@ -162,7 +162,7 @@ factory jobs 1987-1993 (BEA),23.236,23.0,Factory jobs fell 23% from 1987 to 1993
 2020 transfers w/o pandemic lines,37.418,37.4,government payments were 37.4% of 2020 income,True,True
 2020 wages w/o pandemic lines,38.594,38.6,and wages 38.6%,True,True
 wages ahead 1969 (pts),81.265,81.0,wages were 81 percentage points ahead,True,True
-wages ahead 2019 (pts),3.011,3.0,"and in 2019, 3 points",True,True
+wages ahead 2019 (pts),3.011,3.0,"By 2019, the year before the pandemic, they were 3 points ahead",True,True
 U.S. transfers 1969,7.877,8.0,government payments made up 8% of income in 1969 and 19% in 2025,True,True
 U.S. transfers 2025,18.665,19.0,government payments made up 8% of income in 1969 and 19% in 2025,True,True
 25-54 peak year,1995.0,1995.0,"People ages 25 to 54 peaked at 32,259 in 1995",True,True
@@ -199,17 +199,10 @@ OEWS region share of people,18.0,18.0,Martinsville and Henry County hold 18% of 
 "aides per 1,000 United States",27.691,28.0,"for every 1,000 jobs, May 2025",True,True
 aide median pay,27780.0,27780.0,"earned $27,780 a year in May 2025",True,True
 aide vs production gap,17180.0,17180.0,"$17,180 less than the median factory production worker",True,True
-aide 38% less (chart title),38.212,38.0,Home health aides here earn 38% less than factory workers,True,True
-production median (chart),44960.0,44960.0,"$44,960 for factory production workers",True,True
-aide median VA,30300.0,30300.0,"$30,300 in Virginia",True,True
-aide median US,35800.0,35800.0,"$35,800 in the U.S.",True,True
+care pay about half (chart 10a title),50.761,50.0,Care jobs here pay about half of factory pay,True,True
+chart 10a factory bar,55838.0,55838.0,"$55,838 in factory jobs",True,True
+chart 10a care bar,28344.0,28344.0,"$28,344 in services for the elderly",True,True
 region aides count (alt),3950.0,3950.0,"The region had about 3,950 aides",True,True
-nursing homes,4.0,4.0,four nursing homes with 592 beds,True,True
-beds,592.0,592.0,four nursing homes with 592 beds,True,True
-"beds per 1,000 65+",37.33,37.0,"37 beds for every 1,000 residents 65 and older",True,True
-"beds per 1,000 65+ VA",19.98,20.0,"Virginia has 20 per 1,000.",True,True
-occupancy,69.8,70.0,"About 70% of the beds here were filled, compared with 87% statewide",True,True
-occupancy VA,86.9,87.0,"About 70% of the beds here were filled, compared with 87% statewide",True,True
 American plant 1906-2010,1.0,1.0,opened in 1906 and closed in 2010,True,True
 Marshall Field mill 1916,1.0,1.0,"In 1916, Marshall Field started building a mill on the Smith River",True,True
 Fieldcrest towels,1.0,1.0,It made towels and later became Fieldcrest Cannon,True,True

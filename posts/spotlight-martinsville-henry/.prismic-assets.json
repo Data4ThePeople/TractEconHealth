@@ -1,0 +1,114 @@
+{
+  "images/00-key-measures.png": {
+    "id": "29iRQlux52eFhXNN",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/29iRQlux52eFhXNN_00-key-measures.png?auto=format,compress",
+    "stamp": "208871:1796900775"
+  },
+  "images/00b-locator.png": {
+    "id": "Amqk6X45oNTK5DlX",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/Amqk6X45oNTK5DlX_00b-locator.png?auto=format,compress",
+    "stamp": "247942:1796900776"
+  },
+  "images/07-jobs.png": {
+    "id": "4SFMhUxuM5PDHCHW",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/4SFMhUxuM5PDHCHW_07-jobs.png?auto=format,compress",
+    "stamp": "125449:1796900776"
+  },
+  "images/06-us-jobs.png": {
+    "id": "vBHh5NETCyzKtUoG",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/vBHh5NETCyzKtUoG_06-us-jobs.png?auto=format,compress",
+    "stamp": "125409:1796900776"
+  },
+  "images/06b-prices.png": {
+    "id": "vie_3fYIvBkxEjM8",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/vie_3fYIvBkxEjM8_06b-prices.png?auto=format,compress",
+    "stamp": "71819:1796900734"
+  },
+  "images/01b-county-population.png": {
+    "id": "Wb55UNbhpNnMivWN",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/Wb55UNbhpNnMivWN_01b-county-population.png?auto=format,compress",
+    "stamp": "113430:1796900776"
+  },
+  "images/05-unemployment.png": {
+    "id": "PpzVaGNqMx_-WZY1",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/PpzVaGNqMx_-WZY1_05-unemployment.png?auto=format,compress",
+    "stamp": "205956:1796900776"
+  },
+  "images/05b-age.png": {
+    "id": "lmFSSqbn6SM6P3aK",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/lmFSSqbn6SM6P3aK_05b-age.png?auto=format,compress",
+    "stamp": "114079:1796842779"
+  },
+  "images/10a-care-pay.png": {
+    "id": "zuYoJymIRA2--nJD",
+    "width": 1600,
+    "height": 620,
+    "url": "https://images.prismic.io/data4thepeople/zuYoJymIRA2--nJD_10a-care-pay.png?auto=format,compress",
+    "stamp": "35996:1796926579"
+  },
+  "images/10-aides.png": {
+    "id": "LvDstwbHUiVc3ZiZ",
+    "width": 1600,
+    "height": 800,
+    "url": "https://images.prismic.io/data4thepeople/LvDstwbHUiVc3ZiZ_10-aides.png?auto=format,compress",
+    "stamp": "34727:1796926579"
+  },
+  "images/08-income.png": {
+    "id": "PN0CL7brAPnUE9dJ",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/PN0CL7brAPnUE9dJ_08-income.png?auto=format,compress",
+    "stamp": "103321:1796900776"
+  },
+  "images/02-population.png": {
+    "id": "C6417bPGVydKDOY9",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/C6417bPGVydKDOY9_02-population.png?auto=format,compress",
+    "stamp": "81397:1796900776"
+  },
+  "images/03-low-income-vacancy.png": {
+    "id": "rmg_xPgK3ZCDkhYS",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/rmg_xPgK3ZCDkhYS_03-low-income-vacancy.png?auto=format,compress",
+    "stamp": "117210:1796900776"
+  },
+  "images/04-diabetes.png": {
+    "id": "0mWcjEFwwTmkvqsH",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/0mWcjEFwwTmkvqsH_04-diabetes.png?auto=format,compress",
+    "stamp": "41772:1796900776"
+  },
+  "images/09-medicaid.png": {
+    "id": "_WFExEn6ggEu2xUT",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/_WFExEn6ggEu2xUT_09-medicaid.png?auto=format,compress",
+    "stamp": "53359:1796900776"
+  },
+  "images/spotlight-martinsville-henry-hero-1680x1080.png": {
+    "id": "4iJxIKKkH3VZbqKN",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/4iJxIKKkH3VZbqKN_spotlight-martinsville-henry-hero-1680x1080.png?auto=format,compress",
+    "stamp": "176922:1796928247"
+  }
+}

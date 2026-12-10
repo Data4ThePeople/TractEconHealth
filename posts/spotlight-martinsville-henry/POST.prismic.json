@@ -3,7 +3,7 @@
   "page_subtitle": "How a Virginia town that made sweatshirts, nylon and furniture lost most of its factory jobs, and why its low unemployment rate today does not mean the jobs came back.",
   "published_date": "2026-12-14",
   "updated_date": "2026-12-14",
-  "meta_title": "Martinsville, VA: Lost Factory Jobs and a Misleading Unemployment Rate",
+  "meta_title": "Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment",
   "meta_description": "Martinsville lost 81% of its factory jobs. Unemployment fell from 15% in 2009 to 5% in 2025, but the labor force shrank 18% and fewer people work.",
   "meta_keywords": "Martinsville VA history, Henry County Virginia, sweatshirt capital of the world, Tultex Martinsville, Martinsville unemployment rate, labor force participation, Virginia furniture industry, Virginia Medicaid work requirements 2027",
   "make_this_main_post": false,
@@ -1689,7 +1689,28 @@
             "text": "Care jobs grew, but they pay less",
             "spans": [],
             "direction": "ltr"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
           {
             "type": "paragraph",
             "text": "Some of the work that has grown is care for older and disabled people. In Martinsville and Henry County, jobs in services for the elderly and people with disabilities rose from 72 in 2007 to 1,215 in 2025, 6% of private jobs. That share was 1% in Virginia and 2% in the U.S. These jobs paid an average of $28,344 in 2025, about half the average factory pay here of $55,838. These numbers come from the government's count of jobs and pay at each business, which sorts jobs by the type of business, not by the work each person does. The chart below compares the two (Bureau of Labor Statistics, Quarterly Census of Employment and Wages).",
@@ -2022,11 +2043,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In 1969, wages and salaries from jobs in Henry County and Martinsville made up 87% of personal income. Government payments to people made up 6%. In 2020, government payments passed wages for the first time, boosted by pandemic relief such as stimulus payments and extra unemployment benefits. Without those, wages would have stayed slightly ahead that year. Since then the two have been close, and wages were slightly higher in 2024. The long shift is older: in 1969, wages were 81 percentage points ahead, and in 2019, 3 points. For the country, government payments made up 8% of income in 1969 and 19% in 2025. In 2025, government payments made up 40% of the area's income, compared with 19% for the country. Income per person was 70% of the U.S. figure (U.S. Bureau of Economic Analysis, personal income by major component).",
+            "text": "In 1969, wages and salaries from jobs in Henry County and Martinsville made up 87% of personal income. Government payments to people made up 6%. In 2020, government payments passed wages for the first time, boosted by pandemic relief such as stimulus payments and extra unemployment benefits. Without those, wages would have stayed slightly ahead that year. Since then the two have been close, and wages were slightly higher in 2024. But the gap had been closing for decades. In 1969, wages were 81 percentage points ahead. By 2019, the year before the pandemic, they were 3 points ahead. For the country, government payments made up 8% of income in 1969 and 19% in 2025. In 2025, government payments made up 40% of the area's income, compared with 19% for the country. Income per person was 70% of the U.S. figure (U.S. Bureau of Economic Analysis, personal income by major component).",
             "spans": [
               {
-                "start": 757,
-                "end": 825,
+                "start": 816,
+                "end": 884,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -2469,23 +2490,6 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "The area has four nursing homes with 592 beds, or 37 beds for every 1,000 residents 65 and older. Virginia has 20 per 1,000. About 70% of the beds here were filled, compared with 87% statewide (Centers for Medicare & Medicaid Services, nursing home provider data).",
-            "spans": [
-              {
-                "start": 194,
-                "end": 262,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://data.cms.gov/provider-data/dataset/4pq5-n9py",
                   "target": "_blank"
                 }
               }
@@ -3155,7 +3159,7 @@
           },
           {
             "type": "list-item",
-            "text": "Care jobs. Jobs and average pay by industry are from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages, private employers, Martinsville city and Henry County added together. Services for the elderly and people with disabilities is industry 62412; factory jobs are industries 31-33. BLS withholds counts for small industries in some years, so we use only years it published for both places. Aides per 1,000 jobs and median pay are from BLS's Occupational Employment and Wage Statistics, May 2025, for the Southwest Virginia nonmetropolitan area (home health and personal care aides, 31-1120; production occupations, 51-0000). Nursing homes and beds are from CMS's nursing home provider data (November 2026), and residents 65 and older from the Census Bureau's 2025 estimates.",
+            "text": "Care jobs. Jobs and average pay by industry are from the Bureau of Labor Statistics' Quarterly Census of Employment and Wages, private employers, Martinsville city and Henry County added together. Services for the elderly and people with disabilities is industry 62412; factory jobs are industries 31-33. BLS withholds counts for small industries in some years, so we use only years it published for both places. Aides per 1,000 jobs and median pay are from BLS's Occupational Employment and Wage Statistics, May 2025, for the Southwest Virginia nonmetropolitan area (home health and personal care aides, 31-1120; production occupations, 51-0000).",
             "spans": [
               {
                 "start": 0,
