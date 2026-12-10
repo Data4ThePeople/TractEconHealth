@@ -1,0 +1,40 @@
+Computed from local BEA files for the Owsley why check, 2026-12-10. NEW NUMBERS: not yet tied out.
+Files: data/raw/bea/CAINC35.zip (CAINC35_KY_1969_2022.csv, Oct. 31, 2023 release) and data/raw/bea/CAINC30.zip (CAINC30_KY_1969_2025.csv) and CAINC45.zip. Thousands of current dollars. Per-person values use CAINC30 line 100 population.
+
+== Per person, Owsley (21189) | Kentucky (21000) ==
+1969 21189 pop5050 PI/cap 1293 nonTransfer/cap 850 T/cap 443 SS/cap 133 SSI/cap 47 Mcaid/cap 29 VA/cap 110 | 21000 pop3198000 PI/cap 3037 nonTransfer/cap 2742 T/cap 295 SS/cap 127 SSI/cap 17 Mcaid/cap 18 VA/cap 37
+1980 21189 pop5709 PI/cap 4057 nonTransfer/cap 2364 T/cap 1693 SS/cap 460 SSI/cap 170 Mcaid/cap 199 VA/cap 167 | 21000 pop3664221 PI/cap 8154 nonTransfer/cap 6935 T/cap 1219 SS/cap 492 SSI/cap 45 Mcaid/cap 86 VA/cap 73
+1990 21189 pop5020 PI/cap 8394 nonTransfer/cap 4376 T/cap 4018 SS/cap 911 SSI/cap 463 Mcaid/cap 871 VA/cap 286 | 21000 pop3694048 PI/cap 15610 nonTransfer/cap 13171 T/cap 2439 SS/cap 990 SSI/cap 95 Mcaid/cap 291 VA/cap 86
+2000 21189 pop4852 PI/cap 17162 nonTransfer/cap 9065 T/cap 8097 SS/cap 1519 SSI/cap 965 Mcaid/cap 3081 VA/cap 263 | 21000 pop4049021 PI/cap 24815 nonTransfer/cap 20639 T/cap 4176 SS/cap 1533 SSI/cap 187 Mcaid/cap 817 VA/cap 105
+2019 21189 pop4142 PI/cap 34386 nonTransfer/cap 14212 T/cap 20175 SS/cap 3320 SSI/cap 1220 Mcaid/cap 9092 VA/cap 592 | 21000 pop4498163 PI/cap 43464 nonTransfer/cap 32933 T/cap 10531 SS/cap 3468 SSI/cap 262 Mcaid/cap 2258 VA/cap 416
+2020 21189 pop4034 PI/cap 40351 nonTransfer/cap 14369 T/cap 25982 SS/cap 3458 SSI/cap 1325 Mcaid/cap 11380 VA/cap 703 | 21000 pop4508271 PI/cap 47084 nonTransfer/cap 33246 T/cap 13838 SS/cap 3592 SSI/cap 262 Mcaid/cap 2743 VA/cap 456
+2022 21189 pop3941 PI/cap 47264 nonTransfer/cap 18278 T/cap 28985 SS/cap 3849 SSI/cap 1379 Mcaid/cap 14334 VA/cap 1027 | 21000 pop4521238 PI/cap 52599 nonTransfer/cap 39203 T/cap 13396 SS/cap 3969 SSI/cap 262 Mcaid/cap 3378 VA/cap 535
+1000 Personal current transfer receipts  83563.0 104811.0 21248.0
+2220 Public assistance medical care bene 37660.0 45906.0 8246.0
+2210 Medicare benefits 15838.0 18073.0 2235.0
+2700 Other transfer receipts of individu 207.0 3453.0 3246.0
+2400 Unemployment insurance compensation 268.0 3289.0 3021.0
+2330 Supplemental Nutrition Assistance P 1890.0 3972.0 2082.0
+2110 Social Security benefits 13751.0 13949.0 198.0
+2310 Supplemental Security Income (SSI)  5052.0 5344.0 292.0
+
+== Medicaid (CAINC35 line 2220) vs net earnings by place of residence (CAINC30 line 45) vs earnings by place of work (CAINC30 line 180) ==
+2010 Medicaid 20949.0 net earnings by residence 40825.0 earnings by place of work 32652.0 
+2011 Medicaid 21379.0 net earnings by residence 40155.0 earnings by place of work 31897.0 
+2012 Medicaid 21108.0 net earnings by residence 40063.0 earnings by place of work 30799.0 
+2013 Medicaid 22340.0 net earnings by residence 42038.0 earnings by place of work 30312.0 
+2014 Medicaid 32424.0 net earnings by residence 40208.0 earnings by place of work 30066.0 
+2015 Medicaid 36707.0 net earnings by residence 41602.0 earnings by place of work 32790.0 
+2016 Medicaid 34802.0 net earnings by residence 42132.0 earnings by place of work 31986.0 
+2017 Medicaid 36996.0 net earnings by residence 43208.0 earnings by place of work 31965.0 
+2018 Medicaid 37449.0 net earnings by residence 46437.0 earnings by place of work 32522.0 
+2019 Medicaid 37660.0 net earnings by residence 46608.0 earnings by place of work 33800.0 
+2020 Medicaid 45906.0 net earnings by residence 46120.0 earnings by place of work 34654.0 
+2021 Medicaid 55254.0 net earnings by residence 51141.0 earnings by place of work 40283.0 Mcaid>res
+2022 Medicaid 56492.0 net earnings by residence 54942.0 earnings by place of work 39831.0 Mcaid>res
+
+== CAINC45 Owsley farm income 2002-2015 ==
+10 Cash receipts from marketings (thousands of dollars)    2002:1850 2003:1921 2004:1806 2005:1250 2006:1067 2007:1273 2008:1592 2009:1783 2010:1499 2011:1431 2012:1634 2013:1945 2014:1937 2015:1687
+60 Cash receipts: Crops                                    2002:1544 2003:1541 2004:1338 2005:817 2006:636 2007:886 2008:1294 2009:1496 2010:1122 2011:1063 2012:1202 2013:1332 2014:1246 2015:1177
+130 Government payments                                     2002:55 2003:55 2004:65 2005:293 2006:333 2007:271 2008:540 2009:417 2010:329 2011:351 2012:310 2013:318 2014:315 2015:45
+290 Equals: Realized net income                             2002:11 2003:-170 2004:-138 2005:-676 2006:-980 2007:-1100 2008:-340 2009:-114 2010:-319 2011:-415 2012:-373 2013:-65 2014:-379 2015:-460

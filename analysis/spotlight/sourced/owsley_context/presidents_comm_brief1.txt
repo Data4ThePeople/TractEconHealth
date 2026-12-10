@@ -1,0 +1,824 @@
+
+
+Briefing Documents
+
+Archive
+
+WORKING DRAFT
+
+Policy Issues and Options Surrounding a Buyout of U.S. Tobacco Quotas
+
+Will Snell and Daniel Green
+
+December 2000
+
+The federal tobacco program consists of marketing quotas and price supports.
+Quota owners have the option of growing their own quota, leasing (or renting)
+their quota to an active producer, or permanently selling their quota. In recent
+years, there has been a considerable amount of debate over a buyout of tobacco
+quotas. This action would require federal legislation which could maintain,
+modify, or eliminate the current federal tobacco program. This briefing paper
+will identify some of the issues, options, and challenges facing policy makers
+on a tobacco quota buyout.
+
+Why a Buyout?
+
+Since the federal tobacco program elevates the price of U.S. tobacco above
+the cost of production, tobacco quota possesses value. Quota reductions in
+recent years have reduced the supply of quota available to growers attempting to
+maintain or increase their production base. In addition, limited profitable
+alternatives to tobacco production, coupled with transfer payments tied to quota
+(i.e., tobacco settlement (Phase II) payments and federal disaster (T-LAP)
+funds) have increased the demand for quota. Consequently, the lease price (i.e.,
+rental value) of the remaining quota has increased significantly in recent
+years, which has benefitted the growing number of non-producing quota owners at
+the expense of active producers. Furthermore, quota lease prices will likely
+remain relatively high in the near future in response to relatively low
+effective quotas, carryover tobacco production, and the anticipation of
+additional transfer payments being tied to tobacco quota.
+
+Tobacco companies and producers often state that they want to eliminate this
+cost from the price of U.S. tobacco. The only way to completely eliminate the
+value of quota is to either abolish the program or the profitability of growing
+the crop within the program. Eliminating leasing does not completely eliminate
+the value of quota as it would continue to be bid into the rental cost of farms
+that possessed quota or affect tenant/landlord relationships. Another option
+that is often discussed (and actually adopted recently with federal disaster
+funds) is some funding mechanism to compensate quota owners and growers for
+quota reductions below a designated base-line. However, this policy option also
+artificially inflates the cost of quota and constrains the voluntary sale of
+quota. The quickest and most effective means to reduce the cost of quota within
+the program is a controversial reduction in support prices. This action would
+lower producers� profit expectations, and thus, lower rental rates. While
+being attractive to some growers, this option is generally opposed by quota
+owners and other groups such as health officials.
+
+To effectively lower lease prices without an adjustment in support prices,
+the supply of quota must increase and/or the demand for renting quota be
+reduced. One means to accomplish this potential goal of lowering the cost of
+quota is by transferring the tobacco base from non-producing quota owners to
+active producers. However, to obtain the necessary support of non-producing
+quota owners, adequate compensation of quota will be required. Many quota owners
+have inherited this asset, while others have actively purchased land whose value
+has been influenced by the amount of quota attached to this land, and others
+have directly bought tobacco quota over the years. However, quota reductions,
+reduced profitability, and long-term uncertainty over the program and the
+industry, have eroded the return on this asset over time. Given that farmers and
+policymakers in tobacco-producing states contribute a portion of this loss in
+value to government actions to reduce tobacco consumption, many believe that the
+government should provide some assistance in designing and potentially funding a
+mechanism to compensate farmers for their losses. Consequently, an increasing
+number of quota owners are supporting a buyout to receive compensation on their
+dwindling asset amidst uncertain times, while growers desire some means to lower
+the cost of obtaining additional production opportunities.
+
+What is the Economic vs Market Value of Quota?
+
+The economic value of an asset that generates returns over time (such as
+quota in this case) is dependent on the anticipated returns of that asset,
+interest rates (representing an opportunity cost of capital), and the
+expectation of how long this asset will generate returns. If an asset is
+expected to generate returns into perpetuity, the economic value of an asset is
+simply the anticipated annual net return divided by the interest rate. For
+example, with no program elimination or quota reduction risk, assuming a 5%
+interest rate and a 50 cent/lb net return to quota yields a quota value of
+$10.00/lb (Table 1). In other words, a quota investor anticipating netting 50
+cents/lb indefinitely, on a fixed amount of quota, would yield a 5% return on
+this investment, assuming a quota purchase price of $10.00/lb. If the asset is
+not expected to generate returns into perpetuity (as would be the case for quota
+if one did not expect the tobacco program to last indefinitely), then one must
+aggregate the present value of all anticipated future net returns to the asset
+in order to derive what the asset is worth today. Investors who anticipate that
+the quantity of the asset will be reduced over time will also reduce their
+willingness to pay for this asset today. Thus, given all the uncertainty about
+the future of the program, future quota levels, and future net returns,
+investors have significantly discounted the "market" value of quota
+relative to the potential "economic" value of quota under less risky
+conditions.
+
+In Kentucky, actual market sales of quota have been based on very thin
+markets. Since quota sales began in 1991, only around one percent of the
+Kentucky basic quota has been sold annually (Table 2). Obviously the current
+market price for quota is not commanding many traditional farmers from selling
+their base as they "value" the anticipated earning capacity of their
+quota at a greater price than the current market value for quota. Historically,
+quota sale prices in Kentucky have generally ranged from $1.50 to $3.00/lb,
+averaging around $2.00/lb � roughly 4 to 5 times the average lease price
+(Table 3). Recently, though with expectations of a short-term quota increase,
+settlement payments, and a potential quota buyout, quota sale prices have been
+exceeding $4.00/lb in some instances. However, these higher quota sale prices
+have still not reached the level that has initiated a significant volume of
+quota being offered for sale.
+
+Table 1: Value of Tobacco Quota Given a 5% Interest (Discount) Rate:
+
+INVESTMENT PERIOD (YEARS)
+
+NET RETURN
+
+3
+
+5
+
+7
+
+10
+
+PERPETUITY
+
+$0.20
+
+$0.54
+
+$0.87
+
+$1.16
+
+$1.54
+
+$4.00
+
+$0.40
+
+$1.09
+
+$1.73
+
+$2.31
+
+$3.09
+
+$8.00
+
+$0.50
+
+$1.36
+
+$2.16
+
+$2.89
+
+$3.86
+
+$10.00
+
+$0.60
+
+$1.63
+
+$2.60
+
+$3.47
+
+$4.63
+
+$12.00
+
+$0.80
+
+$2.18
+
+$3.46
+
+$4.63
+
+$6.18
+
+$16.00
+
+Table 2: Kentucky Burley Quota Sales and Lease Volume
+
+1991
+
+1992
+
+1993
+
+1994
+
+1995
+
+1996
+
+1997
+
+1998
+
+1999
+
+2000
+
+ Quota Leased 
+
+ (mil lbs)
+
+131.8
+
+124.4
+
+118.6
+
+111.5
+
+121.2
+
+136.4
+
+140.6
+
+145.0
+
+117.4
+
+74.6
+
+Percent of Effective Quota Leased
+
+25.3
+
+24.1
+
+26.8
+
+29.5
+
+32.3
+
+30.0
+
+25.2
+
+27.1
+
+28.3
+
+35.5
+
+Quota Sold
+
+(mil lbs)
+
+3.4
+
+4.7
+
+4.8
+
+4.4
+
+3.7
+
+5.3
+
+6.2
+
+3.9
+
+3.7
+
+2.2
+
+Percent of Basic Quota Sold
+
+0.7
+
+1.0
+
+1.2
+
+1.2
+
+1.0
+
+1.2
+
+1.3
+
+0.9
+
+1.2
+
+1.1
+
+Source: Kentucky Farm Service Agency
+
+Table 3: Kentucky Burley Quota Sale and Quota Lease Prices
+
+1991
+
+1992
+
+1993
+
+1994
+
+1995
+
+1996
+
+1997
+
+1998
+
+1999
+
+2000
+
+Weighted Average Quota Sale Price ($/lb) 1/
+
+$1.72
+
+$1.81
+
+$1.81
+
+$1.74
+
+$2.16
+
+$2.01
+
+$1.62
+
+$1.82
+
+$1.75
+
+$2.08
+
+Weighted Average Quota Lease Price ($/lb) 2/
+
+$0.33
+
+$0.36
+
+$0.44
+
+$0.48
+
+$0.52
+
+$0.40
+
+$0.26
+
+$0.27
+
+$0.40
+
+$0.58
+
+Ratio of Sale Price to Lease Price
+
+5.2
+
+5.0
+
+4.1
+
+3.6
+
+4.2
+
+5.0
+
+6.2
+
+6.7
+
+4.4
+
+3.6
+
+Source: Kentucky County Agricultural Agents 
+
+1/ Weights based on volume of quota sold per county 
+
+2/ Weights based on volume of quota leased per county 
+
+What is An Acceptable Quota Buyout Price?
+
+A minimum acceptable quota buyout price will vary considerably among quota
+owners. The $8.00/lb quota buyout price offered in both Senator Richard Lugar�s
+proposal and in Senator Wendell Ford�s LEAF Act as part of Senator John McCain�s
+1998 national tobacco settlement bill was deemed by most quota owners as an
+"acceptable" price. The $8.00/lb offered in these legislative
+proposals was equivalent to an average 40 cent/lb annual return on quota,
+calculated into perpetuity, assuming a 5% discount rate. The buyout quota level
+was to be based on the average 1995-1997 burley and flue-cured quota levels and
+was to be paid out over a maximum of 10 years. However since the defeat of the
+McCain tobacco bill, burley and flue-cured quotas have declined by over 50%
+relative to the 1995-1997 period. Recently, over 80% of Maryland tobacco farmers
+have reportedly accepted the state of Maryland�s $10/lb buyout offer over a 10
+year period to exit tobacco farming. Kentucky�s Governor Paul Patton recently
+proposed a $20/lb buyout for burley and flue-cured quota owners over a 20 year
+period. The $20/lb buyout price was based on the 2000 burley and flue-cured
+quota level of nearly 800 million pounds resulting in a buyout package cost of
+approximately $16 billion --- roughly equivalent to the total cost to the LEAF
+Act compensation for tobacco farmers. The present value of $1/lb for 20 years is
+$12.48/lb. Interestingly, the average Kentucky rental rate for quota in 2000 of
+nearly 60 cents/lb calculated into perpetuity is $12.00/lb, assuming a 5%
+discount rate. However, rental rates for 2000 were inflated in response to
+federal disaster funds and tobacco settlement funds being bid into these prices.
+Also, basing the economic value of quota on a perpetual time horizon is subject
+to debate. Given recent quota sales, it appears that quota investors have been
+making their purchase decisions based on a very short time horizon (generally 3
+to 5 years). However, tobacco farm leaders and policy makers argue that any
+buyout price calculation should be based on a perpetual time horizon since the
+tobacco program is permanent legislation.
+
+In reality, a "reasonable" economic value of quota for tobacco
+quota would likely fall between the current market price of quota and the prices
+offered in recent buyout discussions. Nevertheless, recent buyout offers have
+certainly elevated quota owner expectations of an "acceptable" buyout
+price. Although no official survey has been conducted, it is likely that a
+$20/lb buyout would be almost universally accepted by tobacco quota owners
+today. Due to a variety of factors, such as differing expectations of future
+quota returns, degree of risk aversion, ag and non ag alternatives, acceptable
+buyout prices will vary among farmers and across tobacco-producing areas.
+Consequently, if a partial buyout evolves the most cost efficient means to
+structure a buyout would be to retire/redistribute quota on a sealed bid basis,
+where the lowest bids would be accepted to purchase a fixed quantity of quota.
+This would result in the initial volume of quota being bought out in areas with
+the lowest current demand for quota. For burley tobacco, this would be in
+eastern Kentucky, eastern Tennessee, western North Carolina and a few counties
+within and surrounding major urban areas.
+
+Total Buyout Cost
+
+Besides the per unit payment , the total cost of a buyout will also depend on
+whether it is a partial (i.e., voluntary) or a mandatory buyout. Table 4
+presents the cost of buying out three different percentages of 2000 basic quotas
+(100%, 50%, and 33%) and three different buyout prices ($10/lb, $15/lb, and
+$20/lb). As an example, Table 4 illustrates that Kentucky�s Governor Paul
+Patton�s proposal of $20/lb would actually cost $15.8 billion or $790 million
+annually.
+
+Table 4: Total Cost of a Quota Buyout: 
+
+Based on 2000 Basic Quota Level of 790 Mil Lbs 
+
+(Burley --247 Mil Lbs and Flue-cured-- 543 Mil Lbs)
+
+(Percentage Quota Purchased)
+
+Price/lb
+
+100%
+
+50%
+
+33%
+
+$10.00
+
+$7.90
+
+$3.95
+
+$2.63
+
+$15.00
+
+$11.85
+
+$5.93
+
+$3.95
+
+$20.00
+
+$15.80
+
+$7.90
+
+$5.27
+
+(Billion Dollars)
+
+Table 5 below illustrates how the price per pound of quota would vary using
+the average 1998-2000 burley and flue-cured quota level of 1.12 billion pounds
+coupled with the same buyout costs calculated in Table 4.
+
+Table 5: Total Cost of a Quota Buyout:
+
+Based on 1998-2000 Basic Quota Level of 1,120 Mil Lbs
+
+(Burley �445 Mil Lbs and Flue-cured-- 675 Mil Lbs)
+
+(Percentage Quota Purchased)
+
+Price/lb
+
+100%
+
+50%
+
+33%
+
+$7.05
+
+$7.90
+
+$3.95
+
+$2.63
+
+$10.58
+
+$11.85
+
+$5.93
+
+$3.95
+
+$14.11
+
+$15.80
+
+$7.90
+
+$5.27
+
+(Billion Dollars)
+
+Potential Sources of Funds
+
+The tables above reveal that either a partial or a total quota buyout will be
+costly. While program participants would like a relatively short compensation
+period, the availability of funds will dictate the time horizon of a buyout. The
+two most apparent sources to finance a tobacco quota buyout at these levels
+would either be the federal government or tobacco companies (or a combination of
+funds from both of these sources). While the federal government has recently
+provided disaster funds and forgiveness on existing loans for tobacco farmers,
+it is unlikely that general taxpayer funds will be made available to fund a
+buyout. However, the possibility exists that the U.S. Congress could ear-mark
+tobacco excise taxes to finance a quota buyout. The federal excise tax is
+scheduled to be increased by 5 cents/pack on January 1, 2002. If these funds are
+already appropriated, additional tax increases could be assessed to finance a
+quota buyout. Table 6 illustrates the potential revenues from increasing the
+excise tax on cigarettes by 2 to 5 cents/pack over a 10 to 20 year time horizon.
+The tax revenues are based on an assumed 2% annual decline in domestic cigarette
+consumption. As an example, a 4 cent/pack increase in the federal excise tax on
+cigarettes is projected to increase tax revenue by approximately $13.45 billion
+over a 20 year period (or $673 million annually). If consumption falls by an
+average of 3% annually, a 4 cent/pack increase would net around $12.39 billion
+over 20 years (or $620 million annually).
+
+Table 6: Total Estimated Revenue Generated from a Cigarette Excise Tax
+Increase
+
+(Based on an annual 2% decline in U.S. cigarette consumption from the 2000
+projected base level of 420 billion pieces)
+
+Tax 
+
+YEARS
+
+Increase ($/pack)
+
+10
+
+15
+
+20
+
+$0.02
+
+$3.76
+
+$5.38
+
+$ 6.84
+
+$0.03
+
+$5.65
+
+$8.07
+
+$10.26
+
+$0.04
+
+$7.53
+
+$10.76
+
+$13.68
+
+$0.05
+
+$9.41
+
+$13.45
+
+$17.10
+
+(Billion Dollars) 
+
+Although tax increases of this magnitude would have minimal effects on
+consumption, tobacco companies, while generally supporting a buyout, would
+likely oppose this finance option in fear of additional taxes being "added-on"as
+was the case with the 1998 McCain settlement legislation. In addition, it is
+important to note that the tobacco grower settlement clearly stated that all
+future tobacco excise tax increases directly appropriated to tobacco quota
+owners or tobacco growers would reduce future Phase II payments dollar per
+dollar. It is unclear whether the scheduled 5 cent/pack tax increase for January
+2001 is also subject to this provision.
+
+A second source of funds could evolve from the tobacco companies. The major
+U.S. cigarette manufacturers are currently contributing both Phase I (MSA) and
+Phase II (tobacco farmer) payments to tobacco-producing states. Given the
+political environment surrounding Phase I monies, it is very unlikely that
+tobacco states could coordinate these funds becoming available as part of a
+buyout package. Even if some coordinating mechanism among the tobacco states for
+Phase II monies could be agreed upon, the remaining $4.5 billion of funds would
+only provide for approximately $5.70/lb for buying out burley and flue-cured
+quotas based on 2000 quota levels. This would not likely be enough to satisfy
+all quota owners and would deplete funds set aside for tobacco growers. However,
+the amount left in the fund could potentially support a partial buyout of quota
+and still retain some funds for growers. Again, perhaps the biggest obstacle in
+this option would be coordinating an acceptable plan among all the
+tobacco-producing states.
+
+Besides using settlement money or an excise tax increase, another option
+would center around the tobacco companies ear-marking a relatively small
+cigarette price increase to fund a buyout over time. This would salvage the
+Phase II monies for growers, but would likely have to include other changes in
+the federal tobacco program to become attractive to the tobacco companies. Table
+6 provides an estimate of the potential funds that could become available to
+finance a buyout assuming the price increase was initiated from the companies
+instead of the government.
+
+Another possible means for tobacco companies to finance a buyout would be in
+terms of cost savings evolving over time in response to lowering the price of
+U.S. tobacco. Table 7 presents estimated total leaf savings over a 20 year
+period attributed to a 10 to 40 cent/lb reduction in leaf prices, assuming total
+demand levels varying from 900 to 1,250 million pounds. For example, Table 7
+illustrates that a 20 cent per pound reduction in the price of U.S. tobacco
+could generate around $4 billion in cost savings over a 20 year period (or $200
+million annually) based on one billion pounds of U.S. leaf demand. But, this
+table assumes that demand would increase, despite the total cost of U.S. tobacco
+(as measured by both the cost of the leaf and funding the cost of a buyout)
+remaining roughly the same. A more attractive package to the tobacco companies
+would likely have to include greater price reductions to boost demand, and thus
+yield an overall net cost savings to the companies in exchange for funding a
+buyout. Also, it remains very questionable if all tobacco buyers would
+contribute to the fund. Obviously, if only the domestic tobacco companies
+contribute to the fund based on their purchases, the total funds available will
+be much smaller than the levels indicated below which accounts for both domestic
+and export demand.
+
+Table 7: Estimated Total Leaf Cost Savings Over a 20 Year Period
+
+Demand Levels (mil lbs) 
+
+Per Lb Price Cut
+
+900
+
+1000
+
+1250
+
+$0.10
+
+$1.80
+
+$2.00
+
+$2.50
+
+$0.20
+
+$3.60
+
+$4.00
+
+$5.00
+
+$0.30
+
+$5.40
+
+$6.00
+
+$7.50
+
+$0.40
+
+$7.20
+
+$8.00
+
+$10.00
+
+(Billion Dollars)
+
+Buyout Options and Issues
+
+If funding becomes available (which remains a very questionable assumption),
+the structure of a quota buyout and the distribution of the funds associated
+with a buyout will lead to many difficult and controversial issues that will
+have to be resolved and analyzed by various farm groups and policy makers. A
+partial identification of these issues include:
+
+Will the quota buyout be voluntary or mandatory?
+
+Will the federal tobacco program be maintained, modified, or eliminated
+ in conjunction with a buyout?
+
+Assuming the program is maintained, a buyout could be structured to
+ simply transfer the quota from the non-producing quota owner to the
+ individual who grew the base the previous year. If the quota was not leased
+ the previous year this base could be redistributed to active growers. If
+ tobacco was produced under a tenant/landlord relationship, does the quota
+ transfer to the landlord or to the tenant?
+
+Another possible method to structure a voluntary buyout program would
+ consist of a pool of funds becoming available to active growers to assist
+ them in the purchase of quota. This would have the tendency to bid up quota
+ sale prices in the short-term. However, this result could potentially be
+ offset by requiring non-producing quota owners to either grow their base or
+ forfeit their base, thereby increasing the quota sales volume and
+ potentially lower the overall net sales price.
+
+A voluntary buyout could also be structured so that either quota would be
+ permanently retired following a quota cut (resulting in a zero or reduced
+ quota cut for remaining quota owners) or redistributed among all remaining
+ program participants once a predetermined amount of quota was purchased
+ following the announcement of the national quota level. If existing quota is
+ redistributed would it occur within the original county or throughout the
+ belt? If quota remains in the county of origin, would an individual or a
+ county be required to provide evidence of a utilizing (i.e. planting or
+ leasing) a certain percentage of the transferred quota to maintain this base
+ or be subject to redistribution across the belt?
+
+If a buyout occurs within the program, how will buyout funds be
+ distributed among program participants? Should quota owners be the sole
+ recipient of funds or should they be shared among all parties associated
+ with the quota, including tenants? If so, what allocation method is the most
+ equitable? Potential options could include utilizing the current Phase II
+ payment distribution formulas among quota owners, growing farms, and growers
+ or dividing the funds based on the current crop share arrangement.
+
+Would quota be transferred to an individual or to a farm? Assigning quota
+ to an individual may constrain the implicit cost of quota, but problems
+ arise with the transfer of this production right to future generations.
+
+If quota is transferred to active growers, a critical issue becomes what
+ happens to those growers who have been awarded quota, but have limited/no
+ land, barns and access to capital. To remain active, these individuals will
+ likely have to rent or purchase land/barns. Will they have the option to
+ transfer or sell their quota/production rights? Will they have to assign the
+ quota to a parcel of land? Will they have access to future Phase II funds to
+ assist in capital needs?
+
+Other issues that need to be assessed include the impact of a buyout on:
+
+farm structure
+
+rural economies
+
+agricultural and non-agricultural investment opportunities
+
+income and property taxes
+
+future political support for tobacco farming, including disaster funding,
+ loan forgiveness, and the ability to modify/protect the federal tobacco
+ program (if it remains in existence).
+
+land prices
+
+future profitability in growing tobacco
+
+transfer of quota to future generations
+
+What Does A Buyout Accomplish?
+
+Even if a buyout evolves, a buyout does not, by itself, improve the
+competitiveness of U.S. tobacco. What the buyout does affect is the cost
+structure of the remaining growers. With lease prices historically averaging 40
+cents/lb in Kentucky and given only around 25 to 30% of the crop is typically
+leased, the effect of leasing on the overall marginal cost of production has
+been relatively low. The transfer of quota could also provide some benefits
+associated with economies of scale, but these benefits for burley tobacco are
+also arguably relatively low. Nevertheless, additional production opportunities
+would provide existing growers with a lower cost structure, and thus the
+incentive to examine various policy options to improve the competitiveness of
+U.S. tobacco in world markets.
+
+Conclusions
+
+The relatively high cost of quota is a critical problem facing tobacco
+growers who are attempting to expand their production amidst a time of declining
+demand for U.S. tobacco. The structure of distributing grower settlement
+payments and federal disaster funds are contributing to this problem. A buyout
+of quota from non-producing quota owners to active growers could provide some
+short-term benefits to reduce this cost. However, the availability of funds to
+finance a quota buyout remains very questionable at this time. Furthermore,
+additional program modifications, in conjunction with a buyout, would likely
+have to be adopted to enhance tobacco production opportunities that would allow
+a partial rebounding of tobacco farm economies.
+

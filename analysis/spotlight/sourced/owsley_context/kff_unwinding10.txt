@@ -1,0 +1,521 @@
+
+
+ 10 Things to Know About the Unwinding of the Medicaid Continuous Enrollment Provision | KFF
+
+ Skip to main content 
+
+ The independent source for health policy research, polling, and news. 
+
+ The independent source for health policy research, polling, and news. 
+
+ Subscribe
+ Follow Us
+ Conference Centers
+ Donate
+
+ Search
+
+ Search for: 
+
+Topics
+
+Back
+
+Topics
+
+Affordable Care Act
+
+Elections
+
+Global Health Policy
+
+Health Costs
+
+Health Information and Trust
+
+HIV/AIDS
+
+Immigrant Health
+
+LGBTQ
+
+Medicaid
+
+Medicare
+
+Mental Health
+
+Patient and Consumer Protections
+
+Public Opinion
+
+Private Insurance
+
+Racial Equity and Health Policy
+
+State Health Policy and Data
+
+Uninsured
+
+Women's Health Policy
+
+FEATURED CONTENT
+
+ACA Health Insurance Marketplace Calculator
+
+Explore all Topics
+
+Policy Research
+
+Back
+
+Policy Research
+
+KFF’s policy research provides facts and analysis on a wide range of policy issues and public programs. 
+
+Explore all Policy Research
+
+Polling
+
+Back
+
+Polling
+
+KFF designs, conducts and analyzes original public opinion and survey research on Americans’ attitudes, knowledge, and experiences with the health care system to help amplify the public’s voice in major national debates.
+
+View all Poll Findings
+
+Health News
+
+Back
+
+Health News
+
+KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the organization’s core operating programs.
+
+Explore KFF Health News
+
+Data & Features
+
+Back
+
+Data & Features
+
+FROM THE CEO
+
+From Drew Altman
+
+Beyond the Data
+
+FEATURES
+
+Quick Insights
+
+The Monitor
+
+Health Policy 101
+
+The Business of Health Podcast with Chip Kahn
+
+The Health Wonk Shop
+
+ACA Health Insurance Marketplace Calculator
+
+Employer Health Benefits Survey
+
+Medicaid Budget Survey
+
+POLLING
+
+KFF Health Tracking Poll
+
+Tracking the Public’s Views on the ACA
+
+Polling on Health Information and Trust
+
+Women's Health Survey
+
+FAQS
+
+Health Insurance Marketplace and the ACA
+
+Medicare Open Enrollment
+
+TRACKERS
+
+ACA Preventive Services Tracker
+
+Medicaid Waiver Tracker
+
+Medicaid Work Requirements Tracker
+
+Global Health Budget Tracker
+
+Global COVID-19 Tracker
+
+Peterson-KFF Health System Tracker
+
+DASHBOARDS
+
+Abortion in the U.S.
+
+Key Data on Health Care by Race and Ethnicity
+
+DATABASES
+
+State Health Facts
+
+Custom State Reports
+
+STATE FACT SHEETS
+
+Medicaid Fact Sheets
+
+Mental Health and Substance
+Use Fact Sheets
+
+State Health Care Snapshots
+
+STATE PROFILES
+
+State Profiles of Dual-Eligible Individuals 
+
+State Profiles of Women’s Health
+
+View all Features
+
+For Media
+
+Back
+
+For Media
+
+Media Contacts
+
+Citations and Reprints
+
+News Releases
+
+Explore all Media Resources
+
+About
+
+Back
+
+About
+
+About Us
+
+Our People
+
+Our Work
+
+Board of Trustees
+
+Conference Centers
+
+Events
+
+Contact Us
+
+Join Our Team
+
+From CEO Drew Altman
+
+President's Message
+
+Our Standards & Practices
+
+Beyond the Data Columns
+
+View All
+
+About KFF
+
+ Follow Us
+ Subscribe
+
+ Search
+
+ Search for: 
+
+ Home Topics Medicaid 
+
+10 Things to Know About the Unwinding of the Medicaid Continuous Enrollment Provision
+
+ Authors: 
+ Jennifer Tolbert and Meghana Ammula 
+
+ Published:
+ Jun 9, 2023
+
+ Print 
+
+ Email 
+
+ Copy Link
+
+ Add KFF on Google 
+
+Medicaid enrollment increased since the start of the pandemic, primarily due to the continuous enrollment provision.
+KFF estimates that between 8 million and 24 million people will lose Medicaid coverage during the unwinding of the continuous enrollment provision.
+The Medicaid continuous enrollment provision stopped “churn” among Medicaid enrollees.
+States approaches to unwinding the continuous enrollment provision vary.
+Maximizing streamlined renewal processes can promote continuity of coverage as states unwind the continuous enrollment provision.
+States have obtained temporary waivers to pursue strategies to support their unwinding plans.
+Certain groups may be at greater risk of losing Medicaid coverage during the unwinding period.
+States can partner with MCOs, community health centers, and other partners to conduct outreach.
+Timely data on disenrollments and other metrics will be useful for monitoring how the unwinding is proceeding.
+The number of people without health insurance could increase if people who lose Medicaid coverage are unable to transition to other coverage.
+
+At the start of the pandemic, Congress enacted the Families First Coronavirus Response Act (FFCRA), which included a requirement that Medicaid programs keep people continuously enrolled through the end of the COVID-19 public health emergency (PHE), in exchange for enhanced federal funding. As part of the Consolidated Appropriations Act, 2023, signed into law on December 29, 2022, Congress delinked the continuous enrollment provision from the PHE, ending continuous enrollment on March 31, 2023.  The CAA also phases down the enhanced federal Medicaid matching funds through December 2023. Primarily due to the continuous enrollment provision, Medicaid enrollment has grown substantially compared to before the pandemic and the uninsured rate has dropped. During the unwinding of the continuous enrollment provision, millions of people are expected to lose Medicaid and that could reverse recent gains in coverage, though not everyone who loses Medicaid will become uninsured. States could begin disenrolling people starting in April, but many did not resume disenrollments until May, June, or July. To be eligible for enhanced federal funding during the unwinding, states must meet certain requirements. To date, as reported in the KFF Medicaid Enrollment and Unwinding Tracker, there is wide variation in the number of people who have been disenrolled and in disenrollment rates across states with publicly available data.
+
+This brief describes 10 key points about the unwinding of the Medicaid continuous enrollment provision, highlighting data and analyses that can inform the unwinding process as well as legislation and guidance issued by the Centers for Medicare and Medicaid Services (CMS) that lay out the rules states must follow during the unwinding period and the flexibilities available to them.
+
+1. Medicaid enrollment increased since the start of the pandemic, primarily due to the continuous enrollment provision.
+
+KFF estimates that enrollment in Medicaid/CHIP enrollment will have grown by 23.3 million to nearly 95 million from February 2020 to the end of March 2023, when the continuous enrollment provision ended (Figure 1). Overall enrollment increases reflect economic conditions related to the pandemic, the adoption of the Medicaid expansion under the Affordable Care Act in several states (NE, MO, OK), as well as the continuous enrollment provision included in the FFCRA. This provision requires states to provide continuous coverage for Medicaid enrollees in order to receive enhanced federal funding. By preventing states from disenrolling people from coverage, the continuous enrollment provision has helped to preserve coverage during the pandemic. It also increased state spending for Medicaid, though KFF has estimated that the enhanced federal funding from a 6.2 percentage point increase in the federal match rate (FMAP) exceeded the higher state costs through 2022.
+
+The Consolidated Appropriations Act, 2023 decoupled the Medicaid continuous enrollment provision from the PHE and terminated this provision on March 31, 2023. Starting April 1, 2023, states could resume Medicaid disenrollments. States will be eligible for the phase-down of the enhanced FMAP (6.2 percentage points through March 2023; 5 percentage points through June 2023; 2.5 percentage points through September 2023 and 1.5 percentage points through December 2023) if they comply with certain rules. They cannot restrict eligibility standards, methodologies, and procedures and cannot increase premiums as required in FFCRA. Further, states must also comply with federal rules about conducting renewals. Lastly, states are required to maintain up to date contact information and attempt to contact enrollees prior to disenrollment when mail is returned.
+
+Medicaid Children, Adults Eligible through the ACA, and Other Adults Comprised the Vast Majority of Medicaid Enrollment Growth
+Distribution of Total Medicaid Enrollment Growth From February 2020 to March 2023 
+
+ Distribution of New Enrollment 
+
+Percent Change in Enrollment  
+Totals may not sum to 100% due to rounding. CHIP = Children's Health Insurance Program. ACA = Affordable Care Act. Enrollees with partial benefits were excluded. Regardless of how they became eligible, Medicaid children includes all enrollees under age 19 and all other groups include enrollees age 19 and older (except for adults ages 65+).
+KFF estimates based on analysis of enrollment data from the Centers for Medicare and Medicaid Services (CMS) Performance Indicator Project (PI data), and the T-MSIS Research Identifiable Files, 2019. See methods of KFF's <a href="https://www.kff.org/medicaid/issue-brief/medicaid-enrollment-growth-estimates-by-state-and-eligibility-group-show-who-may-be-at-risk-as-continuous-enrollment-ends">Medicaid Enrollment Growth: Estimates by State and Eligibility Group Show Who may be at Risk as Continuous Enrollment Ends</a> for more information.
+
+Non-Elderly Adults Experienced the Largest Relative Gains in Medicaid Coverage
+Percent Change in Medicaid Enrollment From February 2020 to March 2023 
+
+ Distribution of New Enrollment 
+
+Percent Change in Enrollment  
+CHIP = Children's Health Insurance Program. ACA = Affordable Care Act. Enrollees with partial benefits were excluded. Regardless of how they became eligible, Medicaid children includes all enrollees under age 19 and all other groups include enrollees age 19 and older (except for adults ages 65+).
+KFF estimates based on analysis of enrollment data from the Centers for Medicare and Medicaid Services (CMS) Performance Indicator Project (PI data), and the T-MSIS Research Identifiable Files, 2019. See methods of KFF's <a href="https://www.kff.org/medicaid/issue-brief/medicaid-enrollment-growth-estimates-by-state-and-eligibility-group-show-who-may-be-at-risk-as-continuous-enrollment-ends">Medicaid Enrollment Growth: Estimates by State and Eligibility Group Show Who may be at Risk as Continuous Enrollment Ends</a> for more information.
+
+(Back to top)
+
+2. KFF estimates that between 8 million and 24 million people will lose Medicaid coverage during the unwinding of the continuous enrollment provision.
+
+While the number of Medicaid enrollees who may be disenrolled during the unwinding period is highly uncertain, KFF estimates that between 7.8 million and 24.4 million people could lose Medicaid coverage during the 12-month unwinding period reflecting an 8% and 28% decline in enrollment (Figure 2). If Medicaid enrollment decreased by 18%, the midpoint of the range, 17 million people would lose Medicaid coverage. These projected coverage losses are consistent with estimates from the Department of Health and Human Services (HHS) suggesting that as many as 15 million people will be disenrolled, including 6.8 million who will likely still be eligible. Findings from a survey of Medicaid enrollees fielded just prior to the start of the unwinding period suggest that many people who will be disenrolled in the coming months may continue to be eligible. While most enrollees were unaware that states are permitted to resume disenrollments suggesting they may not know that they will need to renew their coverage in the coming months, nearly two-thirds of enrollees said they have not had a change in income or circumstance that would make them ineligible for Medicaid.
+
+While the share of individuals disenrolled across states will vary due to differences in how states prioritize renewals, it is expected that the groups that experienced the most growth due to the continuous enrollment provision—ACA expansion adults, other adults, and children—will experience the largest enrollment declines. Efforts to conduct outreach, education and provide enrollment assistance can help ensure that those who remain eligible for Medicaid are able to retain coverage and those who are no longer eligible can transition to other sources of coverage.
+
+Between 8 and 24 Million Enrollees Could Lose Medicaid When the Continuous Enrollment Provision Unwinds.
+Number of People Losing Medicaid Between March 2023 and May 2024 Under Three Scenarios
+Excludes all Children's Health Insurance Program enrollees and Medicaid enrollees who were only eligible for partial benefits. Children includes all enrollees under age 19. Analysis assumes that 87.5 million people were enrolled in Medicaid in March 2023.
+KFF estimates based on analysis of enrollment data from the Centers for Medicare and Medicaid Services (CMS) Performance Indicator Project (PI data), and the T-MSIS Research Identifiable Files, 2019. See methods of KFF's <a href="https://www.kff.org/medicaid/issue-brief/how-many-people-might-lose-medicaid-when-states-unwind-continuous-enrollment/">How Many People Might Lose Medicaid When States Unwind Continuous Enrollment?</a> for more information.
+
+(Back to top)
+
+3. The Medicaid continuous enrollment provision  stopped “churn” among Medicaid enrollees.
+
+The temporary loss of Medicaid coverage in which enrollees disenroll and then re-enroll within a short period of time, often referred to as “churn,” occurs for a several reasons. Enrollees may experience short-term changes in income or circumstances that make them temporarily ineligible. Alternatively, some people who remain eligible may face barriers to maintaining coverage due to renewal processes and periodic eligibility checks. Eligible individuals are at risk for losing coverage if they do not receive or understand notices or forms requesting additional information to verify eligibility or do not respond to requests within required timeframes. Churn can result in access barriers as well as additional administrative costs. Estimates indicate that among full-benefit beneficiaries enrolled at any point in 2018, 10.3% had a gap in coverage of less than a year (Figure 3). About 4.2% were disenrolled and then re-enrolled within three months and 6.9% within six months. Another analysis examining a cohort of children newly enrolled in Medicaid in July 2017 found that churn rates more than doubled following annual renewal, signaling that many eligible children lose coverage at renewal. By halting disenrollment during the PHE, the continuous enrollment provision has also halted this churning among Medicaid enrollees. Seven states have waivers approved (6) or pending (1) to allow for guaranteed continuous enrollment beyond what is allowed under current law, including approvals in Washington and Oregon to guarantee Medicaid coverage for children through age six.
+
+Share of Medicaid Enrollees Who Disenrolled Then Re-Enrolled In Less Than One Year
+Percent of full-benefit Medicaid/CHIP enrollees who disenrolled and then re-enrolled within varying time periods, 2018
+Based on 41 states; FL, KY, ME, MS, NE, IN, OK, OR, UT, and WY were excluded due to missing or inconsistent data.
+KFF analysis of the Transformed Medicaid Statistical Information System (T-MSIS) Analytic Files (TAF) Research Identifiable Files (RIF).
+
+(Back to top)
+
+4. State approaches to unwinding the continuous enrollment provision vary.
+
+States are taking different approaches to unwinding the continuous enrollment provision. CMS requires states to submit renewal redistribution plans that describe how the state will prioritize renewals, how long the state plans to take to complete the renewals as well as the processes and strategies the state is considering or has adopted to reduce inappropriate coverage loss during the unwinding period. As of May 9, 2023, 30 states had posted their renewal redistribution plan, which had to be submitted to CMS by February 15, 2023 for most states. Differences in state renewal and other policies and in how they implement those policies are likely to lead to differences across states in the extent of Medicaid enrollment declines during the unwinding period.
+
+According to a KFF survey conducted in January 2023, states have taken a variety of steps to prepare for the end of the continuous enrollment provision (Figure 4). Under CMS guidance, states had the option to start the unwinding period by initiating the first batch of renewals in February, March, or April. Eight states started the process in February, another 15 started in March, and 28 states began in April. Most states (43) said they plan to take 12-14 months to complete all renewals (the remaining eight states said they planned to take less than 12 months to complete renewals). All states indicated they had taken steps to update enrollee contact information during the past year and nearly three-quarters of states (38) were planning to follow up with enrollees who do not respond to a renewal request before terminating coverage.
+
+State Policies and Actions Related to the End of the Medicaid Continuous Enrollment Provision
+Based on results from a national survey conducted by KFF and the Georgetown University for Children and Families, 2023
+
+(Back to top)
+
+5. Maximizing streamlined renewal processes can promote continuity of coverage as states unwind the continuous enrollment provision.
+
+Under the ACA, states must seek to complete administrative (or “ex parte”) renewals by verifying ongoing eligibility through available data sources, such as state wage databases, before sending a renewal form or requesting documentation from an enrollee. Some states suspended renewals as they implemented the continuous enrollment provision and made other COVID-related adjustments to operations. Completing renewals by checking electronic data sources to verify ongoing eligibility reduces the burden on enrollees to maintain coverage. While 31 states have taken action in the past year to increase ex parte renewal rates, in many states, the share of renewals completed on an ex parte basis is low. Although states were not required to process ex parte renewals while the continuous enrollment provision was in place, of the 43 states that were processing ex parte renewals for MAGI groups (people whose eligibility is based on modified adjusted gross income) in January 2023, 18 states reported completing 50% or more of renewals using ex parte processes. Twenty states completed less than 50% of renewals on an ex parte basis, including 11 states where less than 25% of renewals were completed using ex parte processes (Figure 5). The number of states reporting they complete more than 50% of renewals using ex parte processes for non-MAGI groups (people whose eligibility is based on being over age 65 or having a disability) is even lower at 6.
+
+Share of MAGI-Medicaid Renewals Completed Using Ex Parte Processes, January 2023
+States were not required to process ex parte renewals while the continuous enrollment provision was in place and several states had paused ex parte renewals as of January 2023. MAGI = Modified Adjusted Gross Income.
+Based on results from a national survey conducted by KFF and the Georgetown University Center for Children and Families, 2023.
+
+As states begin to unwind the continuous enrollment provision, there are opportunities to promote continuity of coverage among enrollees who remain eligible by increasing the share of renewals completed using ex parte processes and taking other steps to streamline renewal processes (which will also tend to increase enrollment and spending). CMS guidance notes that states can increase the share of ex parte renewals they complete without having to follow up with the enrollee by expanding the data sources they use to verify ongoing eligibility. However, when states do need to follow up with enrollees to obtain additional information to confirm ongoing eligibility, they can facilitate receipt of that information by allowing enrollees to submit information by mail, in person, over the phone, and online. While nearly all states accept information in-person (51 states) and by mail (50 states), slightly fewer provide options for individuals to submit information online (48 states) or over the phone (46 states).
+
+A proposed rule, released on September 7, 2022, seeks to streamline enrollment and renewal processes in the future by applying the same rules for MAGI and non-MAGI populations, including limiting renewals to once per year, prohibiting in-person interviews and requiring the use of prepopulated renewal forms. Overall, every state has taken at least one action to align renewal processes for non-MAGI populations with those for MAGI populations, including 45 states that have eliminated in-person interviews, 42 states that limit renewals to once per year, and 33 states that send pre-populated renewal forms.(Back to top)
+
+6. States have obtained temporary waivers to pursue strategies to support their unwinding plans.
+
+As states prepare to complete redeterminations for all Medicaid enrollees, many may face significant operational challenges related to staffing shortages and outdated systems. To reduce the administrative burden on states, CMS announced the availability of temporary waivers through Section 1902(e)(14)(A) of the Social Security Act. These waivers will be available on a time-limited basis and will enable states to facilitate the renewal process for certain enrollees with the goal minimizing procedural terminations. As of February 24, 2023, CMS had approved a total of 188 waivers for 47 states (Figure 6). These waivers include strategies allowing states to: renew enrollee coverage based on SNAP and/or TANF eligibility; allow for ex parte renewals of individuals with zero income verified within the past 12 months; allow for renewals of individuals whose assets cannot be verified through the asset verification system (AVS); partner with managed care organizations (MCOs), enrollment brokers, or use the National Change of Address (NCOA) database or US postal service (USPS) returned mail to update enrollee contact information; extend automatic enrollment in MCO plans up to 120 days; and extend the timeframe for fair hearing requests.
+
+CMS PHE Unwinding Section 1902(e)(14)(A) Waiver Approvals
+A total of 188 waivers among 47 states have been approved as of March 31st, 2023.
+CMS = Center for Medicare and Medicaid Services; PHE = Public Health Emergency. 8 states received waivers for “other” proposals.
+Center for Medicare and Medicaid Services (CMS), "COVID-19 PHE Unwinding Section 1902(e)(14)(A) Waiver Approvals"
+
+(Back to top)
+
+7. Certain groups may be at greater risk of losing Medicaid coverage during the unwinding period.
+
+As states resume redeterminations and disenrollments, certain individuals, including people who have moved, immigrants and people with limited English proficiency (LEP), people with disabilities, and older adults, will be at increased risk of losing Medicaid coverage or experiencing a gap in coverage due to barriers completing the renewal process, even if they remain eligible for coverage. Enrollees who have moved may not receive important renewal and other notices, especially if they have not updated their contact information with the state Medicaid agency. In 2020, one in ten Medicaid enrollees moved in-state and while shares of Medicaid enrollees moving within a state has trended downward in recent years, those trends could have changed in 2021 and 2022.
+
+An analysis of churn rates among children found that while churn rates increased among children of all racial and ethnic groups, the increase was largest for Hispanic children, suggesting they face greater barriers to maintaining coverage. Additionally, people with LEP and people with disabilities are more likely to encounter challenges due to language and other barriers accessing information in needed formats. An analysis of state Medicaid websites found that while a majority of states translate their online application landing page or PDF application into other languages, most only provide Spanish translations (Figure 7). That same analysis revealed that a majority of states provide general information about reasonable modifications and teletypewriter (TTY) numbers on or within one click of their homepage or online application landing page, but fewer states provide information on how to access applications in large print or Braille or how to access American Sign Language interpreters.
+
+Homepage Available in Languages Other than English, as of July 2022
+Click on the buttons below to see data for different formats:
+
+Homepage  
+
+Online Application  
+
+PDF Application  
+Some states use automated translation software such as Google Translate to provide information in other languages, which may be subject to quality issues.
+KFF review of state Medicaid websites.
+
+Availability of Online Application in Languages Other than English, as of July 2022
+Click on the buttons below to see data for different formats:
+
+Homepage  
+Online Application  
+
+PDF Application  
+Some states use automated translation software such as Google Translate to provide information in other languages, which may be subject to quality issues.
+KFF analysis of state Medicaid homepages between April 18, 2022 and June 2, 2022.
+
+Availability of PDF Applications in Languages Other than English, as of July 2022
+Click on the buttons below to see data for different formats:
+
+Homepage  
+
+Online Application  
+
+PDF Application
+States colored grey do not have a PDF application available on their homepage or within one click of their homepage.
+KFF analysis of state Medicaid homepages between April 18, 2022 and June 2, 2022
+
+Older adults may also be at higher risk of losing coverage during the unwinding period. Early findings from a survey of health insurance consumers found that two-thirds of older Medicaid enrollees reported they had not previously participated in a renewal of their Medicaid coverage (Figure 8). Enrollees who do not have experience actively renewing Medicaid coverage may be less prepared for what to expect when their eligibility is redetermined in the coming months, lessening their ability to navigate and complete the renewal process. Additionally, nearly half of older Medicaid enrollees provided updated contact information to the state Medicaid agency compared to just a third of Medicaid enrollees overall.
+
+Share of Medicaid Enrollees Who Say They Have Actively Participated in a Medicaid Renewal Process, by Age
+Have you ever actively participated in a Medicaid renewal process?
+Among Medicaid enrollees. See topline for full question wording.
+KFF Survey of Health Insurance Consumers (Feb. 2-Mar. 14, 2023)
+
+CMS guidance about the unwinding of the continuous enrollment provision stresses the importance of conducting outreach to enrollees to update contact information and provides strategies for partnering with other organizations to increase the likelihood that enrollee addresses and phone numbers are up to date. CMS guidance also outlines specific steps states can take, including ensuring accessibility of forms and notices for people with LEP and people with disabilities and reviewing communications strategies to ensure accessibility of information. Ensuring accessibility of information, forms, and assistance will be key for preventing coverage losses and gaps among these individuals.(Back to top)
+
+8. States can partner with MCOs, community health centers, and other partners to conduct outreach.
+
+States can collaborate with health plans and community organizations to conduct outreach to enrollees about the need to complete their annual renewal during the unwinding period. CMS has issued specific guidance allowing states to permit MCOs to update enrollee contact information and facilitate continued enrollment. According to a survey of non-profit, safety net health plans that participate in Medicaid, a majority of responding MCOs reported that they are sending updated member contact information to their state. Additionally, nearly two-thirds of states (33) are planning to send MCOs advance lists of members for whom the state is initiating the renewal process and about half will send lists of members who have not submitted renewal forms and are at risk of losing coverage or who have been disenrolled indicating whether the member was determined no longer eligible or disenrolled for paperwork reasons (Figure 9).
+
+State Actions to Coordinate with Medicaid Managed Care Organizations (MCOs) During the Unwinding Period, January 2023
+Number of States Reporting: 49
+* Responses to "Accepting updated contact information from MCOs" reported from CMS data (reporting states = 51). Five states use a fee-for-service model and do not contract with MCOs. Ohio and Texas did not report on KFF/CCF survey.
+Based on results from a national survey conducted by KFF and the Georgetown University Center for Children and Families, 2023 and "COVID-19 PHE Unwinding Section 1902(e)(14)(A) Waiver Approvals, as of February 24, 2023," CMS
+
+States can also work with community health centers, navigators and other assister programs, and community-based organizations to provide information to enrollees and assist them with updating contact information, completing the Medicaid renewal process, and transitioning to other coverage if they are no longer eligible. A survey of health centers conducted in late 2021 found that nearly 50% of responding health centers reported they have or plan to reach out to their Medicaid patients with reminders to renew their coverage and to schedule appointments to assist them with renewing coverage. Similarly, a survey of Marketplace assister programs found that assister programs were planning a variety of outreach efforts, such as public education events and targeted outreach in low-income communities, to raise consumer awareness about the end of the continuous enrollment provision. Additionally, nearly six in ten assister programs said they had proactively reached out to their state to explore ways to help consumers; supported the state sharing contact information with them on individuals who need to renew their Medicaid coverage; and were planning to recontact Medicaid clients to update their contact information. Connecting Medicaid enrollees with assister programs could help people navigate the renewal process; a large majority of Medicaid enrollees say having a state expert help them with the process of renewing their Medicaid coverage and looking for other coverage, if needed, would be useful.(Back to top)
+
+9. Timely data on disenrollments and other metrics will be useful for monitoring how the unwinding is proceeding.
+
+As part of a broad set of unwinding reporting requirements, states provided baseline data at the start of the unwinding period and then will submit monthly reports that will be used to monitor unwinding metrics through June 2024 (Figure 10). Through the monthly reports, states are reporting total renewals due in the reporting month, the number of enrollees whose coverage was renewed, including via ex parte processes, the number of enrollees who were determined ineligible and disenrolled, the number of enrollees disenrolled for procedural reasons, and the number of renewals that remain pending.
+
+The  Consolidated Appropriations Act included additional reporting requirements for states and requires that CMS make the data reported by states publicly available (Figure 10). The legislation also imposes penalties in the form of reduced federal matching payments for states that do not comply with the reporting requirements. States that do not report the required data face a reduction in federal medical assistance percentage (FMAP) of up to one percentage point for the quarter in which the requirements are not met. If CMS determines a state is out of compliance with any applicable redetermination and reporting requirements, it can require the state to submit a corrective action plan and can require the state to suspend all or some terminations for procedural reasons until the state takes appropriate corrective action.
+
+Collectively, these metrics are designed to demonstrate states' progress towards restoring timely application processing and initiating and completing renewals of eligibility for all Medicaid and CHIP enrollees and can assist with monitoring the unwinding process to identify problems as they occur. However, while the new data reporting requirements are useful, they will not provide a complete picture of how the unwinding is proceeding and whether certain groups face barriers to maintaining coverage. To fully assess the impact of the unwinding will require broader outcome measures, such as continuity of coverage across Medicaid, CHIP, Marketplace, and employer coverage, gaps in coverage over time, and increases in the number of the uninsured, data that will not be available in the short-term.
+
+Monthly Enrollment Data Reporting Requirements During the Unwinding Period
+KFF analysis of CMS "Medicaid and Children’s Health Insurance Program Eligibility and Enrollment Data Specifications for Reporting During Unwinding" and the Consolidated Appropriations Act, 2023.
+
+(Back to top)
+
+10. The number of people without health insurance could increase if people who lose Medicaid coverage are unable to transition to other coverage.
+
+The share of people who lack health insurance coverage dropped to 8.6% in 2021, matching the historic low in 2016, largely because of increases in Medicaid coverage, and to a lesser extent, increases in Marketplace coverage. However, as states resume Medicaid disenrollments, these coverage gains are likely to be reversed. The Congressional Budget Office (CBO) projects that 6.2 million people who are disenrolled from Medicaid over the next 18 months will become uninsured, and that the uninsured rate will increase to 10.1% by 2033. CMS guidance provides a roadmap for states to streamline processes and implement other strategies to reduce the number of people who lose coverage even though they remain eligible. However, there will also be current enrollees who are determined to be no longer be eligible for Medicaid, but who may be eligible for ACA marketplace or other coverage. A MACPAC analysis examined coverage transitions for adults and children who were disenrolled from Medicaid or separate CHIP (S-CHIP) and found that very few adults or children transitioned to federal Marketplace coverage, only 21% of children transitioned from Medicaid to S-CHIP, while 47% of children transitioned from S-CHIP to Medicaid (Figure 11).
+
+Coverage Transitions For Enrollees Who Were Previously Disenrolled, 2018
+Medicaid children include those enrolled in Medicaid expansion CHIP. Analysis excludes partial benefit enrollees, beneficiaries dually eligible for Medicare and Medicaid, and those eligible in a medically needy eligibility category. Analysis also excludes states with a state-based exchange and those with incomplete or unreliable T-MSIS data.
+Mathematica, 2022, analysis of T-MSIS and federal exchange data.
+
+A KFF analysis revealed that among people disenrolling from Medicaid, roughly two-thirds (65%) had a period of uninsurance in the year following disenrollment, and only 26% enrolled in another source of coverage for the full year following disenrollment (Figure 12). Together, these findings suggest that individuals face barriers moving from Medicaid to other coverage programs, including S-CHIP. Simplifying those transitions to reduce the barriers people face could help ensure people who are no longer eligible for Medicaid do not become uninsured. Importantly, these findings also show that large shares of enrollees (41% in the KFF analysis) reenroll in Medicaid after a period of time, and many after a period of uninsurance. Reducing the number of people who lose coverage for procedural reasons even though they remain eligible can also help to reduce the number of people who become uninsured
+
+Health Insurance Coverage in the Year Following a Disenrollment From Medicaid/CHIP
+Health Insurance Changes in the 12 Months Following Disenrollment from Medicaid/CHIP, 2016-2019
+Seniors ages 65 and older excluded from the analysis. Numbers may not sum to totals due to rounding. "Another Source of Coverage" includes any type of coverage other than Medicaid/CHIP, including private or other public coverage. "Re-Enrolled in Medicaid/CHIP ("Churn") After a Period of Uninsurance" includes people who were uninsured for some or all their Medicaid/CHIP enrollment gap. Most were uninsured for all of their Medicaid/CHIP enrollment gap. If we only included people who were uninsured for all of their Medicaid/CHIP enrollment gap, this group's share would decrease from 33% to 30%.
+KFF analysis of the Medical Expenditure Panel Survey Household Component (MEPS-HC), Panels 21-23, Agency for Healthcare Research and Quality (AHRQ).
+
+The proposed eligibility and enrollment rule aims to smooth transitions between Medicaid and CHIP by requiring the programs to accept eligibility determinations from the other program, to develop procedures for electronically transferring account information, and to provide combined notices. States can also consider sharing information on consumers losing Medicaid who may be eligible for Marketplace coverage with Marketplace assister programs; however, in a 2022 survey, few assister programs (29%) expected states to provide this information although nearly half were unsure of their state’s plans.
+
+More On
+
+ COVID-19 
+
+ Medicaid 
+
+ Uninsured 
+
+ Access to Care 
+
+ Eligibility 
+
+ Enrollment 
+
+ Public Health 
+
+Also of Interest
+
+ Medicaid/CHIP Monthly Enrollment Tracker 
+
+ How Many People Might Lose Medicaid When States Unwind Continuous Enrollment? 
+
+ State Policy Choices Are Likely to Affect the Extent of Medicaid Enrollment Declines During the Unwinding Period 
+
+ As States Prepare to Resume Disenrollments, Medicaid/CHIP Enrollment Will Reach Nearly 95 million in March, and the Pandemic-Era Enrollment Growth of 23 million Accounts for 1 in 4 Enrollees 
+
+ Implications of Continuous Eligibility Policies for Children’s Medicaid Enrollment Churn 
+
+More On
+
+ COVID-19 
+
+ Medicaid 
+
+ Uninsured 
+
+ Access to Care 
+
+ Eligibility 
+
+ Enrollment 
+
+ Public Health 
+
+ View all Topics
+
+Policy Research
+
+Polling
+
+Health News
+
+ About Us 
+
+Conference Centers
+
+Join Our Team
+
+Contact Us
+
+Follow Us
+
+Sign up for emails
+
+Join our email list for regular updates based on your personal preferences.
+ Sign up
+
+Privacy Policy
+
+Terms of Use
+
+Citations and Reprints
+
+ © 2026 KFF 
+

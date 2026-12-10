@@ -1,0 +1,66 @@
+Owsley County why check: saved source texts (fetched 2026-12-10)
+Each .txt is extracted from the file in raw/ (HTML or PDF as downloaded). Quotes in
+analysis/spotlight/story_first/owsley_why_edits.md were matched word for word against these
+files by scripts_why/quotecheck.py (whitespace and hyphenated line breaks joined).
+
+agplan.txt                Owsley County Agriculture Development Council, Comprehensive Plan, rev. 06-12-2025
+                          https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf
+fr2005.txt                Federal Register, April 4, 2005, Tobacco Transition Payment Program (70 FR 17150)
+                          https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm
+pl108357.txt              Pub. L. 108-357, American Jobs Creation Act of 2004 (Title VI)
+                          https://www.govinfo.gov/content/pkg/PLAW-108publ357/html/PLAW-108publ357.htm
+fr1998-10-20.txt          Federal Register, Oct. 20, 1998, 1998 burley quota and price support
+                          https://www.govinfo.gov/content/pkg/FR-1998-10-20/html/98-28017.htm
+ers_tbs2001.txt           USDA ERS, Tobacco Situation and Outlook Yearbook, TBS-251, Dec. 2001 (Table 12)
+                          https://esmis.nal.usda.gov/sites/default/release-files/z603qx40z/jm214s34d/zc77st13d/TBS-yearbook-12-12-2001.pdf
+ers_ao268d.txt            Jack Harrison, ERS, Agricultural Outlook, Jan-Feb 2000, "Declining Cigarette Consumption Follows Price Hikes"
+                          https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/agoutlook/jan2000/ao268d.pdf
+ers_ao278e.txt            Thomas Capehart Jr., ERS, Agricultural Outlook, Jan-Feb 2001, "Cigarette Consumption Continues to Slip"
+                          https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/AgOutlook/Jan2001/AO278E.pdf
+ers_tbs2005_special.txt   Linda F. Foreman, ERS, Production Costs and Returns for Tobacco in 2003, TBS-258-01, May 2005
+                          https://esmis.nal.usda.gov/sites/default/release-files/z603qx40z/dn39x4428/wh246w06r/TBS-05-13-2005_Special_Report.pdf
+ers_aib485.txt            ERS, History of Agricultural Price-Support and Adjustment Programs, 1933-84, AIB-485 (1984)
+                          https://ageconsearch.umn.edu/record/305760/files/aib485.pdf
+uky_aec83.txt             Will Snell and Stephan Goetz, Overview of Kentucky's Tobacco Economy, UK Cooperative Extension AEC-83, June 1997
+                          https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf
+uky_aec76.txt             William M. Snell and Orlando D. Chambers, Buying and Selling Burley Quota, UK Extension AEC-76
+                          https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec76.pdf
+presidents_comm_brief1.txt Will Snell and Daniel Green, Policy Issues and Options Surrounding a Buyout of U.S. Tobacco Quotas,
+                          working draft, Dec. 2000, President's Commission on Improving Economic Opportunity in Communities
+                          Dependent on Tobacco Production (archived)
+                          https://govinfo.library.unt.edu/tobacco/BriefingDoc1.htm
+uky_govpay_history.txt    Will Snell, Historical Review of "Government" Payments to Kentucky Farmers, UK Agricultural Economics, May 30, 2025
+                          https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf
+ky_hb611_2000_acts530.txt Kentucky Acts 2000, Chapter 530 (HB 611), tobacco settlement allocation
+                          https://apps.legislature.ky.gov/law/acts/00RS/documents/0530.pdf
+mckinnish_pyramid.txt     Dan Black, Terra McKinnish and Seth Sanders, The Economic Impact of the Coal Boom and Bust,
+                          author's final version, March 2004 (published Economic Journal 115(503):449-476, 2005)
+                          https://spot.colorado.edu/~mckinnis/PyramidFinal031904.pdf
+ej2005_black.txt          RePEc/IDEAS abstract page for the Economic Journal article above
+                          https://ideas.repec.org/a/ecj/econjl/v115y2005i503p449-476.html
+aer2002_black.txt         AEA article page and abstract: Black, Daniel and Sanders, American Economic Review 92(1):27-50, 2002
+                          https://www.aeaweb.org/articles?id=10.1257/000282802760015595
+aljazeera.txt             Patrick Strickland, "Inside Owsley: America's poorest white county," Al Jazeera, Nov. 8, 2016
+                          https://www.aljazeera.com/features/2016/11/8/inside-owsley-americas-poorest-white-county
+pbs2018.txt               PBS NewsHour (AP), Kentucky work requirement waiver approved again, Nov. 2018
+                          https://www.pbs.org/newshour/health/trump-administration-approves-kentuckys-medicaid-work-requirement-waiver
+kff_stewart.txt           KFF, Explaining Stewart v. Azar, July 2, 2018
+                          https://www.kff.org/medicaid/issue-brief/explaining-stewart-v-azar-implications-of-the-courts-decision-on-kentuckys-medicaid-waiver/
+aha2019.txt               American Hospital Association News, Dec. 17, 2019
+                          https://www.aha.org/news/headline/2019-12-17-kentucky-drops-medicaid-work-requirement
+kff2025.txt               KFF, A Closer Look at the Work Requirement Provisions in the 2025 Federal Budget Reconciliation Law
+                          https://www.kff.org/medicaid/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/
+kff_ark.txt               KFF, State Data for Medicaid Work Requirements in Arkansas
+                          https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas
+kff_expansion_status.txt  KFF State Health Facts, status of state action on the Medicaid expansion
+                          https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/
+kff_expansion_status_brief.txt KFF, Status of State Medicaid Expansion Decisions
+                          https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/
+kff_unwinding10.txt       KFF, 10 Things to Know About the Unwinding of the Medicaid Continuous Enrollment Provision
+                          https://www.kff.org/medicaid/issue-brief/10-things-to-know-about-the-unwinding-of-the-medicaid-continuous-enrollment-provision/
+khbe_summary.txt          Kentucky Health Benefit Exchange, Medicaid Changes. curl got 403; WebFetch SUMMARY only, not verbatim.
+                          https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx
+pubmed_sommers2019.txt    PubMed record for Sommers et al., NEJM 2019 (special report; no abstract text)
+bea_cainc35_definitions.txt, bea_cainc35_footnotes.txt  BEA CAINC35 line definitions and footnotes (from data/raw/bea/CAINC35.zip)
+bea_computed_for_why_check.txt  New numbers computed from local BEA files for this check. NOT YET TIED OUT.
+scripts_why/              Scripts used: totext.py (HTML/PDF to text), quotecheck.py, bea*.py

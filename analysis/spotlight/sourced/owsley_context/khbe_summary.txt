@@ -1,0 +1,8 @@
+Kentucky Health Benefit Exchange, "Medicaid Changes," https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx
+Fetched 2026-12-10. curl returned 403; this is a WebFetch SUMMARY, not verbatim page text. Do not quote from it.
+- Community engagement begins Jan. 1, 2027; adults 19-64 who qualify only by income (expansion), not exempt.
+- At least 80 hours a month of work or community engagement; or half-time school; or earning $580 a month.
+- Applicants: month before applying. Renewals: 3 of the 6 months before renewal.
+- Six-month renewals start Jan. 1, 2027 for this group.
+- Exemptions include: parent/caregiver of a child 13 or younger or a person with a disability; receiving SSI, SSDI or SSR due to disability; Medicare; medically frail; veteran with total disability rating; SUD/mental health treatment; pregnant/postpartum; meeting TANF or SNAP work rules; recently incarcerated; tribal members; former foster youth to 26.
+- Short-term hardship exceptions include "Living in an area with very high unemployment" (paraphrased by the summary) and federally declared disasters.
