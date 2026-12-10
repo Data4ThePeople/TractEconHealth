@@ -5,6 +5,8 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
+Post: spotlight-puerto-rico (slug provisional; last rural spotlight, Puerto Rico). Step 1 since 2026-12-10: rural screen of Puerto Rico tracts (RUCA 7-10, micropolitan 4-6 flagged) on the same economic measures from the Puerto Rico Community Survey against national cutoffs; health from municipio-level sources because PLACES, CHR and USALEEP do not cover Puerto Rico.
+Paused: spotlight-martinsville-henry at 2g (2f done; Eric to decide whether to skip 2g).
 Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done again 2026-12-10 (clothing prices chart added; tie-outs 223/223 and independent 17/17). Step 2a done 2026-12-10. Step 2b done 2026-12-10. Step 2c done 2026-12-10. Step 2d done 2026-12-10 (hero switched in 2f to Uptown Martinsville photo, Wikimedia Commons, CC BY-SA 3.0, credited in How we built this). Step 2e done 2026-12-10. Step 2f done 2026-12-10: draft axr0TxEAACsAbe6H in the Migration Release. Next: 2g (Mailchimp teaser). Warsh Dec. 9 quote matches the transcript verbatim (still PRELIMINARY on 2026-12-10); recheck once the final posts. Publish date 2026-12-10 2:00 pm ET (Eric). Claude's tie-out 216/216; all independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
@@ -246,3 +248,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: step 2e done (Eric). 2f: Warsh quote matches the Dec. 9 transcript verbatim (still PRELIMINARY). Dry run clean (151 blocks, 117 slices, 16 images); created draft axr0TxEAACsAbe6H in the Migration Release, tags and author empty, date 2026-12-14.
 - 2026-12-10 spotlight-martinsville-henry: 2f. Eric asked for a downtown hero and a 2026-12-10 2:00 pm ET date. Hero now "Uptown Martinsville VA.jpg" (Wikimedia Commons, David Reynolds, 2010, CC BY-SA 3.0), hero fit center crop; source kept as images/spotlight-martinsville-henry-hero-source.jpg; credit bullet added to How we built this; new hero_alt (396 characters). Updated draft axr0TxEAACsAbe6H in the Migration Release (152 blocks, 117 slices); tags and author empty; datePublished 2026-12-10T14:00:00-05:00.
 - 2026-12-10 spotlight-martinsville-henry: step 2f done (Eric confirmed). Next: 2g.
+- 2026-12-10 Step 1 opened: Puerto Rico rural spotlight (Eric). Economic side from the Puerto Rico Community Survey (ACS tables, tract level); rural by RUCA 2020 (981 Puerto Rico tracts in the file); health is the gap (no PLACES, CHR or USALEEP coverage), to be filled at municipio level and stated plainly in the post.
