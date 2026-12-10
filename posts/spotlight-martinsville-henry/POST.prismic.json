@@ -2755,11 +2755,41 @@
           },
           {
             "type": "paragraph",
-            "text": "A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, which has largely been true for 100 years in America. But with the surge in the elderly population, the crackdown on immigration, and the decline in the birth rate [i have links to D4TP reports on all of these that I will provide], this may no longer be true for America going forward. Workers also pay the payroll taxes that fund Social Security and Medicare (Internal Revenue Service).",
+            "text": "A: It counts only people who are working or looking for work. That matters less when the working-age population is growing, which has largely been true for 100 years in America. But with the surge in the elderly population, the crackdown on immigration, and the decline in the birth rate, this may no longer be true for America going forward. Workers also pay the payroll taxes that fund Social Security and Medicare (Internal Revenue Service).",
             "spans": [
               {
-                "start": 485,
-                "end": 509,
+                "start": 191,
+                "end": 222,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/america-is-older-than-we-thought",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 228,
+                "end": 252,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/the-men-who-vanished",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 262,
+                "end": 287,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/rural-fertility-gap",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 418,
+                "end": 442,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
