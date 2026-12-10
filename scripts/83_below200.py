@@ -21,7 +21,7 @@ from d4tp_env import read_env_file
 
 ENV = read_env_file(Path.home() / ".claude/d4tp-process/.env")
 OUT = ROOT / "analysis" / "spotlight"
-PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014", "T05"]
+PICKS = ["U047", "U034", "U039", "U028", "U013", "M016", "R007", "R046", "R030", "M014", "T05", "M002"]
 sets = pd.read_csv(OUT / "final_sets.csv", dtype={"tracts": str}).set_index("cand_id").loc[PICKS]
 D = RAW / "nhgis" / "extract_c20"; D.mkdir(parents=True, exist_ok=True)
 
@@ -96,7 +96,7 @@ for yr, lab in ((2012, "2008-2012"), (2024, "2020-2024")):
     rows.append(dict(area="US", year=lab, value=100 * lo.sum() / un.sum(), universe=round(un.sum())))
 # county and state, 2020-2024 (main county of each pick)
 MAIN = {"U047": "39113", "U034": "01073", "U039": "24510", "U028": "48141", "U013": "26049", "M016": "28027",
-        "R007": "54047", "R046": "46102", "R030": "05107", "M014": "48387", "T05": "51089"}
+        "R007": "54047", "R046": "46102", "R030": "05107", "M014": "48387", "T05": "51089", "M002": "30093"}
 cd = acs(2024, "county:*"); cd.index = cd.state + cd.county
 sd = acs(2024, "state:*"); sd.index = sd.state
 for cid, f in MAIN.items():
