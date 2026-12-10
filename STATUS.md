@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done 2026-12-10. Step 2a since 2026-12-10: waiting on Eric's opinion section draft, using the Warsh quote from the Sept. 16, 2026 press conference. Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
+Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Back in Step 1 since 2026-12-10 (Eric: new analysis, U.S. clothing prices vs. all prices, CPI 1990-2025, chart 06b-prices). Independent tie-out of the new numbers before Step 1 can close again. Then 2a resumes: Eric's opinion section, using the Warsh quote from the Sept. 16, 2026 press conference. Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
@@ -219,3 +219,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 1 (population growth 1900-1980 sentence added to the heyday section).
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edits 2 and 3 and asked for the heyday section as a bulleted list of employers (point: a factory hub with many employers, not a one-company town). Section rebuilt: intro, 8 employer bullets, sweatshirt-capital quote and population growth. Tie-out 217/217.
 - 2026-12-10 spotlight-martinsville-henry: Eric: keep the original Pannill/Bassett-Walker paragraph, bullets for the other employers. Done (6 bullets: American, Fieldcrest, Tultex, DuPont, Bassett Furniture, Hooker and Stanley). Tie-out 217/217.
+- 2026-12-10 spotlight-martinsville-henry: back to Step 1 (Eric): pull a clothing price series. CPI-U apparel (CUUR0000SAA) goes back to 1913; chart 06b-prices, 1990 = 100: clothing +6%, all items +146% to 2025. Not in the post until Eric accepts the edit. Nothing stale (2a was not confirmed).

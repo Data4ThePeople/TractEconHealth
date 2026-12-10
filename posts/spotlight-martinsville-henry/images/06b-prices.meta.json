@@ -1,0 +1,11 @@
+{
+  "title": "Since 1990, clothing prices rose 6%; all prices rose 146%",
+  "caption": "U.S. consumer prices for clothing and for all goods and services, yearly averages, 1990 = 100. The index adjusts for changes in quality.",
+  "source": "U.S. Bureau of Labor Statistics, Consumer Price Index for All Urban Consumers, series CUUR0000SAA and CUUR0000SA0",
+  "source_ids": [],
+  "alt": "Line chart titled \"Since 1990, clothing prices rose 6%; all prices rose 146%.\" U.S. consumer prices, 1990 = 100. Clothing: 100 in 1990, a high of 108 in 1993 and 106 in 2025. All items: 100 in 1990, 132 in 2000 and 246 in 2025.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": null
+}
