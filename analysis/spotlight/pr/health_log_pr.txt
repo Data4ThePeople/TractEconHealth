@@ -1,0 +1,6 @@
+WONDER rows: 33,820; counties: 3,220; Puerto Rico: 78
+age not stated rows: 187, deaths 149
+WONDER counties with no 2024 estimate (dropped): 11 ['02261', '02270', '09001', '09003', '09005', '09007', '09009', '09011', '09013', '09015']
+suppressed cells filled: 7,909 of 35,299
+U.S. counties: 3,131; U.S. age-adjusted rate from these counties, 2020-2024 pooled: 803.5
+Puerto Rico municipios: 78; median rate 618.9 vs U.S. county median 916.4
