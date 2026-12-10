@@ -1,0 +1,1228 @@
+
+=== PAGE 1 ===
+1
+THE BERKELEY PIT AND SURROUNDING MINE WATERS OF BUTTE
+Christopher H. Gammons1 and Terence E. Duaime2
+1Department of Geological Engineering, Montana Technological University, Butte, Montana
+2Montana Bureau of Mines and Geology, Butte, Montana
+INTRODUCTION
+The Butte mining district is famous for its prodi-
+gious mineral wealth (see Reed and Dilles, 2020). It is 
+also widely known as an example of environmental 
+damage caused by over 150 years of hard rock min-
+ing, milling, and smelting (Moore and Luoma, 1990; 
+Dobb, 1996). These impacts extend from Butte to 
+Missoula via the upper Clark For k River corridor, and 
+include over 100 km of streamside tailings washed 
+downstream during ﬂ oods, as well as the major 
+smelting operations near the town of Anaconda. The 
+severity of the environmental damage is episodically 
+brought into focus by events in the news, such as the 
+recent (November, 2016) death of over 3,000 snow 
+geese that landed on the Berkeley Pit during their 
+annual southward migration (Robbins, 2016). Despite 
+the massive scale of the contamination on the Butte 
+Hill, there have been signiﬁ cant reductions in risk to 
+human and ecosystem health through ongoing clean-
+up eﬀ orts led by the U.S. Environmental Protection 
+Agency (EPA), British Petroleum-Atlantic Richﬁ eld 
+(BP-ARCO), Montana Resources (MR), and the Mon-
+tana Department of Environmental Quality (MDEQ).
+This chapter gives an overview of the Butte Mine 
+Flooding Operable Unit (BMFOU), which includes 
+the inundated Berkeley Pit and surrounding ﬂ ooding 
+underground mine workings. The paper draws on over 
+30 years of water-level and water-quality data collect-
+ed and archived by the Montana Bureau of Mines and 
+Geology (MBMG). 
+Site Overview 
+The general layout of major features on the Butte 
+Hill is shown in ﬁ gure 1. The Berkeley Pit, which 
+mined copper in the upper and central part of the Butte 
+ore body between 1955 and 1982, is now ﬁ lled with 
+acidic and metal-rich water. Surrounding and underly-
+ing the Berkeley Pit, and extending many kilometers 
+to the north and west, is an extensive complex of aban-
+doned underground mines, once serviced by over a 
+hundred vertical shafts, many of which exceeded 1 km 
+in depth. Although many of the bigger shafts still have 
+headframes today, underground mining at Butte ceased 
+in 1975 and the shafts and associated mine workings 
+began ﬂ  ooding with groundwater when dewatering 
+pumps were shut oﬀ   in April 1982. Most of the shafts 
+labeled in ﬁ  gure 1 are monitored for water levels by 
+the MBMG, with the Anselmo, Steward, and Kelley 
+mines sampled annually for water quality. The MBMG 
+also samples a set of bedrock monitoring wells to the 
+east and south of the Berkeley Pit (labeled A, B, C, 
+D-2, E, F, G, and J in ﬁ  g. 1).
+Approximately 2 km east of the Berkeley Pit,
+the Continental Pit has been mined by MR for low-
+grade copper and molybdenum from early 1986 to 
+the present day (with a suspension in production from 
+July 2000 to November 2003). Ore from the Continen-
+tal Pit is hauled to the mill where the rock is crushed 
+and mineral concentrates containing chalcopyrite 
+and molybdenite are recovered. Most of the volume 
+of rock (>99%) that enters the mill is waste, and is 
+pumped as a tailings slurry to the large Yankee Doodle 
+impoundment, several kilometers north and uphill of 
+the Berkeley Pit. Prior to 2019, MR’s operation was a 
+zero-discharge facility, meaning that all water on the 
+mine property was recycled and reused. Beginning 
+in October 2019, water from the northeast end of the 
+active tailings impoundment has been sent to a new 
+polishing plant and discharged into the headwaters of 
+Silver Bow Creek near its conﬂ  uence with Blacktail 
+Creek. As of this writing, the treated water meets all 
+State and Federal regulations for human and aquatic 
+life. 
+Two other features in ﬁ  gure 1 include the precip-
+itation (cementation) plant and the lime-treatment 
+plant. The former, located near the base of the tail-
+=== PAGE 2 ===
+2
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+ings dam, is used to extract copper by passing acidic 
+water over bins of scrap iron. The dissolved copper 
+precipitates, or “cements,” at the expense of the iron, 
+and is later recovered for proﬁ t. The chemical reac-
+tion involves electron exchange, and can be written: 
+Cu2+ + Fe(s) = Cu(s) + Fe2+. When ﬁ rst built in the 
+early 20th century, the precipitation plant was used to 
+recover copper from water pumped from the under-
+ground mines. After the Berkeley Pit opened, the plant 
+received acidic, Cu-rich water from heap leach pads 
+and also from seeps near the base of the tailings dam 
+[referred to as Horseshoe Bend (HSB) springs], along 
+with the pumped underground mine water. After the 
+Berkeley Pit closed, water from the pit lake has inter-
+mittently been passed through the precipitation plant 
+to recover copper, along with water from HSB springs 
+(see timeline, below). 
+The Horseshoe Bend lime-treatment plant, located 
+near the east rim of the pit lake, is used to treat acidic 
+water for use in the mine operations. From November 
+2003 to May 2019, this facility collected and treated 
+acidic drainage from HSB. Hydrated lime (Ca(OH)2) 
+is stored in two large silos, and is slowly added to 
+the inﬂ uent water to raise the pH and precipitate out 
+dissolved metals. The metal precipitates, referred 
+to as “sludge,” are discharged back to the Berkeley 
+Pit, where many of the solids re-dissolve, eﬀ ectively 
+neutralizing some of the acidity of the pit lake. Fifteen 
+years of sludge disposal has had a signiﬁ cant impact 
+on the total acidity and pH of the lake (Duaime and 
+others, 2019a; Gammons and Icopini, 2019). Since 
+September 2019, HSB water has been pumped di-
+rectly to the Yankee Doodle tailings impoundment 
+for co-disposal with mill tailings, and the lime plant 
+switched to treating Berkeley Pit water full time. 
+Sludge from the lime treatment is still being dis-
+charged to the pit, and the treated water is used by the 
+active mine and mill. 
+Previous Studies 
+Beginning in 1987 (Sonderegger and others, 
+1987), and annually since 1998 (Duaime and others, 
+1998), the MBMG publishes an update and interpre-
+tative report on water levels and water chemistry in 
+Figure 1. Map of the Butte district showing geology and mining features.
+=== PAGE 3 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+3
+the BMFOU (Duaime and others, 2019a, and refer-
+ences therein). Most of these reports are available on 
+the internet through the MBMG Publications Cata-
+log (http://www.mbmg.mtech.edu/). Raw data can 
+be found at the MBMG’s Groundwater Information 
+Center (GWIC) website. In addition, a list of journal 
+papers and student theses dealing with the Berkeley 
+Pit lake, the Continental Pit lake, the Yankee Doo-
+dle tailings pond, and the ﬂ ooded underground mine 
+workings is given in table 1. Selected publications by 
+the US-EPA are also listed in table 1, including the 
+1994 Record of Decision (ROD), the 2002 Consent 
+Decree, and two of the more recent “Five-Year Re-
+views.”  
+The low pH and unusually high concentrations of 
+dissolved metals in the Butte mine waters were rec-
+ognized and scientiﬁ cally investigated as early as the 
+beginning of the 20th century. Stone (1909) and Febles 
+(1913) ﬁ rst described the cementation process at Butte 
+whereby copper could be extracted by passing the 
+mine water over scrap iron. Weed (1912) and Hodge 
+(1915) gave additional descriptions of the chemistry of 
+the mine waters being pumped out of the underground 
+workings. It would be more than 70 years before the 
+next generation of scientiﬁ c reports on the mine waters 
+of Butte was published (table 1). 
+HISTORY OF MINE FLOODING
+In order to mine the Butte mineral deposit, enor-
+mous volumes of water (roughly 5,000 gallons per 
+minute, gpm) had to be continuously pumped out of 
+the workings. After consolidation of the underground 
+mines by the Anaconda Company, mine workings 
+were interconnected to drain water to central pump 
+stations to improve eﬃ  ciency (Daly and Berrien, 
+1923). The High Ore mine served as the central pump 
+station from 1901 to 1967, when the pump station was 
+moved to the Kelley mine. Once the water reached 
+the surface, it was routed to the precipitation plant for 
+copper recovery and then discharged to Silver Bow 
+Creek (SBC). The practice of discharging untreated, 
+acidic, metal-laden water to SBC continued until the 
+late 1950s, at which time the Anaconda Company 
+began adding lime to the water to raise the pH and 
+reduce the mineral content of the water (Spindler, 
+1977). On April 22, 1982, the mine-dewatering pumps 
+were turned oﬀ , and the vast complex of underground 
+workings began to ﬂ ood (see timeline in table 2). The 
+ﬁ rst 2 yr of mine ﬂ ooding were especially complex 
+(Metesh, 2006). In the ﬁ rst few months, water levels 
+in the underground mine shafts rose hundreds of feet. 
+Also, beginning in the summer of 1983, acidic seepage 
+from the Horseshoe Bend area, South East Berkeley, 
+and leach pads was diverted 
+into the Berkeley Pit, which 
+contributed to the rise in water 
+level. In November 1983, the 
+water level in the Kelley mine 
+reached the same elevation 
+as the bottom of the open pit, 
+and the Berkeley Pit lake was 
+born. Sometime in early to 
+mid-1984, the pit became the 
+lowest point in the ﬂ ooded 
+mine system, allowing water 
+from the underground mines 
+in all directions to ﬂ ow to-
+wards the pit (Duaime and 
+McGrath, 2019). As a con-
+sequence of this reversal in 
+ﬂ ow direction, several of the 
+mine shafts to the west of the 
+Berkeley Pit showed a dra-
+matic improvement in water 
+quality during the period 
+1982–1986 (Metesh, 2006). 
+7DEOH6XPPDU\RIOLWHUDWXUHRQ%XWWHPLQHZDWHUV
+0%0*5HSRUWV
+'XDLPHDQGRWKHUV
+DQGUHIHUHQFHVWKHUHLQLQFOXGLQJ
+6RQGHUHJJHUDQGRWKHUV
+'XDLPHDQG0HWHVKD
+'XDLPHDQGRWKHUV
+)ORRGHG0LQH6KDIWV
+:HHG
++RGJH
+0HWHVK
+3HOOLFRULDQGRWKHUV
+*DPPRQVDQGRWKHUVD
+5RHVOHUDQGRWKHUV
+6Q\GHU
+*DPPRQVDQGRWKHUV
+3HWULW]DQGRWKHUV
+7KRUQWRQDQGRWKHUV
+6FKPLGW
+%HUNHOH\3LW/DNH
+'DYLVDQG$VKHQEHUJ
+5RELQVDQGRWKHUV
+-RQDV
+1HZEURXJKDQG*DPPRQV
+0DGLVRQDQGRWKHUV
+*DPPRQVDQGRWKHUV
+0DHVWDQGRWKHUV
+3HOOLFRULDQGRWKHUV
+*DPPRQVDQG'XDLPH
+7ZLGZHOODQGRWKHUV
+&DPHURQDQGRWKHUV
+7XFFL
+7XFFLDQG*DPPRQV
+'XDLPHDQG6PLWK
+'XDLPHDQGRWKHUV
+*DPPRQVDQG,FRSLQL
+<DQNHH'RRGOH7DLOLQJV3RQG
+%HU]HO
+(3$'RFXPHQWV
+5HFRUGRI'HFLVLRQ(3$
+&RQVHQW'HFUHH(3$
+<HDU5HYLHZV(3$
+8VHIXO:HEVLWHV
+3LWZDWFKRUJ
+*URXQGZDWHU,QIRUPDWLRQ&HQWHU*:,&
+KWWSVPEPJJZLFPWHFKHGX
+&RQWLQHQWDO3LW/DNH
+0F*LYHUQ
+=== PAGE 4 ===
+4
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+Since January 1984, the elevation of the surface of 
+the Berkeley Pit lake has crept steadily upwards (ﬁ g. 
+2). Despite this trend, the Berkeley Pit lake marks the 
+lowest point in the water table in the Butte Summit 
+Valley, with the exception of the bottom of the active 
+Continental Pit. All bedrock groundwater in the vicini-
+ty of the mine ﬂ ows into the Berkeley Pit, not the oth-
+er way around. In their 1994 Record of Decision and 
+2002 Consent Decree, the U.S. EPA mandated that the 
+elevation of groundwater in nearby mines and bedrock 
+wells must be kept below 5,410 ft above mean sea lev-
+el (USGS NGVD 29), meaning the Berkeley Pit would 
+remain the lowest point in the groundwater system. 
+This elevation—the so-called critical level—is rough-
+ly 50 ft below the height of the alluvial water table ad-
+jacent to the pit. The 2002 Consent Decree established 
+14 points of compliance (POC; 7 underground mines 
+and 7 bedrock groundwater monitoring wells). As 
+long as the elevations of the POC sites are maintained 
+below 5,410 ft, there is no possibility of mine water 
+percolating through the bedrock or alluvial aquifers 
+to discharge to SBC. At the time of this writing, the 
+elevation of the highest point of compliance (the Pilot 
+Butte mine shaft) is 5,381 ft. To keep the rising mine-
+shaft water from reaching the critical level, water in 
+the lake will need to be pumped, treated with lime, 
+and either discharged to SBC or reused by the active 
+mine operation. This “pump-and-treat” process will 
+need to be carried out in perpetuity, or until the water 
+quality of the Berkeley Pit improves to the extent that 
+it no longer presents a threat to the local groundwater 
+and surface water. Beginning September 2019, MR 
+7DEOH7LPHOLQHRIVLJQLILFDQWHYHQWVGXULQJPLQLQJDQGIORRGLQJRIWKH%HUNHOH\3LWODNH
+'DWH 'HVFULSWLRQ
+-XO\ 0LQLQJRI%HUNHOH\RSHQSL WSRUSK\U\FRSSHUGHSRVLWEHJLQV
+0D\
+
+:HHG&RQFHQWUDWRUEXLOWWDLOVVHQWWR<DQNHH'RRGOH7DLOLQJVSRQG
+.HOOH\0LQHFHQWUDOSXPSVWDWLRQEXLOWRQOHYHOUHSODFHV+LJK2UHVWDWLRQ
+-DQ 0LQLQJRI&RQWLQHQWDORSHQSLWSRUSK\U\FRSSHU±PRO\EGHQ XPGHSRVLWEHJLQV
+$SU .HOOH\0LQHGHZDWHULQJSXPSVVKXWRIIPLQHIORRGLQJE HJLQV
+-XQH 0LQLQJRI%HUNHOH\3LWFHDVHV+RUVHVKRH%HQGIORZ+ 6%GLYHUWHGWR%HUNHOH\3LW
+-XQH 0LQLQJRI&RQ WLQHQWDO3LWVXVSHQGHG:DWHUIURPOHDFKSDGVSUHFLSLWDWLRQSODQWDQG
+&RQWLQHQWDO3LWGLYHUWHGWR%HUNHOH\3LW
+-XO\ 05UHVXPHVPLQLQJRI&RQWLQHQWDO3LWDQGKHDSOHDFKLQJR IROG%HUNHOH\3LWZDVWHURFN
+$SU +6%LVGLYHUWHGDZD\IURP%HUNHOH\3LWDQGLVSXPSHGWRW DLOLQJVSRQG
+ 05FHDVHVKHDSOHDFKLQJRSHUDWLRQV
+$XJ 05EHJLQVSXPSLQJRI%HUNHOH\3LWZDWHUIRUFRSSHUUHFRYH U\
+6HS 0DMRUODQGVOLGHRQ6(KLJKZDOORI%HUNHOH\3LW0 FXELF\DUGVPDWHULDOVOLGHVLQWRWKHODNH
+DQGUDLVHVODNHOHYHOIW3UREDEOHODNHWXUQRYHU
+-XQ 05VXVS HQGVPLQLQJRSHUDWLRQVGXHWRULVLQJHOHFWULFLW\FRVWV+6%GLYHUWHGWRSLWODNH
+&RSSHUUHFRYHU\VXVSHQGHG
+1RY 05UHVXPHVPLQLQJRI&RQWLQHQWDO3LW
+1RY +RUVHVKRH%HQGOLPHWUHDWPHQWSODQWRQOLQH+6%ZDWHU LVWUHDWHGDQGWKHZDWHULVUHF\FOHG
+E\WKHPLQH+LJKGHQVLW\VOXGJHLVGXPSHGEDFNLQWR%HUNHOH\3LW
+-DQ 05UHVXPHVSXPSLQJRI%HUNHOH\3LWZDWHUIRUFRSSHUUHFRY HU\
+-DQ &RSSHUUHFRYHU\FDXVHVSLWODNHWRVKLIWIURPPHURPLFWLFWRKRORPLFWLFVWDWH
+1RY
+)HE
+/DQGVOLGHGDPDJHVVDPSOHERDWDQGERDWGRFNIRUFLQJWKHFDQFHOODWLRQRIIDOOSLW
+VDPSOLQJPRQLWRULQJDFWLYLWLHV
+0DMRUODQGVOLGHLQ6(FRUQHURISLWGDPDJHVFRSSHUUHFRYHU\SLSHOLQH05VXVSHQGVFRSSHU
+UHFRYHU\IURP%HUNHOH\3LW6DIHW\FRQFHUQVIRUFH0%0*WRVXVSHQG%HUNHOH\3LW
+VDPSOLQJPRQLWRULQJDFWLYLWLHV/LPHWUHDWPHQWRI+6%ZDWHUFRQWLQXHVZLWKVOXGJH
+GLVSRVHGLQSLW
+1RY'HF $SSUR[LPDWHO\VQRZ JHHVHODQGRQWKHSLWODNHUHVXOWLQJLQRYHUIDWDOLWLHV
+-XO\ )LUVWVXFFHVVIXOGHSOR\PHQWRIGURQHERDWIRUYHUWLFDO SURILOLQJDQGZDWHUVDPSOLQJRI%HUNHOH\
+3LWODNH
+6HS /LPHWUHDWPHQWRI%HUNHOH\3LWEHJLQV6OXGJHUHWXUQHG WRSLW7UHDWHGZDWHUXVHGE\PLQH
++6%SXPSHGGLUHFWO\WR<'73IRUFRGLVSRVDOZLWKPLOOWDLOLQJV
+2FW 'LVFKDUJHRIWUHDWHGPLQHZDWHUWR6LOYHU%RZ&UHHNEHJLQV
+=== PAGE 5 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+5
+,16(7
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+'DWH (OHYDWLRQ
+(OHYDWLRQ
+IHHWPHWHUV
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+)ORRGVWDUW
+ 
+6RXWK 1RUWK.HOOH\(O
+3LWERWWRP 
+%HOPRQW(O
+5LP(O
+/RZDWZHOO$0&
+$SSUR[LPDWHEHGURFNDOOXYLDOFRQWDFW
+±
+:HHG&RQFHQWUDWRU'DWHRI
+:DWHU/HYHO
+6HH,QVHW
+%HOPRQWERWWRP(O
+.HOOH\ERWWRP(O
+&URVVVHFWLRQPRGLILHGE\0%0*%DVHIURP$0&$5&2
+ILJXUH:DWHUOHYHOHOHYDWLRQVIURPDUHEDVHGXSRQ.HOOH\0LQH
+REVHUYDWLRQV:DWHUOHYHOHOHYDWLRQVVLQFHDUHEDVHGXSRQ%HUNHOH\3LW
+PHDVXUHPHQWV1*9'
+3:/²3URWHFWLYH:DWHU/HYHO(OHYDWLRQ
+(OHYDWLRQ
+&52666(&7,21/22.,1*:(672)7+(%(5.(/(<3,7
+$1'<($5/<:$7(5/(9(/(/(9$7,216
+(OHYDWLRQVEDVHGRQ$5&2VXUYH\GDWD86*6GDWXP
+
+
+
+
+
+
+)HHW0HWHUV
+
+
+
+
+
+
+
+
+
+
+6HH,QVHW
+3:/
+Figure 2. Rate of water-level rise in the Berkeley Pit lake and subjacent mine shafts. 
+=== PAGE 6 ===
+6
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+and AR began operation of a pump and treat discharge 
+Pilot Plant. Water from the Berkeley Pit is pumped to 
+the precipitation plant for copper removal, then to the 
+HSB water treatment plant for further neutralization 
+and metals removal, and then pumped to the Yankee 
+Doodle Tailings Impoundment (YDTI), where it is 
+allowed to mix with other mine waters. Water from the 
+YDTI is then diverted to the Pilot Treatment Plant for 
+polishing and then discharged to SBC. Approximately 
+4–5 million gallons per day of water is currently being 
+pumped from the pit; this volume appears to be stabi-
+lizing water levels in the Berkeley Pit and POC sites 
+(Duaime, 2020). 
+THE BERKELEY PIT LAKE
+The Berkeley Pit currently contains a lake that 
+measures 1.3 by 1.9 km in area, is over 240 m (rough-
+ly 800 ft) deep, and contains an estimated 1.87 x 1011 
+L (4.95 x 1010 gallons) of acidic water. The chemis-
+try of the Berkeley Pit has been studied for over 30 
+yr. The Montana Bureau of Mines and Geology has 
+conducted most of the pit lake sampling and depth 
+proﬁ ling, and the MBMG’s Groundwater Information 
+Center (GWIC) is the main repository for data on the 
+pit lake. The MBMG has collected water samples 
+from the pit over 70 times since 1984, and representa-
+tive samples have been sent to dozens of laboratories 
+around the U.S and other countries for scientiﬁ c study 
+(Duaime and others, 2019b). From 2001 to 2012, the 
+lake has been sampled at least twice a year by the 
+MBMG at a number of depths from surface, strad-
+dling any chemoclines detected by depth proﬁ ling of 
+parameters such as temperature, speciﬁ c conductivity, 
+pH, ORP, dissolved oxygen, and turbidity. In the past, 
+sampling has been done from a boat positioned near 
+the center of the lake. However, due to a series of 
+landslides in 2012 and 2013, it was eventually deemed 
+too risky for scientists to navigate the lake by boat. 
+Between 2013 and 2015 no samples were collected, 
+and only a few grab samples of lake water were taken 
+from the shoreline in 2016. In July 2017, a remotely 
+operated “drone” boat designed by Montana Tech and 
+the MBMG was used to collect water samples to a 
+depth of 125 ft and a datasonde proﬁ le from surface to 
+a depth of 700 ft, the ﬁ rst such proﬁ le collected in over 
+4 yr. Beginning in the fall of 2017, and semi-annually 
+since that time, water-column proﬁ les and samples 
+have been collected to a depth up to 450 ft (Duaime 
+and McGrath, 2019). 
+The chemistry of the Berkeley Pit lake is famously 
+acidic, with pH levels on most visits prior to 2015 in 
+the range of 2.5 to 2.8. More recently (by 2018), the 
+lake had an increase in pH to about 3.8 to 4.1, where it 
+has remained at the time of this writing. The source of 
+the acidity in the lake is oxidation of pyrite and other 
+acid-generating sulﬁ de minerals in the Butte ore body. 
+Post-mining exposure of these sulﬁ de minerals to air 
+and water generates sulfuric acid that breaks down 
+minerals in the wall rock, releasing metals, sulfate, 
+and rock-forming elements into the lake. A recent 
+chemical analysis for the surface of the lake collected 
+in May 2017 is given in table 3. The dominant cations 
+are Al3+, Ca2+, Mn2+, Mg2+, and Zn2+, and by far the 
+dominant anion is sulfate. A number of other metals 
+in the lake have concentrations that are much higher 
+than natural surface water, including cadmium, cop-
+per, nickel, uranium, and the rare earth elements (e.g., 
+Ce, La, Nd, Pr: see Gammons and others, 2003, for a 
+discussion of REE and uranium in the Berkeley Pit). 
+Prior to 2010, ferric iron (Fe3+) had concentrations in 
+the hundreds of milligrams per liter, with 400 to 600 
+mg/L of ferrous iron (Fe2+) at depth. This situation 
+changed in the past 5 to 10 yr, with a massive precip-
+itation of ferric iron minerals (Tucci and Gammons, 
+2015), a rise in pH from 2.6 to >4.0, and a drop in to-
+tal dissolved Fe concentration to <10 mg/L (Gammons 
+and Icopini, 2019). Sometime between February 2013 
+and February 2016, the color of the pit lake changed 
+from red-brown to green (ﬁ g. 3). The former red-
+dish color was due to an abundance of dissolved and 
+suspended ferric iron. The cause of the greenish color 
+at present has not been determined, other than the fact 
+that almost all of the iron (both ferric and ferrous) has 
+precipitated and settled out of the water column. 
+Figure 4 summarizes some of the physical, chem-
+ical, and biological factors that inﬂ uence the lake. 
+Since the beginning of mine ﬂ ooding, the lake has had 
+no outlet, either by surface water or by groundwater 
+leakage. Due to Butte’s semi-arid climate, evaporation 
+exceeds precipitation by about a factor of two. Thus, 
+shallow water in the lake tends to become evaporated, 
+a process that is best seen by shifts in the lake’s H- and 
+O-isotope signature (Pellicori and others, 2005; Gam-
+mons and others, 2006b). The pit is being ﬁ lled mainly 
+from groundwater from the subjacent underground 
+mine workings and the fractured bedrock aquifer. A 
+lesser amount of groundwater enters from the shallow 
+alluvial aquifer (pre-mining SBC valley) along the 
+east and south sides of the pit. The pit has intermit-
+=== PAGE 7 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+7
+7DEOH&KHPLVWU\RIVHOHFWHGPLQHZDWHUVRI%XWWHFRQFHQWUDWLRQVDUHIRUGLVVROYHGVROXWHV
+'HJUHHV&
+6SHFLILFFRQGXFWDQFHLQP6FP
+Note.-QHDUGHWHFWLRQOLPLWQDQRWDQDO\]HG
+6LWH
+*:,&
+,'
+6DPSOH
+'DWH
+:DWHU
+7HPS )LHOGS+ )LHOG6& &DPJ/ 0JPJ/ 1DPJ/ .PJ/ )HPJ/ 0QPJ/ 6L2PJ/ +&2PJ/ 62PJ/ &OPJ/ )PJ/
+%3LW6XUIDFH                 
++VKRH%HQG                 
+7DLOLQJV/DNH                
+.HOOH\                
+6WHZDUG                
+$QVHOPR                
+3LORW%XWWH                 
+7UDYRQD                 
+(PPD                 
+2SKLU                 
+2USKDQ%R\                
+6LWH
+$O
+PJ/
+$V
+PJ/
+&G
+PJ/
+&R
+PJ/
+&X
+PJ/
+0R
+PJ/
+1L
+PJ/
+3E
+PJ/
+6U
+PJ/
+8
+PJ/
+=Q
+PJ/
+&H
+PJ/
+/D
+PJ/
+1G
+PJ/
+3U
+PJ/
+%3LW6XUIDFH      -         
++VKRH%HQG  -              
+7DLOLQJV/DNH               
+.HOOH\               -
+6WHZDUG     -     -     
+$QVHOPR      -         
+3LORW%XWWH -              
+7UDYRQD       -        
+(PPD     -          
+2SKLU       -      - -  - 
+2USKDQ%R\               
+=== PAGE 8 ===
+8
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+tently been used as a disposal site for surface waters 
+associated with the mining operations. The Anaconda 
+Company diverted water from the HSB, leach pads, 
+precipitation plant holding ponds, and East Berkeley 
+Pit area into the pit between 1982 and 1983. Some of 
+these ﬂ ows were signiﬁ cant (>10,000 gpm) for short 
+periods of time, while others were more long-last-
+ing with ﬂ ows between 2,000 and 5,000 gpm. Water 
+from the HSB area continued to ﬂ ow to the pit until 
+mid-April 1996, when it was diverted to the Yankee 
+Doodle tailings dam for incorporation in the mining 
+operations. HSB water was again allowed to ﬂ ow to 
+the pit between July 2000 and November 2003 when 
+MR suspended mining operations. When MR resumed 
+mining in November 2003, HSB water was divert-
+ed away from the pit and to the newly constructed 
+water treatment plant. Between 2003 and 2019, the 
+HSB ﬂ ow was collected and treated with lime prior to 
+reuse by the active mining operation. Alkaline sludge 
+produced as a byproduct of high-density sludge lime 
+treatment was discharged to the pit (ﬁ g. 4). Since mid-
+2019, the HSB ﬂ ow has been pumped directly to the 
+Yankee Doodle tailings impoundment for co-disposal 
+with mill tailings. 
+The limnology of the Berkeley Pit lake is a moving 
+target. Conditions described in a given year may no 
+longer be applicable only a few years later. For exam-
+ple, in its 36-yr history, the pit lake has switched from 
+being holomictic (seasonally mixed) to meromictic 
+(permanently stratiﬁ ed) and back again several times 
+(Gammons and Duaime, 2006). This has depended on 
+whether or not the less concentrated HSB ﬂ ow was 
+allowed to dump into the lake (a process that tends to 
+stratify the lake), and also on periodic landslide events 
+that vertically mix the lake. Another process that has 
+had a major inﬂ uence is copper recovery. During 
+August 1998 to June 2000, and again from January 
+2004 to February 2013, water from the deep pit lake 
+was pumped to the copper precipitation plant (ﬁ g. 1). 
+In several hours of contact time, most of the dissolved 
+Cu2+ would plate out on the scrap iron as elemental 
+copper, evolving Fe2+ as a byproduct. The Cu-depleted 
+and Fe-enriched water was then returned to the surface 
+of the pit. During the more recent copper-recovery 
+cycle, approximately 1.3 pit lake volumes were cy-
+cled through the precipitation plant. Figure 5 shows 
+changes in the concentration of total dissolved iron as 
+a function of depth and time from 2002 to 2017. Be-
+cause so much pit water was being circulated through 
+the precipitation plant, the chemocline separating 
+the Fe-poor mixolimnion (shallower water) and the 
+Fe-rich monimolimnion (deeper water) was steadily 
+drawn down until it completely disappeared near the 
+end of 2009 (Tucci and Gammons, 2015). Since 2010, 
+the lake has been holomictic, with seasonal (e.g., 
+spring and fall) turnover events (ﬁ g. 4). 
+The combination of vertical mixing due to copper 
+recovery and disposal of alkaline sludge into the pit re-
+sulted in a signiﬁ cant increase in pH and the oxidation 
+and precipitation of over 2 x 108 kg of iron in the form 
+of the secondary ferric minerals (schwertmannite and 
+jarosite), which settled to the bottom of the lake (Tucci 
+and Gammons, 2015). Recent MBMG measurements 
+in November 2019 showed pH values in the range of 
+4.0–4.1 from top to bottom of the water column, more 
+than a full unit higher than pH values measured prior 
+Figure 3. Photographs of the Berkeley Pit taken in (A) March 2009 (looking south) and (B) March 2016 (looking north).  
+=== PAGE 9 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+9
+Figure 4. Schematic (not to scale) diagram showing processes inﬂ  uencing the chemistry of the Berkeley Pit.    
+Figure 5. Changes in the concentration of total dissolved Fe in the Berkeley Pit vs. depth and vs. time. The dashed 
+arrow shows the position of the chemocline, which completely disappeared by November 2009. 
+=== PAGE 10 ===
+10
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+to 2010. Most of the increase in pH is attributed to ad-
+dition of lime-treatment sludge (Gammons and Icopi-
+ni, 2019), although investigations are ongoing. As the 
+pit lake expands, it is encountering more of the Butte 
+Granite that is relatively unaltered and unmineralized, 
+as well as alluvial gravels that contain minor amounts 
+of calcite as caliche cement. In addition, signiﬁ cant 
+amounts of alluvium have sloughed into the pit lake. 
+Interaction of pit water with these geologic materials 
+could be another mechanism to explain a long-term 
+rise in pH of the lake.     
+Biology of the Pit Lake
+The Berkeley Pit lake contains abundant microbial 
+life (Mitman, 1999). Most if not all of these micro-
+organisms are acidophiles, meaning that they have 
+evolved mechanisms to survive in low-pH water with 
+high concentrations of toxic metals. In 2001, research-
+ers at Montana Tech discovered an aquatic insect—the 
+water boatman (family Corixidae)—swimming in 
+shallow water along the shore of the lake (Montana 
+Standard, April 22, 2001), possibly eating algae and 
+other microbes. Later research at Montana Tech 
+explored the feasibility of using algae to remediate 
+the pit waters, but concluded that the possible bene-
+ﬁ ts were outweighed by the cost of nutrient addition 
+(Bartkowiak and Mitman, 2002; Tucci, 2006). Philip 
+(1999) searched for the presence of sulfate-reducing 
+bacteria in the pit sediment but found no living cells, 
+possibly due to the high concentrations of heavy met-
+als, including Cu2+ and Zn2+, which are toxic to most 
+strains of sulfate-reducers (Poulson and others, 1997). 
+This is consistent with examination of sediment core 
+from the pit, which showed no mineralogical evidence 
+of a zone of sulfate reduction to a depth of at least 3 ft 
+(Twidwell and others, 2006). 
+The Berkeley Pit has gained worldwide notoriety 
+for the episodic deaths of large numbers of aquat-
+ic birds, in particular migrating snow geese (Anser 
+caerulescens). Large ﬂ ocks of these birds sometimes 
+land on the water and remain for periods exceeding 
+24 h due to adverse weather conditions. In the worst 
+such incident, an estimated 3,000 to 4,000 snow geese 
+perished after prolonged exposure to the pit waters in 
+December 2016 (Montana Standard, April 18, 2017). 
+The exact cause of death is uncertain, although biop-
+sies showed that the birds’ internal organs were partly 
+corroded. Research is ongoing to better understand 
+how birds of many species interact with the pit with 
+a view to adaptive management of the site (Capoccia 
+and others, 2020). Stierle and Stierle (2005, 2013) 
+have been conducting promising research on the pos-
+sible medicinal value of unique, secondary metabolites 
+isolated from the Berkeley Pit water. One of these 
+compounds, termed Berkelic acid, has shown selec-
+tive activity against ovarian cancer (Stierle and others, 
+2006). 
+To date there have been no published investiga-
+tions of the microbial populations of the Berkeley Pit 
+using modern methods of genomic analysis. Schmidt 
+(2017) conducted a reconnaissance study of microbe 
+populations in several of the ﬂ ooded mine shafts of 
+Butte.
+FLOODED UNDERGROUND 
+MINE WORKINGS
+A labyrinth of over 15,000 km of horizontal drifts 
+and vertical shafts underlies the Butte Hill (ﬁ g. 6; Du-
+aime and others, 2004). When the dewatering pumps 
+for the mine complex were turned oﬀ  in April 1982, 
+these workings began to ﬁ ll with water. Hydrogeolog-
+ically, the ﬂ ooded mine complex can be divided into 
+the East Camp, the West Camp, and the Outer Camp 
+(Duaime and others, 1998). The East Camp, which 
+includes most of the early copper-producing mines in 
+the district, drains to the Berkeley Pit. The West Camp 
+mine pool is controlled by continuous (since 1996) 
+pumping of an extraction well connected to the under-
+ground workings of the Travona mine (Duaime and 
+others, 2016). The pumped water is mixed with con-
+taminated alluvial groundwater and, after lime treat-
+ment, is discharged to Silver Bow Creek. The Outer 
+Camp includes a number of smaller underground 
+mines peripheral to the main district, such as the 
+Orphan Boy/Orphan Girl complex west of Montana 
+Tech, and the Marget Ann mine north of the old Alice 
+Pit at the top of the Butte Hill. 
+The geochemistry of the ﬂ ooded underground 
+mine workings varies considerably from shaft to shaft 
+(table 3). All of the East Camp mines are weakly to 
+strongly acidic, with high concentrations (tens to 
+hundreds of milligrams per liter) of dissolved iron, 
+manganese, and zinc (table 3, ﬁ g. 7). In general, the 
+water quality worsens with increased proximity to the 
+Berkeley Pit. Thus, the Kelley mine, the closest shaft 
+to the pit that is regularly sampled by the MBMG, has 
+the lowest pH and highest metal concentrations of any 
+of the mine shafts on the Butte Hill. At the other end 
+of the spectrum, the ﬂ ooded West Camp and Outer 
+=== PAGE 11 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+11
+Camp workings contain mine water with near-neutral 
+pH, low metal concentrations, and a chemistry that 
+is strongly reducing (H2S-stable). The Orphan Boy/
+Orphan Girl shafts are particularly rich in H2S (>10 
+mg/L), and S-isotopes verify that this H2S formed by 
+bacterial sulfate reduction (Roesler and others, 2007; 
+Gammons and others, 2009). Decomposing timbers 
+in the ﬂ ooded mine workings (ﬁ g. 8A) are a possible 
+source of organic carbon for fermenting microbes, 
+which in turn supply the low molecular weight organ-
+ic-carbon molecules needed for sulfate-reducing and 
+other forms of anaerobic bacteria. The high concentra-
+tions of H2S in the Orphan mine shafts have led to the 
+growth of yellow greenockite (CdS) coatings on the 
+walls of the underground mine at the 100 ft level (ﬁ g. 
+8B). These CdS coatings likely formed by reaction of 
+H2S gas with pore waters rich in Zn2+ and Cd2+ (Gam-
+mons, 2016). 
+The zonation in mine water chemistry at Butte 
+is strongly inﬂ uenced by the district-wide zonation 
+in mineralogy of the veins and lodes of the mining 
+district (Metesh, 2004; Gammons and others, 2009). 
+The Cu-rich veins of the central zone have the highest 
+pyrite content, with scarce amounts of acid-neutraliz-
+ing minerals such as carbonates or fresh (unaltered) 
+feldspars. Moving westward and northward from the 
+center of the district, the veins have less pyrite, are 
+richer in carbonate minerals (including rhodochrosite, 
+calcite, dolomite), and the granite wallrock is less 
+intensely altered. Thus, the general zonation in mine 
+water chemistry from the central “acidic zone” to the 
+“transitional zone,” and thence to the “sulﬁ dic zone” 
+(ﬁ g. 6), approximately mimics the changes in ore de-
+posit mineralogy from the center to the outer portions 
+of the district. 
+Most of the ﬂ ooded mine shafts of Butte contain 
+water that is much warmer than background ground-
+water (table 3). Snyder (2008) found that the tem-
+perature and chemistry of water in each mine shaft 
+shows almost no change with depth (up to 1000 feet 
+below surface), implying some mechanism of vertical 
+mixing. Gammons and others (2009) showed that the 
+Figure 6. Map of the underground mine workings of Butte (modiﬁ  ed from Duaime and others, 2004), showing district-wide zonation 
+in mine water chemistry. The dashed blue line is a groundwater divide that separates the East Camp and West Camp mine pools. 
+The boundary between the East Camp and Outer Camp is approximate. 
+=== PAGE 12 ===
+12
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+Figure 7. Sum of the concentrations of dissolved metals vs. pH for the ﬂ  ooded underground mines and the Con-
+tinental Pit and Berkeley Pit lakes. 
+Figure 8. (A) View down the ﬂ  ooded Orphan Girl mine shaft. Water level is about 20 ft below the 100 ft access level. (B) Vivid 
+yellow coatings of cadmium sulﬁ  de (greenockite) growing on the tunnel walls near the Orphan Girl mine shaft (ﬁ  eld of view is 3 ft 
+x 2 ft).  
+=== PAGE 13 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+13
+temperature of the water in each mine shaft in Butte is 
+roughly equal to the average temperature between the 
+top and bottom of the shaft based on the local geo-
+thermal gradient. Two mines plot oﬀ  this trend with 
+abnormally high temperature, the Kelley shaft and the 
+Orphan Boy/Orphan Girl shafts. The reason for the 
+abnormally warm waters in these mines is unclear, 
+but regardless, the warm mine shaft waters represent 
+a low-grade geothermal resource. A heat exchanger 
+installed into the ﬂ ooded Orphan Boy shaft is intermit-
+tently used to help heat and cool the newly constructed 
+Natural Resources Building in which the MBMG is 
+housed (Thornton and others, 2013).  
+One curious aspect of the ﬂ ooded mine shaft water 
+is the scarcity of dissolved copper. After all, the early 
+underground workings at Butte were among the richest 
+copper mines in the world. A possible explanation for 
+the lack of dissolved copper (Gammons and others, 
+2009) is that it is precipitating out as chalcocite on the 
+surface of other sulﬁ de minerals in a manner similar 
+to supergene enrichment. The supergene replacement 
+of pyrite by chalcocite can be written as follows (from 
+Zies and others, 1916): 
+ 5FeS2 + 14Cu2+(aq) + 12H2O → 7Cu2S (chalcoc-
+       ite) + 5Fe2+(aq) + 3SO42- + 24H+
+Because copper has a much stronger aﬃ  nity for 
+sulﬁ de than iron, the reaction is pushed strongly to the 
+right, eﬀ ectively scavenging all dissolved copper from 
+solution. In contrast, in the more strongly oxidizing 
+conditions of the Berkeley Pit, dissolved O2 and/or dis-
+solved Fe3+ destabilizes chalcocite, allowing dissolved 
+Cu concentrations to reach high levels (>50 mg/L).  
+THE CONTINENTAL PIT AND THE ACTIVE 
+MINING OPERATION
+Because closure of the Berkeley open-pit mine 
+resulted in a highly acidic and metal-rich pit lake, 
+it is reasonable to wonder what might happen when 
+the active Continental Pit is closed. The Continental 
+mine is located roughly 2 km east of the Berkeley Pit. 
+Despite this proximity, the geology of the two depos-
+its is quite diﬀ erent in terms of a predisposition to 
+generate acid and leach toxic metals. The Continental 
+fault, a west-dipping normal fault with roughly 1 km 
+of vertical displacement, separates the two ore bodies. 
+Consequently, rock that is currently being mined is 
+less intensely altered (e.g., fresh feldspar and biotite 
+are present), has a lower pyrite content, and contains 
+up to 1–2% calcite as veinlets and disseminations in 
+the granite (Newbrough and Gammons, 2002). The 
+Continental deposit also has a lower overall copper 
+grade than the Berkeley, although the presence of 
+<0.1% molybdenite helps to make the mine economic. 
+During the period 2000–2003, mining of the Con-
+tinental deposit temporarily ceased due to unfavor-
+able economics, and dewatering pumps were turned 
+oﬀ . As a consequence, two small pit lakes began to 
+form. The MBMG collected vertical proﬁ les and 
+samples from the north pit lake and found the water 
+to be near-neutral in pH, well-oxygenated, with high 
+bicarbonate alkalinity and relatively low trace metal 
+concentrations (Duaime and Metesh, 2003b). Geo-
+chemical modeling by McGivern (2014) showed that 
+the lake waters in 2003, as well as groundwater being 
+pumped from the active mine, were near-equilibrium 
+with calcite, dolomite, rhodochrosite, gypsum, bro-
+chantite (CuSO4∙3Cu(OH)2), malachite, hydrozincite 
+(Zn5(CO3)2(OH)6), and powellite (CaMoO4). Although 
+some acidic springs are located around the perimeter 
+of the Continental Pit, most of the rock being mined 
+evidently has suﬃ  cient neutralizing potential to main-
+tain a near-neutral pH. Whether this situation will per-
+sist into the future depends on the balance of acid-gen-
+erating minerals (mainly pyrite) and acid-neutralizing 
+minerals (calcite, plagioclase, and other silicate miner-
+als) left on the mine walls after closure. 
+Approximately 2 km north of the Berkeley Pit, and 
+almost 300 vertical meters higher, sits the YDTI (ﬁ gs. 
+9, 10).  About half of the impoundment consists of a 
+“beach” of ﬁ ne sand, with the other half containing 
+ﬁ ner sediment or “slimes” under a cover of water. The 
+pH of the pond at the north end of the impoundment is 
+strongly alkaline (pH 10 to 11) due to pH adjustments 
+made in the concentrator plant. Owing to this high 
+pH, the concentrations of most trace metals of con-
+cern are very low in the tailings pond (table 3). One 
+exception is molybdenum, which has concentrations 
+near 1 mg/L. More information on the hydrogeology 
+and geochemistry of the tailings water can be found in 
+Berzel (2017). 
+=== PAGE 14 ===
+14
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+Figure 9. Aerial photograph of Butte showing the locations of important mining features.
+Figure 10. Approximately 18,000 gallons per minute (1,130 L/sec) of mill tailings are discharged as a slurry (40% solids) into 
+the Yankee Doodle impoundment (photo taken in October 2005). 
+=== PAGE 15 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+15
+ACKNOWLEDGMENTS
+A large number of people have contributed indi-
+rectly to the writing of this paper, including (but not 
+limited to): Larry Twidwell (Montana Tech), Dick 
+Berg, Gary Icopini, James Madison, John Metesh, and 
+Nick Tucci of the MBMG, and Montana Tech graduate 
+students Jim Jonas, Jenna Kaplan, Amber McGivern, 
+Damon Pellicori, Pam Reed, and Dean Snyder. We 
+thank the US-EPA, BP-ARCO, Montana Resources, 
+Montana NRDP, and Montana DEQ for past and cur-
+rent funding and support. Technical reviews were pro-
+vided by Gary Icopini, Daryl Reed, and Nicolas Tucci. 
+REFERENCES CITED
+Bartkowiak, B., and Mitman, G.G., 2002, Algal stimu-
+lation of the Berkeley pit lake system: Journal of 
+Phycology, v. 38(s1), p. 1–2.
+Berzel, M., 2017, Tracking potential leakage of tail-
+ings-lake water into background groundwater in 
+Butte, Montana, using geochemical and stable 
+isotope tracers: Butte, Montana Tech, Non-thesis 
+research paper, 134 p., available at https://digital-
+commons.mtech.edu/grad_rsch/134/ [Accessed 
+June 2020].
+Capoccia, S., Swant, G., Vincent, M., Mariano, M., 
+and Selmer, J., 2020, Best practices in waterfowl 
+management at the Berkeley Pit: Montana Bureau 
+of Mines and Geology Special Publication 121, p. 
+13–18.
+Cameron, D., Willett, M., and Hammer, L., 2006, 
+Distribution of organic carbon in the Berkeley Pit 
+lake, Montana: Mine Water and the Environment, 
+v. 25, p. 93–99. 
+Daly, W.B., and Berrien, C.L., 1923, Mining methods 
+and installations of the Anaconda Copper Mining 
+Co. at Butte, Montana, 1922 meeting: Transac-
+tions of the American Institute of Mining and 
+Metallurgical Engineers, v. 68.
+Davis, A., and Ashenberg, D., 1989, The aqueous 
+geochemistry of the Berkeley Pit, Butte, Montana, 
+USA: Applied Geochemistry, v. 44, p. 23–36. 
+Dobb, E., 1996, Pennies from Hell: In Montana, the 
+bill for America’s copper comes due: Harper’s 
+Magazine, October, 1996.
+Duaime, T.E., 2020, Butte Mine Flooding–January 
+2020 monthly report, Consent Decree 02-35-BU-
+SEH, February 2020, 148 p.
+Duaime, T.E., and McGrath, S.F., 2019, Butte, Mon-
+tana: The Berkeley Pit, changes in water quality 
+and water sampling methods, 1982–2017: Montana 
+Bureau of Mines and Geology Bulletin 138, 64 p. 
+Duaime, T.E., and Metesh, J.J., 2003a, Twenty years 
+of water-level and water-quality sampling Butte’s 
+underground mines and Berkeley Pit, Butte, Mon-
+tana 1982–2001: Montana Bureau of Mines and 
+Geology, Open-File Report 473, 115 p.
+Duaime, T.E., and Metesh, J.J., 2003b, 2002 update of 
+water-level monitoring and water-quality sam-
+pling, Butte underground mines and Berkeley Pit, 
+Butte, Montana: Montana Bureau of Mines and 
+Geology Open-File Report 489, 243 p.
+Duaime, T.E., Metesh, J.J., Kerschen, M.D., and 
+Dunstan, C.B., 1998, The ﬂ ooding of Butte’s 
+underground mines and Berkeley Pit: 15 years of 
+water-level monitoring (1982–1997): Montana 
+Bureau of Mines and Geology Open-File Report 
+376, 142 p.
+Duaime, T.E., Kennelly, P.J., and Thale, P.R., 2004, 
+Butte, Montana: Richest Hill on Earth, 100 years 
+of underground mining: Montana Bureau of 
+Mines and Geology Miscellaneous Contribution 
+19, 1 sheet, scale 1:9,000. 
+Duaime, T.E., Icopini, G.A., McGrath, S.F. and Thale, 
+P.R., 2016, Butte underground mines and Berke-
+ley Pit, water-level monitoring and water-quality 
+sampling, 2015 Consent Decree update, Butte, 
+Montana, 1982–2015: Montana Bureau of Mines 
+and Geology Open-File Report 676, 175 p.
+Duaime, T. E., McGrath, S. F., Icopini, G. A. and 
+Thale, P. R., 2019a, Butte mine ﬂ ooding operable 
+unit water-level monitoring and water-quality 
+sampling 2017 consent decree update, Butte, 
+Montana, 1982–2017: Montana Bureau of Mines 
+and Geology Open-File Report 709, 180 p. 
+Duaime, T.E., Thale, P.R., and Thomson, C.J., 2019b, 
+Where has the water gone? Destinations where 
+water samples from the Berkeley Pit and Horse-
+shoe Bend have been sent for treatability studies 
+and research purposes: Montana Bureau of Mines 
+and Geology Open-File Report 709, 1 sheet. 
+EPA, 1994, EPA Superfund Record of Decision: Silver 
+Bow Creek/Butte Area.
+EPA, 2002, Butte Mine Flooding Operable Unit Con-
+sent Decree-02-35-BU-SHE.
+=== PAGE 16 ===
+16
+MBMG Special Publication 122: Geology of Montana, vol. 2: Special Topics
+EPA, 2011, Third ﬁ  ve-year review report for Silver 
+Bow Creek/Butte area superfund site: V olume 3: 
+Butte mine ﬂ  ooding operable unit.
+EPA, 2016, Fourth ﬁ  ve-year review report for Silver 
+Bow Creek/Butte area superfund site. 
+Febles, J.C., 1913, The precipitation of copper from 
+mine waters of the Butte district: Transactions of 
+the American Institute of Mining Engineers, v. 46, 
+Papers from the 1913 meeting.
+Gammons, C.H., 2016, Origin of bright yellow coat-
+ings of secondary cadmium sulﬁ  de (greenockite) 
+on the walls of the Orphan Boy mine, Butte, MT: 
+Montana Bureau of Mines and Geology Open-
+File Report 685, p. 69.
+Gammons, C.H., and Duaime, T.E., 2006, Long-term 
+changes in the geochemistry and limnology of the 
+Berkeley pit-lake, Butte, Montana: Mine Water 
+and the Environment, v. 25, p. 76–85.
+Gammons, C.H., and Icopini, G.A., 2019, Improve-
+ments to the water quality of the acidic Berkeley 
+Pit lake due to the combined eﬀ  ects of copper 
+recovery and sludge disposal: Mine Water and the 
+Environment, doi: 10.1007/s10230-019-00648-8 
+Gammons, C.H., Wood, S.A., Jonas, J.P., and Madi-
+son, J.P., 2003, Geochemistry of rare earth el-
+ements and uranium in the acidic Berkeley Pit 
+lake, Butte, Montana: Chemical Geology, v. 198, 
+p. 269–288.
+Gammons, C.H., Metesh, J.J., and Snyder, D.M., 2006a, 
+A survey of the geochemistry of ﬂ  ooded mine shaft 
+water in the Butte District, Montana: Mine Water 
+and the Environment, v. 25, p. 100–107. 
+Gammons, C.H., Poulson, S.R., Pellicori, D.A., 
+Roesler, A., Reed, P.J., and Petrescu, E.M., 2006b, 
+The hydrogen and oxygen isotopic composition 
+of precipitation, evaporated mine water, and river 
+water in Montana, USA: Journal of Hydrology, v. 
+328, p. 319–330. 
+Gammons, C.H., Snyder, D.M., Poulson, S.R., and 
+Petritz, K., 2009, Geochemistry and stable iso-
+topes of the ﬂ  ooded underground mine workings 
+of Butte, Montana: Economic Geology, v. 104, p. 
+1213–1234. 
+GWIC, 2020, Montana Bureau of Mines and Geol-
+ogy Groundwater Information Center, available 
+at http://mbmggwic.mtech.edu/ [Accessed June 
+2020].
+Hodge, E.T., 1915, The composition of waters in 
+mines of sulphide ores: Economic Geology
+, v. 
+10(2), p. 123–139.
+Jonas, J.P., 2000, Current seasonal limnology of the 
+Berkeley Pit Lake: Proceedings of the 5th Inter
+-
+national Conference on Acid Rock Drainage, p. 
+359–366.
+Madison, J.P., Gammons, C.H., Poulson, S.R., and Jo-
+nas, J.P., 2003, Oxidation of pyrite by ferric iron 
+in the acidic Berkeley pit lake, Montana, USA: 
+Proceedings of the 6th International Conference 
+on Acid Rock Drainage, p. 1073–1078. 
+Maest, A.S., Metesh, J.J., and Duaime, T.E., 2004, 
+Mass balance modeling of dissolved copper 
+loading to the Berkeley Pit, Montana, USA, and 
+estimates of pit wall leaching: Proceedings of the 
+11th Water–Rock Interaction Symposium, Sara-
+toga Springs, NY: London, Balkema, Taylor & 
+Francis Group, v
+. 2, p. 1569–1573.
+McGivern, A., 2014, Geochemistry and stable iso-
+topes of surface water and groundwater in the 
+Continental Pit in Butte, Montana, USA: Butte, 
+Montana 
+Tech, Non-thesis research paper, 21 p., 
+available at https://digitalcommons.mtech.edu/
+grad_rsch/3/ [Accessed June 2020].
+Metesh, J.J., 2004, Geochemical evolution of ﬂ  ood-
+ing mine waters in a zoned, sulﬁ  de-hosted ore 
+deposit: Summit Valley Mining district, Butte, 
+Montana: Missoula, University of Montana, Ph.D. 
+dissertation, 157 p. 
+Metesh, J.J., 2006, Using a water balance to determine 
+the source of water in the ﬂ  ooding underground 
+mine workings of Butte: Mine Water and the En-
+vironment, v. 25, p. 108–113. 
+Mitman, G.G., 1999, Final report: Biological survey 
+of the Berkeley Pit lake system: Mine Waste 
+Technology Program Activity IV , Project 10, 
+U.S. EPA National Risk Management Lab, IAG 
+#DW89938513-01-0, 67 p.
+Moore, J.N., and Luoma, S.N., 1990, Hazardous 
+wastes from large-scale metal extraction: En-
+vironmental Science and Technology, v. 24, p. 
+1279–1285. 
+Newbrough, P., and Gammons, C.H., 2002, Experi-
+mental investigation of water–rock interaction 
+and acid mine drainage at Butte, Montana: Envi-
+ronmental Geology, v. 41, p. 705–719.   
+=== PAGE 17 ===
+Gammons and Duaime: The Berkeley Pit and Surrounding Mine Waters
+17
+Pellicori, D.A., Gammons, C.H., and Poulson, S.R., 
+2005, Geochemistry and stable isotope compo-
+sition of the Berkeley pit lake and surrounding 
+mine waters, Butte, Montana: Applied Geochem-
+istry, v. 20, p. 2116–2137.
+Petritz, K.M., Gammons, C.H., and Nordwick, S., 
+2009, Evaluation of the potential for beneﬁ  cial 
+use of contaminated water from a ﬂ  ooded mine 
+shaft in Butte, Montana: Mine Water and The 
+Environment, v. 28, p. 264–273. 
+Philip, M., 1999, An investigation of sulfate reducing 
+bacteria activity in the Berkeley Pit lake system: 
+Butte, Montana Tech, M.S. thesis, 70 p. 
+Poulson, S.R., Colberg, P.J.S., and Drever, J.I., 1997, 
+Toxicity of heavy metals (Ni, Zn) to Desulfovib-
+rio desulfuricans: Geomicrobiology Journal, v. 
+14, p. 41–49. 
+Reed, M., and Dilles, J., 2020, Ore deposits of Butte, 
+Montana, in Metesh, J.J., and Gammons, C.H., 
+eds., Geology of Montana—Special Topics: 
+Montana Bureau of Mines and Geology Special 
+Publication 122: v. 2, 41 p.
+Robbins, J., 2016, Hordes of geese die on a tox-
+ic lake in Montana: New York Times, Dec. 
+12, 2016, available at https://www.nytimes.
+com/2016/12/12/science/snow-geese-deaths-mon-
+tana.html [Accessed June 2020].
+Robins, R.G., Berg, R.B., Dysinger, D.K., Duaime, 
+T.E., Metesh, J.J., Diebold, F.E., Twidwell, L.G.,
+Mitman, G.G., Chatham, W.H., Huang, H.H.,
+and Young, C.A., 1997, Chemical, physical and
+biological interaction at the Berkeley Pit, Butte,
+Montana: Proceedings of Tailings and Mine Waste
+‘97, Balkema Press, Rotterdam, p. 521–541.
+Roesler, A.J., Gammons, C.H., Druschel, G.K., Oduro, 
+H., and Poulson, S.R., 2007, Geochemistry of 
+ﬂ  ooded underground mine workings inﬂ  uenced 
+by bacterial sulfate reduction: Aquatic Geochem-
+istry, v. 13, p. 211–235. 
+Schmidt, R., 2017, Biogeochemical interactions in 
+ﬂ ooded underground mines: Butte, Montana Tech, 
+M.S. thesis, 129 p.
+Snyder, D.M., 2008, Vertical gradients in geochem-
+istry of ﬂ  ooded mine shafts in Butte, Montana: 
+Butte, Montana Tech, M.S. thesis, 124 p. 
+Sonderegger, J.L., Duaime, T.E, Noble, R.A., and 
+Ohguchi, T., 1987, Butte mine ﬂ  ooding and the 
+Berkeley Pit: Montana Bureau of Mines and Ge-
+ology Open-File Report 195, 12 p.
+Spindler, J.C., 1977, The clean-up of Silver Bow 
+Creek: Mining Congress Journal, June 1977.
+Stierle, A.A., and Stierle, D.B., 2005, Bioprospecting 
+in the Berkeley Pit: Bio active metabolites from 
+acid mine waste extremophiles: Studies in Natural 
+Products Chemistry, v. 32, p. 1123–1175.
+Stierle, A.A., and Stierle, D.B., 2013, Bioprospecting 
+in the Berkeley Pit: The use of signal transduction 
+enzyme inhibition assays to isolate bioactive sec-
+ondary metabolites from the extremophilic fungi 
+of an acid mine waste lake: Studies in Natural 
+Products Chemistry, v. 39, p. 1–45.
+Stierle, A.A., Stierle, D.B., and Kelly, K., 2006, 
+Berkelic acid, a novel spiroketal with selective 
+anticancer activity from an acid mine waste fun-
+gal extremophile: Journal of Organic Chemistry, 
+v. 71, p. 5357–5360.
+Stone, C.J., 1909, Precipitation of copper from Butte 
+mine water: Engineering & Mining Journal, v. 87, 
+p. 953–954.
+Thornton, R., Wahl, N., and Blackketter, D.M., 2013, 
+Convection mechanisms for geothermal heat 
+exchangers in a vertical mine shaft: Transactions 
+of the Society of Mining, Metallurgy, and Explo-
+ration, v. 332, 4 p. 
+Tucci, N.J., 2006, Algal bioremediation of the Berke-
+ley Pit lake system, Butte, MT: An in situ exper-
+iment using limnocorrals: Butte, Montana Tech, 
+M.S. thesis, 124 p.
+Tucci, N.J., and Gammons, C.H., 2015, Inﬂ  uence of 
+copper recovery on the water quality of the acidic 
+Berkeley Pit lake, Montana, USA: Environmental 
+Science and Technology, v. 49, p. 4081–4088.
+Twidwell, L., Gammons, C.H., Young, C., and Berg, 
+R., 2006, Deepwater sediment/pore water char-
+acterization of the metal-laden Berkeley pit lake 
+in Butte, Montana: Mine Water and the Environ-
+ment, v. 25, p. 86–92. 
+Weed, W.H., 1912, Geology and ore deposits of the 
+Butte district, Montana: U.S. Geological Survey 
+Professional Paper 74, 262 p. 
+Zies, E.G., Allen, E.T., and Merwin, H.E., 1916, Some 
+reactions involved in secondary copper sulphide 
+enrichment: Economic Geology, v. 11, p. 407–
+503.

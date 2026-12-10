@@ -1,0 +1,1041 @@
+
+=== PAGE 1 ===
+B138B138 Butte, Montana: The Berkeley Pit, Changes in Water Quality and W ater Sampling Methods, 1982–2017             Duaime and McGrath
+Butte, Montana: The Berkeley Pit,
+Changes in Water Quality and Water Sampling 
+Methods, 1982–2017
+Bulletin 138
+20192019
+Terence E. Duaime
+and
+Steven F. McGrath
+=== PAGE 2 ===
+Cover Photos: Top, Berkeley Pit looking west towards the “Big M,” 1983. Bottom, Berkeley Pit looking southwest, “Big M” 
+in the upper right, 2017. Photos by Ted Duaime, MBMG.
+=== PAGE 3 ===
+Butte, Montana: The Berkeley Pit,
+Changes in Water Quality and Water Sampling Methods, 1982–2017
+Terence E. Duaime
+and
+Steven F. McGrath
+Montana Bureau of Mines and Geology
+2019
+Bulletin 138
+
+=== PAGE 4 ===
+
+=== PAGE 5 ===
+iii
+Montana Bureau of Mines and Geology Bulletin 138
+CONTENTS
+Abstract .................................................................................................................................................... 1
+1.0 Introduction ......................................................................................................................................... 3
+ 1.1 Methods .................................................. ...................................................................................... 4
+2.0 Underground Mining and Berkeley Pit Development and Operation .................................................. 7
+3.0 Suspension of Mining and Early Flooding of the Berkeley Pit and Underground Mines 
+      (1982–1984) ..................................................................................................................................... 13
+ 3.1 Events during 1982–1984 ........................................................................................................... 13
+ 3.2 Sources of Water Diverted to the Berkeley Pit and their Re spective Flow Rates ....................... 13
+ 3.3 Sampling of Surface Flows Entering the Berkeley Pit  ..... .......................................................... 18
+ 3.4 Water Quality of Surface Flows Entering the Berkeley Pit .......................................................... 18
+ 3.5 Sources of Water Entering the Underground Mine Workings (1 982–1984) ............................... 19
+ 3.6 Sampling and Monitoring of the Underground Mines (1982–198 4) ............................................ 20
+ 3.7 Water-Quality Results from the Underground Mine Workings ( 1982–1984) .............................. 21
+4.0 Early Sampling of Berkeley Pit and its Inﬂ  ows (1984–1998) ............................................................ 25
+ 4.1 Events during 1984–1998 ........................................................................................................... 25
+ 4.2 Grab Sampling of the Berkeley Pit with Helicopters (1984–1 985) .............................................. 25
+ 4.3 Water-Quality Results from Grab Samples (1984–1985) ...... ..................................................... 26
+ 4.4 Sampling Using Helicopters and Boats (1986–1987) ......... ........................................................ 26
+ 4.5 Water-Quality Results from Sampling Using Helicopters and Boats (1986–1987) ..................... 27
+ 4.6 Water-Quality Results from Kelley Mine Underground Working s (1986–1987) .......................... 27
+ 4.7 Dedicated Sample Platform and Pipeline Sampling (1991–1998 ) .............................................. 29
+ 4.8 Water-Quality Results from Dedicated Sample Platform and P ipeline Sampling (1991–1998).. 32
+ 4.9 Vertical Proﬁ  ling of Berkeley Pit (1991–1998) ........... ................................................................. 35
+ 4.10 Vertical Proﬁ  le Data of Berkeley Pit (1991–1998) ....... ............................................................. 35
+5.0 Routine Sampling and Proﬁ  ling with a Pontoon Boat (1998–2013) ................................................. 38
+ 5.1 Events during 1998–2013 ........................................................................................................... 38
+ 5.2 Sampling and Vertical Proﬁ  ling with Pontoon Boat (1998–20 13) ............................................... 40
+ 5.3 Water-Quality Results from Pontoon Boat Sampling (1998–201 3) ............................................ 40
+ 5.4 Berkeley Pit Vertical Proﬁ  le Data from Pontoon Boat (1998 –2013) ........................................... 46
+6.0 Routine Sampling and Proﬁ  ling with an Autonomous Drone Boat (2017) ........................................ 50
+ 6.1 Events during 2013–2017 ........................................................................................................... 50
+6.2 Sampling and Proﬁ  ling with the Autonomous Drone Boat (2017) ............................................... 53
+=== PAGE 6 ===
+iv
+Duaime and McGrath
+  6.3 Berkeley Pit Water-Quality Results (2017) .................................................................................5 3
+  6.4 Berkeley Pit Vertical Proﬁ  le Data (2017) .................................................................................... 57
+7.0 Summary .......................................................................................................................................... 59
+8.0 Acknowledgments............................................................................................................................. 61
+9.0 References Cited .............................................................................................................................. 62
+10.0 Unpublished Sources  .................................................................................................................... 62
+Appendix: List of Acronyms Used in Text ............................................................................................... 63
+FIGURES
+Figure 1. Underground miners in the Mountain Con Mine indicating mine workings were 1 mi deep ...... 3
+Figure 2. The growth in the volume of water captured by the Berkeley Pit from 1991 through 2017 ....... 8
+Figure 3. High Ore Mine pump station, 2800 ft level ................................................................................ 8
+Figure 4. Kelley Mine pump station, 3900 ft level ..................................................................................... 9
+Figure 5. High Ore Mine and ﬂ  ume carrying underground mine water................................................... 10
+Figure 6. Flume carrying underground mine water from High Ore Mine to precipitation plant for 
+    recovery of copper. ....................................... .................................................................................... 10
+Figure 7. Map showing an oblique view of the land surface with the locations of 512 mines and 
+ east–west cross section showing the vertical extent of undergr ound workings on the Butte Hill ......11
+Figure 8. Location of selected underground mines engulfed by development and expansion of the 
+ Berkeley Pit ................................................. ..................................................................................... 12
+Figure 9. Three-dimensional representation of underground mine workings excavated by Berkeley Pit 
+ development and operation .................................... .......................................................................... 12
+Figure 10. Location of leach pads, leach circuit ponds, and Horseshoe Bend ponds (1998) ................ 14
+Figure 11. Horseshoe Bend area seeps, ponds, and leach circuit waters (1996) .................................. 14
+Figure 12. Surface-water ﬂ  ows diverted to the Berkeley Pit in 1982–1983 ............................................ 15
+Figure 13. Surface-water ﬂ  ows diverted to the Berkeley Pit in 1982–1983 ............................................ 16
+Figure 14. Diverted water ﬂ  owing down abandoned haul roads and standing water in the bottom of 
+ the Berkeley Pit, looking northeast, August 1983 ............. ................................................................1 7
+Figure 15. Standing water in the bottom of the Berkeley Pit, looking north, August 1983 ...................... 17
+Figure 16. Standing water in the bottom of the Berkeley Pit, looking east (1984) .................................. 18
+Figure 17. Underground mine water levels in the Kelley, Belmont, and Steward Mines showing 
+ gradient reversal between October 1983 and September 1984 .... ................................................... 20
+Figure 18. Point source bailer attached to tugger cable being lowered into mine shaft ......................... 20
+Figure 19. Map showing the location of sample sites listed in table 6 .................................................... 23
+Figure 20. Schematic showing ﬂ  ow of Berkeley Pit water into underground mine workings. ................. 24
+=== PAGE 7 ===
+v
+Montana Bureau of Mines and Geology Bulletin 138
+Figure 21. Schematic showing ﬂ  ow of underground mine water into Berkeley Pit ................................. 24
+Figure 22. Helicopter hovering in Berkeley Pit during June 1985 water sampling event ....................... 26
+Figure 23. Flat mine bench in east portion of the Berkeley Pit where helicopters were able to land and 
+ o ﬄ   oad personnel and equipment for sampling in 1986 and 1987 .................................................... 28
+Figure 24. Helicopter ferrying boat and personnel into the Berkeley Pit for October 1986 sampling ..... 28
+Figure 25. MBMG sample platform being towed to water sampling and monitoring location in the pit .. 30
+Figure 26. MBMG employees John Metesh and Fred Schmidt collecting samples through the ice 
+ from sample platform ......................................... ............................................................................... 32
+Figure 27. Dissolved iron and arsenic concentrations in Berkeley Pit water collected at shallow and 
+ deep depths .................................................. .................................................................................... 33
+Figure 28. Dissolved aluminum and cadmium concentrations in Berkeley Pit water collected at 
+ shallow and deep depths. ..................................... ............................................................................ 34
+Figure 29. Dissolved copper and zinc concentrations in Berkeley Pit water collected at shallow 
+ and deep depths .............................................. ................................................................................. 34
+Figure 30. Graph from Montana Tech seismograph, September 29, 1998 ............................................ 35
+Figure 31. Berkeley Pit vertical proﬁ  le showing pH changes.................................................................. 36
+Figure 32. Berkeley Pit vertical proﬁ  le showing temperature changes ................................................... 36
+Figure 33. Berkeley Pit vertical proﬁ  le showing speciﬁ  c conductance changes ..................................... 37
+Figure 34. Berkeley Pit vertical proﬁ  le showing dissolved oxygen changes .......................................... 37
+Figure 35. Berkeley Pit vertical proﬁ  le showing Eh changes .................................................................. 38
+Figure 36. MR pontoon boat: (A) new 2011 boat dock; (B) sampling equipment during 2003 Berkeley 
+ Pit sampling event ........................................... ................................................................................. 41
+Figure 37. Photo of Hydrolab DataSonde Model DS5x used for Berkeley Pit proﬁ  ling .......................... 42
+Figure 38. The change in total dissolved iron, arsenic, and ferrous iron at approximately 200 ft depth 
+ in the Berkeley Pit between 1999 and 2012 .................... ................................................................. 44
+Figure 39. Arsenic concentration with depth in October 2002 and November 2009 pit samples ........... 45
+Figure 40. Iron concentration with depth in October 2002 and November 2009 pit samples ................. 45
+Figure 41. Copper concentration with depth in October 2002 and November 2009 pit samples ........... 46
+Figure 42. Solution pH with depth proﬁ  les for November 1999, October 2002, and November 2009 
+ in the Berkeley Pit .......................................... ................................................................................... 47
+Figure 43. Temperature with depth proﬁ  les for November 1999, October 2002, and November 2009
+ in the Berkeley Pit .......................................... ................................................................................... 47
+Figure 44. Speciﬁ  c Conductance with depth proﬁ  les for November 1999, October 2002, and 
+ November 2009 in the Berkeley Pit ............................ ...................................................................... 48
+Figure 45. Dissolved oxygen with depth proﬁ  les for November 1999, October 2002, and November 
+ 2009 in the Berkeley Pit .................................................................................................................... 48
+=== PAGE 8 ===
+vi
+Duaime and McGrath
+Figure 46. Eh with depth proﬁ  les for November 1999, October 2002, and November 2009 in 
+ the Berkeley Pit ............................................. ................................................................................... 49
+Figure 47. Turbidity with depth proﬁ  les for November 1999, October 2002, and November 2009 
+ in the Berkeley Pit .......................................... ................................................................................... 49
+Figure 48. Looking northeast at area of February 2013 Berkeley Pit landslide ...................................... 51
+Figure 49. MBMG drone boat returning to shore following November 2017 sample/proﬁ  ling event ...... 51
+Figure 50. Contrast in Berkeley Pit water color between 2006 (A) and 2017 (B) ................................... 52
+Figure 51. Clarity of Berkeley Pit water in spring 2017........................................................................... 53
+Figure 52. Comparison of pH values as a function of depth between spring 2012 and July and 
+ November 2017 ................................................ ................................................................................ 54
+Figure 53. Iron and arsenic concentrations with depth, spring 2012 and fall 2017 ................................ 55
+Figure 54. Copper and zinc concentrations with depth, spring 2012 and fall 2017 ................................ 55
+Figure 55. Aluminum concentrations with depth, spring 2012 and fall 2017 .......................................... 56
+Figure 56. Comparison of cadmium concentrations as a function of depth between spring 2012 and 
+ fall 2017 samples .............................................................................................................................. 56
+Figure 57. Berkeley Pit vertical depth proﬁ  les showing pH trends ......................................................... 57
+Figure 58. 2017 Berkeley Pit vertical depth proﬁ  les showing speciﬁ  c conductance trends ................... 58
+Figure 59. Berkeley Pit vertical depth proﬁ  les showing temperature trends .......................................... 58
+Figure 60. Berkeley Pit vertical depth proﬁ  les showing dissolved oxygen trends .................................. 59
+Figure 61. 2017 Berkeley Pit vertical depth proﬁ  les showing Eh trends ................................................ 60
+Figure 62. 2017 Berkeley Pit vertical depth proﬁ  les showing turbidity trends ........................................ 60
+TABLES
+Table 1. Butte mining district—historical metal production ....................................................................... 3
+Table 2. Timeline for operational changes and natural occurrences that may have inﬂ  uenced 
+ Berkeley Pit water quality, 1982–2017 ........................ ....................................................................... 5
+Table 3. Timeline for operational changes and natural occurrences that may have inﬂ  uenced 
+ Berkeley Pit water quality, 1982–1984 ........................ ..................................................................... 13
+Table 4. Monthly water-level increases and water-level elevations for selected underground mine 
+ locations, September 1983–September 1984 ..................... ............................................................. 19
+Table 5. Water quality of surface-water sources diverted to the Berkeley Pit, 1984 ............................... 21
+Table 6. Groundwater sample results from selected sample sites, 1983–1984 ..................................... 22
+Table 7. Timeline for operational changes and natural occurrences that may have inﬂ  uenced 
+ Berkeley Pit water quality, 1983–1998 ........................ ..................................................................... 25
+Table 8. Selected Berkeley Pit water-quality results for 1984–1985 sample events .............................. 27
+Table 9. Selected water-quality results from 1986 and 1987 Berkeley Pit sampling events .................. 29
+Table 10. Selected water-quality results from 1986 and 1987 Kelley Mine sampling events ................. 30
+=== PAGE 9 ===
+vii
+Montana Bureau of Mines and Geology Bulletin 138
+Table 11. Selected Berkeley Pit water-quality results from 1991 and 1998 sampling activities .............. 31
+Table 12. Timeline for operational changes and natural occurrences that may have inﬂ  uenced 
+ Berkeley Pit water quality, 1998–2013 ........................ ..................................................................... 39
+Table 13. Dissolved water-quality concentrations for selected analytes from spring sample events 
+ conducted in 1999, 2001, 2003, 2004, and 2012 ................ ............................................................. 43
+Table 14. Percent decrease in dissolved concentrations in Berkeley Pit 200 ft depth samples 
+ between 1999 and 2012 ........................................ ........................................................................... 44
+Table 15. Timeline for operational changes and natural occurrences that may have  inﬂ  uenced 
+ Berkeley Pit water quality, 2013–2017 ........................ ..................................................................... 50
+Table 16. Dissolved water-quality concentrations for selected analytes from July and November 
+ 2017 Berkeley Pit sampling events ............................ ...................................................................... 54
+=== PAGE 10 ===
+viii
+Duaime and McGrath
+=== PAGE 11 ===
+Montana Bureau of Mines and Geology Bulletin 138
+1
+ABSTRACT
+This report provides a history of the activities related to the ﬁ  lling of the Berkeley Pit, lists changes in water 
+sampling and monitoring techniques, and discusses the physical and chemical changes observed over the 
+past 35 years.
+Butte is located in southwest Montana, on the west side of the Continental Divide at the headwaters of the 
+Clark Fork River. The city sits at an elevation of over 1 mile above sea level on a Cretaceous-age batholith that 
+hosts a world-renowned porphyry–copper deposit. Selective underground mining was the main mining method 
+through the 1940s, when The Anaconda Mining Company decided to explore other mining methods, such as 
+block cave and open-pit. The Berkeley Pit began operation in 1955. The Anaconda Mining Company shut oﬀ  
+the underground mine dewatering pumps located on the 3900 level of the Kelley Mine in April 1982, ceased 
+operation of the Berkeley Pit 1 month later, and suspended its entire Butte mining operation in June 1983. The 
+suspension of underground mine dewatering led to the ﬂ  ooding of the underground mines and ﬁ  lling of the 
+Berkeley Pit. The surface water ﬂ ows and ponds associated with other mine operations were diverted to the 
+Berkeley Pit for disposal and containment. Both the underground mine waters and surface waters were acidic 
+(low pH), with high concentrations of many metals, i.e., arsenic, iron, aluminum, cadmium, copper, and zinc. 
+The 1983 inclusion of Silver Bow Creek and the historic Butte mining complex on the Environmental Protec-
+tion Agency Superfund list drew attention to the ﬂ  ooding underground mines and Berkeley Pit and the potential 
+environmental consequences related to the heavy-metal-laden water. 
+The Montana Bureau of Mines and Geology began sporadic sampling of water quality in the Berkeley Pit in 
+1984. Routine monitoring began on a semi-annual basis with the signing of the Consent Decree for the Butte 
+Mine Flooding Operable Unit in 2002. Changes in monitoring techniques in subsequent years have improved 
+tracking of the signiﬁ  cant changes in the chemistry of the water. Further obstacles, such as hazards associated 
+with potential landslides, have been overcome with the adoption of modern technology. These data demon-
+strate the geochemical evolution of the Berkeley Pit Lake and the importance of the ongoing, long-term moni-
+toring program. 
+=== PAGE 12 ===
+
+=== PAGE 13 ===
+Montana Bureau of Mines and Geology Bulletin 138
+3
+1.0 INTRODUCTION
+A labyrinth of horizontal haulage ways, drifts, 
+and stopes, some of which extended over 1 mi be-
+low ground surface, underlies the “Butte Hill” (ﬁ  g. 1). 
+These workings contain an elaborate network of inter-
+connections designed to provide air for the miners and 
+to drain groundwater to keep the workings relatively 
+dry. As mine workings deepened, more water was en-
+countered, and the Anaconda Mining Company (AMC) 
+began interconnecting underground mine workings. 
+As early as 1901, water was routed to central pump 
+stations, where the water was collected and pumped 
+to the surface. Unpublished AMC records identify the 
+existence of 517 mines on the Butte Hill, 85 that were 
+greater than 1,000 ft deep and 27 that were more than 
+3,000 ft deep. Metal production from the underground 
+mines and open-pit mining in Butte was signiﬁ  cant by 
+any comparison. From 1880 through 2017, more than 
+23 billion pounds of copper was produced (table 1; 
+Walsh, 2018).
+AMC suspended dewatering of its underground 
+mine operations at midnight, April 22, 1982, and an-
+nounced they would suspend operations in the Berke-
+ley Pit during May 1982. The suspension of under-
+ground mine dewatering ended almost a century of 
+pumping groundwater from the mines that dotted the 
+Butte Hill landscape. This announcement meant that 
+groundwater collected in the thousands of miles of 
+underground mine workings and diverted to the Kelley 
+Mine pump station would begin to rise.
+The decision to suspend pumping 
+was based upon the economic cost of 
+pumping, approximately $10 million a 
+year, and the depressed state of the 
+metals market (AMC, 1982). Early 
+estimates by AMC were that it would 
+take at least 1 year for the water level 
+in the underground mines to reach the 
+sump elevation of 4,263 ft (USGS da-
+tum) in the Berkeley Pit. The AMC had 
+ﬂ  ooded the lower mine workings about 
+5 months earlier, with water rising to 
+the 3900 level (about an 800 ft rise) 
+in about 114 days. Based upon their 
+estimate that the pit open area was 
+20 times larger than that of the under-
+ground workings, they suggested it 
+would take at least 20 years for water 
+levels in the pit to equilibrate with local 
+groundwater. The AMC developed 
+a long-term program to monitor the 
+rate of rise in the underground mines, Berkeley Pit, 
+and surrounding alluvial groundwater system. The 
+program was submitted to the Montana Department 
+of State Lands, Hardrock Bureau, for approval and 
+oversight. [Under a governmental reorganization, the 
+Montana Department of State Lands Hardrock Bu-
+reau became a part of the Montana Department of 
+Environmental Quality (DEQ) in 1996.] Approved in 
+1982, the program included monitoring underground 
+mines, the Berkeley Pit, and a number of existing and 
+newly installed alluvial groundwater monitoring wells. 
+Figure 1. Underground miners in the Mountain Con Mine indicating mine 
+workings were 1 mi deep.
+7DEOH%XWWHPLQLQJGLVWULFW²KLVWRULFDOPHWDOSURGXFWLRQ
+0HWDO
+7RWDO3URGXFHG
+±
+&RSSHU OEV
+=LQF OEV
+0DQJDQHVH OEV
+/HDG OEV
+0RO\EGHQXP OEV
+6LOYHU R]
+*ROG R]
+$FFXPXODWHGSURGXFWLRQLQFOXGHVSUHFLSLWDWHGFRSSHU
+'DWDSURYLGHGE\0U6WHSKHQ):DOVK6HQLRU
+932SHUDWLRQV0RQWDQD5HVRXUFHV
+=== PAGE 14 ===
+Duaime and McGrath
+4
+Monitoring activities consisted of measuring static 
+water levels and collection of water-quality samples 
+for chemical analysis.
+The AMC continued to operate the East Berkeley 
+Pit through June 1983, at which time they suspended 
+all Butte mining operations. The AMC and its parent 
+company, Atlantic Richﬁ  eld Company (AR), which had 
+bought the AMC in 1977, sold a portion of its Butte 
+properties to Dennis Washington in 1985. Mr. Wash-
+ington subsequently formed Montana Resources 
+(MR), re-opened the East Berkeley Pit and Butte con-
+centrator facilities, and began open-pit mining in July 
+1986. MR renamed the East Berkeley the Continental 
+Pit; the names are used interchangeably in this report.
+The Montana Bureau of Mines and Geology 
+(MBMG) received funding from the 1983 Montana 
+Legislature (House Bill 819) to implement a supple-
+mental groundwater and seismic monitoring network 
+in response to concerns about potential impacts to lo-
+cal property from groundwater rebound and its poten-
+tial to trigger local seismic events (earthquakes). The 
+MBMG installed a number of shallow alluvial ground-
+water monitoring wells and, in cooperation with the 
+United States Geological Survey (USGS), installed 
+stream gauging stations on Blacktail Creek and Silver 
+Bow Creek.
+In 1980, just prior to the suspension of mining in 
+Butte, the United States Congress passed the Com-
+prehensive Environmental Response, Compensation, 
+and Liability Act (CERCLA), known as Superfund, and 
+authorized the United States Environmental Protec-
+tion Agency (EPA) to implement it. The EPA added 
+the Silver Bow Creek/Butte Area Superfund site to 
+the CERCLA National Priorities List in September 
+1983; this site included contaminated groundwater in 
+Butte’s underground mine workings, the Berkeley Pit, 
+and contaminated groundwater ﬂ  owing towards the 
+Berkeley Pit. The Butte Mine Flooding Operable Unit 
+(BMFOU) Superfund investigation, Remedial Inves-
+tigation/Feasibility Study (RI/FS), was conducted by 
+the EPA from 1990 to 1994. Upon completion of the 
+RI/FS in 1994, the EPA, with concurrence from DEQ, 
+issued a Record of Decision (ROD; EPA, 1994). Major 
+components of the ROD were: (1) long-term, con-
+tinued monitoring and sampling of groundwater and 
+surface water, (2) diversion of the Horseshoe Bend 
+Drainage (HSB) water away from the Berkeley Pit (to 
+slow the pit-water ﬁ  lling rate), (3) incorporation of the 
+HSB water in the MR mining operations for treatment, 
+(4) construction of a water-treatment plant if changes 
+in mining operations prevented treatment of HSB 
+water (e.g., mine shutdown), and (5) establishment of 
+a maximum water level to which water in the under-
+ground mines and Berkeley Pit could rise before a 
+pumpage/treatment plant must be built and in opera-
+tion.
+In 2002 the EPA and DEQ reached a settlement, 
+referred to as a Consent Decree (CD; EPA, 2002), 
+with a number of the potentially responsible parties for 
+the BMFOU. Semi-annual sampling of the Berkeley 
+Pit and vertical proﬁ  ling of the pit were formally added 
+to the long-term monitoring program. Prior to the 2002 
+CD, water sampling and proﬁ  ling of the Berkeley Pit 
+was performed sporadically, as access allowed or as 
+part of the RI/FS study. Semi-annual water sampling 
+and monitoring of the Berkeley Pit occurred from 2002 
+through 2012. A series of landslides in the southeast 
+corner of the Berkeley Pit in 2012 and 2013 resulted 
+in a suspension of monitoring activities. Monitoring 
+resumed in 2017 with advancements in sampling and 
+monitoring methods. The MBMG has sampled Berke-
+ley Pit water over 65 times from 1984 through 2017, 
+with over 260 water samples collected and analyzed 
+for inorganic analytes. 
+Table 2 presents a timeline of operational changes 
+and signiﬁ  cant issues from 1982 through 2017 that 
+may have aﬀ ected Berkeley Pit water quality. Addition-
+ally, there were several periods during which waste 
+rock from the Continental Pit was disposed of in the 
+Berkeley Pit. Although exact dates of these were not 
+recorded, the ﬁ  rst occurrence followed the resumption 
+of mining in 1986 and continued for a year or more. 
+MR also disposed of waste rock in the southeast 
+corner of the pit following the 1998 landslide in an at-
+tempt to buttress the landslide area. 
+1.1 Methods
+The overriding purpose of this report is to docu-
+ment changes in sampling and monitoring procedures 
+that may have played a role in the consistency of 
+the data collected and changes in mine operations 
+that could have caused variations in pit chemistry 
+over the 35 years of data collection. Complete ana-
+lytical results for samples referenced in this report 
+are available from the MBMG online Groundwater 
+Information Center (GWIC) at the following loca-
+tion: http://mbmggwic.mtech.edu/sqlserver/v11/
+data/dataProject.asp?project=MINEFLO-ACTIVE-
+ECBED&datatype=well&. 
+=== PAGE 15 ===
+Montana Bureau of Mines and Geology Bulletin 138
+5
+7DEOH7LPHOLQHIRURSHUDWLRQDOFKDQJHVDQGQDWXUDORFFXUUHQFHVWKDWPD\KDYHLQIOXHQFHG%HUNHOH\
+3LWZDWHUTXDOLW\±
+'DWH (YHQW 6LJQLILFDQFH
+$SULO $0&GLVFRQWLQXHGRSHUDWLRQRI
+.HOOH\0LQHSXPSVWDWLRQ
+-XO\ $0&VXVSHQGHGDOO%XWWHPLQLQJ
+DFWLYLWLHV
+-XO\±$SULO
+
++RUVHVKRH%HQG'UDLQDJHZDWHU
+ZDWHUIURPSUHFLSLWDWLRQSODQWDQG
+OHDFKSDGSRQGVGLYHUWHGWR%HUNHOH\
+3LW
+-XO\ 05EHJDQPLQLQJLQWKH&RQWLQHQWDO
+3LWDQGPLOOLQJRSHUDWLRQVLQWKH%XWWH
+FRQFHQWUDWRU
+$SULO +RUVHVKRH%HQGGUDLQDJHZDWHU
+GLYHUWHGDZD\IURPWKH%HUNHOH\3LW
+DQGSXPSHGWRWKH<DQNHH'RRGOH
+7DLOLQJV'DP
+$XJXVW 05EHJDQSXPSLQJZDWHUIURPWKH
+%HUNHOH\3LWIRUFRSSHUUHFRYHU\
+6HSWHPEHU /DUJHODQGVOLGHRFFXUUHGLQWKH
+VRXWKHDVWFRUQHURIWKH%HUNHOH\3LW
+-XQH 05VXVSHQGHGPLQHRSHUDWLRQV
+-XO\
+)HEUXDU\
+:DWHUIURP&RQWLQHQWDO3LWSXPSHG
+WR%HUNHOH\3LW
+:DWHUOHYHOVLQ%XWWHXQGHUJURXQGPLQHV
+EHJDQWRULVH
+:DWHUIURP(DVW%HUNHOH\PLQHRSHUDWLRQV
+GLYHUWHGWR%HUNHOH\3LW
+,QFUHDVHGSLWZDWHUOHYHOILOOLQJUDWH
+(DVW%HUNHOH\&RQWLQHQWDO3LWZDWHU
+GLYHUWHGDZD\IURP%HUNHOH\3LWIRUXVHLQ
+PLQLQJRSHUDWLRQV'HFUHDVHGWKHDPRXQWRI
+ZDWHUHQWHULQJWKHSLWVOLJKWO\UHGXFLQJILOOLQJ
+UDWH
+5HGXFHGWKHUDWHRIULVHLQWKH%HUNHOH\3LW
+XQGHUJURXQGPLQHZRUNLQJVDQG
+VXUURXQGLQJEHGURFNDTXLIHUE\GLYHUWLQJ
+EHWZHHQDQGPLOOLRQJDOORQVRIZDWHU
+SHUGD\DZD\IURPWKHSLW
+:DWHUGLVFKDUJHGEDFNLQWRWKHSLWDIWHU
+FRSSHUUHFRYHU\LQWKHSUHFLSLWDWLRQSODQW
+KLJKLURQFRQFHQWUDWLRQLQUHWXUQZDWHU
+$QHVWLPDWHGPLOOLRQFXELF\DUGVRI
+PDWHULDOHQWHUHGWKHSLWUHVXOWLQJLQDIW
+ZDWHUOHYHOULVH:DYHDFWLRQLQSLWGDPDJHG
+WKH0%0*VDPSOHSODWIRUPZDVKLQJLWXSRQ
+DPLQHEHQFKRQZHVWVLGHRISLW
++RUVHVKRH%HQGZDWHUGLYHUWHGEDFNLQWR
+%HUNHOH\3LWUHVXOWLQJLQDQDGGLWLRQDO
+PLOOLRQJDOORQVDGD\RUPRUHZDWHUILOOLQJWKH
+SLW,QFUHDVHGPRQWKO\ZDWHUOHYHOULVHLQSLW
+XQGHUJURXQGPLQHV\VWHPDQGDVVRFLDWHG
+EHGURFNDTXLIHU
+6OLJKWLQFUHDVHVHHQLQILOOLQJUDWHIORZV
+UDQJHGIURPWRJSP1HDUQHXWUDO
+S+DQGUHODWLYHORZPHWDOFRQFHQWUDWLRQV
+=== PAGE 16 ===
+Duaime and McGrath
+6
+'DWH (YHQW 6LJQLILFDQFH
+1RYHPEHU 05UHVXPHGPLQLQJLQ&RQWLQHQWDO
+3LW+RUVHVKRH%HQGZDWHUWUHDWPHQW
+SODQWFRPHVRQOLQH
+-DQXDU\ 05UHVXPHG%HUNHOH\3LWFRSSHU
+UHFRYHU\SURMHFW
+$XJXVW 0LQRUODQGVOLGHRFFXUUHGLQ
+VRXWKHDVWFRUQHURI%HUNHOH\3LW
+1RYHPEHU 0LQRUODQGVOLGHRFFXUUHGLQ
+VRXWKHDVWFRUQHURI%HUNHOH\3LW
+)HEUXDU\ 5HODWLYHO\ODUJHODQGVOLGHRFFXUUHGLQ
+VRXWKHDVWFRUQHURI%HUNHOH\3LW
+)HEUXDU\±
+$SULO
+6DIHW\FRQFHUQVUHODWHGWRSRWHQWLDO
+SLWZDOOIDLOXUHVFDXVHGFDQFHOODWLRQ
+RIVHPLDQQXDO%HUNHOH\3LWZDWHU
+VDPSOLQJDFWLYLWLHV
+0D\ 0%0*0RQWDQD7HFKGURQHERDW
+XVHGIRU%HUNHOH\3LW
+VDPSOLQJPRQLWRULQJ
++RUVHVKRH%HQGZDWHUGLYHUWHGDZD\IURP
+SLWDQGWRZDWHUWUHDWPHQWSODQWWUHDWHG
+ZDWHUXVHGLQPLQHRSHUDWLRQV6OXGJHIURP
+SODQWGLVFKDUJHGWRSLW6ORZHGILOOLQJUDWHE\
+UHGXFLQJPLOOLRQJDOORQVSHUGD\RIZDWHU
+IURPSLW
+:DWHUGLVFKDUJHGEDFNLQWRWKHSLWDIWHU
+FRSSHUUHFRYHU\LQWKHSUHFLSLWDWLRQSODQW
+KLJKLURQFRQFHQWUDWLRQLQUHWXUQZDWHU
+1RHIIHFWVHHQRQSLWZDWHUOHYHOV
+3RQWRRQERDWDQGERDWGRFNUHFHLYHGPLQRU
+GDPDJHERDWUHPRYHGIRUUHSDLUV)DOO
+%HUNHOH\3LWVDPSOLQJHYHQWFDQFHOHG
+(VWLPDWHGWKDWPLOOLRQFXELF\DUGVRI
+PDWHULDOHQWHUHGWKHSLWUHVXOWLQJLQDERXWD
+IWZDWHUOHYHOULVH:DYHDFWLRQLQSLW
+GDPDJHGFRSSHUUHFRYHU\SLSHOLQH&RSSHU
+UHFRYHU\RSHUDWLRQVXVSHQGHG
+1RZDWHUTXDOLW\RUSURILOLQJSHUIRUPHGLQ
+%HUNHOH\3LW
+6HPLDQQXDOVDPSOLQJPRQLWRULQJVFKHGXOH
+UHVXPHG3K\VLFDOSDUDPHWHUPRQLWRULQJDQG
+ZDWHUTXDOLW\GDWDUHYHDOVLJQLILFDQWFKDQJHV
+LQZDWHUS+DQGLURQFRQFHQWUDWLRQVZKHQ
+FRPSDUHGWRSUHYLRXVSLWVDPSOHV
+Table 2—Continued.
+=== PAGE 17 ===
+Montana Bureau of Mines and Geology Bulletin 138
+7
+While changes in sampling and monitoring pro-
+cedures are described further later in this report, ﬁ  eld 
+and laboratory practices generally followed a set of 
+standard procedures. All water-quality results pre-
+sented are for the dissolved fraction and were ﬁ  ltered 
+in the ﬁ  eld using a 0.45-μm ﬁ  lter and preserved with 
+1% HN03 following USGS procedures (USGS, 1970). 
+Sample collection methods varied by sample source. 
+Methods for sampling from the Berkeley Pit, described 
+in detail in subsequent chapters, included the use of 
+point source bailers, vertical samplers, pumps, or grab 
+methods. Other surface-water bodies were sampled 
+with grab methods. Samples collected from subsur-
+face mines relied on a top-ﬁ  ll or point-source bailer, 
+and groundwater was sampled with a submersible 
+pump. 
+The physical parameter data collected, such as 
+pH, temperature, speciﬁ  c conductance, and oxidation-
+reduction potential (ORP), are cited as recorded. The 
+ORP, when referenced to the Standard Hydrogen 
+Electrode, is termed Eh, similar to pH.
+ After the adoption of Hydrolab sensors, the 
+reproducibility and accuracy met the manufacturer’s 
+speciﬁ  cations. All probes used were temperature 
+compensated with an error of ±0.4°C in temperature 
+measurement. The typical errors associated with elec-
+trode measurements are ±0.2 SU for pH and ±10% 
+for speciﬁ  c conductance. Dissolved oxygen has an 
+uncertainty of ±0.6 mg/L and turbidity has an error of 
+±10% of the reading (Snazelle, 2017).
+Water-level monitoring in underground mines 
+during the early years of mine ﬂ  ooding necessitated 
+tagging depths up to 4,000 ft below surface. A me-
+chanical tugger (winch) was used for depths exceed-
+ing 1,000 ft. The cable was marked every 50 ft and 
+a cloth tape was attached to the cable to determine 
+approximate depth to water. Measurements were re-
+corded to the hundredth of a foot; however, due to po-
+tential cable stretch and ﬂ  oating timbers on the water 
+surface, measurement accuracy typically varied within 
+1–2 ft.  Measurements in mine shafts and monitoring 
+wells where the depth to water was less than 1,000 
+ft were collected with a standard water-level indicator 
+(i.e., Solinst Model 101) and were made to the hun-
+dredth of a foot.
+Open-channel ﬂ  ow measurements were made 
+using a ﬂ  oat and stopwatch during 1984 and 1985 
+events; subsequent measurements were from ﬂ  umes 
+or weirs.
+Over the years, the sampling had to adapt to the 
+changing conditions inside the pit and the frequency 
+with which samples had to be taken. The volume of 
+water in the pit was a major factor in the method of 
+sampling employed. As of December 31, 2017, the 
+volume of pit water had grown to 47.8 billion gallons 
+(ﬁ  g. 2). 
+In the 1984 and 1985 sampling events, the pit 
+was accessed by helicopter because erosion had 
+destroyed overland routes down to the water surface. 
+By 1986, the water-surface elevation had increased 
+suﬃ  ciently to allow helicopters to transport boats and 
+personnel to exposed benches, and sampling cam-
+paigns were staged from there. In 1991, the volume 
+of pit water had increased to 14.5 billion gallons, and 
+boats and a stable platform were transported via road-
+way to the shore for sampling events. Sporadic sam-
+pling continued in this manner until 1998, when the pit 
+volume had reached 26 billion gallons. Between 1999 
+and 2012, the volume increased from 27 to 43 billion 
+gallons, and the water surface was easily accessed 
+by road. MR installed copper recovery equipment 
+to pump large volumes of water from the lake and 
+maintained a large pontoon boat. That craft was also 
+used by the MBMG for sampling and collecting depth 
+proﬁ  les. Also during this time, a consent decree be-
+tween the responsible parties and the federal govern-
+ment established a schedule for the MBMG to sample 
+in the pit. Sampling was discontinued following a large 
+landslide in 2013, due to safety concerns. Sampling 
+resumed in 2017 using a remotely controlled drone 
+craft, developed at Montana Tech, to collect samples 
+and depth proﬁ  les without a human presence on the 
+lake itself. This method of sampling was initiated 
+when the pit had accumulated 47.2 billion gallons of 
+water, and is likely to continue into the future. 
+2.0 UNDERGROUND MINING AND 
+BERKELEY PIT DEVELOPMENT 
+AND OPERATION
+Butte has a long history of mining, dating back to 
+1864 with the development of gold placers in Mis-
+soula and Dublin gulches and along Silver Bow Creek 
+(Miller, 1973). Placer mining was short-lived and 
+quickly followed in 1866 by the development of silver 
+mining (Miller, 1973). However, with the repeal of the 
+Sherman Silver Purchase Act in 1893, and the pres-
+ence of high-grade copper veins, Butte mining shifted 
+to the development of copper deposits.
+Underground mining expanded as miners fol-
+lowed the rich copper veins. As the mines deepened, 
+=== PAGE 18 ===
+Duaime and McGrath
+8
+groundwater inﬂ  ow increased, requiring the devel-
+opment of dewatering methods. Mining companies 
+improved dewatering eﬃ  ciency by interconnecting 
+mines through stopes, drifts, or diamond-drill drainage 
+holes, directing water to central pump stations where 
+it was collected and pumped to the surface 
+(Daly and Berrien, 1923). The ﬁ  rst common 
+drain level was the 2800 level, followed by 
+the 3800 level.
+ The predecessor to the AMC, the 
+Anaconda Copper Mining Company, would 
+eventually acquire a majority of the Butte 
+mines and began interconnecting selected 
+mine levels for this purpose as early as 
+1901. 
+Daly and Berrien (1923) reported that 
+up to 28 mines were dewatered through 
+these interconnections. The High Ore Mine 
+served as the central pump station from 
+1901 until 1967, when the pump station 
+was moved to the Kelley Mine (ﬁ  gs. 3, 4). 
+The acidic and highly mineralized ground-
+water necessitated specialized pumps and 
+piping. The pumps in the High Ore Mine were made 
+of a phosphor–bronze alloy, whereas the cast iron 
+discharge pipes (water column) were lined with either 
+lead or wood (Febles, 1914). Kelley Mine pumps and 
+discharge lines were stainless steel.
+Figure 2. The growth in the volume of water captured by the Berkeley Pit from 1991 through 2017.
+Figure 3. High Ore Mine pump station, 2800 ft level. (Photo courtesy 
+World Museum of Mining, Butte, MT.)
+=== PAGE 19 ===
+Montana Bureau of Mines and Geology Bulletin 138
+9
+Mine water pumped to the surface was transport-
+ed by ﬂ  ume to the precipitation plant for recovery of 
+copper (ﬁ  gs. 5, 6). The recovery of copper precipitate 
+from underground mine waters had been a common 
+practice on the Butte Hill since the 1890s (Febles, 
+1914). The process occurs when copper in solution 
+is passed over scrap iron. The iron goes into solution 
+and the copper precipitates, as shown in equation 1:
+ Febles (1914) reported that about 1,200 gallons 
+per minute (gpm) of underground mine water reached 
+the High Ore plant, and from this water approximately 
+2,200,000 lbs of elemental copper was produced. 
+The AMC estimated that underground workings 
+on the Butte Hill would extend for a distance of up to 
+10,000 mi and that the workings included over 42 mi 
+of vertical shafts, and 2,716 mi of other passageways, 
+with the remaining distance made up of stopes (Ana-
+conda Company Trailsman, 1969). MBMG analysis 
+and review of unpublished AMC records found that 
+there were 512 mines (ﬁ  g. 7) located on the Butte Hill, 
+totaling over 49 mi of vertical shafts and almost 5,600 
+mi of horizontal workings, supporting previous AMC 
+estimates (Duaime and others, 2004). This entire un-
+derground network was dewatered through the inter-
+connection of workings and the central pump stations.
+Butte mines produced large quantities of cop-
+per (greater than 250,000,000 lbs annually) and the 
+AMC enjoyed high metal prices during World War 
+II; however, following the war metal surpluses led 
+to a reduction in output (~100,000,000 lbs annually; 
+Miller, 1973). With the reduced output and increased 
+operational costs as the mines deepened, the AMC 
+decided to investigate changes to mining techniques. 
+The ﬁ  rst change occurred during 1944–1947, when 
+block caving (undermining an ore body and allow-
+ing it to progressively collapse under its own weight) 
+was tried in a portion of the Butte Hill; this was fol-
+lowed by larger underground developments above the 
+1800 level in mines such as the Leonard, Tramway, 
+and West Colusa that demonstrated the existence of 
+large quantities of low-grade copper reserves (Miller, 
+(1)
+Figure 4. Kelley Mine pump station, 3900 ft level. (Photo courtesy World Museum of Mining, Butte, MT.)
+=== PAGE 20 ===
+Duaime and McGrath
+10
+Figure 5. High Ore Mine and ﬂ  ume carrying underground mine water. (Photo courtesy World Museum of Min-
+ing, Butte, MT.)
+Figure 6. Flume carrying underground mine water from 
+High Ore Mine to precipitation plant for recovery of copper. 
+(Photo courtesy World Museum of Mining, Butte, MT.)
+1973). This block-cave development became known 
+as the Greater Butte Project and operated from 1947 
+to 1952. This project ultimately led to the installation 
+of the Kelley Mine #1 and #2 shafts, with the #1 shaft 
+designed to haul 15,000 tons of block-cave ore per 
+day from the 2000 level of the district. This mining 
+method operated from April 1952 for 10 years, when it 
+was suspended to avoid problems with slope stability 
+within the Berkeley Pit.
+Along with the block-cave mining, an extensive 
+drilling program was undertaken that further identi-
+ﬁ  ed and mapped out large low-grade ore reserves. 
+Feasibility studies were conducted from 1952 through 
+1954 that included several test pits in the East Colusa 
+and Skyrme mine localities. These tests determined 
+the viability of open-pit mining, with the stripping of 
+overburden beginning in March 1955 followed by ore 
+production in July 1955, marking the beginning of the 
+Berkeley Pit mine (Miller, 1973). The advent of both 
+block-cave and open-pit mining lowered production 
+costs and increased annual ore production. Open-
+pit mining allowed the use of large shovels and haul 
+trucks to remove both waste material and ore. As the 
+=== PAGE 21 ===
+Montana Bureau of Mines and Geology Bulletin 138
+11
+Berkeley Pit expanded, it engulfed many of the impor-
+tant underground mine yards and headframes, such 
+as the Leonard, High Ore, Never Sweat, Anaconda, 
+and East Colusa (ﬁ  g. 8). 
+The Berkeley Pit continued to operate until May 
+1982, when the AMC suspended its operation. At that 
+time, the total depth of the pit measured from its north 
+high wall was 1,680 ft (AMC, 1982) and it extended 
+1.25 mi in an east–west direction and just over 1 mi in 
+a north–south direction, occupying an area of almost 
+700 acres. Mapping performed by the MBMG using 
+old AMC underground maps determined Berkeley Pit 
+operations mined through approximately 13% of the 
+total underground mine workings (ﬁ  g. 9). 
+The Weed Concentrator was built just to the 
+southeast of the Berkeley Pit to treat ore from the pit, 
+and came online in May 1963. During the 1961–1963 
+construction period, overburden material from the 
+Berkeley Pit was used to construct the Yankee Doodle 
+Tailings Dam. This dam was used for disposal of mill 
+tailings from the concentrating process (International 
+Engineering Company, IECO, 1981).
+Material from the Berkeley Pit that did not meet 
+the required ore grade of 0.45% (Anaconda Company 
+Trailsman, 1969), but had an average grade of 0.25% 
+copper, was considered leach rock and was placed in 
+leach dumps for copper recovery (Miller, 1973). These 
+dumps buttressed the Yankee Doodle Tailings Dam 
+Figure 7. Map showing an oblique view of the land surface with the locations of 512 mines and east–west 
+cross section showing the vertical extent of underground workings on the Butte Hill. The diﬀ erent mine 
+levels are shown in diﬀ erent colors. The workings begin on the 300 level and extend to the 2000 level of 
+the High Ore and other nearby mines. The solid red vertical lines represent selected major shafts, i.e., 
+Orphan Boy and Anselmo shafts to the west (left) and the four Pittsmont shafts to the far east (right). The 
+lateral distance spanned by the shafts is approximately 3.9 mi.
+=== PAGE 22 ===
+Duaime and McGrath
+12
+Figure 8. Location of selected underground mines engulfed by development and expansion of the Berkeley Pit.
+Figure 9. Three-dimensional representation of underground mine workings excavated by Berkeley Pit 
+development and operation. The view is from the southwest corner of the pit looking northeast.
+=== PAGE 23 ===
+Montana Bureau of Mines and Geology Bulletin 138
+13
+along the east side of the repository (IECO, 1981). 
+Copper was recovered from this material by leaching 
+it with water from the underground mine dewatering 
+operation and recirculated precipitation plant water 
+that had been acidiﬁ  ed to a pH of 2.3 or lower. 
+3.0 SUSPENSION OF MINING AND EARLY 
+FLOODING OF THE BERKELEY PIT AND 
+UNDERGROUND MINES 
+(1982–1984)
+3.1 Events during 1982–1984
+Underground mine dewatering at the Kelley Mine 
+pump station averaged 5,000 gpm in April 1982, when 
+AMC suspended dewatering. Immediately following 
+this change in operations, water levels in the under-
+ground workings began to rise. Initial measurements 
+of water levels made by the AMC in the Kelley Mine 
+showed water levels rose 330 ft in May and an addi-
+tional 250 ft in June of 1982. [This monitoring pro-
+gram established monitoring locations at a number of 
+mines; however, the Kelley Mine has the most exten-
+sive record of water-level measurements. Obstruc-
+tions in the other mine shafts prevented the measure-
+ment of water levels on many occasions (Duaime and 
+others, 1998)]. The variation in the volume of void 
+areas at diﬀ erent levels in the underground workings 
+appeared to control the monthly rate of water-level 
+rise.
+AMC suspended operations in the Berkeley Pit in 
+May 1982 and in the East Berkeley Pit by the end of 
+June 1983. With the suspension of mining in the East 
+Berkeley, the Weed Concentrator, precipitation plant, 
+and leach pad operations were also suspended.
+A summary of the important events occurring dur-
+ing this period is given in table 3.
+3.2 Sources of Water Diverted to the Berkeley Pit 
+and their Respective Flow Rates
+With the closure of all mine operations in June 1983, 
+the AMC breached a number of holding ponds to 
+allow high metal–low pH water to ﬂ  ow to the pit. Thus, 
+the pit became the containment site for both surface 
+water and groundwater. An AMC handout from 1983 
+brieﬂ  y detailed three surface-water sources routed to 
+the pit: 
+1. Water pumped from the East Berkeley Pit;
+2. Precipitation plant leach circuit; and
+3. Great Northern (GN) leach pads, so-called 
+because they were situated near the Great 
+Northern Railway right-of-way. 
+In addition to these waters, water from the HSB 
+area was diverted to the pit as part of 1982–1983 
+normal operations. Water from all the combined seep-
+age sources was collected in a series of ponds and 
+identiﬁ  ed as the Horseshoe Bend drainage, or more 
+commonly the HSB discharge. Figures 10 and 11 il-
+lustrate locations of leach pads, leach pad ponds, and 
+HSB area waters diverted to the Berkeley Pit. Figures 
+12 and 13 are schematics that illustrate the various 
+ﬂ  ows that entered the Berkeley Pit from 1982 to 1983. 
+Figures 14 and 15 illustrate diverted surface water 
+ﬂ  owing down abandoned haul roads and accumulat-
+ing in the bottom of the Berkeley Pit in 1983.
+7DEOH7LPHOLQHIRURSHUDWLRQDOFKDQJHVDQGQDWXUDORFFXUUHQFHVWKDWPD\KDYH
+LQIOXHQFHG%HUNHOH\3LWZDWHUTXDOLW\±
+'DWH (YHQW 6LJQLILFDQFH
+$SULO $0&GLVFRQWLQXHGRSHUDWLRQRI
+.HOOH\0LQHSXPSVWDWLRQ
+:DWHUOHYHOVLQ%XWWH
+XQGHUJURXQGPLQHVEHJDQWR
+ULVH
+-XO\ $0&VXVSHQGHGDOO%XWWHPLQLQJ
+DFWLYLWLHV
+:DWHUIURP(DVW%HUNHOH\
+PLQHRSHUDWLRQVGLYHUWHGWR
+%HUNHOH\3LW
+-XO\±$SULO
+
++RUVHVKRH%HQG'UDLQDJHZDWHU
+ZDWHUIURPSUHFLSLWDWLRQSODQWDQG
+OHDFKSDGSRQGVGLYHUWHGWR%HUNHOH\
+3LW
+,QFUHDVHGSLWZDWHUOHYHO
+ILOOLQJUDWH
+=== PAGE 24 ===
+Duaime and McGrath
+14
+Figure 10. Location of leach pads, leach circuit ponds, and Horseshoe Bend ponds (1998). View is from 
+southwest looking northeast.
+Figure 11. Horseshoe Bend area seeps, ponds, and leach circuit waters (1996). View is from north looking south.
+=== PAGE 25 ===
+Montana Bureau of Mines and Geology Bulletin 138
+15
+Figure 12. Surface-water ﬂ  ows diverted to the Berkeley Pit in 1982–1983.
+=== PAGE 26 ===
+Duaime and McGrath
+16
+Figure 13. Surface-water ﬂ  ows diverted to the Berkeley Pit in 1982–1983.
+=== PAGE 27 ===
+Montana Bureau of Mines and Geology Bulletin 138
+17
+Figure 14. Diverted water ﬂ  owing down abandoned haul roads and standing water in the bottom 
+of the Berkeley Pit, looking northeast, August 1983.
+Figure 15. Standing water in the bottom of the Berkeley Pit, looking north, August 1983.
+=== PAGE 28 ===
+Duaime and McGrath
+18
+AMC personnel indicated that initial ﬂ  ows (mid-
+1983) from the precipitation plant circuit and GN 
+leach pads exceeded 10,000 gpm (P. Doughty and 
+T. Duaime, oral commun., 1983). Flows dropped 
+considerably after the ponds were drained. Measure-
+ments performed by the MBMG in 1984 during water 
+sampling determined ﬂ  ows from the HSB area ranged 
+from 3,200 to 5,700 gpm with copper concentrations 
+ranging from 70 to 85 mg/L, with a pH of 2.8. AMC 
+developed a model, utilizing the surface mapping and 
+modeling software Surfer, to estimate the volume of 
+pit water based on the water-surface elevation. Using 
+that model, the MBMG estimated that over 3 billion 
+gallons, or enough water to ﬁ  ll 325 ft of the pit from 
+its base (elevation 4,263 ft), entered the pit from May 
+1982 through September 1984 (ﬁ  g. 16). Based on 
+monthly water-level increases and monthly water-
+level elevation data contained in table 4, speciﬁ  cally 
+the sudden and marked reduction of ﬁ  lling rates in the 
+mines, it appears a reversal of the gradient occurred 
+between the Belmont and Kelley mines and between 
+the Steward and Kelley mines, at an elevation of 4,540 
+ft (ﬁ  g. 17), or 60 ft lower than the elevation of the pit 
+water level determined by Surfer analysis. Based on 
+the 60 ft elevation diﬀ erence and the volumes of water 
+predicted with the model, about 850 million gallons 
+of surface water discharged to the pit leaked into the 
+underground mine workings from May 1982 through 
+September 1984. This volume was approximately 25% 
+of the surface water diverted to the pit.
+3.3 Sampling of Surface Flows Entering the 
+Berkeley Pit
+The MBMG collected water samples from two sur-
+face-water sources that were diverted to the Berke-
+ley Pit in 1984. These sources from the precipitation 
+plant/leach pad area and the East Berkeley Pit repre-
+sent the major ﬂ  ows directed to the pit from ancillary 
+mine operations. Flow measurements were estimated 
+using the ﬂ  oat (stick) and stopwatch method.
+3.4 Water Quality of Surface Flows Entering the 
+Berkeley Pit
+Analytical results of collected samples for selected 
+species are shown in table 5. Also shown are the 
+maximum contaminant level (MCL) values as speci-
+ﬁ  ed by the Montana DEQ-7 (DEQ, 2017) for relevant 
+elements. The MCL provides a contrast between the 
+degree of contamination and the concentrations that 
+would need to be achieved for the water to be consid-
+ered safe for human health. The MBMG also sampled 
+water from the surface of the Berkeley Pit in Novem-
+ber 1984; results are shown in table 5 for comparison 
+purposes. The November Berkeley Pit sample results 
+are similar to the water-quality data from the precipita-
+tion plant/leach pad area drainage, indicating the pit 
+water quality was strongly inﬂ  uenced by surface ﬂ  ows 
+that were diverted into the pit. Note the decrease 
+in ﬂ  ow rates measured in 1984 from the estimated 
+10,000 gpm in 1983. While the Southeast Ditch water, 
+Figure 16. Standing water in the bottom of the Berkeley Pit, looking east (1984).
+=== PAGE 29 ===
+Montana Bureau of Mines and Geology Bulletin 138
+19
+3.5 Sources of Water Entering the Underground 
+Mine Workings (1982–1984)
+The diversion of surface ﬂ  ows from suspended 
+mine operations, i.e., HSB ﬂ  ow, leach pad etc., to 
+the Berkeley Pit likely provided additional water to 
+the underground mine workings (see previous sec-
+tion). Based on the volumetric model of the pit, ap-
+proximately 25 percent of the water that accumulated 
+in the pit bottom leaked into the underground mine 
+workings during the early stage of ﬂ  ooding, while the 
+elevation of water in the pit exceeded the elevation 
+of water in the workings. Monthly measurements of 
+water levels showed that the water level in the Kelley 
+Mine reached the elevation of the bottom of the pit 
+(4,263 ft, as reported by USGS, NAVD29) in late No-
+vember 1983, about 6 months later than predicted by 
+AMC. The date when water levels in the mine work-
+ings exceeded the water elevation in the Berkeley Pit 
+is not known with certainty, but was estimated to have 
+occurred in early to mid 1984 (table 4). This estimate 
+was based on a signiﬁ  cant decrease in monthly water-
+level increases and the date that water-level gradients 
+with lower concentrations of trace metals, may have 
+diluted the higher concentrations from the precipita-
+tion plant/leach pad area waters, leaching of metals 
+from the pit wall rock may have been an additional 
+source of metals to the pit water. The higher copper 
+and zinc concentrations in the pit water compared to 
+the surface-water sources suggest such leaching was 
+taking place.
+A consultant’s study, the IECO hydrologic study 
+report (IECO, 1981), discussed the presence of seep-
+age faces on the downstream face of the tailings dam 
+and reported ﬂ  ows up to 350 gpm. Water samples 
+from this source showed a pH of 3.3 with elevated dis-
+solved copper concentrations (9,430 μg/L). While the 
+ﬂ  ow and concentrations are less than those shown 
+for the leach-precipitation samples in table 5, they do 
+indicate the presence of low pH, metal-laden water 
+emanating from the seepage face. 
+7DEOH0RQWKO\ZDWHUOHYHOLQFUHDVHVDQGZDWHUOHYHOHOHYDWLRQVIRUVHOHFWHGXQGHUJURXQG
+PLQHORFDWLRQV6HSWHPEHU±6HSWHPEHU
+0RQWK<HDU
+.HOOH\0LQH0RQWKO\
+:DWHU/HYHO
+5LVH(OHYDWLRQIW
+%HOPRQW0LQH
+0RQWKO\:DWHU/HYHO
+5LVH(OHYDWLRQIW
+6WHZDUG0LQH
+0RQWKO\:DWHU/HYHO
+5LVH(OHYDWLRQIW
+6HSWHPEHU   
+2FWREHU   
+1RYHPEHU   
+'HFHPEHU   
+-DQXDU\   
+)HEUXDU\   
+0DUFK   
+$SULO   
+0D\   
+-XQH   
+-XO\   
+$XJXVW   
+6HSWHPEHU   
+=== PAGE 30 ===
+Duaime and McGrath
+20
+between the Kelley, Steward, and Belmont mines 
+reversed; table 4 shows monthly water-level rise and 
+water-level elevations for selected mines from Sep-
+tember 1983 through September 1984, and ﬁ  gure 17 
+shows the changes graphically. Metesh (2004) dis-
+cussed leakage of water from the Berkeley Pit to the 
+underground workings in the 1982–1984 time period 
+and estimated up to 47 percent of the water entering 
+the underground mines was from the Berkeley Pit. 
+Because of the multiple sources of water entering the 
+underground mine workings and the Berkeley Pit, the 
+ﬁ  rst 2 years of mine ﬂ  ooding were complex from both 
+ﬂ  ow and water-quality perspectives.
+3.6 Sampling and Monitoring of the Underground 
+Mines (1982–1984)
+Water-level monitoring was performed monthly 
+during this time period, while water-quality samples 
+were collected three times a year for dissolved metal 
+analysis. Water levels were measured in 1982 and 
+1983 using the tugger, and water samples were col-
+lected using a top-ﬁ  ll bailer attached to the tugger 
+cable. A point source bailer was used for collection of 
+1984 multiple-depth samples (ﬁ  g. 18). 
+Figure 17. Underground mine water levels in the Kelley, Belmont, and Steward Mines showing gra-
+dient reversal between October 1983 and September 1984. Location of mines are shown in ﬁ  gure 8.
+Figure 18. Point source bailer attached to tugger cable be-
+ing lowered into mine shaft.

@@ -1,0 +1,235 @@
+   
+ 
+Page 1 of 23 
+ 
+Montana Health and Economic 
+Livelihood Partnership (HELP) 
+Demonstration Summative 
+Evaluation and  
+Final Close Out Report 
+ 
+ 
+Reporting Period: January 1, 2016 – December 31, 2022 
+ 
+ 
+ 
+Submitted 10/29/2024 
+ 
+ 
+
+   
+ 
+Page 2 of 23 
+ 
+Contents 
+I. Executive Summary ................................................................................................................ 3 
+II. General Background Information ........................................................................................... 3 
+III. Summary of the Implementation of the Demonstration ..................................................... 5 
+I V. Update on Transition Plan ................................................................................................... 7 
+V. Budget Neutrality .................................................................................................................... 8 
+VI. Evaluation Methodology ..................................................................................................... 8 
+VII. Evaluation Findings .......................................................................................................... 12 
+Social & Scientific Systems and Urban Institute 2020 Federal Evaluation.............................. 12 
+Montana Healthcare Foundation Evaluation ............................................................................ 14 
+The State of Montana Evaluation ............................................................................................. 17 
+VIII. Conclusions ....................................................................................................................... 23 
+ 
+ 
+  
+   
+ 
+Page 3 of 23 
+ 
+I. Executive Summary 
+ 
+The Montana Health and Economic Livelihood Partnership (HELP) 1115 Demonstration 
+(Number: No.11-W-00300/8) was approved by the Centers for Medicare and Medicaid (CMS) in 
+November of 2015, and went into effect January 1, 2016. This Demonstration, also known as the 
+Medicaid Expansion Demonstration, expanded Medicaid coverage to nondisabled adults with 
+incomes up to 138 percent of the federal poverty level (FPL); authorized 12-month continuous 
+eligibility for adults; applied enrollee premiums equal to two percent of aggregate household 
+income; and instituted maximum co-payments allowable under federal law. The approved Waiver 
+also authorized the administration of Medicaid through a Third-Pary Administrator (TPA) for 
+enrollees subject to premiums.  
+ 
+The Demonstration was proposed in Montana Senate Bill 405 in 2015 and passed with bipartisan 
+support. Governor Steve Bullock signed it into law on April 29, 2015. Senate Bill 405 directed 
+the Department of Public Health and Human Services (DPHHS) to seek an 1115 Waiver to 
+achieve its goal of simultaneously expanding eligibility for Medicaid while also requiring 
+premiums and expanding cost-sharing, allowing for a TPA, and increasing efficiency by adding 
+12-month continuous eligibility. Prior to the HELP Demonstration, Medicaid only covered the 
+elderly, those with a disability, children with family incomes up to 143 percent of the FPL, 
+pregnant women with income up to 157 percent of the FPL, and adults with dependent children 
+up to 24 percent of the FPL. Under HELP, eligibility expanded to cover non-disabled adults with 
+incomes up to 138 percent of the FPL. The HELP Demonstration furthered the objectives of Title 
+XIX by expanding access to Medicaid coverage. It also enabled low-income Montanans to have 
+access to quality, affordable healthcare that included preventative services.  
+ 
+As noted in the Demonstration’s final extension approval letter, dated December 21, 2021, the 
+State is required to conduct monitoring and evaluation activities of Demonstration components. 
+Included in the reporting requirements by CMS are a Summative Evaluation and Final Report. 
+These two types of reports would contain similar if not the same information and because of this, 
+CMS has allowed Montana to complete one report covering the requirements of both. Due to the 
+time limited scope of the Demonstration and extensions, the Special Terms and Conditions 
+(STCs) outlined abbreviated monitoring and evaluation requirements relevant to the 
+Demonstration. As directed by CMS, Montana has prepared the following Final Report on how 
+the HELP Demonstration’s features met its objectives of increasing enrollment and improving 
+access to services. The following report is an overview and analysis of the Demonstration’s 
+approval period from January 1, 2016 through December 31, 2022.  
+ 
+ 
+II. General Background Information  
+ 
+The Montana Health and Economic Livelihood Partnership Waiver received approval from CMS 
+for the initial five years in November 2015 with an effective date of January 1, 2016. Although 
+the initial authorization was for five years, there were two additional extensions, one year each, 
+meaning the HELP Demonstration was active for a total of seven years. This report will examine 
+   
+ 
+Page 4 of 23 
+ 
+this entire time frame from the beginning approval date in 2016 until Demonstration 
+authorization ceased in December 2022.  
+ 
+This Waiver was initially proposed in Montana Senate Bill 405 in 2015 and signed into law on 
+April 29, 2015. This directed DPHHS to apply for 1115 Waiver authority from CMS to expand 
+Medicaid with provisions. The key issues the Demonstration sought to address included 
+exploring Medicaid Expansion and increasing Medicaid eligibility to cover more Montanans. 
+During this period, there were also other states implementing similar 1115 Demonstrations to 
+explore Medicaid Expansion. By implementing Medicaid Expansion through an 1115 Waiver, it 
+allowed for more rigorous testing and data analysis to assess whether the State wants to continue 
+these provisions or end the Waiver authorities as the 1115 Waiver also allows for a temporary 
+implementation.  
+ 
+It is important to note, at CMS’ invitation, Montana participated in CMS’ multi-state 1115 
+Demonstration Federal Evaluation and Meta-Analysis, which completed multiple reports and 
+met its federal evaluation requirement. The federal evaluation was conducted by the Social and 
+Scientific Systems (SSS) in conjunction with the Urban Institute. The SSS and Urban Institute 
+complete the CMS required reporting for the Evaluation Design, Interim Evaluation, and 
+Summative Evaluation for this Demonstration. These reports conducted extensive research on 
+the HELP Waiver including research not conducted independently by the State. For this reason, 
+the State will refer to some data specific to these reports. In addition to reports and research 
+conducted by the SSS and the Urban Institute, the Montana Healthcare Foundation (MHCF) 
+conducted analysis of the HELP Waiver which will also be referred to later.  
+ 
+HELP expanded Medicaid to more Montanans but with additional features not in place for 
+Montana’s Standard Medicaid population. The Waiver authorities utilized in this Demonstration 
+included: §1902(a)(17) to waive Medicaid comparability requirements allowing different 
+treatment of newly eligible adults, such as the application of copayments and premiums on 
+newly eligible adults enrolled in Medicaid through the TPA; §1902(a)(14) to impose monthly 
+premiums equal to two percent of annual income on newly eligible adults enrolled through TPA; 
+§1902(a)(23) to waive Medicaid freedom of choice requirements relative to the TPA; 
+§1902(a)(8) to waive the reasonable promptness requirement and permit disenrollment of 
+participant’s with incomes above 100 percent of the FPL who fail to pay required premiums; and 
+§1902(e)(12) to apply 12-month continuous eligibility to all Modified Adjusted Gross Income 
+(MAGI) determined adults.  
+ 
+Through this Waiver request and expenditure authorities, the State sought to: apply copayments 
+and premiums to new adults enrolled in Medicaid and test the impact of copayments and 
+premiums on access to care; impose premiums on Demonstration populations that exceed 
+statutory limitations and test the impact of premiums on access to coverage; require certain 
+HELP program eligible participants receive coverage through the TPA; and, disenroll certain 
+participants who failed to pay required premiums for HELP program participation. To further 
+align with the State’s objectives of reducing disruptions in coverage (“churning”) and ensuring 
+consistent access to care, Montana also sought 1115 Waiver approval to implement 12-month 
+continuous eligibility for all adults determined eligible based on MAGI criteria.  
+ 
+   
+ 
+Page 5 of 23 
+ 
+In December 2017, CMS approved an amendment to Montana’s Section 1115 Demonstration 
+Waiver that maintained Medicaid Expansion, 12-month continuous eligibility and premiums, but 
+removed the authorization of the TPA and the premium credit applied to some HELP enrollees’ 
+cost-sharing obligations. The amended Demonstration was to have the same initial approval date 
+of January 1, 2016 through December 31, 2020.  
+ 
+On May 9, 2019, Governor Steve Bullock signed House Bill 658, the Medicaid Reform and 
+Integrity Act, that directed DPHHS to request federal 1115 Waiver approval for new Medicaid 
+Expansion program features, including those that condition Medicaid eligibility on participation 
+in work/community engagement. Montana submitted an 1115 Waiver amendment request in 
+August 2019 seeking to condition Medicaid eligibility on work/community engagement 
+requirements, increase monthly premiums based on coverage duration, and remove co-payments. 
+Based on CMS’ withdrawal of other state’s 1115 Waivers with work/community engagement 
+requirements, CMS communicated with DPHHS that a five-year extension of the Medicaid 
+Expansion Waiver would not include work/community engagement requirements.  
+ 
+Due to a delay in finalizing the STCs for Montana’s 1115 Waiver amendment request before the 
+sunset date of December 31, 2020, CMS approved a one-year extension of the 1115 HELP 
+Waiver. The temporary extension was granted to allow the State and CMS to continue working 
+together on approval of the previously submitted application for amendment and extension of 
+this Demonstration. The temporary extension included approval of the amendment to remove the 
+expenditure authority for 12-month continuous eligibility from the 1115 Montana HELP Waiver 
+as directed by the 2021 Montana Legislature. However, the continuous coverage requirements of 
+the Families First Coronavirus Response Act (FFCRA) meant the removal of 12-month 
+continuous eligibility did not actually take effect until April 1, 2023. In this temporary extension, 
+CMS communicated it would not authorize continued premium collection under an 1115 Waiver, 
+providing the State one additional year to phase out the collection of monthly premiums. The 
+second additional and final extension period of performance was January 1, 2022 through 
+December 31, 2022, at which point Waiver authorities expired. At completion of the 
+Demonstration, Medicaid Expansion enrollees maintained coverage through the Alternative 
+Benefit Plan (ABP) and State Plan Authority (SPA).  
+ 
+III. Summary of the Implementation of the 
+Demonstration 
+ 
+CMS approved the HELP Waiver application in November 2015, and Montana launched the 
+program less than two months later, enrolling the newly eligible adults and providing coverage 
+beginning January 1, 2016. By the end of that year, enrollment exceeded expectations, and 
+88,716 Montanans were receiving health care, many for the first time in years. Enrollment 
+continued to climb for the first four years and then started to slightly decline, until the pandemic 
+and FFCRA’s continuous coverage requirement took effect.  
+ 
+In addition to the removal of the TPA in 2018, other changes implemented over the course of the 
+seven years of the Demonstration included removal of the premium credit for cost sharing, then 
+the removal of cost sharing, and removal of 12-month continuous eligibility. The Public Health 
+   
+ 
+Page 6 of 23 
+ 
+Emergency (PHE) played a significant role in providing challenges during the HELP 
+Demonstration period. Enrollment slightly decreased during this time and there was reduced 
+utilization of preventative services. Montana’s priorities in addressing the PHE included: access 
+to behavioral health services; COVID-19 testing, treatment, and vaccinations; providing 
+healthcare coverage to those individuals diagnosed with COVID-19 and not insured (this 
+program ceased on July 1, 2021); and expanding telehealth options for exposure protection of 
+members and others. Since this time, access to telehealth has improved and increased. Not only 
+are telehealth options important for those experiencing illness or health issues, but it also helps 
+with increasing access to healthcare for Montana’s rural populations.  
+ 
+An unexpected challenge presented itself internally during this Demonstration period. With the 
+removal of the TPA, effectively ending the contract with Blue Cross Blue Shield of Montana 
+(BCBSMT), all Waiver activities moved internal and were taken over by Montana State 
+employees. Another internal difficulty became reporting requirements. Because there were 
+outside parties responsible for some of the reporting requirements but not all, it created some 
+confusion and inconsistencies. One of the primary parties for the reporting requirements was the 
+SSS and Urban Institute. They completed the Evaluation Design, Interim Evaluation, and initial 
+Summative Evaluation. The SSS and Urban Institute only completed reporting requirements for 
+the initial 5-year approval period. Since the Waiver had two additional extension years and 
+therefore additional reporting requirements, this created some barriers. The Summative 
+Evaluation and Final Report were needing to be completed by the State. Those reports are based 
+off the Evaluation Design including measures, goals, and hypotheses. Because the Evaluation 
+Design was not completed by the State, the State was unable to complete some of the measures 
+initially identified. For instance, the SSS and Urban Institute conducted member, provider, and 
+stakeholder outreach, including surveys. The State had not continued this in the final two 
+extension years due to an inability to establish and conduct this type of research with the limited 
+resources of the State at that time. Because of the importance of these reports and the influence 
+they have on the final reporting requirements, this report will refer to some of the findings in the 
+reports completed by the SSS and Urban Institute. This report will also contain information from 
+the MHCF due to the same reasons. Because the SSS and Urban Institute and MHCF played 
+such a large role in the reporting requirements, it seems unjust to complete this report without 
+referring to their findings and measures.  
+ 
+Opportunities for improvement are continued to be explored and exercised in Montana’s 
+continuation of Medicaid Expansion under ABP and State Plan authorities. Some of these 
+improvements have been recognized and implemented include the phasing out of premiums and 
+cost sharing. A series of amendments to this Demonstration ultimately resulted in the removal of 
+all elements of the Waiver except the charging of premiums, which CMS would no longer 
+authorize. Premiums and cost-sharing was phased out with the sunset of the 1115 Waiver 
+authorities in 2022. As discussed in the Summative Evaluation completed by the SSS and Urban 
+Institute, cost was considered a barrier to receiving services to some enrollees, especially when it 
+came to vision and dental services. Montanans now face fewer financial barriers to receiving 
+health care benefits than they did under the Waiver’s authority.  
+ 
+Another opportunity for improvement would include properly preparing for enrollment of a large 
+population such as Expansion. The Office of Public Assistance (OPA) processes Medicaid and 
