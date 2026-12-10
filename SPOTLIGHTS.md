@@ -377,6 +377,20 @@ Replaced Clarksville on 2026-12-09 (Eric). Post: `posts/spotlight-martinsville-h
 
 **Sources:** history checked word for word against saved texts in `analysis/spotlight/sourced/martinsville_context/`. Numbers tied out by Claude (186/186) and an independent agent.
 
+
+### 11. Uptown and South Central Butte, Montana (M002)
+
+Picked 2026-12-10 (Eric) as the last rural spotlight, after Puerto Rico was set aside. Post: `posts/spotlight-butte/`. In Step 1.
+
+**Tracts:** 30093000101 and 30093000102 (old tract 1), Butte-Silver Bow.
+
+**Summary.** A copper town run by one company, Anaconda.
+- **Mining:** the Berkeley Pit from 1955, underground mining ended in 1975, the pit closed in 1982. Mining jobs fell 94% from 1974 to 1984 (BEA).
+- **Superfund:** the pit filled with acid water; yard and attic cleanup since 1988, widened in September 2026.
+- **Poverty:** about one in three since 1990; tract 1.02 at 40% today.
+- **Health:** tract 1.02 matches U.S. tracts with the same smoking and income.
+- **Coverage:** 42% of adults 19-64 have Medicaid; Montana's work rule began July 1, 2026.
+
 ---
 
 ## Backups
