@@ -241,7 +241,7 @@ H_ = "Henry County + Martinsville (BEA"
 check("2020 transfers w/o pandemic lines", w(H_, 2020, "transfers_pct_PI_drop_all_2400_2700"), 37.4, "government payments were 37.4% of 2020 income", 0.05)
 check("2020 wages w/o pandemic lines", w(H_, 2020, "wages_pct_PI_drop_all_2400_2700"), 38.6, "and wages 38.6%", 0.05)
 check("wages ahead 1969 (pts)", -w(H_, 1969, "transfers_minus_wages_pts"), 81, "wages were 81 percentage points ahead")
-check("wages ahead 2019 (pts)", -w(H_, 2019, "transfers_minus_wages_pts"), 3, "and in 2019, 3 points")
+check("wages ahead 2019 (pts)", -w(H_, 2019, "transfers_minus_wages_pts"), 3, "By 2019, the year before the pandemic, they were 3 points ahead")
 check("U.S. transfers 1969", w("United States", 1969, "transfers_pct_of_personal_income"), 8, "government payments made up 8% of income in 1969 and 19% in 2025")
 check("U.S. transfers 2025", w("United States", 2025, "transfers_pct_of_personal_income"), 19, "government payments made up 8% of income in 1969 and 19% in 2025")
 AG = pd.read_csv(A / "age_martinsville.csv").set_index("year")
