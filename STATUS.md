@@ -231,3 +231,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: 2b look-over edits 6-25 accepted by Eric and applied (Dec. 9 quote in intro with link; furniture duties shortened into the Stanley paragraph, "That year" fixed to 2010; B23001 folded into one clause; care-jobs geography stated; Medicaid work-rule history (CRS) and 34% upper bound; tax sentence moved to opinion with IRS source; opinion typos). SSA pages returned 403; IRS Topic 751 used instead. Tie-out 223/223. 
 - 2026-12-10 spotlight-martinsville-henry: Eric's three D4TP report links added in the opinion section; no brackets left.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted closing readability edits 26-32 (includes fix of "that were have not been").
+- 2026-12-10 spotlight-martinsville-henry: closing links to the McDowell and Helena-Elaine posts (Clarksdale not yet published).

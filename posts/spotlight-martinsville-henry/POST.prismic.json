@@ -2803,7 +2803,28 @@
           {
             "type": "paragraph",
             "text": "But we don't have to wonder what will happen as this dynamic plays out across America in the coming decades. Places like Martinsville are living this reality now. They also show us what happens when a major industry leaves. We saw it with coal mining in McDowell, cotton farming in the Mississippi Delta, and now textile production in Martinsville. Each was built to serve America, and none has been able to replace what it lost.",
-            "spans": [],
+            "spans": [
+              {
+                "start": 239,
+                "end": 262,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-mcdowell-county",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 264,
+                "end": 303,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-helena-elaine",
+                  "target": "_blank"
+                }
+              }
+            ],
             "direction": "ltr"
           },
           {
