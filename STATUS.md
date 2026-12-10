@@ -255,3 +255,4 @@ None.
 - 2026-12-10 spotlight-puerto-rico: Eric chose to go ahead with Puerto Rico as the exception to the series rule (income bottom 1% nationally; age-adjusted death rates below most U.S. counties). Research notes P01-P04 started (Guánica-Lajas-Sabana Grande, Vieques, Guayanilla-Yauco, Coamo-Santa Isabel-Villalba) and a literature search on why Puerto Rico death rates are low (Hispanic paradox, data quality, migration, culture, causes of death).
 - 2026-12-10 spotlight-martinsville-henry: 2g skipped (Eric). One email covering all 5 rural posts goes out 2026-12-11.
 - 2026-12-10 spotlight-martinsville-henry: Step 3 opened; SOCIAL.md written (X 254, Bluesky 292, LinkedIn 1,490 characters; every number checked against the post).
+- 2026-12-10 spotlight-martinsville-henry: SOCIAL.md rewritten around Eric's closing section (case study in why "a low unemployment rate = strong economy" is flawed): X 260, Bluesky 298, LinkedIn 1,371 characters.
