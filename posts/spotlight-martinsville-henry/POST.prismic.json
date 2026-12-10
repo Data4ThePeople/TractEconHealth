@@ -316,7 +316,7 @@
           },
           {
             "type": "paragraph",
-            "text": "DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city. The plant started making nylon in 1941 (U.S. Environmental Protection Agency, statement of basis). At its largest, around the mid-1970s, the plant employed 4,600 people, according to its manager (Roanoke Times, June 27, 1996). Furniture makers, including Bassett, Hooker and Stanley, ran plants in and around Martinsville, Bassett and Stanleytown (Federal Register, 2001; 2002; 2010).",
+            "text": "DuPont made nylon fiber at a plant of about 500 acres on a bend of the Smith River, next to the city. The plant started making nylon in 1941 (U.S. Environmental Protection Agency, statement of basis). At its largest, around the mid-1970s, the plant employed 4,600 people, according to its manager (Roanoke Times, June 27, 1996). Furniture makers, including Bassett, Hooker and Stanley, ran plants in and around Martinsville, Bassett and Stanleytown (Federal Register, 2001; 2002; 2010). As the factories grew, so did the area: Martinsville and Henry County together went from 19,265 people in 1900 to 75,803 in 1980 (Census Bureau county counts, via NBER).",
             "spans": [
               {
                 "start": 142,
@@ -365,6 +365,16 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.federalregister.gov/documents/2010/05/28/2010-12889/stanley-furniture-company-inc-including-on-site-leased-workers-from-ameristaff-employment-and",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 617,
+                "end": 654,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://data.nber.org/census/population/cencounts/cencounts.csv",
                   "target": "_blank"
                 }
               }
