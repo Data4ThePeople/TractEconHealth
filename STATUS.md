@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done again 2026-12-10 (clothing prices chart added; tie-outs 223/223 and independent 17/17). Step 2a done 2026-12-10. Step 2b since 2026-12-10: Eric edits POST.md (opinion section text still to come), then Claude's look-over. Warsh Dec. 9 quote is from a PRELIMINARY transcript: recheck wording before 2f. Hero in 2d; publish 2026-12-14. Claude's tie-out 211/211; both independent tie-outs pass.
+Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done again 2026-12-10 (clothing prices chart added; tie-outs 223/223 and independent 17/17). Step 2a done 2026-12-10. Step 2b done 2026-12-10. Next: 2c (slice markup). Warsh Dec. 9 quote is from a PRELIMINARY transcript: recheck wording before 2f. Hero in 2d; publish 2026-12-14. Claude's tie-out 216/216; all independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
 Earlier: Post: spotlight-helena-elaine (R030, Helena-West Helena and Elaine, Arkansas Delta; 4 Phillips County tracts)
 Step: 3 done 2026-12-08 (SOCIAL.md). Step 4 deferred to another day (Eric). 2f done (draft axfqoxEAAC4AO3K6, Migration Release); 2g skipped, the end-of-week summary email covers it. Publish 2026-12-08 06:45 ET. Next: pick the next rural post (Clarksdale, Clarksville, Pine Ridge or Martinsville).
@@ -236,3 +236,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 34 (local QCEW pay chart 10a-care-pay after the first care paragraph, replacing regional OEWS chart 10b-aide-pay) and edits 35-37 (text explaining QCEW counts by business type, OEWS by occupation, regional medians vs. local averages). Tie-out 222/222.
 - 2026-12-10 spotlight-martinsville-henry: Eric accepted edit 38 (income paragraph: "But the gap had been closing for decades..."). Tie-out 222/222.
 - 2026-12-10 spotlight-martinsville-henry: Eric removed the nursing home paragraph (CMS beds and occupancy); its 6 checks, the How we built this note and the DATASETS CMS nursing home source removed. Tie-out 216/216.
+- 2026-12-10 spotlight-martinsville-henry: step 2b done (Eric confirmed). Next: 2c.
