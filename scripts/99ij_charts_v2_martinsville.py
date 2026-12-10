@@ -34,6 +34,7 @@ def out(fig, stem, rows, alt_fix=(), **meta):
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     alt = alt_of(f"{stem}.png")
     for a, b in alt_fix:
+        if b in alt: continue  # already fixed in POST.md
         assert a in alt, (stem, a); alt = alt.replace(a, b)
     assert len(alt) < 500, (stem, len(alt))
     d4.write_meta(OUT / stem, alt=alt, **meta)
@@ -128,10 +129,14 @@ fig, ax = d4.figure(); ax.plot(P.index, P.total, color=B, marker="o", mec=d4.BG,
 for yy in (1900, 1950, pk, 2020):
     ax.annotate(f"{P.total[yy]:,.0f}", (yy, P.total[yy]), xytext=(0, 12), textcoords="offset points", ha="center",
                 fontsize=d4.LABEL_PT if yy in (pk, 2020) else d4.NOTE_PT, fontweight="semibold", color=d4.TEXT)
+mpk = int(pd.read_csv(A / "jobs_martinsville.csv").set_index("year").manufacturing.idxmax())  # factory jobs peak (Eric, 2026-12-10)
+ax.axvline(mpk, color=d4.TEXT_MUTED, lw=1.2, ls=":")
+ax.annotate(f"Factory jobs\npeak, {mpk}", (mpk, 20000), xytext=(-6, 0), textcoords="offset points", ha="right", va="center",
+            color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT, fontweight="semibold")
 ax.set_ylim(0, 90000); ax.set_xticks(range(1900, 2021, 20)); ax.set_xlim(1895, 2025); ax.yaxis.set_major_formatter(com)
 out(fig, "01b-county-population", [(str(k), int(v), "Martinsville city and Henry County") for k, v in P.total.items()],
     title=f"Martinsville and Henry County peaked at {P.total[pk]:,.0f} people in {pk}",
-    caption="People counted in each census, 1900-2020, Martinsville city and Henry County together.",
+    caption=f"People counted in each census, 1900-2020, Martinsville city and Henry County together. The dotted line marks {mpk}, the year factory jobs here peaked.",
     source="Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
     width="column", data_through="2020", cadence="every 10 years")
 

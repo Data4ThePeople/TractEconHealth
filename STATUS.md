@@ -221,3 +221,4 @@ None.
 - 2026-12-10 spotlight-martinsville-henry: Eric: keep the original Pannill/Bassett-Walker paragraph, bullets for the other employers. Done (6 bullets: American, Fieldcrest, Tultex, DuPont, Bassett Furniture, Hooker and Stanley). Tie-out 217/217.
 - 2026-12-10 spotlight-martinsville-henry: back to Step 1 (Eric): pull a clothing price series. CPI-U apparel (CUUR0000SAA) goes back to 1913; chart 06b-prices, 1990 = 100: clothing +6%, all items +146% to 2025. Not in the post until Eric accepts the edit. Nothing stale (2a was not confirmed).
 - 2026-12-10 spotlight-martinsville-henry: independent tie-out of 06b-prices: 17/17 pass, no number differences; two wording fixes applied (alt label, quality caveat).
+- 2026-12-10 spotlight-martinsville-henry: Eric asked for the factory jobs peak on the population chart; dotted line at 1987 (from jobs_martinsville.csv) added to 01b-county-population, caption and alt updated. Tie-out 217/217.
