@@ -1082,6 +1082,98 @@
           },
           {
             "type": "paragraph",
+            "text": "Clothing got cheaper compared with everything else. From 1990 to 2025, U.S. prices for clothing rose 6%, while prices for all goods and services rose 146% (U.S. Bureau of Labor Statistics, Consumer Price Index). The chart below shows both.",
+            "spans": [
+              {
+                "start": 156,
+                "end": 209,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.bls.gov/cpi/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading4",
+            "text": "Since 1990, clothing prices rose 6%; all prices rose 146%",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Line chart titled \"Since 1990, clothing prices rose 6%; all prices rose 146%.\" U.S. consumer prices, 1990 = 100. Clothing: 100 in 1990, a high of 108 in 1993 and 106 in 2025. All prices: 100 in 1990, 132 in 2000 and 246 in 2025.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "U.S. prices, not Martinsville. The index adjusts for some changes in quality.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 77,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
             "text": "The state and county tried to bring in new work. In 2006, Virginia created the New College Institute in Martinsville and charged it by law to \"Seek to diversify the region's economy\" (Code of Virginia). The county built the Commonwealth Crossing business park. Press Glass, a glass maker, announced 212 jobs there in 2018 and 335 more in 2023, and Crown Holdings announced a can plant with 126 jobs in 2021 (Virginia Economic Development Partnership, 2018; 2023; Office of the Governor, 2021). These are jobs announced, not a count of people hired.",
             "spans": [
               {

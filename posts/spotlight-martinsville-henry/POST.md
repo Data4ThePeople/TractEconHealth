@@ -104,6 +104,13 @@ Martinsville was not alone. Across the country, the same industries shrank. The 
 
 From 1990 to 2025, U.S. apparel jobs fell 91% and textile mill jobs fell 83%. Furniture jobs fell 44% from 1990 to 2025, and 50% from their peak in 2000. All U.S. manufacturing jobs fell 29% over the same years ([U.S. Bureau of Labor Statistics, Current Employment Statistics](https://www.bls.gov/ces/)).
 
+Clothing got cheaper compared with everything else. From 1990 to 2025, U.S. prices for clothing rose 6%, while prices for all goods and services rose 146% ([U.S. Bureau of Labor Statistics, Consumer Price Index](https://www.bls.gov/cpi/)). The chart below shows both.
+
+#### Since 1990, clothing prices rose 6%; all prices rose 146%
+
+![Line chart titled "Since 1990, clothing prices rose 6%; all prices rose 146%." U.S. consumer prices, 1990 = 100. Clothing: 100 in 1990, a high of 108 in 1993 and 106 in 2025. All prices: 100 in 1990, 132 in 2000 and 246 in 2025.](images/06b-prices.png)
+*U.S. prices, not Martinsville. The index adjusts for some changes in quality.*
+
 The state and county tried to bring in new work. In 2006, Virginia created the New College Institute in Martinsville and charged it by law to "Seek to diversify the region's economy" ([Code of Virginia](https://law.lis.virginia.gov/vacode/23.1-3111/)). The county built the Commonwealth Crossing business park. Press Glass, a glass maker, announced 212 jobs there in 2018 and 335 more in 2023, and Crown Holdings announced a can plant with 126 jobs in 2021 ([Virginia Economic Development Partnership, 2018](https://vedp.org/press-release/2018-07/PressGlass); [2023](https://vedp.org/press-release/2023-08/pressglass-henry-county); [Office of the Governor, 2021](https://web.archive.org/web/2021id_/https://www.governor.virginia.gov/newsroom/all-releases/2021/january/headline-891720-en.html)). These are jobs announced, not a count of people hired.
 
 The chart below shows the area's population over the past century.

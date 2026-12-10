@@ -312,6 +312,22 @@ srcfact("Tultex 1937", "RoanokeTimes_1996-02-04_TultexTale.txt", "founded in 193
 srcfact("Bassett 3,500 at 10 plants 1974", "MHCHistoricalSociety_LookingBack_Oct28.txt", "50 years ago – 1974 Bassett Furniture Industries employed 3,500 at 10 manufacturing plants in Martinsville and Henry County", "In 1974, it employed 3,500 people at 10 plants in Martinsville and Henry County")
 srcfact("DuPont 4,600 largest", "RoanokeTimes_1996-06-27_DuPontPlantInDanger.txt", "largest work force ever at the plant totaled 4,600 people about 20 years ago", "the plant employed 4,600 people")
 
+# ---------- U.S. clothing prices, chart 06b-prices (2026-12-10): fresh BLS pull ----------
+cp = {}
+for y0, y1 in ((1990, 2009), (2010, 2025)):
+    j = requests.post("https://api.bls.gov/publicAPI/v2/timeseries/data/", timeout=120, json={
+        "seriesid": ["CUUR0000SAA", "CUUR0000SA0"], "startyear": str(y0), "endyear": str(y1), "annualaverage": True, "registrationkey": ENV["BLS_API_KEY"]}).json()
+    for s_ in j["Results"]["series"]:
+        for d in s_["data"]:
+            if d["period"] == "M13": cp[(s_["seriesID"], int(d["year"]))] = float(d["value"])
+ix = lambda sid, y: 100 * cp[(sid, y)] / cp[(sid, 1990)]
+check("clothing prices +6% 1990-2025", pct(cp[("CUUR0000SAA", 1990)], cp[("CUUR0000SAA", 2025)]), 6, "U.S. prices for clothing rose 6%")
+check("all prices +146% 1990-2025", pct(cp[("CUUR0000SA0", 1990)], cp[("CUUR0000SA0", 2025)]), 146, "prices for all goods and services rose 146%")
+check("clothing high 1993 (alt)", ix("CUUR0000SAA", 1993), 108, "a high of 108 in 1993")
+check("clothing 2025 (alt)", ix("CUUR0000SAA", 2025), 106, "106 in 2025")
+check("all prices 2000 (alt)", ix("CUUR0000SA0", 2000), 132, "132 in 2000")
+check("all prices 2025 (alt)", ix("CUUR0000SA0", 2025), 246, "246 in 2025")
+
 # ---------- coverage: numbers in the body that no check covers ----------
 body = POST.split("::: blurb")[1].split(":::", 1)[1]
 body = re.sub(r"\]\([^)]*\)", "]", body)  # drop link URLs
