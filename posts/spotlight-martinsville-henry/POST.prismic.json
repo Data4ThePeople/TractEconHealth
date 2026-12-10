@@ -299,7 +299,24 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "The area did not depend on one company. Knitting mills, a towel mill, a nylon plant and furniture factories all grew up in and around Martinsville. Among them:",
+            "text": "Pannill Knitting Company started in Martinsville in 1925. Bassett Knitting Corporation, later Bassett-Walker, started in 1936 in Bassett, a town in Henry County (Stokes, Virginia Tech dissertation, 2015). In 1987, Martinsville was labeled \"the sweatshirt capital of the world.\" L. Dudley Walker, a retired president and chairman of Bassett-Walker, was quoted as saying: \"We [Pannill Knitting Co. and Bassett-Walker, Inc.] made 80 to 85 percent of the sweatshirts made in the world\" (same source).",
+            "spans": [
+              {
+                "start": 162,
+                "end": 202,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/edf4fb36-f679-49a2-bc19-12cf3488eba4/content",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Other factories grew up in and around Martinsville too:",
             "spans": [],
             "direction": "ltr"
           },
@@ -349,41 +366,7 @@
           },
           {
             "type": "list-item",
-            "text": "Pannill Knitting. A knitting company that started in Martinsville in 1925 (Stokes, Virginia Tech dissertation, 2015).",
-            "spans": [
-              {
-                "start": 0,
-                "end": 17,
-                "type": "strong"
-              },
-              {
-                "start": 75,
-                "end": 115,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/edf4fb36-f679-49a2-bc19-12cf3488eba4/content",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "list-item",
-            "text": "Bassett-Walker. Started in 1936 as Bassett Knitting Corporation in Bassett, a town in Henry County (same source).",
-            "spans": [
-              {
-                "start": 0,
-                "end": 15,
-                "type": "strong"
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "list-item",
-            "text": "Tultex. A Martinsville sweatshirt maker founded in 1937 (Roanoke Times, Feb. 4, 1996).",
+            "text": "Tultex. Another Martinsville sweatshirt maker founded in 1937 (Roanoke Times, Feb. 4, 1996).",
             "spans": [
               {
                 "start": 0,
@@ -391,8 +374,8 @@
                 "type": "strong"
               },
               {
-                "start": 57,
-                "end": 84,
+                "start": 63,
+                "end": 90,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -491,21 +474,11 @@
           },
           {
             "type": "paragraph",
-            "text": "In 1987, Martinsville was labeled \"the sweatshirt capital of the world.\" L. Dudley Walker, a retired president and chairman of Bassett-Walker, was quoted as saying: \"We [Pannill Knitting Co. and Bassett-Walker, Inc.] made 80 to 85 percent of the sweatshirts made in the world\" (Stokes, 2015). As the factories grew, so did the area: Martinsville and Henry County together went from 19,265 people in 1900 to 75,803 in 1980 (Census Bureau county counts, via NBER).",
+            "text": "As the factories grew, so did the area: Martinsville and Henry County together went from 19,265 people in 1900 to 75,803 in 1980 (Census Bureau county counts, via NBER).",
             "spans": [
               {
-                "start": 278,
-                "end": 290,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/edf4fb36-f679-49a2-bc19-12cf3488eba4/content",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 423,
-                "end": 460,
+                "start": 130,
+                "end": 167,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
