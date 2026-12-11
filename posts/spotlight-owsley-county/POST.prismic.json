@@ -163,7 +163,7 @@
         "drop_cap_text": [
           {
             "type": "paragraph",
-            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, just 27% of the U.S. figure. Owsley has the lowest estimated income of any county in the 50 states. In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way (Census Bureau, American Community Survey 2020-2024). Life expectancy in 2021-2023 was 64.9 years, the lowest of Kentucky's 120 counties and about 13 years below the U.S. figure. This estimate is uncertain too: the likely range is about 62 to 68 years (County Health Rankings & Roadmaps).",
+            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, just 27% of the U.S. figure. Owsley has the lowest estimated income of any county in the 50 states. In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way (Census Bureau, American Community Survey 2020-2024). Life expectancy in 2021-2023 was 64.9 years, the lowest estimate of Kentucky's 120 counties and about 13 years below the U.S. figure. This estimate is uncertain too: the likely range is about 62 to 68 years (County Health Rankings & Roadmaps).",
             "spans": [
               {
                 "start": 561,
@@ -176,8 +176,8 @@
                 }
               },
               {
-                "start": 813,
-                "end": 846,
+                "start": 822,
+                "end": 855,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -189,6 +189,43 @@
             "direction": "ltr"
           }
         ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Color photo of the Owsley County Courthouse in Booneville, Kentucky, on a summer day in 2014. The two-story brick building sits on a corner, with a painted band of green hills along its roofline and large photos of local scenes mounted on its walls. U.S. and Kentucky flags, a brick memorial and historical markers stand out front.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "The Owsley County Courthouse in Booneville, the county seat, July 25, 2014. Photo by Nyttend (Wikimedia Commons, public domain).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 128,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
       }
     },
     {
@@ -339,7 +376,55 @@
               }
             ],
             "direction": "ltr"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Black-and-white photo from 1940 of a small wooden cabin with a brick chimney at the foot of a wooded hill. A patch of tall, broad-leafed tobacco plants fills the field in front of it, and a wooden shed stands to the right.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "A cabin with a tobacco patch on Morris Fork of the Kentucky River, near Jackson, in neighboring Breathitt County, August 1940. Photo by Marion Post Wolcott for the Farm Security Administration (Library of Congress).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 215,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
           {
             "type": "paragraph",
             "text": "That changed in the decades after a federal tobacco quota began in 1938. By 1997, 85% of the county's farms grew tobacco (USDA NASS Quick Stats, Census of Agriculture). We could not find a count of tobacco farms for the years in between, so we cannot say exactly when the switch happened. The county's crop was burley, the type of tobacco that made up more than 90% of Kentucky's crop in the 1990s. It is used mostly in cigarettes, and farmers dry the leaves by hanging them in a barn (University of Kentucky Cooperative Extension, 1997; USDA ERS, Agricultural Outlook, January-February 2001).",
@@ -376,7 +461,55 @@
               }
             ],
             "direction": "ltr"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "blog_body_content_image",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "image": {
+          "alt": "Black-and-white photo from 1940 inside a wooden tobacco barn. A man in work clothes lifts cut tobacco plants from a pile, and rows of large leaves hang upside down from the rafters above him to dry. A second man works in the background.",
+          "copyright": null
+        },
+        "source_text": [
+          {
+            "type": "paragraph",
+            "text": "Hanging burley tobacco to dry in a barn near Lexington, Kentucky, in the state's Bluegrass region, September 1940. Photo by Marion Post Wolcott for the Farm Security Administration (Library of Congress).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 203,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
           {
             "type": "paragraph",
             "text": "The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds (USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price (Federal Register, April 4, 2005). Growers voted on whether to accept the quotas (USDA ERS, 1984).",
@@ -1050,11 +1183,11 @@
           },
           {
             "type": "paragraph",
-            "text": "When the quota ended, the change in the county's income totals was small: crop sales fell to under 1% of personal income in 2005 (BEA). For the farms, it was most of what they lost: the county's agriculture council says the loss of tobacco accounts for most of the county's loss of farm income (Owsley County Agriculture Development Council, 2025). The buyout payments to farms appear in the federal figures as government payments to farms. Owsley farms received $271,000 to $540,000 a year in government payments from 2005 to 2014, compared with $65,000 in 2004 and $45,000 in 2015 (U.S. Bureau of Economic Analysis; Will Snell, University of Kentucky, 2025).",
+            "text": "By the time the quota ended, crops were a small part of the county's income, so the county's total barely changed. Crop sales fell from $1.3 million in 2004 to $0.8 million in 2005, while the personal income of everyone in the county was about $90 million. Crop sales went from 1.5% of that income to under 1% (BEA). For the farms themselves, it was a big loss: the county's agriculture council says the loss of tobacco accounts for most of the county's loss of farm income (Owsley County Agriculture Development Council, 2025). The buyout payments to farms appear in the federal figures as government payments to farms. Owsley farms received $271,000 to $540,000 a year in government payments from 2005 to 2014, compared with $65,000 in 2004 and $45,000 in 2015 (U.S. Bureau of Economic Analysis; Will Snell, University of Kentucky, 2025).",
             "spans": [
               {
-                "start": 130,
-                "end": 133,
+                "start": 311,
+                "end": 314,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1063,8 +1196,8 @@
                 }
               },
               {
-                "start": 295,
-                "end": 346,
+                "start": 475,
+                "end": 526,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1073,8 +1206,8 @@
                 }
               },
               {
-                "start": 584,
-                "end": 616,
+                "start": 764,
+                "end": 796,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1083,8 +1216,8 @@
                 }
               },
               {
-                "start": 618,
-                "end": 658,
+                "start": 798,
+                "end": 838,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1162,7 +1295,7 @@
           },
           {
             "type": "paragraph",
-            "text": "In Martinsville, Virginia, more households than average get Social Security. In Owsley, Social Security is not where the difference is. In 2022, Social Security paid $3,849 per Owsley resident, about the same as the $3,969 for Kentucky. The big differences are in programs for people with low incomes. Medicaid paid $14,334 per resident, compared with $3,378 statewide, and Supplemental Security Income, which goes to low-income people who are disabled, blind or 65 and older, paid $1,379 per resident, compared with $262 (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles).. The chart below shows the share each year from 1969 to 2025.",
+            "text": "In Martinsville, Virginia, more households than average get Social Security. In Owsley, Social Security is not where the difference is. In 2022, Social Security paid $3,849 per Owsley resident, about the same as the $3,969 for Kentucky. The big differences are in programs for people with low incomes. Medicaid paid $14,334 per resident, compared with $3,378 statewide, and Supplemental Security Income, which goes to low-income people who are disabled, blind or 65 and older, paid $1,379 per resident, compared with $262 (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles. The chart below shows payments to people as a share of all personal income each year from 1969 to 2025.",
             "spans": [
               {
                 "start": 3,
@@ -1339,7 +1472,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "On Jan. 1, 2014, Kentucky expanded Medicaid to nearly all adults with incomes up to 138% of the poverty line, with the federal government paying a higher share of the cost for these adults (KFF State Health Facts; KFF, Status of State Medicaid Expansion Decisions). In Owsley, Medicaid payments for residents' care went from $22.3 million in 2013 to $32.4 million in 2014. That year, for the first time in the federal series, they were larger than all the earnings from work located in the county, $30.1 million. They have been larger every year since. Many residents work outside the county, so this is not everything residents earn. Counting residents' own earnings wherever they work, after payroll taxes for Social Security and Medicare, Medicaid first paid more in 2021: $55.3 million, compared with $51.1 million (U.S. Bureau of Economic Analysis). In 2022, Medicaid paid $56.5 million for residents' care, 30% of all personal income in the county, while work in the county earned $39.8 million (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles). The chart below shows both from 1969 to 2022.",
+            "text": "On Jan. 1, 2014, Kentucky expanded Medicaid to nearly all adults with incomes up to 138% of the poverty line, with the federal government paying a higher share of the cost for these adults (KFF State Health Facts; KFF, Status of State Medicaid Expansion Decisions). In Owsley, Medicaid payments for residents' care went from $22.3 million in 2013 to $32.4 million in 2014. That year, for the first time in the federal series, they were larger than all the earnings from work located in the county, $30.1 million. They have been larger every year since. Many residents work outside the county, and many drive 25 minutes or more to work, so this is not everything residents earn (Owsley County Agriculture Development Council, 2025, p. 2). Counting residents' own earnings wherever they work, after payroll taxes for Social Security and Medicare, Medicaid first paid more in 2021: $55.3 million, compared with $51.1 million (U.S. Bureau of Economic Analysis). In 2022, Medicaid paid $56.5 million for residents' care, 30% of all personal income in the county, while work in the county earned $39.8 million (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles). The chart below shows both from 1969 to 2022.",
             "spans": [
               {
                 "start": 190,
@@ -1362,8 +1495,18 @@
                 }
               },
               {
-                "start": 820,
-                "end": 852,
+                "start": 678,
+                "end": 735,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 923,
+                "end": 955,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1372,8 +1515,8 @@
                 }
               },
               {
-                "start": 1002,
-                "end": 1082,
+                "start": 1105,
+                "end": 1185,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1807,7 +1950,7 @@
         "paragraph_text": [
           {
             "type": "heading2",
-            "text": "[Eric's section]",
+            "text": "Lessons from Owsley",
             "spans": [],
             "direction": "ltr"
           }
@@ -1834,7 +1977,99 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "[Eric writes this section.]",
+            "text": "This story of Owsley completes our Stories of a Forgotten American Community series.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "At first, I was not going to research Owsley. With about 4,000 residents, I thought it was too small. But my gut told me to dig.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "I'm glad I trusted it. No community is too small to have its story told. As we look for ways to start healing across America, Owsley may be one of the most important stories we have covered.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Why? Owsley shows that if we want policy to improve the lives of the most vulnerable Americans, it has to fit the details of the places it reaches. Here are four lessons I learned, each with a question for reflection.",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "The quota brought money, but each farm got only a small share. Each farm could sell only its quota, about 4 acres of tobacco on average in 1997. Should aid give more to lower-income communities, so they have a chance to build more income?",
+            "spans": [
+              {
+                "start": 0,
+                "end": 62,
+                "type": "strong"
+              },
+              {
+                "start": 145,
+                "end": 238,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "High earnings per acre did not mean high profit. After costs, Owsley's farms cleared little. Is it enough for policy to set up the economics for a forgotten community? Or does that community also need training, education and equipment to profit from a policy change?",
+            "spans": [
+              {
+                "start": 0,
+                "end": 48,
+                "type": "strong"
+              },
+              {
+                "start": 93,
+                "end": 266,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "The market had shrunk the quota before the law ended it. The national burley quota fell 65% from 1997 to 2000, four years before the law that ended it. Are policymakers reacting quickly enough to the market forces that are likely to disrupt communities next, such as AI?",
+            "spans": [
+              {
+                "start": 0,
+                "end": 56,
+                "type": "strong"
+              },
+              {
+                "start": 152,
+                "end": 270,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "A low unemployment rate will likely keep Owsley from an exemption to Medicaid's new work rule. The unemployment rate is not just a flawed measure the Federal Reserve uses to set interest rates. Starting Jan. 1, 2027, it will help decide who has to prove they work to keep Medicaid. In Owsley, it misses the 52% of adults ages 20 to 64 who are not in the labor force at all. Unless that changes, some of our most vulnerable Americans could lose their health coverage.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 94,
+                "type": "strong"
+              },
+              {
+                "start": 95,
+                "end": 466,
+                "type": "em"
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "So as you go about your day, take some time to reflect on Owsley and the other nine places we have covered. Don't let their stories go to waste. Don't let them remain forgotten. If we learn and remember, America can do better.",
             "spans": [],
             "direction": "ltr"
           }
