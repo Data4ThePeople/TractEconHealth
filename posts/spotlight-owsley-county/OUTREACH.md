@@ -3,7 +3,7 @@
 Post: https://www.data4thepeople.com/p/spotlight-owsley-county
 List built Dec. 11, 2026. Emails were checked on each outlet's own page unless noted.
 
-## 4a. The list (awaiting Eric's confirmation)
+## 4a. The list (Eric asked Claude to pick the best, Dec. 11, 2026: rows 4-7 and 9-14)
 
 | # | Name | Outlet, role | Recent work | Why this post helps | Public contact |
 |---|---|---|---|---|---|
@@ -24,3 +24,22 @@ List built Dec. 11, 2026. Emails were checked on each outlet's own page unless n
 | 15 | Allison Adams | Foundation for a Healthy Kentucky, president and CEO | [Foundation for a Healthy Kentucky to Help Lead New Rural Program...](https://healthy-ky.org/news-releases/foundation-for-a-healthy-kentucky-to-help-lead-new-rural-program-that-brings-partners-together-to-take-on-diabetes-and-obesity), Sept. 8, 2026 | Funds rural health work across the state; the post shows the county with Kentucky's lowest life expectancy. | Media requests go to both awells@healthy-ky.org (Communications Director Ally Wells) and info@healthy-ky.org ([news releases page](https://healthy-ky.org/news-releases)) |
 
 Checked and left off: Lexington Herald-Leader, because kentucky.com blocked our fetch and its most recent Medicaid piece we found (Aaron Mudd, Nov. 11, 2025) is over a year old; a Booneville or Owsley County newspaper, because none turned up; Kentucky Rural Health Association, because no site, leader or contact could be confirmed; WEKU, because its Medicaid stories since 2019 are NPR wire pieces with no local health reporter found; 100 Days in Appalachia, because nothing recent on Medicaid, Kentucky or poverty turned up.
+
+Not drafted: rows 1-2 (Kentucky Lantern; no reporter email verified), 3 (Kentucky Health News; publisher address from a site that stopped updating in 2024), 8 (KFF; press inbox only, and Galewitz covers the same work) and 15 (Foundation for a Healthy Kentucky; weaker tie to the post).
+
+## 4b. Drafts (saved in Gmail, not sent)
+
+| # | Recipient | Subject | Drafted |
+|---|---|---|---|
+| 4 | Sylvia Goodman, sgoodman@lpm.org | Owsley County and the coming Medicaid work rule | Dec. 11, 2026 |
+| 5 | WYMT newsroom, news@wymt.com | For WYMT: Owsley County and the new Medicaid rules | Dec. 11, 2026 |
+| 6 | Liz Carey, via jan@dailyyonder.com | For Liz Carey: a rural county and the work rule | Dec. 11, 2026 |
+| 7 | Phil Galewitz, pgalewitz@kff.org | A county the unemployment exception may miss | Dec. 11, 2026 |
+| 9 | Joan Alker, Joan.Alker@georgetown.edu | Owsley County and the high-unemployment exception | Dec. 11, 2026 |
+| 10 | Adam Searing, Adam.Searing@georgetown.edu | Rural Medicaid in one county: Owsley, Kentucky | Dec. 11, 2026 |
+| 11 | Jason Bailey, jbailey@kypolicy.org | The history behind Owsley's 10 of 10 score | Dec. 11, 2026 |
+| 12 | Emily Beauregard, via kelly@kyvoicesforhealth.org | For Emily Beauregard: Owsley County and Medicaid | Dec. 11, 2026 |
+| 13 | Will Snell, wsnell@uky.edu | Your tobacco research, in one county's history | Dec. 11, 2026 |
+| 14 | Robin Gabbard, robin@mtassociation.org | Where Owsley County's income comes from now | Dec. 11, 2026 |
+
+No URL in any draft. Eric selects the title in each, presses Cmd+K and pastes the post link.
