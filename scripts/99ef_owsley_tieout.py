@@ -101,5 +101,20 @@ chk("Owsley rank, lowest median household income (1 = lowest)", 1, int((cty.B190
 chk("Next lowest county median ($)", 28380, cty.B19013_001E.nsmallest(2).iloc[1], 0)
 chk("Owsley median margin of error ($)", 9297, ow.B19013_001M, 0)
 
+# 1930-1940 farm setup (added 2026-12-11): raw NHGIS CSVs re-read with the csv module, separately from 99ek
+import csv as _csv
+def _nh(fname, col):
+    with open(ROOT / "data/raw/nhgis/extract_owsley/nhgis0033_csv" / fname, encoding="latin-1") as fh:
+        r = _csv.DictReader(fh); next(r)
+        return [float(x[col]) for x in r if x["STATE"] == "Kentucky" and x["COUNTY"] == "Owsley"][0]
+chk("1930 share of people living on farms (%)", 94, 100 * _nh("nhgis0033_ds55_1930_county.csv", "BFY001") / 7223, 0.5)
+chk("1930 farm plus rural nonfarm equals county count", 7223, _nh("nhgis0033_ds55_1930_county.csv", "BFY001") + _nh("nhgis0033_ds55_1930_county.csv", "BFY002"), 0)
+chk("1940 share of people living on farms (%)", 92, 100 * _nh("nhgis0033_ds78_1940_county.csv", "BWX002") / 8957, 0.5)
+chk("1930 farms", 1351, _nh("nhgis0033_ds212_1930_county.csv", "AB95001"), 0)
+chk("1929 farms growing tobacco", 336, _nh("nhgis0033_ds212_1930_county.csv", "ACBC006"), 0)
+chk("1929 share of farms growing tobacco (%)", 25, 100 * 336 / 1351, 0.5)
+chk("1929 farms growing potatoes", 1134, _nh("nhgis0033_ds212_1930_county.csv", "ACBC007"), 0)
+chk("Quota years, 1938 to 2004", 66, 2004 - 1938, 0)
+
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")
