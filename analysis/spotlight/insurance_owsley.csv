@@ -2,9 +2,12 @@ area,measure,num,den,pct,moe_pts
 Owsley County,medicaid_19_64_pct,1333,2334,57.112,7.84
 Owsley County,uninsured_19_64_pct,186,2334,7.969,3.97
 Owsley County,employed_25_54_pct,772,1365,56.557,10.99
+Owsley County,employed_20_64_pct,987,2318,42.58,7.93
 Kentucky,medicaid_19_64_pct,627657,2612144,24.028,0.25
 Kentucky,uninsured_19_64_pct,217575,2612144,8.329,0.17
 Kentucky,employed_25_54_pct,1309315,1723758,75.957,0.27
+Kentucky,employed_20_64_pct,1846842,2612225,70.7,0.21
 United States,medicaid_19_64_pct,31000039,195795742,15.833,0.05
 United States,uninsured_19_64_pct,22998035,195795742,11.746,0.08
 United States,employed_25_54_pct,103967514,130787631,79.493,0.04
+United States,employed_20_64_pct,146090107,194954288,74.936,0.03

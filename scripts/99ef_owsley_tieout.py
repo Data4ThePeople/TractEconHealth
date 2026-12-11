@@ -81,6 +81,10 @@ for nm, geo, w, exp in (("Owsley", "county:189", "state:21", (57, 8, 57)), ("Ken
     chk(f"{nm} Medicaid 19-64 (%)", exp[0], 100 * sum(a[v] for v in med_n) / sum(a[v] for v in med_d), 0.5)
     chk(f"{nm} uninsured 19-64 (%)", exp[1], 100 * sum(a[v] for v in uni_n) / sum(a[v] for v in uni_d), 0.5)
     chk(f"{nm} employed 25-54 (%)", exp[2], 100 * sum(b[v] for v in job_n) / sum(b[v] for v in job_d), 0.5)
+    wa = [10, 17, 24, 31, 38, 45, 52, 59, 66, 96, 103, 110, 117, 124, 131, 138, 145, 152]
+    wd = [f"B23001_{g:03d}E" for g in wa]; wn = [f"B23001_{g + k:03d}E" for g in wa for k in (2, 4)]
+    c = acs(wn[:30], geo, w); c.update(acs(wn[30:] + wd, geo, w))
+    chk(f"{nm} employed 20-64 (%)", {"Owsley": 43, "Kentucky": 71, "U.S.": 75}[nm], 100 * sum(c[v] for v in wn) / sum(c[v] for v in wd), 0.5)
 
 # Key measures fixes from the independent tie-out: published county median and PLACES 2024 U.S. values
 km = pd.read_csv(ROOT / "analysis/spotlight/key_measures.csv"); km = km[km.cand_id == "R004"].set_index("measure")

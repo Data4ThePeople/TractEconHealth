@@ -163,15 +163,25 @@
         "drop_cap_text": [
           {
             "type": "paragraph",
-            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, 27% of the U.S. figure. Life expectancy is 72.4 years, 6.3 years shorter than for the country as a whole. In 2000, Owsley's median household income was the third lowest of 3,141 U.S. counties (Census 2000, via the Census API).",
+            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, 27% of the U.S. figure, making it the lowest estimated income of any county in the 50 states. Life expectancy is 72.4 years, 6.3 years shorter than for the country as a whole. In 2000, Owsley's median household income was the third lowest of 3,141 U.S. counties (Census 2000, via the Census API). In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way (Census Bureau, American Community Survey 2020-2024).",
             "spans": [
               {
-                "start": 413,
-                "end": 444,
+                "start": 483,
+                "end": 514,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://api.census.gov/data/2000/dec/sf3?get=NAME,P053001&for=county:*",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 758,
+                "end": 808,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*",
                   "target": "_blank"
                 }
               }
@@ -191,11 +201,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Owsley never had a big plant or a company town to lose. The county's agriculture council says it has no large manufacturing plants, and many people who live here drive 25 minutes or more to work (Owsley County Agriculture Development Council, 2025, p. 2). What shaped the money here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.",
+            "text": "Owsley never had a big plant or a company town to lose. In our view, it was forgotten from nearly the start. The county's agriculture council says it has no large manufacturing plants, and many people who live here drive 25 minutes or more to work (Owsley County Agriculture Development Council, 2025, p. 2). What shaped the money here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.",
             "spans": [
               {
-                "start": 196,
-                "end": 253,
+                "start": 249,
+                "end": 306,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -316,7 +326,64 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds (USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price (Federal Register, April 4, 2005). Growers voted on whether to accept the quotas. In 1939, more than a third of tobacco growers who voted turned them down, so there were no tobacco quotas that year. Growers approved them again for the next year's crop (USDA ERS, 1984).",
+            "text": "For most of its history, Owsley was a farm county. In 1930, 94% of its 7,223 people lived on farms. In 1940, 92% of its 8,957 people did (Census Bureau, 1930 and 1940 censuses, via IPUMS NHGIS). Tobacco was not yet on most of those farms. In 1929, 336 of the county's 1,351 farms, 25%, grew tobacco, while 1,134 grew potatoes (Census of Agriculture, 1930, via IPUMS NHGIS). That changed in the decades after a federal tobacco quota began in 1938. By 1997, 85% of the county's farms grew tobacco (USDA NASS Quick Stats, Census of Agriculture). We could not find a count of tobacco farms for the years in between, so we cannot say exactly when the switch happened. The county's crop was burley, the type of tobacco that made up more than 90% of Kentucky's crop in the 1990s. It is used mostly in cigarettes, and farmers dry the leaves by hanging them in a barn (University of Kentucky Cooperative Extension, 1997; USDA ERS, Agricultural Outlook, January-February 2001).",
+            "spans": [
+              {
+                "start": 138,
+                "end": 192,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nhgis.org/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 327,
+                "end": 371,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.nhgis.org/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 496,
+                "end": 540,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 860,
+                "end": 910,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 912,
+                "end": 965,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/AgOutlook/Jan2001/AO278E.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds (USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price (Federal Register, April 4, 2005). Growers voted on whether to accept the quotas (USDA ERS, 1984).",
             "spans": [
               {
                 "start": 148,
@@ -339,8 +406,8 @@
                 }
               },
               {
-                "start": 656,
-                "end": 670,
+                "start": 485,
+                "end": 499,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -353,7 +420,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Each quota was assigned to a farm, so the right to grow and sell tobacco went with the land (Federal Register, April 4, 2005; Pub. L. 108-357). An owner who did not grow could rent the quota to another grower, but only in the same county. Starting with the 1991 crop, burley quota could also be sold, again only within the county (Snell and Chambers, University of Kentucky Cooperative Extension). In Kentucky in the 1990s, a quarter to a third of the burley quota was rented out each year (Snell and Green, 2000). For a small hillside farm like those in Owsley, the quota meant a cash crop with a federal price support. The county's agriculture council says tobacco \"has been the mainstay of agriculture in the county until now\" (Owsley County Agriculture Development Council, 2025).",
+            "text": "Each quota was assigned to a farm, so the right to grow and sell tobacco went with the land (Federal Register, April 4, 2005; Pub. L. 108-357). An owner who did not grow could rent the quota to another grower, but only in the same county. Starting with the 1991 crop, burley quota could also be sold, again only within the county (Snell and Chambers, University of Kentucky Cooperative Extension). In Kentucky in the 1990s, a quarter to a third of the burley quota was rented out each year (Snell and Green, 2000). For a small hillside farm like those in Owsley, the quota meant a cash crop with a federal price support. The county's agriculture council says tobacco \"has been the mainstay of agriculture in the county\" (Owsley County Agriculture Development Council, 2025).",
             "spans": [
               {
                 "start": 93,
@@ -396,8 +463,8 @@
                 }
               },
               {
-                "start": 731,
-                "end": 782,
+                "start": 721,
+                "end": 772,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -570,7 +637,7 @@
         "paragraph_text": [
           {
             "type": "heading2",
-            "text": "Tobacco on most farms, but a small share of income",
+            "text": "Tobacco on most farms",
             "spans": [],
             "direction": "ltr"
           }
@@ -597,7 +664,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "From 1972, the first year of the federal county estimates, through 1999, Owsley's burley tobacco crop stayed between about 1.2 million and 2.6 million pounds a year. It was 2.0 million pounds in 1972, 2.6 million in 1982 and 1.6 million in 1999 (USDA NASS Quick Stats, county survey estimates). In the 1997 farm census, 222 of the county's 260 farms grew tobacco, 85% (USDA NASS Quick Stats, Census of Agriculture). The chart below shows the crop each year and the number of farms that grew it.",
+            "text": "From 1972, the first year of the federal county estimates, through 1999, Owsley's burley tobacco crop stayed between about 1.2 million and 2.6 million pounds a year. It was 2.0 million pounds in 1972, 2.6 million in 1982 and 1.6 million in 1999 (USDA NASS Quick Stats, county survey estimates). In the 1997 farm census, 222 of the county's 260 farms grew tobacco, 85% (USDA NASS Quick Stats, Census of Agriculture).",
             "spans": [
               {
                 "start": 246,
@@ -612,6 +679,277 @@
               {
                 "start": 369,
                 "end": 413,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "On a small hillside farm, a few acres of burley earned more than anything else the land could grow. University of Kentucky crop budgets from 1997 found that a farmer would need about 100 acres of corn, or about 50 acres of hay, to earn what 5 acres of burley earned. The authors said other crops \"do not offer a viable alternative to most small Kentucky farms\" (Snell and Goetz, University of Kentucky Cooperative Extension, 1997). Owsley's agriculture council says vegetables and cattle on its farms were almost always added to tobacco, not grown in its place (Owsley County Agriculture Development Council, 2025).",
+            "spans": [
+              {
+                "start": 362,
+                "end": 429,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 562,
+                "end": 613,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Tobacco paid well per acre, but sales were capped",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "Tobacco earned more per acre than anything else these farms could grow, but each farm could sell only as much as its quota allowed, so the total stayed small. In the 1997 farm census, Owsley's 222 tobacco farms harvested 888 acres, about 4 acres each. Together they sold $2.4 million of tobacco, about $10,900 per farm, before any costs (USDA NASS Quick Stats, Census of Agriculture). Farms could not simply grow more. Under the quota, each farm could sell only the amount assigned to it, and a grower who wanted more had to rent or buy quota from someone else in the county. Labor and barn space were limits too: in the early 1990s, University of Kentucky economists wrote that many burley growers did not have the labor, barn space or machines to handle more quota (Snell and Chambers, University of Kentucky Cooperative Extension). Across Kentucky, 90% of tobacco farms grew fewer than 10 acres (University of Kentucky Cooperative Extension, 1997).",
+            "spans": [
+              {
+                "start": 338,
+                "end": 382,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 768,
+                "end": 832,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec76.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 899,
+                "end": 949,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "After costs, little was left. Federal estimates take what Owsley's farms earned from selling crops and livestock, add government payments and other farm income, some of it estimated rather than paid in cash, and subtract what the farms spent to produce it. From 1978 to 1982, all the county's farms together cleared about $1.3 million a year on average. From 1988 to 1992, the average was about $217,000 a year, and in 1987, 1988 and 1989 the county's farms lost money. From 1995 to 1999, the average was about $673,000 a year, about $2,600 for each of the county's 260 farms in 1997. These are dollars of each year, not adjusted for inflation (U.S. Bureau of Economic Analysis, county farm income, table CAINC45).",
+            "spans": [
+              {
+                "start": 645,
+                "end": 712,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tobacco was on most farms, but farming was never most of the county's income. In 1969, all crop sales together came to 14% of the personal income of everyone in the county. By 1990 it was 6%, and by 2000 it was 3% (U.S. Bureau of Economic Analysis, county farm income and personal income). In 1997, tobacco sales were $2.4 million, about 3% of the county's personal income (USDA NASS Quick Stats; BEA).",
+            "spans": [
+              {
+                "start": 215,
+                "end": 287,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 374,
+                "end": 395,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 397,
+                "end": 400,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "The quota ends",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "On the farms, the change started before the quota ended. Each year, the national burley quota was set mostly from how much leaf cigarette makers said they planned to buy, plus exports. In early 2000, a federal economist wrote, \"Quotas dropped substantially in 1999 as manufacturers lowered purchase intentions in response to declining cigarette consumption in the U.S. and lower export volume\" (USDA Economic Research Service, Agricultural Outlook, January-February 2000). The national basic quota for burley fell from 704.5 million pounds in 1997 to 247.4 million in 2000, 65% lower (USDA ERS, Tobacco Situation and Outlook Yearbook, December 2001, Table 12). Owsley's burley crop fell from 1.6 million pounds in 1999 to 0.9 million in 2000, and to 205,000 pounds in 2005, the first crop without a quota. Farms that grew tobacco fell from 163 in 2002 to 26 in 2007 and 15 in 2012 (USDA NASS Quick Stats). The county's agriculture council now says Owsley \"was one of the most tobacco dependent counties but now has no Tobacco on record being produced\" (Owsley County Agriculture Development Council, 2025). All farms fell from 260 in 1997 to 84 in 2022 (USDA NASS Quick Stats, Census of Agriculture). The chart below shows the crop each year and the number of farms that grew it.",
+            "spans": [
+              {
+                "start": 395,
+                "end": 470,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/agoutlook/jan2000/ao268d.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 585,
+                "end": 658,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://esmis.nal.usda.gov/sites/default/release-files/z603qx40z/jm214s34d/zc77st13d/TBS-yearbook-12-12-2001.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 882,
+                "end": 903,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://quickstats.nass.usda.gov/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1053,
+                "end": 1104,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1154,
+                "end": 1198,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -699,25 +1037,45 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "On a small hillside farm, a few acres of burley earned more than anything else the land could grow. University of Kentucky crop budgets from 1997 found that a farmer would need about 100 acres of corn, or about 50 acres of hay, to earn what 5 acres of burley earned. The authors said other crops \"do not offer a viable alternative to most small Kentucky farms\" (Snell and Goetz, University of Kentucky Cooperative Extension, 1997). Owsley's agriculture council says vegetables and cattle on its farms were almost always added to tobacco, not grown in its place (Owsley County Agriculture Development Council, 2025).",
+            "text": "In the late 1990s, the program was shrinking on its own. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. Under the 1938 formulas, quotas were cut to match, and they fell 50% from 1997 to 2002. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion. The money came mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
             "spans": [
               {
-                "start": 362,
-                "end": 429,
+                "start": 517,
+                "end": 548,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
                   "target": "_blank"
                 }
               },
               {
-                "start": 562,
-                "end": 613,
+                "start": 733,
+                "end": 758,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
+                  "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ357/html/PLAW-108publ357.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 898,
+                "end": 929,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 931,
+                "end": 971,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf",
                   "target": "_blank"
                 }
               }
@@ -726,11 +1084,11 @@
           },
           {
             "type": "paragraph",
-            "text": "Tobacco was on most farms, but farming was never most of the county's income. In 1969, all crop sales together came to 14% of the personal income of everyone in the county. By 1990 it was 6%, and by 2000 it was 3% (U.S. Bureau of Economic Analysis, county farm income and personal income). In 1997, tobacco sales were $2.4 million, about 3% of the county's personal income (USDA NASS Quick Stats; BEA).",
+            "text": "When the quota ended, the change in the county's income totals was small: crop sales fell to under 1% of personal income in 2005 (BEA). For the farms, it was most of what they lost: the county's agriculture council says the loss of tobacco accounts for most of the county's loss of farm income (Owsley County Agriculture Development Council, 2025). The buyout payments to farms appear in the federal figures as government payments to farms. Owsley farms received $271,000 to $540,000 a year in government payments from 2005 to 2014, compared with $65,000 in 2004 and $45,000 in 2015 (U.S. Bureau of Economic Analysis; Will Snell, University of Kentucky, 2025).",
             "spans": [
               {
-                "start": 215,
-                "end": 287,
+                "start": 130,
+                "end": 133,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -739,22 +1097,32 @@
                 }
               },
               {
-                "start": 374,
-                "end": 395,
+                "start": 295,
+                "end": 346,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://quickstats.nass.usda.gov/",
+                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
                   "target": "_blank"
                 }
               },
               {
-                "start": 397,
-                "end": 400,
+                "start": 584,
+                "end": 616,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://apps.bea.gov/regional/downloadzip.htm",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 618,
+                "end": 658,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf",
                   "target": "_blank"
                 }
               }
@@ -967,211 +1335,6 @@
         "paragraph_text": [
           {
             "type": "heading2",
-            "text": "The quota ends",
-            "spans": [],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "spacer",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "spacer_value": "5px"
-      }
-    },
-    {
-      "slice_type": "paragarph_text",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "paragraph_text": [
-          {
-            "type": "paragraph",
-            "text": "By then the program was shrinking on its own. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. Under the 1938 formulas, quotas were cut to match, and they fell 50% from 1997 to 2002. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion. The money came mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
-            "spans": [
-              {
-                "start": 506,
-                "end": 537,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 722,
-                "end": 747,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.govinfo.gov/content/pkg/PLAW-108publ357/html/PLAW-108publ357.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 887,
-                "end": 918,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 920,
-                "end": 960,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "On the farms, the change started before the quota ended. Each year, the national burley quota was set mostly from how much leaf cigarette makers said they planned to buy, plus exports. In early 2000, a federal economist wrote, \"Quotas dropped substantially in 1999 as manufacturers lowered purchase intentions in response to declining cigarette consumption in the U.S. and lower export volume\" (USDA Economic Research Service, Agricultural Outlook, January-February 2000). The national basic quota for burley fell from 704.5 million pounds in 1997 to 247.4 million in 2000, 65% lower (USDA ERS, Tobacco Situation and Outlook Yearbook, December 2001, Table 12). Owsley's burley crop fell from 1.6 million pounds in 1999 to 0.9 million in 2000, and to 205,000 pounds in 2005, the first crop without a quota. Farms that grew tobacco fell from 163 in 2002 to 26 in 2007 and 15 in 2012 (USDA NASS Quick Stats). The county's agriculture council now says Owsley \"was one of the most tobacco dependent counties but now has no Tobacco on record being produced\" (Owsley County Agriculture Development Council, 2025). All farms fell from 260 in 1997 to 84 in 2022 (USDA NASS Quick Stats, Census of Agriculture).",
-            "spans": [
-              {
-                "start": 395,
-                "end": 470,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/agoutlook/jan2000/ao268d.pdf",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 585,
-                "end": 658,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://esmis.nal.usda.gov/sites/default/release-files/z603qx40z/jm214s34d/zc77st13d/TBS-yearbook-12-12-2001.pdf",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 882,
-                "end": 903,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://quickstats.nass.usda.gov/",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 1053,
-                "end": 1104,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 1154,
-                "end": 1198,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://quickstats.nass.usda.gov/",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "In the county's income totals, the change was small, because crop sales were already 3% of personal income in 2000, and under 1% in 2005 (BEA). For the farms, it was most of what they lost: the county's agriculture council says the loss of tobacco accounts for most of the county's loss of farm income (Owsley County Agriculture Development Council, 2025). The buyout payments to farms appear in the federal figures as government payments to farms. Owsley farms received $271,000 to $540,000 a year in government payments from 2005 to 2014, compared with $65,000 in 2004 and $45,000 in 2015 (U.S. Bureau of Economic Analysis; Will Snell, University of Kentucky, 2025).",
-            "spans": [
-              {
-                "start": 138,
-                "end": 141,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 303,
-                "end": 354,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 592,
-                "end": 624,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 626,
-                "end": 666,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "The next big change came through a health program.",
-            "spans": [],
-            "direction": "ltr"
-          }
-        ]
-      }
-    },
-    {
-      "slice_type": "spacer",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "spacer_value": "20px"
-      }
-    },
-    {
-      "slice_type": "paragarph_text",
-      "slice_label": null,
-      "variation": "default",
-      "version": "initial",
-      "items": [],
-      "primary": {
-        "paragraph_text": [
-          {
-            "type": "heading2",
             "text": "Medicaid becomes the biggest payer",
             "spans": [],
             "direction": "ltr"
@@ -1321,7 +1484,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Today, 57% of Owsley adults ages 19 to 64 are on Medicaid or other public coverage based on income. In Kentucky the figure is 24%, and in the U.S. 16%. Only 8% of Owsley adults in that age range have no health insurance, about the same as Kentucky (Census Bureau, American Community Survey 2020-2024). The chart below shows those shares, along with the share of adults ages 25 to 54 who have a job.",
+            "text": "Today, 57% of Owsley adults ages 19 to 64 are on Medicaid or other public coverage based on income. In Kentucky the figure is 24%, and in the U.S. 16%. Only 8% of Owsley adults in that age range have no health insurance, about the same as Kentucky (Census Bureau, American Community Survey 2020-2024). The chart below shows those shares, along with the share of adults who have a job at ages 20 to 64 and at ages 25 to 54.",
             "spans": [
               {
                 "start": 249,
@@ -1374,17 +1537,17 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.",
+          "alt": "Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 20 to 64: Owsley 43%, Kentucky 71%, United States 75%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.",
           "copyright": null
         },
         "source_text": [
           {
             "type": "paragraph",
-            "text": "Survey estimates for a small county. The margin of error is about 8 points for Medicaid and 11 points for having a job.",
+            "text": "Survey estimates for a small county. The margin of error is about 8 points for Medicaid and for having a job at ages 20 to 64, and 11 points at ages 25 to 54. Ages 20 to 64 is the closest Census age group to the 2027 work rule, which covers ages 19 to 64.",
             "spans": [
               {
                 "start": 0,
-                "end": 119,
+                "end": 255,
                 "type": "em"
               }
             ],

@@ -3,7 +3,7 @@
 Same data, numbers, date ranges, axis scales and chart types as the old charts (82 for the key table, 81 for 01b,
 99ec locator, 99ed 04-07). Only the look changes: light background, Inter, site colors, and no title, subtitle or
 source drawn in the picture. Data come from the CSVs those scripts use. Old pictures stay in images/ until Eric
-approves; the new ones go to images/new/ with a CSV (date, value, series) and a .meta.json (title, caption, source, alt).
+approves; Eric approved the swap on Dec. 10, 2026, so charts now write to images/ (old versions in images/old/), each with a CSV and a .meta.json.
 """
 import os, sys
 from pathlib import Path
@@ -14,7 +14,7 @@ from common import ROOT, RAW
 import d4tp_chart_style as d4
 
 d4.use()
-A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-owsley-county/images/new"; OUT.mkdir(parents=True, exist_ok=True)
+A = ROOT / "analysis/spotlight"; OUT = ROOT / "posts/spotlight-owsley-county/images"; OUT.mkdir(parents=True, exist_ok=True)
 C0, C1, C2 = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]; T0, T1, T2 = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
 pct = plt.FuncFormatter(lambda v, _: f"{v:.0f}%"); com = plt.FuncFormatter(lambda v, _: f"{v:,.0f}")
 
@@ -220,22 +220,22 @@ out(fig, "06-medicaid-earnings", [(int(k), round(vv, 3), "Earnings from work loc
 
 # ---------- 07 coverage and work ----------
 I = pd.read_csv(A / "insurance_owsley.csv").set_index(["area", "measure"])
-groups = [("medicaid_19_64_pct", "On Medicaid,\nages 19 to 64"), ("uninsured_19_64_pct", "No health insurance,\nages 19 to 64"), ("employed_25_54_pct", "Have a job,\nages 25 to 54")]
+groups = [("medicaid_19_64_pct", "On Medicaid,\nages 19 to 64"), ("uninsured_19_64_pct", "Uninsured,\nages 19 to 64"), ("employed_20_64_pct", "Have a job,\nages 20 to 64"), ("employed_25_54_pct", "Have a job,\nages 25 to 54")]
 areas = [("Owsley County", d4.ACCENT), ("Kentucky", C1), ("United States", d4.CONTEXT)]
-fig, ax = d4.figure(); style(ax); w = 0.26; rows = []
+fig, ax = d4.figure(); style(ax); w = 0.25; rows = []
 for i, (meas, lab) in enumerate(groups):
     for j, (a, c) in enumerate(areas):
         vv = I.loc[(a, meas), "pct"]; x = i + (j - 1) * w * 1.08
         ax.bar(x, vv, width=w, color=c, label=a if i == 0 else None); rows.append(("2020-2024", round(vv, 1), f"{a}: {lab.replace(chr(10), ' ')}"))
         ax.annotate(f"{vv:.0f}%", (x, vv), xytext=(0, 5), textcoords="offset points", ha="center", fontsize=d4.NOTE_PT)
-ax.set_xticks(range(3)); ax.set_xticklabels([g[1] for g in groups]); ax.set_ylim(0, 100); ax.yaxis.set_major_formatter(pct)
+ax.set_xticks(range(len(groups))); ax.set_xticklabels([g[1] for g in groups]); ax.set_ylim(0, 100); ax.yaxis.set_major_formatter(pct)
 ax.legend(loc="upper center", ncol=3, frameon=False, fontsize=d4.NOTE_PT)
 mo = I.loc[("Owsley County", "medicaid_19_64_pct"), "moe_pts"]; me = I.loc[("Owsley County", "employed_25_54_pct"), "moe_pts"]
 g = lambda a, k: I.loc[(a, k), "pct"]
 out(fig, "07-coverage", rows, title="More than half of Owsley's working-age adults are on Medicaid",
-    caption=f"Medicaid includes other public coverage based on income. 2020-2024. Survey estimates for a small county: the margin of error is about {mo:.0f} points for Medicaid and {me:.0f} points for having a job.",
+    caption=f"Medicaid includes other public coverage based on income. 2020-2024. Survey estimates for a small county: the margin of error is about {mo:.0f} points for Medicaid and {me:.0f} points for having a job at ages 25 to 54. Ages 20 to 64 is the closest Census age group to the 2027 work rule, which covers ages 19 to 64.",
     source="Census Bureau, American Community Survey 2020-2024, tables C27007, B27010 and B23001", data_through="2024",
     alt=f"Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County {g('Owsley County','medicaid_19_64_pct'):.0f}%, Kentucky {g('Kentucky','medicaid_19_64_pct'):.0f}%, "
         f"United States {g('United States','medicaid_19_64_pct'):.0f}%. No health insurance, ages 19 to 64: Owsley {g('Owsley County','uninsured_19_64_pct'):.0f}%, Kentucky "
-        f"{g('Kentucky','uninsured_19_64_pct'):.0f}%, United States {g('United States','uninsured_19_64_pct'):.0f}%. Have a job, ages 25 to 54: Owsley {g('Owsley County','employed_25_54_pct'):.0f}%, "
+        f"{g('Kentucky','uninsured_19_64_pct'):.0f}%, United States {g('United States','uninsured_19_64_pct'):.0f}%. Have a job, ages 20 to 64: Owsley {g('Owsley County','employed_20_64_pct'):.0f}%, Kentucky {g('Kentucky','employed_20_64_pct'):.0f}%, United States {g('United States','employed_20_64_pct'):.0f}%. Have a job, ages 25 to 54: Owsley {g('Owsley County','employed_25_54_pct'):.0f}%, "
         f"Kentucky {g('Kentucky','employed_25_54_pct'):.0f}%, United States {g('United States','employed_25_54_pct'):.0f}%.")

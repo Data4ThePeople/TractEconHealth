@@ -21,6 +21,9 @@ PR = [24, 31, 38, 45, 110, 117, 124, 131]
 b = lambda i: f"B23001_{i:03d}"
 prime_tot = [b(x) for x in PR]; prime_emp = [b(x + k) for x in PR for k in (2, 4)]
 M["employed_25_54_pct"] = (prime_emp, prime_tot)
+# Ages 20 to 64, the closest B23001 age bands to the 19-64 work rule (16-19 is one band) (added 2026-12-11)
+WA = [10, 17, 24, 31, 38, 45, 52, 59, 66, 96, 103, 110, 117, 124, 131, 138, 145, 152]
+M["employed_20_64_pct"] = ([b(x + k) for x in WA for k in (2, 4)], [b(x) for x in WA])
 cells = sorted({x for n, d in M.values() for x in n + d})
 
 
