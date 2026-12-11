@@ -266,3 +266,4 @@ None.
 - 2026-12-10 spotlight-owsley-county: independent tie-out of the new numbers: all match. Eric accepted wording edits 72-75 (applied). Open: Eric's hand checks of ERS AIB-485, NEJM Sommers and the KHBE exemptions.
 - 2026-12-11 spotlight-owsley-county: Eric pasted the KHBE exemption and hardship sections; the post's exemption sentence matches. Open: ERS AIB-485 and NEJM Sommers hand checks.
 - 2026-12-11 spotlight-owsley-county: hand checks done. NEJM Sommers sentence is word for word the Flint sentence verified from Eric's PDF on Dec. 6. ERS AIB-485 (Eric's PDF): price and income figures confirmed; two-thirds vote is stated in the source for the 1934 cotton act, not directly for 1938 tobacco, so edit 76 proposed.
+- 2026-12-11 spotlight-owsley-county: Eric accepted edit 76 (applied). All Step 1 checks done; ready to close Step 1.
