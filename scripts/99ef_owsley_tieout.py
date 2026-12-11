@@ -146,6 +146,12 @@ chk("1.5 x U.S. unemployment, same months (%)", 6.5, 1.5 * sum(us_u) / len(us_u)
 chk("Months available in the window (Oct 2025 not published)", 11, len(ow_u), 0)
 lat = [ser["LAUCN211890000000003"][k] for k in [(2025, 11), (2025, 12)] + [(2026, m) for m in range(1, 11)]]
 chk("Owsley unemployment, Nov 2025-Oct 2026 average (%, 'near 5%')", 5.0, sum(lat) / len(lat), 0.05)
+WA2 = [10, 17, 24, 31, 38, 45, 52, 59, 66, 96, 103, 110, 117, 124, 131, 138, 145, 152]
+for nm, geo, w, e in (("Owsley", "county:189", "state:21", 52), ("Kentucky", "state:21", None, 26)):
+    x = acs([f"B23001_{g:03d}E" for g in WA2], geo, w); x.update(acs([f"B23001_{g + 6:03d}E" for g in WA2], geo, w))
+    nilf = sum(x[f"B23001_{g + 6:03d}E"] for g in WA2); pop = sum(x[f"B23001_{g:03d}E"] for g in WA2)
+    chk(f"{nm} 20-64 not in labor force (%)", e, 100 * nilf / pop, 0.5)
+    if nm == "Owsley": chk("Owsley 20-64 not in labor force (count, 'about 1,200')", 1200, nilf, 50)
 
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")
