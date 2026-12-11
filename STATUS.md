@@ -271,3 +271,4 @@ None.
 - 2026-12-11 spotlight-owsley-county: step 2a opened. POST_v2.md became POST.md, with a placeholder for Eric's section before How we built this.
 - 2026-12-11 spotlight-owsley-county: added 2020-2024 lowest-county-median sentence (Eric asked); tie-out 71/71; independent check matches.
 - 2026-12-11 spotlight-owsley-county: Eric asked for setup at the top of 'A crop the government set'. New NHGIS pull (99ej, 99ek): 94% on farms in 1930, 92% in 1940; 25% of farms grew tobacco in 1929. Paragraph added; tie-out 79/79; independent check running.
+- 2026-12-11 spotlight-owsley-county: edits 90-91 applied (quota-ends section moved before the tobacco chart; new section on tobacco money: 1997 sales per farm, BEA realized net farm income). Tie-out 85/85; independent check running.
