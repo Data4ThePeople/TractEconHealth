@@ -33,7 +33,7 @@ The unemployment rate counts only people who are looking for work. It leaves out
 | No-job share, civilian, not in institutions, 18-64 (C18120) | 25.7% | **38.6%** | 12.9 |
 
 How we built the no-job cut-off. The law's test is the lesser of two numbers. We applied the same two ratios to the national no-job share:
-- (a) 8% is 185% of the national unemployment rate (8 / 4.32). Applied to the no-job share: 25.7% x 1.85 = 47.6%.
+- (a) 8% is 185% of the national unemployment rate (8 / 4.32). Applied to the no-job share: 25.7% x (8 / 4.32) = 47.7%.
 - (b) 150% of the national no-job share: 38.6%.
 - The lesser is (b), 38.6%. Whenever the national unemployment rate is below 5.33%, the 150% arm is the one that applies, for both tests.
 
