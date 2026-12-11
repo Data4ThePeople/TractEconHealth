@@ -90,6 +90,16 @@
     "nojob_people_moe": 5003.551438728296,
     "states": 16
    },
+   "either": {
+    "counties": 332,
+    "pop2064": 7871628.0,
+    "pop2064_moe": 11285.563698814516,
+    "medicaid1964": 2451595.0,
+    "medicaid1964_moe": 11567.425253702744,
+    "nojob_people": 2857462.0,
+    "nojob_people_moe": 17096.060481877103,
+    "states": 31
+   },
    "nojob_test_total": 264
   },
   "main_latest": {
@@ -132,6 +142,16 @@
     "nojob_people": 284173.0,
     "nojob_people_moe": 4855.648978252032,
     "states": 14
+   },
+   "either": {
+    "counties": 331,
+    "pop2064": 6920661.0,
+    "pop2064_moe": 10659.58249651458,
+    "medicaid1964": 2202857.0,
+    "medicaid1964_moe": 10884.851216254634,
+    "nojob_people": 2568236.0,
+    "nojob_people_moe": 16088.049446716654,
+    "states": 31
    },
    "nojob_test_total": 264
   },
@@ -176,6 +196,16 @@
     "nojob_people_moe": 2470.770122856434,
     "states": 13
    },
+   "either": {
+    "counties": 205,
+    "pop2064": 6140701.0,
+    "pop2064_moe": 9852.282679663633,
+    "medicaid1964": 1997518.0,
+    "medicaid1964_moe": 10576.482827480977,
+    "nojob_people": 2173976.0,
+    "nojob_people_moe": 15115.992921406123,
+    "states": 31
+   },
    "nojob_test_total": 110
   },
   "pct_primary": {
@@ -218,6 +248,16 @@
     "nojob_people": 90990.0,
     "nojob_people_moe": 2324.5498488954804,
     "states": 11
+   },
+   "either": {
+    "counties": 182,
+    "pop2064": 5917277.0,
+    "pop2064_moe": 9638.158174672171,
+    "medicaid1964": 1923718.0,
+    "medicaid1964_moe": 10433.410707913305,
+    "nojob_people": 2074091.0,
+    "nojob_people_moe": 14835.634600515072,
+    "states": 30
    },
    "nojob_test_total": 83
   },
@@ -262,6 +302,16 @@
     "nojob_people_moe": 4532.990403695997,
     "states": 13
    },
+   "either": {
+    "counties": 233,
+    "pop2064": 6563448.0,
+    "pop2064_moe": 10183.748523996455,
+    "medicaid1964": 2115220.0,
+    "medicaid1964_moe": 10828.100849179416,
+    "nojob_people": 2349329.0,
+    "nojob_people_moe": 15587.27878752414,
+    "states": 31
+   },
    "nojob_test_total": 149
   },
   "cni_primary": {
@@ -304,6 +354,16 @@
     "nojob_people": 232032.0,
     "nojob_people_moe": 4540.294373716312,
     "states": 16
+   },
+   "either": {
+    "counties": 235,
+    "pop2064": 6499018.0,
+    "pop2064_moe": 10176.674948135073,
+    "medicaid1964": 2125037.0,
+    "medicaid1964_moe": 10813.629501698308,
+    "nojob_people": 2295635.0,
+    "nojob_people_moe": 15554.015333668667,
+    "states": 28
    },
    "nojob_test_total": 157
   }
@@ -350,6 +410,16 @@
     "nojob_people_moe": 5012.137767460108,
     "states": 17
    },
+   "either": {
+    "counties": 364,
+    "pop2064": 8141656.0,
+    "pop2064_moe": 11624.437147664397,
+    "medicaid1964": 2491839.0,
+    "medicaid1964_moe": 11681.890728816119,
+    "nojob_people": 2975014.0,
+    "nojob_people_moe": 17515.478269233758,
+    "states": 33
+   },
    "nojob_test_total": 295
   },
   "cni": {
@@ -392,6 +462,16 @@
     "nojob_people": 233627.0,
     "nojob_people_moe": 4610.776290387553,
     "states": 17
+   },
+   "either": {
+    "counties": 250,
+    "pop2064": 6583968.0,
+    "pop2064_moe": 10331.339990533657,
+    "medicaid1964": 2137645.0,
+    "medicaid1964_moe": 10853.708352448024,
+    "nojob_people": 2332108.0,
+    "nojob_people_moe": 15732.12941721495,
+    "states": 30
    },
    "nojob_test_total": 172
   },

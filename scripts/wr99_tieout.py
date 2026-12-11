@@ -95,7 +95,7 @@ for f, d in acs.items():
     med = num(d["C27007_007E"]) + num(d["C27007_017E"])
     qu, qn, qc = rate[f] >= ucut, s >= cut, cni(c18[f]) >= cut2
     for key, flag in (("a", qu), ("b", qn and not qu), ("rev", qu and not qn), ("b_cni", qc and not qu),
-                      ("rev_cni", qu and not qc)):
+                      ("rev_cni", qu and not qc), ("either_cni", qu or qc)):
         if flag:
             tot[key]["n"] += 1; tot[key]["pop"] += pop; tot[key]["med"] += med
 
@@ -110,4 +110,7 @@ check("(b) CNI counties", tot["b_cni"]["n"], hc["b_nojob_only"]["counties"])
 check("(b) CNI people 20-64", tot["b_cni"]["pop"], hc["b_nojob_only"]["pop2064"])
 check("(b) CNI Medicaid 19-64", tot["b_cni"]["med"], hc["b_nojob_only"]["medicaid1964"])
 check("reverse CNI counties", tot["rev_cni"]["n"], hc["reverse_unemp_only"]["counties"])
+check("either test (CNI) counties", tot["either_cni"]["n"], hc["either"]["counties"])
+check("either test (CNI) people 20-64", tot["either_cni"]["pop"], hc["either"]["pop2064"])
+check("either test (CNI) Medicaid 19-64", tot["either_cni"]["med"], hc["either"]["medicaid1964"])
 print("ALL PASS" if not fails else f"{fails} FAILED")

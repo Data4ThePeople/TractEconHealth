@@ -39,6 +39,37 @@ How we built the no-job cut-off. The law's test is the lesser of two numbers. We
 
 **Why institutions are dropped.** Table B23001 (all adults ages 20 to 64) counts people in prisons and nursing homes as not working. With it, 211 counties would pass the no-job test but not the unemployment test; 101 of them drop out once people in institutions are removed, most of them counties with large prisons (for example, Forest County, PA falls from 65.9% to 36.1% without a job). People in institutions are not subject to the work rule, so they are left out.
 
+## The proposed rule: exempt if either test is met (Eric, Dec. 11, 2026)
+
+The unemployment rate catches counties with recent economic hardship. The share without a job catches counties with long-term hardship, where many adults have stopped looking for work. Under the proposed rule, a county qualifies if it meets either test.
+
+| Expansion states (40 and D.C.) | Counties | States | People ages 20-64 | Ages 19-64 with Medicaid or means-tested coverage |
+|---|---|---|---|---|
+| Today's rule: unemployment test | 121 | 24 | 5,414,103 | 1,773,640 |
+| Proposed rule: either test | **235** | **28** | **6,499,018 (±10,177)** | **2,125,037 (±10,814)** |
+| Added by the proposed rule | 114 | 19 | 1,084,915 | 351,397 |
+
+- The proposed rule covers 10.8% of the 2,173 counties in expansion states, 4.6% of their people ages 20 to 64 and 8.3% of those with Medicaid or means-tested coverage.
+- No county that qualifies today would lose its exemption, because the unemployment test stays.
+- Counting Georgia and Wisconsin as well: 250 counties in 30 states, 6,583,968 people ages 20 to 64 and 2,137,645 with Medicaid or means-tested coverage.
+
+By state, proposed rule (top 10 by counties):
+
+| State | Counties qualifying today | Added | Total, either test | People 20-64 | With Medicaid 19-64 |
+|---|---|---|---|---|---|
+| KY | 10 | 23 | 33 | 313,018 | 127,596 |
+| MI | 28 | 0 | 28 | 491,680 | 139,151 |
+| CA | 21 | 1 | 22 | 3,089,740 | 966,759 |
+| WV | 5 | 13 | 18 | 143,168 | 48,644 |
+| LA | 5 | 11 | 16 | 155,138 | 54,440 |
+| VA | 2 | 13 | 15 | 149,743 | 36,521 |
+| AR | 2 | 12 | 14 | 91,642 | 27,668 |
+| AK | 13 | 0 | 13 | 41,646 | 15,525 |
+| SD | 0 | 8 | 8 | 19,996 | 4,562 |
+| MO | 1 | 7 | 8 | 59,110 | 11,521 |
+
+Full counts are in `state_table.csv` (`cni_either` columns).
+
 ## Headline counts, expansion states (41 jurisdictions)
 
 | Group | Counties | States | People ages 20-64 | Ages 19-64 with Medicaid or means-tested coverage |

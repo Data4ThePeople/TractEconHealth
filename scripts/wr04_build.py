@@ -202,7 +202,8 @@ def summarize(df, test_col, unemp_col):
     b = df[df[test_col] & ~df[unemp_col]]
     r = df[df[unemp_col] & ~df[test_col]]
     both = df[df[unemp_col] & df[test_col]]
-    for k, d in (("a_unemp", a), ("b_nojob_only", b), ("reverse_unemp_only", r), ("both", both)):
+    either = df[df[unemp_col] | df[test_col]]  # Eric's rule (Dec. 11, 2026): exempt if either test is met
+    for k, d in (("a_unemp", a), ("b_nojob_only", b), ("reverse_unemp_only", r), ("both", both), ("either", either)):
         g[k] = dict(counties=int(len(d)), pop2064=float(d.pop2064.sum()),
                     pop2064_moe=float(np.sqrt((d.pop2064_moe ** 2).sum())),
                     medicaid1964=float(d.medicaid1964.sum()),
@@ -294,7 +295,10 @@ for st, d in X.groupby("st"):
                      cni_nojob_only=int((d.q_nojob_cni & ~d.q_unemp_primary).sum()),
                      cni_unemp_only=int((d.q_unemp_primary & ~d.q_nojob_cni).sum()),
                      cni_nojob_only_pop2064=round(d[d.q_nojob_cni & ~d.q_unemp_primary].pop2064.sum()),
-                     cni_nojob_only_medicaid1964=round(d[d.q_nojob_cni & ~d.q_unemp_primary].medicaid1964.sum())))
+                     cni_nojob_only_medicaid1964=round(d[d.q_nojob_cni & ~d.q_unemp_primary].medicaid1964.sum()),
+                     cni_either=int((d.q_nojob_cni | d.q_unemp_primary).sum()),
+                     cni_either_pop2064=round(d[d.q_nojob_cni | d.q_unemp_primary].pop2064.sum()),
+                     cni_either_medicaid1964=round(d[d.q_nojob_cni | d.q_unemp_primary].medicaid1964.sum())))
 pd.DataFrame(rows).sort_values(["cni_nojob_only", "nojob_only"], ascending=False).to_csv(OUT / "state_table.csv", index=False)
 
 print(json.dumps({k: res[k] for k in ("national_unemp", "national_nojob_share", "n_counties_50dc", "n_pr_dropped",
