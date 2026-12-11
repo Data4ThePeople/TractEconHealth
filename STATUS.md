@@ -5,7 +5,7 @@ Process: ~/.claude/d4tp-process/PROCESS.md
 
 ## Current
 
-Post: spotlight-owsley-county (R004, Owsley County, Kentucky). Step 1 reopened 2026-12-10 as the last rural spotlight: rebuild charts in the site design (CHARTS.md), run the why check and tie-outs. Butte (spotlight-butte) set aside 2026-12-10 (Eric: something feels missing); its draft, charts and tie-outs are kept. Puerto Rico set aside (analysis/spotlight/pr).
+Post: spotlight-owsley-county (R004, Owsley County, Kentucky). Step 1 reopened 2026-12-10 as the last rural spotlight; Step 1 done 2026-12-11 (charts in the site design, why-check edits 57-70 and 76, tie-outs 67/67 and 20/20, independent tie-out all match, edits 72-75, hand checks of KHBE, NEJM and ERS AIB-485). Next: 2a (Eric's draft, from POST_v2.md). Butte (spotlight-butte) set aside 2026-12-10 (Eric: something feels missing); its draft, charts and tie-outs are kept. Puerto Rico set aside (analysis/spotlight/pr).
 Martinsville: 2g skipped 2026-12-10 (Eric: one email for all 5 rural posts on 2026-12-11). Martinsville Step 3 since 2026-12-10 (SOCIAL.md drafted, awaiting Eric). Then Step 4 (outreach).
 Post: spotlight-martinsville-henry (T05, Martinsville and Henry County, Virginia; 8 tracts, cluster 768). Step 1 done again 2026-12-10 (clothing prices chart added; tie-outs 223/223 and independent 17/17). Step 2a done 2026-12-10. Step 2b done 2026-12-10. Step 2c done 2026-12-10. Step 2d done 2026-12-10 (hero switched in 2f to Uptown Martinsville photo, Wikimedia Commons, CC BY-SA 3.0, credited in How we built this). Step 2e done 2026-12-10. Step 2f done 2026-12-10: draft axr0TxEAACsAbe6H in the Migration Release. 2g skipped (combined email for all 5 rural posts, 2026-12-11). Warsh Dec. 9 quote matches the transcript verbatim (still PRELIMINARY on 2026-12-10); recheck once the final posts. Publish date 2026-12-10 2:00 pm ET (Eric). Claude's tie-out 216/216; all independent tie-outs pass.
 Previous: spotlight-pine-ridge complete 2026-12-09.
@@ -267,3 +267,4 @@ None.
 - 2026-12-11 spotlight-owsley-county: Eric pasted the KHBE exemption and hardship sections; the post's exemption sentence matches. Open: ERS AIB-485 and NEJM Sommers hand checks.
 - 2026-12-11 spotlight-owsley-county: hand checks done. NEJM Sommers sentence is word for word the Flint sentence verified from Eric's PDF on Dec. 6. ERS AIB-485 (Eric's PDF): price and income figures confirmed; two-thirds vote is stated in the source for the 1934 cotton act, not directly for 1938 tobacco, so edit 76 proposed.
 - 2026-12-11 spotlight-owsley-county: Eric accepted edit 76 (applied). All Step 1 checks done; ready to close Step 1.
+- 2026-12-11 spotlight-owsley-county: step 1 done (Eric confirmed).
