@@ -66,3 +66,7 @@ U.S. Fair or poor health (%) PLACES 2024 (table),19.0,19.158,True
 U.S. Diabetes (%) PLACES 2024 (table),12.0,12.076,True
 U.S. High blood pressure (%) PLACES 2024 (table),33.0,32.941,True
 U.S. Frequent mental distress (%) PLACES 2024 (table),17.0,17.016,True
+Counties in the 50 states and D.C. with a median,3143.0,3143.0,True
+"Owsley rank, lowest median household income (1 = lowest)",1.0,1.0,True
+Next lowest county median ($),28380.0,28380.0,True
+Owsley median margin of error ($),9297.0,9297.0,True

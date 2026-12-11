@@ -90,5 +90,16 @@ chk("Median as % of U.S. B19013 (%)", 27, 100 * cm / km.loc["Median household in
 for lab, e in (("Fair or poor health (%)", 19), ("Diabetes (%)", 12), ("High blood pressure (%)", 33), ("Frequent mental distress (%)", 17)):
     chk(f"U.S. {lab} PLACES 2024 (table)", e, km.loc[lab, "us_value"], 0.5)
 
+# Owsley's rank among counties, 2020-2024 (added 2026-12-11): fresh API pull of every county, Puerto Rico excluded
+j = requests.get("https://api.census.gov/data/2024/acs/acs5", params={"get": "B19013_001E,B19013_001M", "for": "county:*", "key": K}, timeout=120).json()
+cty = pd.DataFrame(j[1:], columns=j[0]); cty = cty[cty.state != "72"]
+for c in ("B19013_001E", "B19013_001M"): cty[c] = pd.to_numeric(cty[c])
+cty = cty[cty.B19013_001E > 0]
+ow = cty[(cty.state == "21") & (cty.county == "189")].iloc[0]
+chk("Counties in the 50 states and D.C. with a median", 3143, len(cty), 0)
+chk("Owsley rank, lowest median household income (1 = lowest)", 1, int((cty.B19013_001E < ow.B19013_001E).sum()) + 1, 0)
+chk("Next lowest county median ($)", 28380, cty.B19013_001E.nsmallest(2).iloc[1], 0)
+chk("Owsley median margin of error ($)", 9297, ow.B19013_001M, 0)
+
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")
