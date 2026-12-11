@@ -9,9 +9,9 @@ section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-owsley-county-hero-1680x1080.png
 hero_alt: "Black-and-white photo from August 1940 of a small wooden cabin with a shingled roof and a brick chimney, at the foot of a steep wooded hill in Breathitt County, Kentucky, next to Owsley County. A field of tall, broad-leafed tobacco plants fills the middle of the frame, with a wooden shed behind it on the right and grass in the foreground."
-meta_title:
-description:
-keywords:
+meta_title: "Owsley County, KY: Lowest Income, Tobacco and Medicaid"
+description: "Owsley County, Kentucky, has the lowest estimated income of any U.S. county. How a tobacco quota, its 2004 buyout and Medicaid shaped its money."
+keywords: poorest county in America, lowest median household income county, Owsley County Kentucky, Booneville Kentucky, Kentucky burley tobacco quota, tobacco buyout 2004, Kentucky Medicaid work requirements 2027, Medicaid high unemployment exemption
 drop_cap: false
 heading_spacer: 20px
 ---
