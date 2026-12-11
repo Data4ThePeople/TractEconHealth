@@ -153,5 +153,21 @@ for nm, geo, w, e in (("Owsley", "county:189", "state:21", 52), ("Kentucky", "st
     chk(f"{nm} 20-64 not in labor force (%)", e, 100 * nilf / pop, 0.5)
     if nm == "Owsley": chk("Owsley 20-64 not in labor force (count, 'about 1,200')", 1200, nilf, 50)
 
+# Life expectancy, County Health Rankings 2026 supplement v147, 2021-2023 (added 2026-12-11, edits 100-101)
+cr = pd.read_csv(ROOT / "data/raw/chr/analytic_supplement_20260325.csv", dtype={"fipscode": str}, low_memory=False).set_index("fipscode")
+for c in ("v147_rawvalue", "v147_cilow", "v147_cihigh"): cr[c] = pd.to_numeric(cr[c], errors="coerce")
+ole, usle = cr.loc["21189", "v147_rawvalue"], cr.loc["00000", "v147_rawvalue"]
+kyc = cr[(cr.state == "KY") & ~cr.index.str.endswith("000")].dropna(subset=["v147_rawvalue"])
+chk("Owsley life expectancy 2021-2023 (years)", 64.9, ole, 0.05)
+chk("U.S. life expectancy, same source (years)", 77.6, usle, 0.05)
+chk("Years below U.S. ('about 13')", 13, usle - ole, 0.5)
+chk("Owsley rank among Kentucky counties, lowest first", 1, (kyc.v147_rawvalue < ole).sum() + 1, 0)
+chk("Kentucky counties with a value", 120, len(kyc), 0)
+chk("Owsley range low ('about 62')", 62, cr.loc["21189", "v147_cilow"], 0.5)
+chk("Owsley range high ('about 68')", 68, cr.loc["21189", "v147_cihigh"], 0.5)
+km = pd.read_csv(ROOT / "analysis/spotlight/key_measures.csv")
+kle = km[(km.cand_id == "R004") & (km.measure == "Life expectancy (years)")].iloc[0]
+chk("Key table life expectancy matches", 64.9, kle.value, 0.05); chk("Key table U.S. life expectancy", 77.6, kle.us_value, 0.05)
+
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")

@@ -273,3 +273,4 @@ None.
 - 2026-12-11 spotlight-owsley-county: Eric asked for setup at the top of 'A crop the government set'. New NHGIS pull (99ej, 99ek): 94% on farms in 1930, 92% in 1940; 25% of farms grew tobacco in 1929. Paragraph added; tie-out 79/79; independent check running.
 - 2026-12-11 spotlight-owsley-county: edits 90-91 applied (quota-ends section moved before the tobacco chart; new section on tobacco money: 1997 sales per farm, BEA realized net farm income). Tie-out 85/85; independent check running.
 - 2026-12-11 spotlight-owsley-county: step 2a done (Eric). Step 2b opened; Eric edits POST.md.
+- 2026-12-11 spotlight-owsley-county: 2b look-over edits 99-107 accepted (108 declined). Key table life expectancy switched to County Health Rankings 64.9 (2021-2023), as for McDowell. New numbers: independent check running.

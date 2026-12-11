@@ -124,7 +124,7 @@ M002,health,Fair or poor health (%),29.119929718875508,20.150037636153836,CDC PL
 M002,health,Diabetes (%),12.744779116465862,11.991128575541463,CDC PLACES 2025
 M002,health,High blood pressure (%),34.667971887550195,34.06116369450669,CDC PLACES 2025
 M002,health,Frequent mental distress (%),22.705572289156628,16.80317337706538,CDC PLACES 2025
-R004,health,Life expectancy (years),72.4,78.7,USALEEP 2010-2015 tract estimates
+R004,health,Life expectancy (years),64.92866492306634,77.55068689793733,"County Health Rankings 2021-2023, Owsley County (tract estimate 72.4, 2010-2015, conflicts with the county figure)"
 R004,health,Fair or poor health (%),33.43310293754629,19.15848733253408,CDC PLACES 2024 (Kentucky; U.S. from PLACES 2024)
 R004,health,Diabetes (%),18.24253270797334,12.076404539479084,CDC PLACES 2024 (Kentucky; U.S. from PLACES 2024)
 R004,health,High blood pressure (%),46.71624290298692,32.94112338267113,CDC PLACES 2024 (Kentucky; U.S. from PLACES 2024)

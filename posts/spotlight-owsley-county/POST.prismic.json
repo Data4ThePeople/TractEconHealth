@@ -124,17 +124,17 @@
       "items": [],
       "primary": {
         "image": {
-          "alt": "Table comparing Owsley County with the United States. Economy: median household income $22,200 vs. $80,700; people in poverty 36% vs. 12%; unemployment 13% vs. 5%; households on SNAP 38% vs. 12%; homes vacant 24% vs. 10%. Health: life expectancy 72.4 vs. 78.7 years; adults in fair or poor health 33% vs. 19%; diabetes 18% vs. 12%; high blood pressure 47% vs. 33%; frequent mental distress 20% vs. 17%.",
+          "alt": "Table comparing Owsley County with the United States. Economy: median household income $22,200 vs. $80,700; people in poverty 36% vs. 12%; unemployment 13% vs. 5%; households on SNAP 38% vs. 12%; homes vacant 24% vs. 10%. Health: life expectancy 64.9 vs. 77.6 years; adults in fair or poor health 33% vs. 19%; diabetes 18% vs. 12%; high blood pressure 47% vs. 33%; frequent mental distress 20% vs. 17%.",
           "copyright": null
         },
         "source_text": [
           {
             "type": "paragraph",
-            "text": "Census Bureau, CDC PLACES 2024 and USALEEP. Health figures are model estimates for adults, and both columns come from the 2024 PLACES release. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.",
+            "text": "Census Bureau, CDC PLACES 2024 and County Health Rankings & Roadmaps. Life expectancy is for 2021-2023, from death records. The other health figures are model estimates for adults, and both columns come from the 2024 PLACES release. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.",
             "spans": [
               {
                 "start": 0,
-                "end": 331,
+                "end": 421,
                 "type": "em"
               }
             ],
@@ -163,25 +163,25 @@
         "drop_cap_text": [
           {
             "type": "paragraph",
-            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, 27% of the U.S. figure, making it the lowest estimated income of any county in the 50 states. Life expectancy is 72.4 years, 6.3 years shorter than for the country as a whole. In 2000, Owsley's median household income was the third lowest of 3,141 U.S. counties (Census 2000, via the Census API). In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way (Census Bureau, American Community Survey 2020-2024).",
+            "text": "Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, just 27% of the U.S. figure. Owsley has the lowest estimated income of any county in the 50 states. In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way (Census Bureau, American Community Survey 2020-2024). Life expectancy in 2021-2023 was 64.9 years, the lowest of Kentucky's 120 counties and about 13 years below the U.S. figure. This estimate is uncertain too: the likely range is about 62 to 68 years (County Health Rankings & Roadmaps).",
             "spans": [
               {
-                "start": 483,
-                "end": 514,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://api.census.gov/data/2000/dec/sf3?get=NAME,P053001&for=county:*",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 758,
-                "end": 808,
+                "start": 561,
+                "end": 611,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 813,
+                "end": 846,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.countyhealthrankings.org/",
                   "target": "_blank"
                 }
               }
@@ -201,19 +201,8 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Owsley never had a big plant or a company town to lose. In our view, it was forgotten from nearly the start. The county's agriculture council says it has no large manufacturing plants, and many people who live here drive 25 minutes or more to work (Owsley County Agriculture Development Council, 2025, p. 2). What shaped the money here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.",
-            "spans": [
-              {
-                "start": 249,
-                "end": 306,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf",
-                  "target": "_blank"
-                }
-              }
-            ],
+            "text": "Owsley never had a big plant or a company town to lose. In our view, it was forgotten from nearly the start. What shaped income here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.",
+            "spans": [],
             "direction": "ltr"
           },
           {
@@ -326,7 +315,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "For most of its history, Owsley was a farm county. In 1930, 94% of its 7,223 people lived on farms. In 1940, 92% of its 8,957 people did (Census Bureau, 1930 and 1940 censuses, via IPUMS NHGIS). Tobacco was not yet on most of those farms. In 1929, 336 of the county's 1,351 farms, 25%, grew tobacco, while 1,134 grew potatoes (Census of Agriculture, 1930, via IPUMS NHGIS). That changed in the decades after a federal tobacco quota began in 1938. By 1997, 85% of the county's farms grew tobacco (USDA NASS Quick Stats, Census of Agriculture). We could not find a count of tobacco farms for the years in between, so we cannot say exactly when the switch happened. The county's crop was burley, the type of tobacco that made up more than 90% of Kentucky's crop in the 1990s. It is used mostly in cigarettes, and farmers dry the leaves by hanging them in a barn (University of Kentucky Cooperative Extension, 1997; USDA ERS, Agricultural Outlook, January-February 2001).",
+            "text": "For most of its history, Owsley was a farm county. In 1930, 94% of its 7,223 people lived on farms. In 1940, 92% of its 8,957 people did (Census Bureau, 1930 and 1940 censuses, via IPUMS NHGIS). Tobacco was not yet on most of those farms. In 1929, 336 of the county's 1,351 farms, 25%, grew tobacco, while 1,134 grew potatoes (Census of Agriculture, 1930, via IPUMS NHGIS).",
             "spans": [
               {
                 "start": 138,
@@ -347,10 +336,17 @@
                   "url": "https://www.nhgis.org/",
                   "target": "_blank"
                 }
-              },
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "That changed in the decades after a federal tobacco quota began in 1938. By 1997, 85% of the county's farms grew tobacco (USDA NASS Quick Stats, Census of Agriculture). We could not find a count of tobacco farms for the years in between, so we cannot say exactly when the switch happened. The county's crop was burley, the type of tobacco that made up more than 90% of Kentucky's crop in the 1990s. It is used mostly in cigarettes, and farmers dry the leaves by hanging them in a barn (University of Kentucky Cooperative Extension, 1997; USDA ERS, Agricultural Outlook, January-February 2001).",
+            "spans": [
               {
-                "start": 496,
-                "end": 540,
+                "start": 122,
+                "end": 166,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -359,8 +355,8 @@
                 }
               },
               {
-                "start": 860,
-                "end": 910,
+                "start": 486,
+                "end": 536,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -369,8 +365,8 @@
                 }
               },
               {
-                "start": 912,
-                "end": 965,
+                "start": 538,
+                "end": 591,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -766,7 +762,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "Tobacco earned more per acre than anything else these farms could grow, but each farm could sell only as much as its quota allowed, so the total stayed small. In the 1997 farm census, Owsley's 222 tobacco farms harvested 888 acres, about 4 acres each. Together they sold $2.4 million of tobacco, about $10,900 per farm, before any costs (USDA NASS Quick Stats, Census of Agriculture). Farms could not simply grow more. Under the quota, each farm could sell only the amount assigned to it, and a grower who wanted more had to rent or buy quota from someone else in the county. Labor and barn space were limits too: in the early 1990s, University of Kentucky economists wrote that many burley growers did not have the labor, barn space or machines to handle more quota (Snell and Chambers, University of Kentucky Cooperative Extension). Across Kentucky, 90% of tobacco farms grew fewer than 10 acres (University of Kentucky Cooperative Extension, 1997).",
+            "text": "Tobacco earned more per acre than anything else these farms could grow, but each farm could sell only as much as its quota allowed, so the total stayed small. In the 1997 farm census, Owsley's 222 tobacco farms harvested 888 acres, about 4 acres each. Together they sold $2.4 million of tobacco, about $10,900 per farm, before any costs (USDA NASS Quick Stats, Census of Agriculture).",
             "spans": [
               {
                 "start": 338,
@@ -777,10 +773,17 @@
                   "url": "https://quickstats.nass.usda.gov/",
                   "target": "_blank"
                 }
-              },
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Farms could not simply grow more. Under the quota, each farm could sell only the amount assigned to it, and a grower who wanted more had to rent or buy quota from someone else in the county. Even if they could, labor and barn space were limits too: in the early 1990s, University of Kentucky economists wrote that many burley growers did not have the labor, barn space or machines to handle more quota (Snell and Chambers, University of Kentucky Cooperative Extension). Across Kentucky, 90% of tobacco farms grew fewer than 10 acres (University of Kentucky Cooperative Extension, 1997).",
+            "spans": [
               {
-                "start": 768,
-                "end": 832,
+                "start": 403,
+                "end": 467,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -789,8 +792,8 @@
                 }
               },
               {
-                "start": 899,
-                "end": 949,
+                "start": 534,
+                "end": 584,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -803,48 +806,11 @@
           },
           {
             "type": "paragraph",
-            "text": "After costs, little was left. Federal estimates take what Owsley's farms earned from selling crops and livestock, add government payments and other farm income, some of it estimated rather than paid in cash, and subtract what the farms spent to produce it. From 1978 to 1982, all the county's farms together cleared about $1.3 million a year on average. From 1988 to 1992, the average was about $217,000 a year, and in 1987, 1988 and 1989 the county's farms lost money. From 1995 to 1999, the average was about $673,000 a year, about $2,600 for each of the county's 260 farms in 1997. These are dollars of each year, not adjusted for inflation (U.S. Bureau of Economic Analysis, county farm income, table CAINC45).",
+            "text": "Even with tobacco's high earnings per acre, federal estimates suggest little was left after costs. These estimates take what Owsley's farms earned from selling crops and livestock, add government payments and other farm income (some of it estimated rather than paid in cash) and subtract what the farms spent to produce it. From 1978 to 1982, all the county's farms together cleared about $1.3 million a year on average. From 1988 to 1992, the average was only about $217,000 a year, and in 1987, 1988 and 1989 the county's farms lost money. From 1995 to 1999, the average was about $673,000 a year, about $2,600 for each of the county's 260 farms in 1997. These are dollars of each year, not adjusted for inflation (U.S. Bureau of Economic Analysis, county farm income, table CAINC45).",
             "spans": [
               {
-                "start": 645,
-                "end": 712,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
-                  "target": "_blank"
-                }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "Tobacco was on most farms, but farming was never most of the county's income. In 1969, all crop sales together came to 14% of the personal income of everyone in the county. By 1990 it was 6%, and by 2000 it was 3% (U.S. Bureau of Economic Analysis, county farm income and personal income). In 1997, tobacco sales were $2.4 million, about 3% of the county's personal income (USDA NASS Quick Stats; BEA).",
-            "spans": [
-              {
-                "start": 215,
-                "end": 287,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://apps.bea.gov/regional/downloadzip.htm",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 374,
-                "end": 395,
-                "type": "hyperlink",
-                "data": {
-                  "link_type": "Web",
-                  "url": "https://quickstats.nass.usda.gov/",
-                  "target": "_blank"
-                }
-              },
-              {
-                "start": 397,
-                "end": 400,
+                "start": 717,
+                "end": 784,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -905,11 +871,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "On the farms, the change started before the quota ended. Each year, the national burley quota was set mostly from how much leaf cigarette makers said they planned to buy, plus exports. In early 2000, a federal economist wrote, \"Quotas dropped substantially in 1999 as manufacturers lowered purchase intentions in response to declining cigarette consumption in the U.S. and lower export volume\" (USDA Economic Research Service, Agricultural Outlook, January-February 2000). The national basic quota for burley fell from 704.5 million pounds in 1997 to 247.4 million in 2000, 65% lower (USDA ERS, Tobacco Situation and Outlook Yearbook, December 2001, Table 12). Owsley's burley crop fell from 1.6 million pounds in 1999 to 0.9 million in 2000, and to 205,000 pounds in 2005, the first crop without a quota. Farms that grew tobacco fell from 163 in 2002 to 26 in 2007 and 15 in 2012 (USDA NASS Quick Stats). The county's agriculture council now says Owsley \"was one of the most tobacco dependent counties but now has no Tobacco on record being produced\" (Owsley County Agriculture Development Council, 2025). All farms fell from 260 in 1997 to 84 in 2022 (USDA NASS Quick Stats, Census of Agriculture). The chart below shows the crop each year and the number of farms that grew it.",
+            "text": "Changes to tobacco demand forced changes on the farms even before the quota ended. Each year, the national burley quota was set mostly from how much leaf cigarette makers said they planned to buy, plus exports. In early 2000, a federal economist wrote, \"Quotas dropped substantially in 1999 as manufacturers lowered purchase intentions in response to declining cigarette consumption in the U.S. and lower export volume\" (USDA Economic Research Service, Agricultural Outlook, January-February 2000). The national basic quota for burley fell from 704.5 million pounds in 1997 to 247.4 million in 2000, 65% lower (USDA ERS, Tobacco Situation and Outlook Yearbook, December 2001, Table 12). Owsley's burley crop fell from 1.6 million pounds in 1999 to 0.9 million in 2000, and to 205,000 pounds in 2005, the first crop without a quota. Farms that grew tobacco fell from 163 in 2002 to 26 in 2007 and 15 in 2012 (USDA NASS Quick Stats). The county's agriculture council now says Owsley \"was one of the most tobacco dependent counties but now has no Tobacco on record being produced\" (Owsley County Agriculture Development Council, 2025). All farms fell from 260 in 1997 to 84 in 2022 (USDA NASS Quick Stats, Census of Agriculture). The chart below shows the crop each year and the number of farms that grew it.",
             "spans": [
               {
-                "start": 395,
-                "end": 470,
+                "start": 421,
+                "end": 496,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -918,8 +884,8 @@
                 }
               },
               {
-                "start": 585,
-                "end": 658,
+                "start": 611,
+                "end": 684,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -928,8 +894,8 @@
                 }
               },
               {
-                "start": 882,
-                "end": 903,
+                "start": 908,
+                "end": 929,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -938,8 +904,8 @@
                 }
               },
               {
-                "start": 1053,
-                "end": 1104,
+                "start": 1079,
+                "end": 1130,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -948,8 +914,8 @@
                 }
               },
               {
-                "start": 1154,
-                "end": 1198,
+                "start": 1180,
+                "end": 1224,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1037,11 +1003,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In the late 1990s, the program was shrinking on its own. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. Under the 1938 formulas, quotas were cut to match, and they fell 50% from 1997 to 2002. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion. The money came mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
+            "text": "Imports were part of the reason quotas kept falling. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion, paid mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
             "spans": [
               {
-                "start": 517,
-                "end": 548,
+                "start": 425,
+                "end": 456,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1050,8 +1016,8 @@
                 }
               },
               {
-                "start": 733,
-                "end": 758,
+                "start": 641,
+                "end": 666,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1060,8 +1026,8 @@
                 }
               },
               {
-                "start": 898,
-                "end": 929,
+                "start": 796,
+                "end": 827,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1070,8 +1036,8 @@
                 }
               },
               {
-                "start": 931,
-                "end": 971,
+                "start": 829,
+                "end": 869,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1128,12 +1094,6 @@
               }
             ],
             "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "So where did the rest of the money come from? A growing part of it came from federal payments to people.",
-            "spans": [],
-            "direction": "ltr"
           }
         ]
       }
@@ -1158,7 +1118,7 @@
         "paragraph_text": [
           {
             "type": "heading2",
-            "text": "Payments to people grow",
+            "text": "Government support for Owsley's residents",
             "spans": [],
             "direction": "ltr"
           }
@@ -1185,7 +1145,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "In 1969, payments to people such as Social Security, Medicare, Medicaid and food aid made up 34% of all personal income in Owsley. In Kentucky as a whole they made up 10%, and in the U.S. 8%. By 1990, Owsley's share was 48%. By 2004, the year the tobacco quota ended, it was 50% (U.S. Bureau of Economic Analysis, county economic profiles). The share was high partly because other income was so low. In 1969, payments per person in Owsley were about 50% higher than in Kentucky, but income per person from work and other sources was 31% of the state's. The gap is not mainly Social Security. In 2022, Social Security paid $3,849 per Owsley resident, about the same as the $3,969 for Kentucky. Supplemental Security Income, which goes to low-income people who are disabled, blind or 65 and older, paid $1,379 per resident, compared with $262 statewide, and Medicaid paid $14,334 per resident, compared with $3,378 (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles). The chart below shows the share each year from 1969 to 2025.",
+            "text": "In 1969, payments to people such as Social Security, Medicare, Medicaid and food aid made up 34% of all personal income in Owsley. In Kentucky as a whole they made up 10%, and in the U.S. 8%. By 1990, Owsley's share was 48%. By 2004, the year the tobacco quota ended, it was 50% (U.S. Bureau of Economic Analysis, county economic profiles).",
             "spans": [
               {
                 "start": 280,
@@ -1196,10 +1156,27 @@
                   "url": "https://apps.bea.gov/regional/downloadzip.htm",
                   "target": "_blank"
                 }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "In Martinsville, Virginia, more households than average get Social Security. In Owsley, Social Security is not where the difference is. In 2022, Social Security paid $3,849 per Owsley resident, about the same as the $3,969 for Kentucky. The big differences are in programs for people with low incomes. Medicaid paid $14,334 per resident, compared with $3,378 statewide, and Supplemental Security Income, which goes to low-income people who are disabled, blind or 65 and older, paid $1,379 per resident, compared with $262 (U.S. Bureau of Economic Analysis, county transfer receipts and economic profiles).. The chart below shows the share each year from 1969 to 2025.",
+            "spans": [
+              {
+                "start": 3,
+                "end": 25,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-martinsville-henry",
+                  "target": "_blank"
+                }
               },
               {
-                "start": 914,
-                "end": 994,
+                "start": 523,
+                "end": 603,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1287,11 +1264,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "These payments are not only cash. Much of the money is health care: Medicare and Medicaid pay doctors, clinics, hospitals and nursing homes for care that residents get. The chart also shows that Owsley's share was already 50% before the quota ended. It jumped in 2014, the year Kentucky expanded Medicaid, from 54% to 59%, and again in 2020, from 59% to 65%. In 2020, payments to Owsley residents rose $21.2 million. Medicaid rose $8.2 million. Pandemic aid added most of the rest: stimulus checks and other new payments ($3.2 million), unemployment benefits ($3.0 million) and food aid ($2.1 million) (U.S. Bureau of Economic Analysis). At the start of the pandemic, Congress gave states extra federal money if they kept people enrolled in Medicaid through the end of the public health emergency (KFF).",
+            "text": "Much of the support is health care: Medicare and Medicaid pay doctors, clinics, hospitals and nursing homes for care that residents get. The chart also shows that Owsley's share was already 50% before the quota ended. It jumped in 2014, the year Kentucky expanded Medicaid, from 54% to 59%, and again in 2020, from 59% to 65%. In 2020, payments to Owsley residents rose $21.2 million. Medicaid rose $8.2 million. Pandemic aid added most of the rest: stimulus checks and other new payments ($3.2 million), unemployment benefits ($3.0 million) and food aid ($2.1 million) (U.S. Bureau of Economic Analysis). At the start of the pandemic, Congress gave states extra federal money if they kept people enrolled in Medicaid through the end of the public health emergency (KFF).",
             "spans": [
               {
-                "start": 603,
-                "end": 635,
+                "start": 571,
+                "end": 603,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1300,8 +1277,8 @@
                 }
               },
               {
-                "start": 798,
-                "end": 801,
+                "start": 766,
+                "end": 769,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1543,11 +1520,11 @@
         "source_text": [
           {
             "type": "paragraph",
-            "text": "Survey estimates for a small county. The margin of error is about 8 points for Medicaid and for having a job at ages 20 to 64, and 11 points at ages 25 to 54. Ages 20 to 64 is the closest Census age group to the 2027 work rule, which covers ages 19 to 64.",
+            "text": "Survey estimates for a small county. The margin of error is about 8 points for Medicaid and for having a job at ages 20 to 64, and 11 points at ages 25 to 54. Ages 20 to 64 is the closest age range in the Census table to the 2027 work rule, which covers ages 19 to 64.",
             "spans": [
               {
                 "start": 0,
-                "end": 255,
+                "end": 268,
                 "type": "em"
               }
             ],
@@ -1742,11 +1719,11 @@
           },
           {
             "type": "paragraph",
-            "text": "In Owsley, 57% of adults ages 25 to 54 had a job in 2020-2024, compared with 76% in Kentucky (Census Bureau, American Community Survey 2020-2024). Kentucky's exemptions include people who receive disability benefits from Social Security or SSI, people who are medically frail, and parents or caregivers of a child 13 or younger or of a person with a disability. The state also lists a short-term exception for people who live in an area with very high unemployment (Kentucky Health Benefit Exchange). We do not know how many adults here without a job would qualify for an exemption.",
+            "text": "In Owsley, 43% of adults ages 20 to 64, the closest age range in the Census table to the rule, had a job in 2020-2024, compared with 71% in Kentucky. About half of adults ages 19 to 64, 49%, had no job and were on public coverage such as Medicaid, compared with 17% in Kentucky. Some are outside the rule, such as people on Medicare, and many others may qualify for an exemption (Census Bureau, American Community Survey 2020-2024). Kentucky's exemptions include people who receive disability benefits from Social Security or SSI, people who are medically frail, and parents or caregivers of a child 13 or younger or of a person with a disability. The state also lists a short-term exception for people who live in an area with very high unemployment (Kentucky Health Benefit Exchange). Owsley would likely not qualify. Under the test in the 2025 law, a county needs an unemployment rate of at least 8%, or at least 1.5 times the national rate. From February 2025 to January 2026, the period KFF used in its analysis of the exception, Owsley's rate averaged about 5.6%, while 1.5 times the national rate was about 6.5% (KFF, May 18, 2026; U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics). But as we found in Martinsville, Virginia, the unemployment rate can make a weak job market look normal. It counts only people who are working or looking for work. People who have stopped looking, or never started, are not counted at all. In Owsley, an unemployment rate between 5% and 6% sits alongside a share of adults ages 20 to 64 with a job of only 43%. About half of the county's adults in that age range, 52%, or about 1,200 people, were not in the labor force at all: they did not have a job and were not looking for one. In Kentucky, 26% were not in the labor force (Census Bureau, American Community Survey 2020-2024). We do not know how many adults here without a job would qualify for an exemption.",
             "spans": [
               {
-                "start": 94,
-                "end": 144,
+                "start": 380,
+                "end": 430,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1755,49 +1732,56 @@
                 }
               },
               {
-                "start": 466,
-                "end": 498,
+                "start": 752,
+                "end": 784,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
                   "url": "https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx",
                   "target": "_blank"
                 }
-              }
-            ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "Arkansas tried a similar rule. In 2018, it required some adults on Medicaid to report their work hours, and 18,164 people lost coverage that year (KFF, 2019). A Harvard study found that more than 95% of the people the rule targeted appeared to meet it or qualify for an exemption, and found no significant change in employment. The authors wrote that lack of awareness and confusion about reporting were common and may explain why thousands lost coverage anyway (Sommers et al., New England Journal of Medicine, 2019).",
-            "spans": [
+              },
               {
-                "start": 147,
-                "end": 156,
+                "start": 1120,
+                "end": 1137,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas",
+                  "url": "https://www.kff.org/medicaid/a-look-at-the-high-unemployment-hardship-exception-to-medicaid-work-requirements-based-on-unemployment-data-from-february-2025-to-january-2026/",
                   "target": "_blank"
                 }
               },
               {
-                "start": 463,
-                "end": 516,
+                "start": 1139,
+                "end": 1206,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
-                  "url": "https://www.nejm.org/doi/full/10.1056/NEJMsr1901772",
+                  "url": "https://www.bls.gov/lau/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1228,
+                "end": 1250,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-martinsville-henry",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 1786,
+                "end": 1836,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.census.gov/programs-surveys/acs",
                   "target": "_blank"
                 }
               }
             ],
-            "direction": "ltr"
-          },
-          {
-            "type": "paragraph",
-            "text": "For most of a century, a federal rule set what Owsley's farms could grow. Today, the largest single source of money for residents' care is Medicaid, and its rules change on Jan. 1, 2027.",
-            "spans": [],
             "direction": "ltr"
           }
         ]
@@ -1914,7 +1898,7 @@
           },
           {
             "type": "list-item",
-            "text": "The table at the top. Rates are computed from counts summed across the two tracts. Because the two tracts make up the whole county, median household income is the Census Bureau's published figure for the county. Health measures are CDC PLACES 2024 model estimates for adults, weighted by population, and the U.S. values come from the same 2024 release. The 2025 release left Kentucky out, so these are not directly comparable with other posts in the series. Life expectancy is from the U.S. Small-Area Life Expectancy Estimates Project, 2010-2015.",
+            "text": "The table at the top. Rates are computed from counts summed across the two tracts. Because the two tracts make up the whole county, median household income is the Census Bureau's published figure for the county. Health measures are CDC PLACES 2024 model estimates for adults, weighted by population, and the U.S. values come from the same 2024 release. The 2025 release left Kentucky out, so these are not directly comparable with other posts in the series. Life expectancy is the county figure from County Health Rankings & Roadmaps, 2021-2023, calculated from death records, with the U.S. value from the same source. The tract model estimate used elsewhere in the series (USALEEP, 2010-2015) gives 72.4 years for Owsley's two tracts, far above the county figure, so we use the county figure, as in our McDowell County post.",
             "spans": [
               {
                 "start": 0,
@@ -1932,8 +1916,18 @@
                 }
               },
               {
-                "start": 486,
-                "end": 535,
+                "start": 500,
+                "end": 533,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.countyhealthrankings.org/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 674,
+                "end": 681,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",

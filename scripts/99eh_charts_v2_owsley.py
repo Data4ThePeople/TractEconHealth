@@ -55,14 +55,14 @@ for side, head in (("economic", "Economy"), ("health", "Health")):
         mx = max(r.value, r.us_value)
         for j, (v, c) in enumerate(((r.value, d4.ACCENT), (r.us_value, d4.CONTEXT))):
             fig.add_artist(plt.Rectangle((x0, yc - 0.028 - j * 0.011), 0.52 * v / mx, 0.007, color=c, lw=0, transform=fig.transFigure))
-        dt = "2010-2015" if r.measure.startswith("Life") else ("2022" if side == "health" else "2020-2024")
+        dt = "2021-2023" if r.measure.startswith("Life") else ("2022" if side == "health" else "2020-2024")
         rows += [(dt, r.value, f"Owsley County: {r.measure}"), (dt, r.us_value, f"United States: {r.measure}")]
         y -= 0.082
     y -= 0.05
 kv = K.set_index("measure"); v = kv.value; u = kv.us_value
 out(fig, "00-key-measures", rows, title="Owsley County by the numbers",
     caption="Owsley County compared with the United States. Blue bars are Owsley; gray bars are the U.S.",
-    source="Census Bureau, American Community Survey 2020-2024; CDC PLACES 2024; USALEEP 2010-2015", data_through="2024",
+    source="Census Bureau, American Community Survey 2020-2024; CDC PLACES 2024; County Health Rankings & Roadmaps 2021-2023", data_through="2024",
     alt=(f"Table comparing Owsley County with the United States. Economy: median household income ${round(v['Median household income'], -2):,.0f} vs. "
          f"${round(u['Median household income'], -2):,.0f}; people in poverty {v['Poverty rate (%)']:.0f}% vs. {u['Poverty rate (%)']:.0f}%; "
          f"unemployment {v['Unemployment rate (%)']:.0f}% vs. {u['Unemployment rate (%)']:.0f}%; households on SNAP {v['Households on SNAP (%)']:.0f}% vs. {u['Households on SNAP (%)']:.0f}%; "

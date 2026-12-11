@@ -15,6 +15,8 @@ Health:
                             Rankings 2021-2023 for Oglala Lakota County, with the U.S. value from the same source.
                             McDowell (R007) also uses the county figure: its tract estimate (76.7, 2010-2015) is far
                             above County Health Rankings (65.5) and IHME 2014 (men 67.0, women 73.8).
+                            Owsley (R004) also uses the county figure (Eric, Dec. 11, 2026): tract estimate 72.4 (2010-2015)
+                            vs. County Health Rankings 64.9 (2021-2023).
   Fair or poor health, diabetes, high blood pressure, frequent mental distress
                             CDC PLACES 2025 tract crude prevalence (adults), weighted by adult population;
                             Kentucky uses PLACES 2024 weighted by total population (2025 left Kentucky out).
@@ -97,13 +99,14 @@ chr_ = pd.read_csv(RAW / "chr" / "analytic_supplement_20260325.csv", dtype={"fip
 chr_le = pd.to_numeric(chr_["v147_rawvalue"], errors="coerce")
 # Picks whose table row uses the county figure instead of the tract estimate
 COUNTY_LE = {"R046": ("46102", "Oglala Lakota County (no tract estimate)"),
-             "R007": ("54047", "McDowell County (tract estimate 76.7 conflicts with county figures)")}
+             "R007": ("54047", "McDowell County (tract estimate 76.7 conflicts with county figures)"),
+             "R004": ("21189", "Owsley County (tract estimate 72.4, 2010-2015, conflicts with the county figure)")}
 for cid, r in sets.iterrows():
     tr = r.tracts.split(";")
     if cid in le.index and cid not in COUNTY_LE:
         rows.append(dict(cand_id=cid, side="health", measure="Life expectancy (years)", value=le[cid], us_value=78.7,
                          source="USALEEP 2010-2015 tract estimates"))
-    else:  # county figure (Pine Ridge: no tract estimate; McDowell: Eric's call, Nov. 19, 2026)
+    else:  # county figure (Pine Ridge: no tract estimate; McDowell: Eric's call, Nov. 19, 2026; Owsley: Dec. 11, 2026)
         f, why = COUNTY_LE[cid]
         rows.append(dict(cand_id=cid, side="health", measure="Life expectancy (years)", value=chr_le[f],
                          us_value=chr_le["00000"], source=f"County Health Rankings 2021-2023, {why}"))

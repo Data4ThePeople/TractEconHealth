@@ -97,3 +97,12 @@ Months available in the window (Oct 2025 not published),11.0,11.0,True
 Owsley 20-64 not in labor force (%),52.0,51.855,True
 "Owsley 20-64 not in labor force (count, 'about 1,200')",1200.0,1202.0,True
 Kentucky 20-64 not in labor force (%),26.0,25.976,True
+Owsley life expectancy 2021-2023 (years),64.9,64.929,True
+"U.S. life expectancy, same source (years)",77.6,77.551,True
+Years below U.S. ('about 13'),13.0,12.622,True
+"Owsley rank among Kentucky counties, lowest first",1.0,1.0,True
+Kentucky counties with a value,120.0,120.0,True
+Owsley range low ('about 62'),62.0,61.995,True
+Owsley range high ('about 68'),68.0,67.862,True
+Key table life expectancy matches,64.9,64.929,True
+Key table U.S. life expectancy,77.6,77.551,True
