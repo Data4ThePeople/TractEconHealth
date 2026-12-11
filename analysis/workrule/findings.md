@@ -41,6 +41,8 @@ How we built the no-job cut-off. The law's test is the lesser of two numbers. We
 
 ## The proposed rule: exempt if either test is met (Eric, Dec. 11, 2026)
 
+This is the spine of the post (Eric, Dec. 11, 2026).
+
 The unemployment rate catches counties with recent economic hardship. The share without a job catches counties with long-term hardship, where many adults have stopped looking for work. Under the proposed rule, a county qualifies if it meets either test.
 
 | Expansion states (40 and D.C.) | Counties | States | People ages 20-64 | Ages 19-64 with Medicaid or means-tested coverage |

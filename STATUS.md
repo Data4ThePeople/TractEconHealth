@@ -288,3 +288,4 @@ None.
 - 2026-12-11 Next week's post (Eric, likely Tuesday): research started on counties that miss the Medicaid work-rule high-unemployment exception but would qualify on the share of adults 20-64 without a job (scripts/wr*, analysis/workrule/). Step 1 exploration only.
 - 2026-12-11 spotlight-owsley-county: 4a done (Claude picked 10 of 15 at Eric's request); 4b drafts saved in Gmail (not sent).
 - 2026-12-11 spotlight-owsley-county: step 4b done (Eric). Post complete. Rural spotlight series finished.
+- 2026-12-11 Work rule post (next week, likely Tue.): Eric set the spine: exempt a county if it meets either test (unemployment for recent hardship, share without a job for long-term hardship). 235 counties vs. 121 today in expansion states; 2.13M vs. 1.77M with Medicaid or similar. Step 1 open: independent check of the either-test counts running; then charts, why check, close.
