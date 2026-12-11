@@ -157,39 +157,24 @@ A federal law passed in 2025 requires states to tie Medicaid expansion coverage 
 
 In Owsley, 43% of adults ages 20 to 64, the closest age range in the Census table to the rule, had a job in 2020-2024, compared with 71% in Kentucky. About half of adults ages 19 to 64, 49%, had no job and were on public coverage such as Medicaid, compared with 17% in Kentucky. Some are outside the rule, such as people on Medicare, and many others may qualify for an exemption ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). Kentucky's exemptions include people who receive disability benefits from Social Security or SSI, people who are medically frail, and parents or caregivers of a child 13 or younger or of a person with a disability. The state also lists a short-term exception for people who live in an area with very high unemployment ([Kentucky Health Benefit Exchange](https://khbe.ky.gov/Enrollment/Pages/MedicaidChanges.aspx)). Owsley would likely not qualify. Under the test in the 2025 law, a county needs an unemployment rate of at least 8%, or at least 1.5 times the national rate. From February 2025 to January 2026, the period KFF used in its analysis of the exception, Owsley's rate averaged about 5.6%, while 1.5 times the national rate was about 6.5% ([KFF, May 18, 2026](https://www.kff.org/medicaid/a-look-at-the-high-unemployment-hardship-exception-to-medicaid-work-requirements-based-on-unemployment-data-from-february-2025-to-january-2026/); [U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics](https://www.bls.gov/lau/)). But as we found in [Martinsville, Virginia](https://www.data4thepeople.com/p/spotlight-martinsville-henry), the unemployment rate can make a weak job market look normal. It counts only people who are working or looking for work. People who have stopped looking, or never started, are not counted at all. In Owsley, an unemployment rate between 5% and 6% sits alongside a share of adults ages 20 to 64 with a job of only 43%. About half of the county's adults in that age range, 52%, or about 1,200 people, were not in the labor force at all: they did not have a job and were not looking for one. In Kentucky, 26% were not in the labor force ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). We do not know how many adults here without a job would qualify for an exemption.
 
-## [Eric's section]
+## Lessons from Owsley
 
 ::: spacer 5px
 
 This story of Owsley completes our Stories of a Forgotten American Community series.
 
-I initially was not going to research Owsley, thinking at just 4,000 residents, it was too small. But my gut told me to dig.
+At first, I was not going to research Owsley. With about 4,000 residents, I thought it was too small. But my gut told me to dig.
 
-Boy am I glad I trusted my gut. Note to self - no community is too small to have its story told. In fact, as we look forward and try to understand how to start the healing process across America, Owsley may be one of the most important stories we have covered.
+I'm glad I trusted it. No community is too small to have its story told. As we look for ways to start healing across America, Owsley may be one of the most important stories we have covered.
 
-Why? Because Owsley teaches us that we need to understand nuance when it comes to policy if we want that policy to help improve the lives of the most vulnerable Americans.
+Why? Owsley shows that if we want policy to improve the lives of the most vulnerable Americans, it has to fit the details of the places it reaches. Here are four lessons I learned, each with a question for reflection.
 
-Here are the lessons I learned that are applicable to how we think about policy today.
+- **The quota brought money, but each farm got only a small share.** Each farm could sell only its quota, about 4 acres of tobacco on average in 1997. *Should aid give more to lower-income communities, so they have a chance to build more income?*
+- **High earnings per acre did not mean high profit.** After costs, Owsley's farms cleared little. *Is it enough for policy to set up the economics for a forgotten community? Or does that community also need training, education and equipment to profit from a policy change?*
+- **The market had shrunk the quota before the law ended it.** The national burley quota fell 65% from 1997 to 2000, four years before the law that ended it. *Are policymakers reacting quickly enough to the market forces that are likely to disrupt communities next, such as AI?*
+- **A low unemployment rate will likely keep Owsley from an exemption to Medicaid's new work rule.** *The unemployment rate is not just a flawed measure the Federal Reserve uses to set interest rates. Starting Jan. 1, 2027, it will help decide who has to prove they work to keep Medicaid. In Owsley, it misses the 52% of adults ages 20 to 64 who are not in the labor force at all. Unless that changes, some of our most vulnerable Americans could lose their health coverage.*
 
-[make this a bulleted list, or put some structure to it]
-
-Tobacco quotas brought money to Owsley, but no attempt was made to scale quotas higher for lower income places.
-
-Question for reflection: should intervention aid lower income communities more to give them an oppoprtunity to build more income?
-
-Even with the high per acre revenue from tobacco, Owsley wasn't making much net profit from this crop
-
-Question for reflection: is it enough to provide the economics for a forgotten community through policy? Or do we also need to help that community with training, education, and equipment to help them be able to profit from the policy change?
-
-By the time the quota was eliminated, market forces had already negated a large amount of its benefit.
-
-Question for reflection: Are policy makers reacting quickly enough to market forces that are likely to disrupt communities in the future? (cough - AI)
-
-Owsley is apparently not poor enough to be exempt from Medicaid work rules since it's unemploymenmt rate is too low
-
-Statement for reflection: The unemployment rate is not just some broken measure used by the Federal Reserve to sety monetary policy as it sits in its fancy, comfortable, and completelty disconnected world. This broken measure, which clearly does not measure the health of a local economy, is going to cut our most vulnerable Americans from Medicaid in less than a month - unless we do something about this.
-
-So as you go about your day, spend some time reflecting on Owsley, and the other nine places we have covered. Don't let their stories go to waste. Don't let them remain forgotten. If we learn and remember, America can do better.
+So as you go about your day, take some time to reflect on Owsley and the other nine places we have covered. Don't let their stories go to waste. Don't let them remain forgotten. If we learn and remember, America can do better.
 
 
 
