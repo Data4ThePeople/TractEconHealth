@@ -81,7 +81,7 @@ From 1972, the first year of the federal county estimates, through 1999, Owsley'
 
 On a small hillside farm, a few acres of burley earned more than anything else the land could grow. University of Kentucky crop budgets from 1997 found that a farmer would need about 100 acres of corn, or about 50 acres of hay, to earn what 5 acres of burley earned. The authors said other crops "do not offer a viable alternative to most small Kentucky farms" ([Snell and Goetz, University of Kentucky Cooperative Extension, 1997](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf)). Owsley's agriculture council says vegetables and cattle on its farms were almost always added to tobacco, not grown in its place ([Owsley County Agriculture Development Council, 2025](https://www.kyagr.com/agpolicy/documents/ADF_Councils_Plans_OWSLEY.pdf)).
 
-## Tobacco paid more than other crops, but not much
+## Tobacco paid well, but sales were capped
 
 ::: spacer 5px
 
