@@ -316,7 +316,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds (USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price (Federal Register, April 4, 2005). Quotas took effect only when two-thirds of growers voting approved them (USDA ERS, 1984).",
+            "text": "The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds (USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price (Federal Register, April 4, 2005). Growers voted on whether to accept the quotas. In 1939, more than a third of tobacco growers who voted turned them down, so there were no tobacco quotas that year. Growers approved them again for the next year's crop (USDA ERS, 1984).",
             "spans": [
               {
                 "start": 148,
@@ -339,8 +339,8 @@
                 }
               },
               {
-                "start": 511,
-                "end": 525,
+                "start": 656,
+                "end": 670,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -353,7 +353,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Each quota was assigned to a farm, so the right to grow and sell tobacco went with the land (Federal Register, April 4, 2005; Pub. L. 108-357). An owner who did not grow could rent the quota to another grower, but only in the same county. Starting with the 1991 crop, burley quota could also be sold, again only within the county (Snell and Chambers, University of Kentucky Cooperative Extension). In Kentucky in the 1990s, a quarter to a third of the burley quota was rented out each year (Snell and Green, 2000). For a small hillside farm like those in Owsley, the quota meant a cash crop with a federal price support. The county's agriculture council says tobacco \"has been the mainstay of agriculture in the county\" (Owsley County Agriculture Development Council, 2025).",
+            "text": "Each quota was assigned to a farm, so the right to grow and sell tobacco went with the land (Federal Register, April 4, 2005; Pub. L. 108-357). An owner who did not grow could rent the quota to another grower, but only in the same county. Starting with the 1991 crop, burley quota could also be sold, again only within the county (Snell and Chambers, University of Kentucky Cooperative Extension). In Kentucky in the 1990s, a quarter to a third of the burley quota was rented out each year (Snell and Green, 2000). For a small hillside farm like those in Owsley, the quota meant a cash crop with a federal price support. The county's agriculture council says tobacco \"has been the mainstay of agriculture in the county until now\" (Owsley County Agriculture Development Council, 2025).",
             "spans": [
               {
                 "start": 93,
@@ -396,8 +396,8 @@
                 }
               },
               {
-                "start": 721,
-                "end": 772,
+                "start": 731,
+                "end": 782,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -994,7 +994,7 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "By then the program was shrinking on its own. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. Under the 1938 formulas, quotas were cut to match, and they fell 50% from 1997 to 2002. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion. The money came from assessments on tobacco manufacturers and importers, not from taxpayers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
+            "text": "By then the program was shrinking on its own. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. Under the 1938 formulas, quotas were cut to match, and they fell 50% from 1997 to 2002. USDA later wrote, \"The continued decline of quotas cast doubt on the continued viability of the quota and price support system.\" That doubt built wide support for ending the program and paying owners for the lost quota value (Federal Register, April 4, 2005). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years (Pub. L. 108-357, Title VI). Payments nationwide were estimated at about $9.6 billion. The money came mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005; Will Snell, University of Kentucky, 2025).",
             "spans": [
               {
                 "start": 506,
@@ -1017,8 +1017,8 @@
                 }
               },
               {
-                "start": 900,
-                "end": 931,
+                "start": 887,
+                "end": 918,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1027,8 +1027,8 @@
                 }
               },
               {
-                "start": 933,
-                "end": 973,
+                "start": 920,
+                "end": 960,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1552,11 +1552,11 @@
         "paragraph_text": [
           {
             "type": "paragraph",
-            "text": "A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work starting Jan. 1, 2027. The date is set in the law, which gives states the option to start sooner and lets federal officials give a state until the end of 2028 if it is making a good-faith effort. The Congressional Budget Office estimated the work rule would cut federal Medicaid spending by $326 billion over 10 years, the largest savings in the law (KFF, 2025). In Kentucky, it applies to adults ages 19 to 64 who qualify for Medicaid based only on their income. They must show at least 80 hours a month of work or community engagement, unless they are exempt. People who apply must show it for the month before they apply. Current members must show it for at least three of the six months before they renew. Starting the same day, these adults will also renew their coverage every six months instead of once a year (Kentucky Health Benefit Exchange).",
+            "text": "A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work starting Jan. 1, 2027. The date is set in the law, which gives states the option to start sooner and lets federal officials give a state until the end of 2028 if it is making a good-faith effort. The Congressional Budget Office estimated the work rule would cut federal Medicaid spending by $326 billion over 10 years, the largest Medicaid savings in the law (KFF, 2025). In Kentucky, it applies to adults ages 19 to 64 who qualify for Medicaid based only on their income. They must show at least 80 hours a month of work or community engagement, unless they are exempt. People who apply must show it for the month before they apply. Current members must show it for at least three of the six months before they renew. These adults will also move to renewing their coverage every six months instead of once a year. People who enroll on or after Jan. 1, 2027, start right away, and current members switch after their next renewal (Kentucky Health Benefit Exchange).",
             "spans": [
               {
-                "start": 439,
-                "end": 448,
+                "start": 448,
+                "end": 457,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1565,8 +1565,8 @@
                 }
               },
               {
-                "start": 906,
-                "end": 938,
+                "start": 1018,
+                "end": 1050,
                 "type": "hyperlink",
                 "data": {
                   "link_type": "Web",
@@ -1634,6 +1634,60 @@
           {
             "type": "paragraph",
             "text": "For most of a century, a federal rule set what Owsley's farms could grow. Today, the largest single source of money for residents' care is Medicaid, and its rules change on Jan. 1, 2027.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "[Eric's section]",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "paragraph",
+            "text": "[Eric writes this section.]",
             "spans": [],
             "direction": "ltr"
           }
