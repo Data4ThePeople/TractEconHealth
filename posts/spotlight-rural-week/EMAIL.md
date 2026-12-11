@@ -10,8 +10,8 @@ Post URLs:
 - https://www.data4thepeople.com/p/spotlight-owsley-county (publishes Dec. 11, 7:10 a.m. ET)
 
 ```
-Subject:  Five rural places, one pattern
-Preview:  Coal, cotton, factories, tobacco and a treaty, and the decisions that shaped them
+Subject:  Learn + Remember = America can do better
+Preview:  What five rural places can teach us, so we don't repeat the same mistakes
 ```
 
 ## 1. Hero
@@ -33,7 +33,7 @@ Stories of a Forgotten American Community: the five rural posts
 ```
 This week we published five stories about rural places with low incomes and poor health: the coal camps of McDowell County, West Virginia; Helena and Elaine, Arkansas; the Pine Ridge Reservation in South Dakota; Martinsville and Henry County, Virginia; and Owsley County, Kentucky.
 
-Like the city posts, each one goes back about a century and follows the decisions that shaped the place, in order, with a link to the source for each one. Read together, they share a pattern.
+Like the city posts, each one goes back about a century and follows the decisions that shaped the place, in order, with a link to the source for each one. Read together, they have a lot in common.
 ```
 
 ## 4. Common threads
