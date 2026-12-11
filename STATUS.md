@@ -269,3 +269,4 @@ None.
 - 2026-12-11 spotlight-owsley-county: Eric accepted edit 76 (applied). All Step 1 checks done; ready to close Step 1.
 - 2026-12-11 spotlight-owsley-county: step 1 done (Eric confirmed).
 - 2026-12-11 spotlight-owsley-county: step 2a opened. POST_v2.md became POST.md, with a placeholder for Eric's section before How we built this.
+- 2026-12-11 spotlight-owsley-county: added 2020-2024 lowest-county-median sentence (Eric asked); tie-out 71/71; independent check matches.
