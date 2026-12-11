@@ -100,6 +100,8 @@ Link: https://www.data4thepeople.com/p/spotlight-owsley-county
 Owsley County completes the series: 10 communities, five in cities and five in rural areas, each followed back over the past century.
 
 As you read, try the question we ask at the top of each story: What would your life be like if you had grown up here?
+
+Next week: two announcements about Data 4 The People, including a video of Eric's interview with NPR.
 ```
 
 ## 7. Call to action
