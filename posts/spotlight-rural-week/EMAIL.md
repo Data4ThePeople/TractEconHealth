@@ -16,7 +16,7 @@ Preview:  What five rural places can teach us, so we don't repeat the same mista
 
 ## 1. Hero
 
-`posts/spotlight-owsley-county/images/spotlight-owsley-county-hero-1680x1080.png`, linked to the series. Email export: `images/spotlight-rural-week-hero-email.jpg` (JPG, 237KB).
+`posts/spotlight-owsley-county/images/spotlight-owsley-county-hero-1680x1080.png`, linked to the series. Email export: `images/spotlight-rural-week-hero-email.jpg` (1680x1080 JPG, 288KB; the same file is in the Owsley post as `images/spotlight-owsley-county-hero-email.jpg`).
 Alt:
 ```
 Black-and-white photo from August 1940 of a small wooden cabin with a shingled roof and a brick chimney, at the foot of a steep wooded hill in Breathitt County, Kentucky, next to Owsley County. A field of tall, broad-leafed tobacco plants fills the middle of the frame, with a wooden shed behind it on the right and grass in the foreground.
