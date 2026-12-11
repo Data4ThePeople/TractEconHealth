@@ -3,8 +3,8 @@ title: "Owsley County Grew Tobacco Under a Federal Quota. Now Medicaid Pays More
 prismic_label: "Owsley County Grew Tobacco Under a Federal Quota. Now Medicaid Pays More Than All Its Work Earns."
 subtitle: For most of a century, federal rules have shaped the money that reaches this small county in eastern Kentucky, from the tobacco quota on its hillside farms to the Medicaid rules that change in 2027.
 slug: spotlight-owsley-county
-date:
-time:
+date: 2026-12-11
+time: 07:10:00-05:00
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-owsley-county-hero-1680x1080.png
