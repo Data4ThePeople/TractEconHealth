@@ -1,0 +1,442 @@
+{
+ "windows": {
+  "primary": "2025-02 to 2026-01 (11 months)",
+  "latest": "2025-11 to 2026-10 (12 months)"
+ },
+ "national_unemp": {
+  "primary": 4.318181818181819,
+  "latest": 4.266666666666666
+ },
+ "national_nojob_share": 25.064429975502765,
+ "national_nojob_moe": 0.03220492195927399,
+ "n_counties_50dc": 3143,
+ "n_pr_dropped": 78,
+ "unmatched": [
+  {
+   "fips": "15005",
+   "NAME": "Kalawao County, Hawaii",
+   "_merge": "left_only"
+  }
+ ],
+ "cuts": {
+  "primary": {
+   "unemp_cut": 6.477272727272728,
+   "nojob_cut_a": 46.43515448093143,
+   "nojob_cut_b": 37.59664496325415,
+   "nojob_cut_main": 37.59664496325415,
+   "unemp_cut_pp_above_nat": 2.159090909090909,
+   "nojob_cut_pp_above_nat": 12.532214987751384,
+   "sd_z": 1.7260585985475863,
+   "sd_unemp_mean": 4.201553235183525,
+   "sd_unemp_sd": 1.3184485706360933,
+   "sd_nojob_mean": 28.546401024199092,
+   "sd_nojob_sd": 8.66981255026635,
+   "nojob_cut_sd": 43.5110055243821,
+   "share_counties_pass_unemp": 0.04517976455615654,
+   "nojob_cut_pct": 45.72865870366598,
+   "cni_national_nojob": 25.748986030298838,
+   "cni_nojob_cut": 38.623479045448256
+  },
+  "latest": {
+   "unemp_cut": 6.399999999999999,
+   "nojob_cut_a": 46.9958062040677,
+   "nojob_cut_b": 37.59664496325415,
+   "nojob_cut_main": 37.59664496325415,
+   "unemp_cut_pp_above_nat": 2.133333333333333,
+   "nojob_cut_pp_above_nat": 12.532214987751384
+  }
+ },
+ "n_expansion_counties": 2173,
+ "n_expansion_states_incl_dc": 41,
+ "headline": {
+  "main_primary": {
+   "a_unemp": {
+    "counties": 121,
+    "pop2064": 5414103.0,
+    "pop2064_moe": 9112.303934790587,
+    "medicaid1964": 1773640.0,
+    "medicaid1964_moe": 10088.815986031264,
+    "nojob_people": 1819673.0,
+    "nojob_people_moe": 14154.790178593252,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 211,
+    "pop2064": 2457525.0,
+    "pop2064_moe": 6658.067662618037,
+    "medicaid1964": 677955.0,
+    "medicaid1964_moe": 5658.720615121408,
+    "nojob_people": 1037789.0,
+    "nojob_people_moe": 9587.345774509231,
+    "states": 25
+   },
+   "reverse_unemp_only": {
+    "counties": 68,
+    "pop2064": 4758794.0,
+    "pop2064_moe": 8444.15318430451,
+    "medicaid1964": 1548452.0,
+    "medicaid1964_moe": 9548.879358333103,
+    "nojob_people": 1530494.0,
+    "nojob_people_moe": 13240.942489113077,
+    "states": 16
+   },
+   "both": {
+    "counties": 53,
+    "pop2064": 655309.0,
+    "pop2064_moe": 3424.9613136501266,
+    "medicaid1964": 225188.0,
+    "medicaid1964_moe": 3256.2418521971,
+    "nojob_people": 289179.0,
+    "nojob_people_moe": 5003.551438728296,
+    "states": 16
+   },
+   "nojob_test_total": 264
+  },
+  "main_latest": {
+   "a_unemp": {
+    "counties": 114,
+    "pop2064": 4450065.0,
+    "pop2064_moe": 8273.5065721857,
+    "medicaid1964": 1530955.0,
+    "medicaid1964_moe": 9294.409610082826,
+    "nojob_people": 1525441.0,
+    "nojob_people_moe": 12862.734390478567,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 217,
+    "pop2064": 2470596.0,
+    "pop2064_moe": 6721.293625486094,
+    "medicaid1964": 671902.0,
+    "medicaid1964_moe": 5665.151012991622,
+    "nojob_people": 1042795.0,
+    "nojob_people_moe": 9663.094690625772,
+    "states": 25
+   },
+   "reverse_unemp_only": {
+    "counties": 67,
+    "pop2064": 3807827.0,
+    "pop2064_moe": 7587.257343731,
+    "medicaid1964": 1299714.0,
+    "medicaid1964_moe": 8709.52099716167,
+    "nojob_people": 1241268.0,
+    "nojob_people_moe": 11911.028880831413,
+    "states": 18
+   },
+   "both": {
+    "counties": 47,
+    "pop2064": 642238.0,
+    "pop2064_moe": 3299.1570135414895,
+    "medicaid1964": 231241.0,
+    "medicaid1964_moe": 3245.04144811742,
+    "nojob_people": 284173.0,
+    "nojob_people_moe": 4855.648978252032,
+    "states": 14
+   },
+   "nojob_test_total": 264
+  },
+  "sd_primary": {
+   "a_unemp": {
+    "counties": 121,
+    "pop2064": 5414103.0,
+    "pop2064_moe": 9112.303934790587,
+    "medicaid1964": 1773640.0,
+    "medicaid1964_moe": 10088.815986031264,
+    "nojob_people": 1819673.0,
+    "nojob_people_moe": 14154.790178593252,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 84,
+    "pop2064": 726598.0,
+    "pop2064_moe": 3746.116789423416,
+    "medicaid1964": 223878.0,
+    "medicaid1964_moe": 3174.5520943906404,
+    "nojob_people": 354303.0,
+    "nojob_people_moe": 5304.258383600859,
+    "states": 19
+   },
+   "reverse_unemp_only": {
+    "counties": 95,
+    "pop2064": 5224125.0,
+    "pop2064_moe": 8936.399554630489,
+    "medicaid1964": 1706494.0,
+    "medicaid1964_moe": 9976.464604257362,
+    "nojob_people": 1719555.0,
+    "nojob_people_moe": 13937.481121063447,
+    "states": 22
+   },
+   "both": {
+    "counties": 26,
+    "pop2064": 189978.0,
+    "pop2064_moe": 1781.8097541544664,
+    "medicaid1964": 67146.0,
+    "medicaid1964_moe": 1501.4532959769344,
+    "nojob_people": 100118.0,
+    "nojob_people_moe": 2470.770122856434,
+    "states": 13
+   },
+   "nojob_test_total": 110
+  },
+  "pct_primary": {
+   "a_unemp": {
+    "counties": 121,
+    "pop2064": 5414103.0,
+    "pop2064_moe": 9112.303934790587,
+    "medicaid1964": 1773640.0,
+    "medicaid1964_moe": 10088.815986031264,
+    "nojob_people": 1819673.0,
+    "nojob_people_moe": 14154.790178593252,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 61,
+    "pop2064": 503174.0,
+    "pop2064_moe": 3140.065285945501,
+    "medicaid1964": 150078.0,
+    "medicaid1964_moe": 2659.2952073810834,
+    "nojob_people": 254418.0,
+    "nojob_people_moe": 4442.743409201121,
+    "states": 16
+   },
+   "reverse_unemp_only": {
+    "counties": 99,
+    "pop2064": 5244374.0,
+    "pop2064_moe": 8956.232466835594,
+    "medicaid1964": 1713555.0,
+    "medicaid1964_moe": 9986.925552941706,
+    "nojob_people": 1728683.0,
+    "nojob_people_moe": 13962.612685310725,
+    "states": 23
+   },
+   "both": {
+    "counties": 22,
+    "pop2064": 169729.0,
+    "pop2064_moe": 1679.2805006906976,
+    "medicaid1964": 60085.0,
+    "medicaid1964_moe": 1430.2188643700656,
+    "nojob_people": 90990.0,
+    "nojob_people_moe": 2324.5498488954804,
+    "states": 11
+   },
+   "nojob_test_total": 83
+  },
+  "main_primary_lowerbound": {
+   "a_unemp": {
+    "counties": 121,
+    "pop2064": 5414103.0,
+    "pop2064_moe": 9112.303934790587,
+    "medicaid1964": 1773640.0,
+    "medicaid1964_moe": 10088.815986031264,
+    "nojob_people": 1819673.0,
+    "nojob_people_moe": 14154.790178593252,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 112,
+    "pop2064": 1149345.0,
+    "pop2064_moe": 4546.938640448098,
+    "medicaid1964": 341580.0,
+    "medicaid1964_moe": 3932.373329174126,
+    "nojob_people": 529656.0,
+    "nojob_people_moe": 6527.263975051109,
+    "states": 21
+   },
+   "reverse_unemp_only": {
+    "counties": 84,
+    "pop2064": 4868302.0,
+    "pop2064_moe": 8575.910447293629,
+    "medicaid1964": 1586799.0,
+    "medicaid1964_moe": 9624.941142677186,
+    "nojob_people": 1573818.0,
+    "nojob_people_moe": 13409.328208377927,
+    "states": 22
+   },
+   "both": {
+    "counties": 37,
+    "pop2064": 545801.0,
+    "pop2064_moe": 3080.234244339219,
+    "medicaid1964": 186841.0,
+    "medicaid1964_moe": 3024.0231480595517,
+    "nojob_people": 245855.0,
+    "nojob_people_moe": 4532.990403695997,
+    "states": 13
+   },
+   "nojob_test_total": 149
+  },
+  "cni_primary": {
+   "a_unemp": {
+    "counties": 121,
+    "pop2064": 5414103.0,
+    "pop2064_moe": 9112.303934790587,
+    "medicaid1964": 1773640.0,
+    "medicaid1964_moe": 10088.815986031264,
+    "nojob_people": 1819673.0,
+    "nojob_people_moe": 14154.790178593252,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 114,
+    "pop2064": 1084915.0,
+    "pop2064_moe": 4531.073824161333,
+    "medicaid1964": 351397.0,
+    "medicaid1964_moe": 3892.348262938454,
+    "nojob_people": 475962.0,
+    "nojob_people_moe": 6447.426463326278,
+    "states": 19
+   },
+   "reverse_unemp_only": {
+    "counties": 78,
+    "pop2064": 4882793.0,
+    "pop2064_moe": 8559.240270023969,
+    "medicaid1964": 1576285.0,
+    "medicaid1964_moe": 9632.107038441796,
+    "nojob_people": 1587641.0,
+    "nojob_people_moe": 13406.85690234665,
+    "states": 17
+   },
+   "both": {
+    "counties": 43,
+    "pop2064": 531310.0,
+    "pop2064_moe": 3126.257986795076,
+    "medicaid1964": 197355.0,
+    "medicaid1964_moe": 3001.1201242202887,
+    "nojob_people": 232032.0,
+    "nojob_people_moe": 4540.294373716312,
+    "states": 16
+   },
+   "nojob_test_total": 157
+  }
+ },
+ "with_ga_wi": {
+  "main": {
+   "a_unemp": {
+    "counties": 123,
+    "pop2064": 5421563.0,
+    "pop2064_moe": 9131.258127990906,
+    "medicaid1964": 1774147.0,
+    "medicaid1964_moe": 10089.731562336037,
+    "nojob_people": 1821268.0,
+    "nojob_people_moe": 14177.555148896441,
+    "states": 25
+   },
+   "b_nojob_only": {
+    "counties": 241,
+    "pop2064": 2720093.0,
+    "pop2064_moe": 7193.584919913019,
+    "medicaid1964": 717692.0,
+    "medicaid1964_moe": 5887.6046062893865,
+    "nojob_people": 1153746.0,
+    "nojob_people_moe": 10285.373546935474,
+    "states": 27
+   },
+   "reverse_unemp_only": {
+    "counties": 69,
+    "pop2064": 4765169.0,
+    "pop2064_moe": 8460.999822715989,
+    "medicaid1964": 1548680.0,
+    "medicaid1964_moe": 9549.435690133738,
+    "nojob_people": 1531501.0,
+    "nojob_people_moe": 13262.033969191905,
+    "states": 17
+   },
+   "both": {
+    "counties": 54,
+    "pop2064": 656394.0,
+    "pop2064_moe": 3433.8545397264575,
+    "medicaid1964": 225467.0,
+    "medicaid1964_moe": 3257.447006476084,
+    "nojob_people": 289767.0,
+    "nojob_people_moe": 5012.137767460108,
+    "states": 17
+   },
+   "nojob_test_total": 295
+  },
+  "cni": {
+   "a_unemp": {
+    "counties": 123,
+    "pop2064": 5421563.0,
+    "pop2064_moe": 9131.258127990906,
+    "medicaid1964": 1774147.0,
+    "medicaid1964_moe": 10089.731562336037,
+    "nojob_people": 1821268.0,
+    "nojob_people_moe": 14177.555148896441,
+    "states": 25
+   },
+   "b_nojob_only": {
+    "counties": 127,
+    "pop2064": 1162405.0,
+    "pop2064_moe": 4832.878127989573,
+    "medicaid1964": 363498.0,
+    "medicaid1964_moe": 4000.037749821869,
+    "nojob_people": 510840.0,
+    "nojob_people_moe": 6818.858115549846,
+    "states": 21
+   },
+   "reverse_unemp_only": {
+    "counties": 78,
+    "pop2064": 4882793.0,
+    "pop2064_moe": 8559.240270023969,
+    "medicaid1964": 1576285.0,
+    "medicaid1964_moe": 9632.107038441796,
+    "nojob_people": 1587641.0,
+    "nojob_people_moe": 13406.85690234665,
+    "states": 17
+   },
+   "both": {
+    "counties": 45,
+    "pop2064": 538770.0,
+    "pop2064_moe": 3181.081734253303,
+    "medicaid1964": 197862.0,
+    "medicaid1964_moe": 3004.196564807303,
+    "nojob_people": 233627.0,
+    "nojob_people_moe": 4610.776290387553,
+    "states": 17
+   },
+   "nojob_test_total": 172
+  },
+  "counties": 2404
+ },
+ "all_counties_unemp_primary": 142,
+ "robust_unemp_primary_expansion": {
+  "mean_of_monthly_rates_full_precision": 121,
+  "rounded_to_0.1_vs_cut_rounded": 126,
+  "pooled_counts": 121,
+  "national_rate_rounded_cut": 6.45,
+  "vs_cut_from_rounded_national": 126
+ },
+ "all_counties_nojob_primary": 414,
+ "b_ci_crosses_cut": 99,
+ "b_moe_flag_share_gt_5pp": 50,
+ "b_also_pass_cni": 110,
+ "b_disab_share_of_nojob_cni": 35.0542541490881,
+ "us_disab_share_of_nojob_cni": 24.00168271614288,
+ "b_cni_ci_crosses_cut": 69,
+ "b_cni_lowerbound_pass": 45,
+ "b_cni_disab_share_of_nojob": 34.722580780572784,
+ "b_cni_college_flag_gt25pct_age2024": [
+  "Lincoln Parish, Louisiana",
+  "Adair County, Missouri",
+  "Prince Edward County, Virginia",
+  "Lexington city, Virginia",
+  "Radford city, Virginia",
+  "Williamsburg city, Virginia"
+ ],
+ "us_age2024_pct": 11.17216411264573,
+ "b_cni_nojob_people_1864": 476445.0,
+ "owsley": {
+  "NAME": "Owsley County, Kentucky",
+  "unemp_primary": 5.5636363636363635,
+  "months_primary": 11.0,
+  "unemp_latest": 4.991666666666667,
+  "nojob_share": 57.42018981880932,
+  "nojob_moe": 7.934297632090259,
+  "pop2064": 2318.0,
+  "medicaid1964": 1333.0,
+  "cni_nojob_share": 57.73935048502741,
+  "cni_nojob_moe": 8.169171780074036,
+  "q_unemp_primary": false,
+  "q_nojob_primary": true,
+  "q_nojob_cni": true
+ }
+}
