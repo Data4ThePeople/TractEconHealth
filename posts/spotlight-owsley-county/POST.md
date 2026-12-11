@@ -8,7 +8,7 @@ time:
 section: Stories of a Forgotten American Community
 series: Stories of a Forgotten American Community
 hero: images/spotlight-owsley-county-hero-1680x1080.png
-hero_alt:
+hero_alt: "Black-and-white photo from August 1940 of a small wooden cabin with a shingled roof and a brick chimney, at the foot of a steep wooded hill in Breathitt County, Kentucky, next to Owsley County. A field of tall, broad-leafed tobacco plants fills the middle of the frame, with a wooden shed behind it on the right and grass in the foreground."
 meta_title:
 description:
 keywords:
