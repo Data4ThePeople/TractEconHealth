@@ -70,6 +70,13 @@ Counties in the 50 states and D.C. with a median,3143.0,3143.0,True
 "Owsley rank, lowest median household income (1 = lowest)",1.0,1.0,True
 Next lowest county median ($),28380.0,28380.0,True
 Owsley median margin of error ($),9297.0,9297.0,True
+1997 tobacco acres per tobacco farm,4.0,4.0,True
+1997 tobacco sales ($M),2.4,2.416,True
+1997 tobacco sales per tobacco farm ($),10900.0,10882.883,True
+Realized net farm income 1980 ($K),1055.0,1055.0,True
+Realized net farm income 1990 ($K),327.0,327.0,True
+Realized net farm income 1997 ($K),121.0,121.0,True
+Realized net farm income per farm 1997 ($),465.0,465.385,True
 1930 share of people living on farms (%),94.0,94.185,True
 1930 farm plus rural nonfarm equals county count,7223.0,7223.0,True
 1940 share of people living on farms (%),92.0,91.783,True

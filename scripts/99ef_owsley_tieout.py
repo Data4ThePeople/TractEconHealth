@@ -101,6 +101,17 @@ chk("Owsley rank, lowest median household income (1 = lowest)", 1, int((cty.B190
 chk("Next lowest county median ($)", 28380, cty.B19013_001E.nsmallest(2).iloc[1], 0)
 chk("Owsley median margin of error ($)", 9297, ow.B19013_001M, 0)
 
+# Tobacco money section (drafted 2026-12-11): 1997 farm census sales and acres; BEA realized net farm income
+c97 = {x["short_desc"]: num(x["Value"]) for x in nass("tobacco") if x["source_desc"] == "CENSUS" and str(x["year"]) == "1997" and "(D)" not in x["Value"]}
+chk("1997 tobacco acres per tobacco farm", 4.0, c97["TOBACCO - ACRES HARVESTED"] / c97["TOBACCO - OPERATIONS WITH AREA HARVESTED"], 0.05)
+chk("1997 tobacco sales ($M)", 2.4, c97["TOBACCO - SALES, MEASURED IN $"] / 1e6, 0.05)
+chk("1997 tobacco sales per tobacco farm ($)", 10900, c97["TOBACCO - SALES, MEASURED IN $"] / c97["TOBACCO - OPERATIONS WITH AREA HARVESTED"], 50)
+rni = bea("CAINC45", "21189", 290)
+chk("Realized net farm income 1980 ($K)", 1055, rni[1980], 0)
+chk("Realized net farm income 1990 ($K)", 327, rni[1990], 0)
+chk("Realized net farm income 1997 ($K)", 121, rni[1997], 0)
+chk("Realized net farm income per farm 1997 ($)", 465, rni[1997] * 1000 / farms[1997], 1)
+
 # 1930-1940 farm setup (added 2026-12-11): raw NHGIS CSVs re-read with the csv module, separately from 99ek
 import csv as _csv
 def _nh(fname, col):
