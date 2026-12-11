@@ -43,7 +43,7 @@ Here is how Owsley County compares with the country today.
 ::: spacer 20px
 
 ::: dropcap
-Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, just 27% of the U.S. figure. Owsley has the lowest estimated income of any county in the 50 states. In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way ([Census Bureau, American Community Survey 2020-2024](https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*)). Life expectancy in 2021-2023 was 64.9 years, the lowest of Kentucky's 120 counties and about 13 years below the U.S. figure. This estimate is uncertain too: the likely range is about 62 to 68 years ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/)).
+Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, just 27% of the U.S. figure. Owsley has the lowest estimated income of any county in the 50 states. In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way ([Census Bureau, American Community Survey 2020-2024](https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*)). Life expectancy in 2021-2023 was 64.9 years, the lowest estimate of Kentucky's 120 counties and about 13 years below the U.S. figure. This estimate is uncertain too: the likely range is about 62 to 68 years ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/)).
 
 Owsley never had a big plant or a company town to lose. In our view, it was forgotten from nearly the start. What shaped income here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.
 
@@ -161,7 +161,37 @@ In Owsley, 43% of adults ages 20 to 64, the closest age range in the Census tabl
 
 ::: spacer 5px
 
-[Eric writes this section.]
+This story of Owsley completes our Stories of a Forgotten American Community series.
+
+I initially was not going to research Owsley, thinking at just 4,000 residents, it was too small. But my gut told me to dig.
+
+Boy am I glad I trusted my gut. Note to self - no community is too small to have its story told. In fact, as we look forward and try to understand how to start the healing process across America, Owsley may be one of the most important stories we have covered.
+
+Why? Because Owsley teaches us that we need to understand nuance when it comes to policy if we want that policy to help improve the lives of the most vulnerable Americans.
+
+Here are the lessons I learned that are applicable to how we think about policy today.
+
+[make this a bulleted list, or put some structure to it]
+
+Tobacco quotas brought money to Owsley, but no attempt was made to scale quotas higher for lower income places.
+
+Question for reflection: should intervention aid lower income communities more to give them an oppoprtunity to build more income?
+
+Even with the high per acre revenue from tobacco, Owsley wasn't making much net profit from this crop
+
+Question for reflection: is it enough to provide the economics for a forgotten community through policy? Or do we also need to help that community with training, education, and equipment to help them be able to profit from the policy change?
+
+By the time the quota was eliminated, market forces had already negated a large amount of its benefit.
+
+Question for reflection: Are policy makers reacting quickly enough to market forces that are likely to disrupt communities in the future? (cough - AI)
+
+Owsley is apparently not poor enough to be exempt from Medicaid work rules since it's unemploymenmt rate is too low
+
+Statement for reflection: The unemployment rate is not just some broken measure used by the Federal Reserve to sety monetary policy as it sits in its fancy, comfortable, and completelty disconnected world. This broken measure, which clearly does not measure the health of a local economy, is going to cut our most vulnerable Americans from Medicaid in less than a month - unless we do something about this.
+
+So as you go about your day, spend some time reflecting on Owsley, and the other nine places we have covered. Don't let their stories go to waste. Don't let them remain forgotten. If we learn and remember, America can do better.
+
+
 
 ::: divider
 
