@@ -54,13 +54,22 @@ The map below shows the county and its neighbors. Its two census tracts make up 
 ![Map of Owsley County, Kentucky, shaded blue, with a dotted line between its two census tracts. Booneville sits near the center, where state highways KY 11, 28 and 30 meet. The South Fork of the Kentucky River runs north through the county. Neighboring Lee, Breathitt, Perry, Clay and Jackson counties are labeled. An inset shows the county's place in eastern Kentucky.](images/00b-locator.png)
 *Tract, county, road and water lines from the Census Bureau.*
 
+![Color photo of the Owsley County Courthouse in Booneville, Kentucky, on a summer day in 2014. The two-story brick building sits on a corner, with a painted band of green hills along its roofline and large photos of local scenes mounted on its walls. U.S. and Kentucky flags, a brick memorial and historical markers stand out front.](images/photo-courthouse-2014.jpg)
+*The Owsley County Courthouse in Booneville, the county seat, July 25, 2014. Photo by Nyttend (Wikimedia Commons, public domain).*
+
 ## A crop the government set
 
 ::: spacer 5px
 
-For most of its history, Owsley was a farm county. In 1930, 94% of its 7,223 people lived on farms. In 1940, 92% of its 8,957 people did ([Census Bureau, 1930 and 1940 censuses, via IPUMS NHGIS](https://www.nhgis.org/)). Tobacco was not yet on most of those farms. In 1929, 336 of the county's 1,351 farms, 25%, grew tobacco, while 1,134 grew potatoes ([Census of Agriculture, 1930, via IPUMS NHGIS](https://www.nhgis.org/)). 
+For most of its history, Owsley was a farm county. In 1930, 94% of its 7,223 people lived on farms. In 1940, 92% of its 8,957 people did ([Census Bureau, 1930 and 1940 censuses, via IPUMS NHGIS](https://www.nhgis.org/)). Tobacco was not yet on most of those farms. In 1929, 336 of the county's 1,351 farms, 25%, grew tobacco, while 1,134 grew potatoes ([Census of Agriculture, 1930, via IPUMS NHGIS](https://www.nhgis.org/)).
+
+![Black-and-white photo from 1940 of a small wooden cabin with a brick chimney at the foot of a wooded hill. A patch of tall, broad-leafed tobacco plants fills the field in front of it, and a wooden shed stands to the right.](images/photo-cabin-1940.jpg)
+*A cabin with a tobacco patch on Morris Fork of the Kentucky River, near Jackson, in neighboring Breathitt County, August 1940. Photo by Marion Post Wolcott for the Farm Security Administration (Library of Congress).*
 
 That changed in the decades after a federal tobacco quota began in 1938. By 1997, 85% of the county's farms grew tobacco ([USDA NASS Quick Stats, Census of Agriculture](https://quickstats.nass.usda.gov/)). We could not find a count of tobacco farms for the years in between, so we cannot say exactly when the switch happened. The county's crop was burley, the type of tobacco that made up more than 90% of Kentucky's crop in the 1990s. It is used mostly in cigarettes, and farmers dry the leaves by hanging them in a barn ([University of Kentucky Cooperative Extension, 1997](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/aec83.pdf); [USDA ERS, Agricultural Outlook, January-February 2001](https://webharvest.gov/peth04/20041105150816/http://www.ers.usda.gov/publications/AgOutlook/Jan2001/AO278E.pdf)).
+
+![Black-and-white photo from 1940 inside a wooden tobacco barn. A man in work clothes lifts cut tobacco plants from a pile, and rows of large leaves hang upside down from the rafters above him to dry. A second man works in the background.](images/photo-burley-barn-1940.jpg)
+*Hanging burley tobacco to dry in a barn near Lexington, Kentucky, in the state's Bluegrass region, September 1940. Photo by Marion Post Wolcott for the Farm Security Administration (Library of Congress).*
 
 The quota was a Depression program. From 1929 to 1932, farm prices fell more than 50%, and farm operators' net income fell by more than two-thirds ([USDA ERS, History of Agricultural Price-Support and Adjustment Programs, 1984](https://ageconsearch.umn.edu/record/305760/files/aib485.pdf)). In 1938, the Agricultural Adjustment Act set up federal tobacco marketing quotas, which limited how much each farm could sell, and later laws added a guaranteed support price ([Federal Register, April 4, 2005](https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm)). Growers voted on whether to accept the quotas ([USDA ERS, 1984](https://ageconsearch.umn.edu/record/305760/files/aib485.pdf)).
 

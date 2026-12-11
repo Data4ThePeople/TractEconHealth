@@ -275,3 +275,4 @@ None.
 - 2026-12-11 spotlight-owsley-county: step 2a done (Eric). Step 2b opened; Eric edits POST.md.
 - 2026-12-11 spotlight-owsley-county: 2b look-over edits 99-107 accepted (108 declined). Key table life expectancy switched to County Health Rankings 64.9 (2021-2023), as for McDowell. New numbers: independent check running.
 - 2026-12-11 spotlight-owsley-county: independent check of life expectancy matched; back in Step 2b, waiting on Eric's closing.
+- 2026-12-11 spotlight-owsley-county: edits 110-114 (closing section; three public-domain photos placed). For 2d, the hero will likely reuse one of these photos (Eric). The cabin photo's 1024 px copy is too small for 1680x1080; the LOC master TIFF (LC-USF34-055751-D) would need downloading, with Eric's OK.
