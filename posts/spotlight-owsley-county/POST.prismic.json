@@ -2250,6 +2250,48 @@
               }
             ],
             "direction": "ltr"
+          },
+          {
+            "type": "list-item",
+            "text": "Photos. The photo at the top and the cabin photo show a farm near Jackson, in neighboring Breathitt County, in August 1940, by Marion Post Wolcott for the Farm Security Administration (Library of Congress). The barn photo is also by Wolcott (Library of Congress), and the courthouse photo is by Nyttend (Wikimedia Commons). All three are in the public domain.",
+            "spans": [
+              {
+                "start": 0,
+                "end": 7,
+                "type": "strong"
+              },
+              {
+                "start": 185,
+                "end": 204,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.loc.gov/pictures/item/2017805085/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 242,
+                "end": 261,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.loc.gov/pictures/item/2017804710/",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 304,
+                "end": 321,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://commons.wikimedia.org/wiki/File:Owsley_County_Courthouse_from_southwest.jpg",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
           }
         ]
       }
