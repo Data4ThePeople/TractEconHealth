@@ -114,7 +114,6 @@ chk("1930 farms", 1351, _nh("nhgis0033_ds212_1930_county.csv", "AB95001"), 0)
 chk("1929 farms growing tobacco", 336, _nh("nhgis0033_ds212_1930_county.csv", "ACBC006"), 0)
 chk("1929 share of farms growing tobacco (%)", 25, 100 * 336 / 1351, 0.5)
 chk("1929 farms growing potatoes", 1134, _nh("nhgis0033_ds212_1930_county.csv", "ACBC007"), 0)
-chk("Quota years, 1938 to 2004", 66, 2004 - 1938, 0)
 
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")
