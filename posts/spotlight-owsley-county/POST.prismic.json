@@ -2097,6 +2097,165 @@
         "paragraph_text": [
           {
             "type": "heading2",
+            "text": "Common questions",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading3",
+            "text": "Is Owsley County the poorest county in America?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "By median household income, it has the lowest estimate of any county in the 50 states: about $22,200 in 2020-2024, 27% of the U.S. figure. With so few people, the estimate has a margin of error of about $9,300 (Census Bureau, American Community Survey 2020-2024).",
+            "spans": [
+              {
+                "start": 211,
+                "end": 261,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading3",
+            "text": "What was the 2004 tobacco buyout?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "A federal law passed on Oct. 22, 2004, ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound over 10 years. Payments nationwide were estimated at about $9.6 billion, paid mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005).",
+            "spans": [
+              {
+                "start": 308,
+                "end": 339,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading3",
+            "text": "Does Owsley County qualify for the high-unemployment exemption from Medicaid work requirements?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "Likely not. A county needs an unemployment rate of at least 8%, or at least 1.5 times the national rate. From February 2025 to January 2026, Owsley's rate averaged about 5.6%, while 1.5 times the national rate was about 6.5% (KFF, May 18, 2026).",
+            "spans": [
+              {
+                "start": 226,
+                "end": 243,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.kff.org/medicaid/a-look-at-the-high-unemployment-hardship-exception-to-medicaid-work-requirements-based-on-unemployment-data-from-february-2025-to-january-2026/",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
             "text": "How we built this",
             "spans": [],
             "direction": "ltr"
@@ -2170,6 +2329,16 @@
                 "data": {
                   "link_type": "Web",
                   "url": "https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 804,
+                "end": 824,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-mcdowell-county",
                   "target": "_blank"
                 }
               }
@@ -2300,5 +2469,5 @@
       }
     }
   ],
-  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Owsley County Grew Tobacco Under a Federal Quota. Now Medicaid Pays More Than All Its Work Earns.\",\n  \"description\": \"Owsley County, Kentucky, has the lowest estimated income of any U.S. county. How a tobacco quota, its 2004 buyout and Medicaid shaped its money.\",\n  \"articleSection\": \"Stories of a Forgotten American Community\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"isPartOf\": {\n    \"@type\": \"CreativeWorkSeries\",\n    \"name\": \"Stories of a Forgotten American Community\"\n  },\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"keywords\": [\n    \"poorest county in America\",\n    \"lowest median household income county\",\n    \"Owsley County Kentucky\",\n    \"Booneville Kentucky\",\n    \"Kentucky burley tobacco quota\",\n    \"tobacco buyout 2004\",\n    \"Kentucky Medicaid work requirements 2027\",\n    \"Medicaid high unemployment exemption\"\n  ],\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/spotlight-owsley-county\"\n  }\n}"
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Article\",\n      \"headline\": \"Owsley County Grew Tobacco Under a Federal Quota. Now Medicaid Pays More Than All Its Work Earns.\",\n      \"description\": \"Owsley County, Kentucky, has the lowest estimated income of any U.S. county. How a tobacco quota, its 2004 buyout and Medicaid shaped its money.\",\n      \"articleSection\": \"Stories of a Forgotten American Community\",\n      \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n      \"isPartOf\": {\n        \"@type\": \"CreativeWorkSeries\",\n        \"name\": \"Stories of a Forgotten American Community\"\n      },\n      \"inLanguage\": \"en-US\",\n      \"isAccessibleForFree\": true,\n      \"keywords\": [\n        \"poorest county in America\",\n        \"lowest median household income county\",\n        \"Owsley County Kentucky\",\n        \"Booneville Kentucky\",\n        \"Kentucky burley tobacco quota\",\n        \"tobacco buyout 2004\",\n        \"Kentucky Medicaid work requirements 2027\",\n        \"Medicaid high unemployment exemption\"\n      ],\n      \"author\": {\n        \"@type\": \"Person\",\n        \"name\": \"Eric Pachman\",\n        \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n      },\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"Data 4 The People\",\n        \"url\": \"https://data4thepeople.com\"\n      },\n      \"mainEntityOfPage\": {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://www.data4thepeople.com/p/spotlight-owsley-county\"\n      },\n      \"@id\": \"https://www.data4thepeople.com/p/spotlight-owsley-county#article\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"@id\": \"https://www.data4thepeople.com/p/spotlight-owsley-county#faq\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Is Owsley County the poorest county in America?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"By median household income, it has the lowest estimate of any county in the 50 states: about $22,200 in 2020-2024, 27% of the U.S. figure. With so few people, the estimate has a margin of error of about $9,300 (Census Bureau, American Community Survey 2020-2024).\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"What was the 2004 tobacco buyout?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A federal law passed on Oct. 22, 2004, ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound over 10 years. Payments nationwide were estimated at about $9.6 billion, paid mainly from assessments on tobacco manufacturers and importers (Federal Register, April 4, 2005).\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Does Owsley County qualify for the high-unemployment exemption from Medicaid work requirements?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"Likely not. A county needs an unemployment rate of at least 8%, or at least 1.5 times the national rate. From February 2025 to January 2026, Owsley's rate averaged about 5.6%, while 1.5 times the national rate was about 6.5% (KFF, May 18, 2026).\"\n          }\n        }\n      ]\n    }\n  ]\n}"
 }

@@ -189,12 +189,28 @@ So as you go about your day, take some time to reflect on Owsley and the other n
 
 ::: divider
 
+## Common questions
+
+::: spacer 5px
+
+### Is Owsley County the poorest county in America?
+
+By median household income, it has the lowest estimate of any county in the 50 states: about $22,200 in 2020-2024, 27% of the U.S. figure. With so few people, the estimate has a margin of error of about $9,300 ([Census Bureau, American Community Survey 2020-2024](https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*)).
+
+### What was the 2004 tobacco buyout?
+
+A federal law passed on Oct. 22, 2004, ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound over 10 years. Payments nationwide were estimated at about $9.6 billion, paid mainly from assessments on tobacco manufacturers and importers ([Federal Register, April 4, 2005](https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm)).
+
+### Does Owsley County qualify for the high-unemployment exemption from Medicaid work requirements?
+
+Likely not. A county needs an unemployment rate of at least 8%, or at least 1.5 times the national rate. From February 2025 to January 2026, Owsley's rate averaged about 5.6%, while 1.5 times the national rate was about 6.5% ([KFF, May 18, 2026](https://www.kff.org/medicaid/a-look-at-the-high-unemployment-hardship-exception-to-medicaid-work-requirements-based-on-unemployment-data-from-february-2025-to-january-2026/)).
+
 ## How we built this
 
 ::: spacer 5px
 
 - **The area.** Owsley County, Kentucky: its two 2020 census tracts, 21189930100 and 21189930200, which make up the whole county.
-- **The table at the top.** Rates are computed from counts summed across the two tracts. Because the two tracts make up the whole county, median household income is the Census Bureau's published figure for the county. Health measures are [CDC PLACES](https://www.cdc.gov/places/) 2024 model estimates for adults, weighted by population, and the U.S. values come from the same 2024 release. The 2025 release left Kentucky out, so these are not directly comparable with other posts in the series. Life expectancy is the county figure from [County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/), 2021-2023, calculated from death records, with the U.S. value from the same source. The tract model estimate used elsewhere in the series ([USALEEP](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html), 2010-2015) gives 72.4 years for Owsley's two tracts, far above the county figure, so we use the county figure, as in our McDowell County post.
+- **The table at the top.** Rates are computed from counts summed across the two tracts. Because the two tracts make up the whole county, median household income is the Census Bureau's published figure for the county. Health measures are [CDC PLACES](https://www.cdc.gov/places/) 2024 model estimates for adults, weighted by population, and the U.S. values come from the same 2024 release. The 2025 release left Kentucky out, so these are not directly comparable with other posts in the series. Life expectancy is the county figure from [County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/), 2021-2023, calculated from death records, with the U.S. value from the same source. The tract model estimate used elsewhere in the series ([USALEEP](https://www.cdc.gov/nchs/nvss/usaleep/usaleep.html), 2010-2015) gives 72.4 years for Owsley's two tracts, far above the county figure, so we use the county figure, as in our [McDowell County post](https://www.data4thepeople.com/p/spotlight-mcdowell-county).
 - **Population.** County counts from 1900 to 1990 are from the [Census Bureau's county file, as copied by NBER](https://data.nber.org/census/population/cencounts/cencounts.csv), and 2000 to 2020 from the Census API.
 - **Income by source.** [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm) county tables: CAINC30 (personal income, personal current transfer receipts and earnings by place of work, 1969-2025), CAINC35 (Medicaid, listed as public assistance medical care benefits, 1969-2022) and CAINC45 (crop sales, 1969-2022). Shares are of personal income, which counts everyone who lives in the county. Earnings by place of work count work located in the county, wherever the worker lives. Dollars are in dollars of each year, not adjusted for inflation. Transfer receipts also include small payments from nonprofits and businesses; in 2022, 98% came from government.
 - **Tobacco and farms.** [USDA NASS Quick Stats](https://quickstats.nass.usda.gov/). Pounds of burley tobacco are NASS county survey estimates, 1972-2014, the years Quick Stats has for Owsley. Farms and farms that grew tobacco are from the Census of Agriculture, 1997-2022.
