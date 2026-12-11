@@ -132,5 +132,20 @@ chk("1929 farms growing tobacco", 336, _nh("nhgis0033_ds212_1930_county.csv", "A
 chk("1929 share of farms growing tobacco (%)", 25, 100 * 336 / 1351, 0.5)
 chk("1929 farms growing potatoes", 1134, _nh("nhgis0033_ds212_1930_county.csv", "ACBC007"), 0)
 
+# 2027 section (added 2026-12-11): coverage by job status (B27011) and the high-unemployment exception (BLS LAUS)
+for nm, geo, w, e in (("Owsley", "county:189", "state:21", 49), ("Kentucky", "state:21", None, 17)):
+    v = [f"B27011_{i:03d}E" for i in (1, 11, 16)]; x = acs(v, geo, w)
+    chk(f"{nm} 19-64 no job and on public coverage (%)", e, 100 * (x["B27011_011E"] + x["B27011_016E"]) / x["B27011_001E"], 0.5)
+lj = json.loads((ROOT / "data/raw/bls/laus_owsley_us_2025_2026.json").read_text())["Results"]["series"]
+ser = {z["seriesID"]: {(int(q["year"]), int(q["period"][1:])): float(q["value"]) for q in z["data"] if q["period"] != "M13" and q["value"] != "-"} for z in lj}
+win = [(2025, m) for m in range(2, 13)] + [(2026, 1)]
+ow_u = [ser["LAUCN211890000000003"][k] for k in win if k in ser["LAUCN211890000000003"]]
+us_u = [ser["LNU04000000"][k] for k in win if k in ser["LNU04000000"]]
+chk("Owsley unemployment, Feb 2025-Jan 2026 average (%)", 5.6, sum(ow_u) / len(ow_u), 0.05)
+chk("1.5 x U.S. unemployment, same months (%)", 6.5, 1.5 * sum(us_u) / len(us_u), 0.05)
+chk("Months available in the window (Oct 2025 not published)", 11, len(ow_u), 0)
+lat = [ser["LAUCN211890000000003"][k] for k in [(2025, 11), (2025, 12)] + [(2026, m) for m in range(1, 11)]]
+chk("Owsley unemployment, Nov 2025-Oct 2026 average (%, 'near 5%')", 5.0, sum(lat) / len(lat), 0.05)
+
 out = pd.DataFrame(rows).rename(columns={"pass_": "pass"}); out.to_csv(ROOT / "analysis/spotlight/tieout_owsley.csv", index=False)
 print(out.to_string(index=False)); print(f"{out['pass'].sum()}/{len(out)} pass")

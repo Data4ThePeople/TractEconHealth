@@ -1,0 +1,4 @@
+KFF, "A Look at the High Unemployment Hardship Exception to Medicaid Work Requirements Based on Unemployment Data from February 2025 to January 2026," May 18, 2026 (Clea Bell, Jennifer Tolbert, Rhiannon Euhus).
+https://www.kff.org/medicaid/a-look-at-the-high-unemployment-hardship-exception-to-medicaid-work-requirements-based-on-unemployment-data-from-february-2025-to-january-2026/
+Read Dec. 11, 2026 through a fetch tool. Key sentence: "States may adopt an optional hardship exception to Medicaid work requirements for individuals living in counties with unemployment rates at or above 8%, or at least 1.5 times the national average unemployment rate."
+Method: 12-month average unemployment rates, February 2025 through January 2026, BLS labor force data by county; October 2025 not released. States were waiting for federal guidance that "may require a different method." No county is named in the text.
