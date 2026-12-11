@@ -107,10 +107,12 @@ chk("1997 tobacco acres per tobacco farm", 4.0, c97["TOBACCO - ACRES HARVESTED"]
 chk("1997 tobacco sales ($M)", 2.4, c97["TOBACCO - SALES, MEASURED IN $"] / 1e6, 0.05)
 chk("1997 tobacco sales per tobacco farm ($)", 10900, c97["TOBACCO - SALES, MEASURED IN $"] / c97["TOBACCO - OPERATIONS WITH AREA HARVESTED"], 50)
 rni = bea("CAINC45", "21189", 290)
-chk("Realized net farm income 1980 ($K)", 1055, rni[1980], 0)
-chk("Realized net farm income 1990 ($K)", 327, rni[1990], 0)
-chk("Realized net farm income 1997 ($K)", 121, rni[1997], 0)
-chk("Realized net farm income per farm 1997 ($)", 465, rni[1997] * 1000 / farms[1997], 1)
+avg = lambda a, b: sum(rni[y] for y in range(a, b + 1)) / (b - a + 1)
+chk("Realized net farm income, average 1978-82 ($M)", 1.3, avg(1978, 1982) / 1000, 0.05)
+chk("Realized net farm income, average 1988-92 ($K)", 217, avg(1988, 1992), 0.5)
+chk("Realized net farm income below zero 1987-89 (count of years)", 3, sum(rni[y] < 0 for y in (1987, 1988, 1989)), 0)
+chk("Realized net farm income, average 1995-99 ($K)", 673, avg(1995, 1999), 0.5)
+chk("Realized net farm income per farm, 1995-99 average over 1997 farms ($)", 2600, avg(1995, 1999) * 1000 / farms[1997], 50)
 
 # 1930-1940 farm setup (added 2026-12-11): raw NHGIS CSVs re-read with the csv module, separately from 99ek
 import csv as _csv
