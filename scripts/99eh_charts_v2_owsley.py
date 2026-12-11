@@ -233,7 +233,7 @@ ax.legend(loc="upper center", ncol=3, frameon=False, fontsize=d4.NOTE_PT)
 mo = I.loc[("Owsley County", "medicaid_19_64_pct"), "moe_pts"]; me = I.loc[("Owsley County", "employed_25_54_pct"), "moe_pts"]
 g = lambda a, k: I.loc[(a, k), "pct"]
 out(fig, "07-coverage", rows, title="More than half of Owsley's working-age adults are on Medicaid",
-    caption=f"Medicaid includes other public coverage based on income. 2020-2024. Survey estimates for a small county: the margin of error is about {mo:.0f} points for Medicaid and {me:.0f} points for having a job at ages 25 to 54. Ages 20 to 64 is the closest Census age group to the 2027 work rule, which covers ages 19 to 64.",
+    caption=f"Medicaid includes other public coverage based on income. 2020-2024. Survey estimates for a small county: the margin of error is about {mo:.0f} points for Medicaid and {me:.0f} points for having a job at ages 25 to 54. Ages 20 to 64 is the closest age range in the Census table to the 2027 work rule, which covers ages 19 to 64.",
     source="Census Bureau, American Community Survey 2020-2024, tables C27007, B27010 and B23001", data_through="2024",
     alt=f"Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County {g('Owsley County','medicaid_19_64_pct'):.0f}%, Kentucky {g('Kentucky','medicaid_19_64_pct'):.0f}%, "
         f"United States {g('United States','medicaid_19_64_pct'):.0f}%. No health insurance, ages 19 to 64: Owsley {g('Owsley County','uninsured_19_64_pct'):.0f}%, Kentucky "

@@ -137,7 +137,7 @@ Today, 57% of Owsley adults ages 19 to 64 are on Medicaid or other public covera
 #### More than half of Owsley's working-age adults are on Medicaid
 
 ![Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 20 to 64: Owsley 43%, Kentucky 71%, United States 75%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.](images/07-coverage.png)
-*Survey estimates for a small county. The margin of error is about 8 points for Medicaid and for having a job at ages 20 to 64, and 11 points at ages 25 to 54. Ages 20 to 64 is the closest Census age group to the 2027 work rule, which covers ages 19 to 64.*
+*Survey estimates for a small county. The margin of error is about 8 points for Medicaid and for having a job at ages 20 to 64, and 11 points at ages 25 to 54. Ages 20 to 64 is the closest age range in the Census table to the 2027 work rule, which covers ages 19 to 64.*
 
 ## Kentucky tried a work rule first
 
