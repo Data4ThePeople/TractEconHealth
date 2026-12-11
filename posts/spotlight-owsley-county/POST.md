@@ -45,6 +45,9 @@ Here is how Owsley County compares with the country today.
 ::: dropcap
 Owsley County is in the hills of eastern Kentucky, along the South Fork of the Kentucky River. It has about 4,000 people, most of them in and around Booneville, the county seat. Median household income is about $22,200, just 27% of the U.S. figure. Owsley has the lowest estimated income of any county in the 50 states. In the Census Bureau's 2020-2024 survey, Owsley's estimate was about $6,200 below the next lowest of the 3,143 counties in the 50 states and D.C. With so few people, the estimate is uncertain: its margin of error is about $9,300 either way ([Census Bureau, American Community Survey 2020-2024](https://api.census.gov/data/2024/acs/acs5?get=NAME,B19013_001E,B19013_001M&for=county:*)). Life expectancy in 2021-2023 was 64.9 years, the lowest estimate of Kentucky's 120 counties and about 13 years below the U.S. figure. This estimate is uncertain too: the likely range is about 62 to 68 years ([County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/)).
 
+![Color photo of the Owsley County Courthouse in Booneville, Kentucky, on a summer day in 2014. The two-story brick building sits on a corner, with a painted band of green hills along its roofline and large photos of local scenes mounted on its walls. U.S. and Kentucky flags, a brick memorial and historical markers stand out front.](images/photo-courthouse-2014.jpg)
+*The Owsley County Courthouse in Booneville, the county seat, July 25, 2014. Photo by Nyttend (Wikimedia Commons, public domain).*
+
 Owsley never had a big plant or a company town to lose. In our view, it was forgotten from nearly the start. What shaped income here, for most of a century, were federal rules: first a quota that set how much tobacco each farm could grow, then payments from government to people, and now Medicaid. This post follows that thread in order, with a link to the source for each step.
 
 The map below shows the county and its neighbors. Its two census tracts make up the whole county.
@@ -53,9 +56,6 @@ The map below shows the county and its neighbors. Its two census tracts make up 
 
 ![Map of Owsley County, Kentucky, shaded blue, with a dotted line between its two census tracts. Booneville sits near the center, where state highways KY 11, 28 and 30 meet. The South Fork of the Kentucky River runs north through the county. Neighboring Lee, Breathitt, Perry, Clay and Jackson counties are labeled. An inset shows the county's place in eastern Kentucky.](images/00b-locator.png)
 *Tract, county, road and water lines from the Census Bureau.*
-
-![Color photo of the Owsley County Courthouse in Booneville, Kentucky, on a summer day in 2014. The two-story brick building sits on a corner, with a painted band of green hills along its roofline and large photos of local scenes mounted on its walls. U.S. and Kentucky flags, a brick memorial and historical markers stand out front.](images/photo-courthouse-2014.jpg)
-*The Owsley County Courthouse in Booneville, the county seat, July 25, 2014. Photo by Nyttend (Wikimedia Commons, public domain).*
 
 ## A crop the government set
 
