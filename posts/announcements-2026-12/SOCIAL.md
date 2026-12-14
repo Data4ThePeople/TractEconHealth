@@ -1,6 +1,6 @@
 # Social posts: announcements, December 14, 2026
 
-Three separate sets, one per announcement, drawn from the announcements email (`EMAIL.md`). Text and link only. Post 1 links to the site; swap in the Mazlo donation link if you prefer.
+Three separate sets, one per announcement, drawn from the announcements email (`EMAIL.md`). Text and link only. Post 1 links to the donation page on Mazlo, the fiscal sponsor (Eric, Dec. 14, 2026).
 
 ## 1. Our own 501(c)(3)
 
@@ -19,20 +19,20 @@ Data 4 The People now has its own 501(c)(3) status. We received our IRS determin
 
 Your support helps us keep this work free for anyone to read.
 
-https://www.data4thepeople.com
+https://donate.mazloweb.com/donate/support-data-4-the-people
 ```
 
-### Bluesky (198 characters)
+### Bluesky (228 characters)
 
 ```
 Data 4 The People now has its own 501(c)(3) status. We received our IRS determination letter last week.
 
 Your support helps us keep this work free for anyone to read.
 
-https://www.data4thepeople.com
+https://donate.mazloweb.com/donate/support-data-4-the-people
 ```
 
-### LinkedIn (405 characters)
+### LinkedIn (435 characters)
 
 ```
 Data 4 The People now has its own 501(c)(3) status.
@@ -44,7 +44,7 @@ Your support helps us keep it that way.
 
 What place should we look at next?
 
-https://www.data4thepeople.com
+https://donate.mazloweb.com/donate/support-data-4-the-people
 
 #Nonprofit #DataJournalism #OpenData
 ```

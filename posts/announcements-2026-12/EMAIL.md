@@ -7,7 +7,7 @@ Approved by Eric and scheduled in Mailchimp for the morning of Monday, December 
 Links:
 - Ohio Capital Journal story (Dec. 8, 2026): https://ohiocapitaljournal.com/2026/12/08/jobsohio-made-big-commitments-mass-layoffs-closures-and-bankruptcies-followed/ (the site blocked automated reading; Eric pasted the text, Dec. 14, 2026)
 - Interview video: https://youtu.be/dYn0F6cufYo (tracking code removed from the link Eric gave)
-- Donate link: Eric's current fiscal sponsor (Mazlo) donation page, for now. The email makes no tax claim, so the sponsor needs no explanation; the donation page and its receipt cover that.
+- Donate link: https://donate.mazloweb.com/donate/support-data-4-the-people (fiscal sponsor, for now). The email makes no tax claim, so the sponsor needs no explanation; the donation page and its receipt cover that.
 
 ```
 Subject:  Three pieces of news from Data 4 The People
