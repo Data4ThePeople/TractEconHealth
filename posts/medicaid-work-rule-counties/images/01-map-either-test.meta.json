@@ -3,9 +3,9 @@
   "caption": "Counties in the 40 states and D.C. that expanded Medicaid.",
   "source": "Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024",
   "source_ids": [],
-  "alt": "Map of U.S. counties. In states that expanded Medicaid, 121 counties qualify for the high-unemployment exception's unemployment test, many in California, Michigan and Alaska. Another 114 would qualify if a county could also meet the test on its share of adults without a job. Most of those are in Kentucky, West Virginia, Virginia, Arkansas, Louisiana and South Dakota.",
+  "alt": "Map of U.S. counties. In states that expanded Medicaid, 114 counties qualify for the high-unemployment exception's unemployment test, many in California, Michigan and Alaska. Another 118 would qualify if a county could also meet the test on its share of adults without a job. Most of those are in Kentucky, West Virginia, Virginia, Arkansas, Louisiana and South Dakota.",
   "width": "full",
-  "data_through": "January 2026 (unemployment); 2020-2024 (jobs)",
+  "data_through": "October 2026 (unemployment, preliminary); 2020-2024 (jobs)",
   "cadence": "Averages",
   "method_link": null
 }

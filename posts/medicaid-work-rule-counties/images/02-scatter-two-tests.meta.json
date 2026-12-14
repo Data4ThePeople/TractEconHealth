@@ -1,11 +1,11 @@
 {
   "title": "Two ways to measure hardship in a county",
-  "caption": "Each dot is a county in an expansion state. Rates above 14% are drawn at 14% (2 counties).",
+  "caption": "Each dot is a county in an expansion state. Rates above 14% are drawn at 14% (3 counties).",
   "source": "Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024",
   "source_ids": [],
-  "alt": "Scatter plot of 2,173 counties. Unemployment rates run from about 1% to 19%, and the share of adults 18 to 64 without a job from about 5% to 67%. Counties right of the unemployment cut-off (6.5%) meet the unemployment test. 114 counties sit above the no-job cut-off (38.6%) but left of the unemployment cut-off, including Owsley County, Ky., and Oglala Lakota County, S.D.",
+  "alt": "Scatter plot of 2,173 counties. Unemployment rates run from about 1% to 19%, and the share of adults 18 to 64 without a job from about 5% to 67%. Counties right of the unemployment cut-off (6.4%) meet the unemployment test. 118 counties sit above the no-job cut-off (38.6%) but left of the unemployment cut-off, including Owsley County, Ky., and Oglala Lakota County, S.D.",
   "width": "wide",
-  "data_through": "January 2026 (unemployment); 2020-2024 (jobs)",
+  "data_through": "October 2026 (unemployment, preliminary); 2020-2024 (jobs)",
   "cadence": "Averages",
   "method_link": null
 }

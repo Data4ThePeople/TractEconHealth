@@ -43,7 +43,9 @@
    "nojob_cut_b": 37.59664496325415,
    "nojob_cut_main": 37.59664496325415,
    "unemp_cut_pp_above_nat": 2.133333333333333,
-   "nojob_cut_pp_above_nat": 12.532214987751384
+   "nojob_cut_pp_above_nat": 12.532214987751384,
+   "cni_national_nojob": 25.748986030298838,
+   "cni_nojob_cut": 38.623479045448256
   }
  },
  "n_expansion_counties": 2173,
@@ -366,6 +368,59 @@
     "states": 28
    },
    "nojob_test_total": 157
+  },
+  "cni_latest": {
+   "a_unemp": {
+    "counties": 114,
+    "pop2064": 4450065.0,
+    "pop2064_moe": 8273.5065721857,
+    "medicaid1964": 1530955.0,
+    "medicaid1964_moe": 9294.409610082826,
+    "nojob_people": 1525441.0,
+    "nojob_people_moe": 12862.734390478567,
+    "states": 24
+   },
+   "b_nojob_only": {
+    "counties": 118,
+    "pop2064": 1083538.0,
+    "pop2064_moe": 4583.5563703307935,
+    "medicaid1964": 343198.0,
+    "medicaid1964_moe": 3884.231326787837,
+    "nojob_people": 472926.0,
+    "nojob_people_moe": 6509.361643049187,
+    "states": 18
+   },
+   "reverse_unemp_only": {
+    "counties": 75,
+    "pop2064": 3917378.0,
+    "pop2064_moe": 7691.279542442857,
+    "medicaid1964": 1325401.0,
+    "medicaid1964_moe": 8792.963436748729,
+    "nojob_people": 1290373.0,
+    "nojob_people_moe": 12068.06297630237,
+    "states": 19
+   },
+   "both": {
+    "counties": 39,
+    "pop2064": 532687.0,
+    "pop2064_moe": 3048.7915638823197,
+    "medicaid1964": 205554.0,
+    "medicaid1964_moe": 3011.618169688847,
+    "nojob_people": 235068.0,
+    "nojob_people_moe": 4451.043922497283,
+    "states": 14
+   },
+   "either": {
+    "counties": 232,
+    "pop2064": 5533603.0,
+    "pop2064_moe": 9458.324375913526,
+    "medicaid1964": 1874153.0,
+    "medicaid1964_moe": 10073.395802806519,
+    "nojob_people": 1998367.0,
+    "nojob_people_moe": 14416.023203366454,
+    "states": 29
+   },
+   "nojob_test_total": 157
   }
  },
  "with_ga_wi": {
@@ -475,6 +530,59 @@
    },
    "nojob_test_total": 172
   },
+  "cni_latest": {
+   "a_unemp": {
+    "counties": 116,
+    "pop2064": 4457525.0,
+    "pop2064_moe": 8294.377794626913,
+    "medicaid1964": 1531462.0,
+    "medicaid1964_moe": 9295.403433955946,
+    "nojob_people": 1527036.0,
+    "nojob_people_moe": 12887.781849488298,
+    "states": 25
+   },
+   "b_nojob_only": {
+    "counties": 131,
+    "pop2064": 1161028.0,
+    "pop2064_moe": 4882.117368519524,
+    "medicaid1964": 355299.0,
+    "medicaid1964_moe": 3992.1397771120187,
+    "nojob_people": 507804.0,
+    "nojob_people_moe": 6877.4491637525025,
+    "states": 20
+   },
+   "reverse_unemp_only": {
+    "counties": 75,
+    "pop2064": 3917378.0,
+    "pop2064_moe": 7691.279542442857,
+    "medicaid1964": 1325401.0,
+    "medicaid1964_moe": 8792.963436748729,
+    "nojob_people": 1290373.0,
+    "nojob_people_moe": 12068.06297630237,
+    "states": 19
+   },
+   "both": {
+    "counties": 41,
+    "pop2064": 540147.0,
+    "pop2064_moe": 3104.9834138043316,
+    "medicaid1964": 206061.0,
+    "medicaid1964_moe": 3014.683897193867,
+    "nojob_people": 236663.0,
+    "nojob_people_moe": 4522.916868570546,
+    "states": 15
+   },
+   "either": {
+    "counties": 247,
+    "pop2064": 5618553.0,
+    "pop2064_moe": 9624.540144858871,
+    "medicaid1964": 1886761.0,
+    "medicaid1964_moe": 10116.407712226708,
+    "nojob_people": 2034840.0,
+    "nojob_people_moe": 14608.019304477935,
+    "states": 31
+   },
+   "nojob_test_total": 172
+  },
   "counties": 2404
  },
  "all_counties_unemp_primary": 142,
@@ -491,9 +599,9 @@
  "b_also_pass_cni": 110,
  "b_disab_share_of_nojob_cni": 35.0542541490881,
  "us_disab_share_of_nojob_cni": 24.00168271614288,
- "b_cni_ci_crosses_cut": 69,
- "b_cni_lowerbound_pass": 45,
- "b_cni_disab_share_of_nojob": 34.722580780572784,
+ "b_cni_ci_crosses_cut": 70,
+ "b_cni_lowerbound_pass": 48,
+ "b_cni_disab_share_of_nojob": 35.91649416166808,
  "b_cni_college_flag_gt25pct_age2024": [
   "Lincoln Parish, Louisiana",
   "Adair County, Missouri",
@@ -503,7 +611,8 @@
   "Williamsburg city, Virginia"
  ],
  "us_age2024_pct": 11.17216411264573,
- "b_cni_nojob_people_1864": 476445.0,
+ "b_cni_nojob_people_1864": 471967.0,
+ "headline_window": "latest",
  "owsley": {
   "NAME": "Owsley County, Kentucky",
   "unemp_primary": 5.5636363636363635,

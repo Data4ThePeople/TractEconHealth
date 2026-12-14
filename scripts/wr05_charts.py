@@ -26,8 +26,9 @@ OUT = ROOT / "posts" / "medicaid-work-rule-counties" / "images"
 OUT.mkdir(parents=True, exist_ok=True)
 C = pd.read_csv(ROOT / "analysis/workrule/county_table.csv", dtype={"fips": str})
 H = json.loads((ROOT / "analysis/workrule/headline.json").read_text())
-UCUT = H["cuts"]["primary"]["unemp_cut"]
-NCUT = H["cuts"]["primary"]["cni_nojob_cut"]
+HW = H["headline_window"]  # "latest": Nov. 2025 to Oct. 2026 (Eric, Dec. 14, 2026)
+UCUT = H["cuts"][HW]["unemp_cut"]
+NCUT = H["cuts"][HW]["cni_nojob_cut"]
 
 TODAY, ADDED, NEITHER, NONEXP = d4.SERIES[0], d4.SERIES[1], "#d5dade", "#f5f6f7"
 
@@ -35,7 +36,7 @@ TODAY, ADDED, NEITHER, NONEXP = d4.SERIES[0], d4.SERIES[1], "#d5dade", "#f5f6f7"
 def cat(r):
     if not r.expansion:
         return "nonexp"
-    if r.q_unemp_primary:
+    if r.q_unemp_latest:
         return "today"
     if r.q_nojob_cni:
         return "added"
@@ -44,8 +45,8 @@ def cat(r):
 
 C["cat"] = C.apply(cat, axis=1)
 counts = C[C.expansion].cat.value_counts().to_dict()
-assert counts["today"] == H["headline"]["cni_primary"]["a_unemp"]["counties"]
-assert counts["added"] == H["headline"]["cni_primary"]["b_nojob_only"]["counties"]
+assert counts["today"] == H["headline"]["cni_latest"]["a_unemp"]["counties"]
+assert counts["added"] == H["headline"]["cni_latest"]["b_nojob_only"]["counties"]
 
 # ---------- 01 map ----------
 d4.use()
@@ -91,7 +92,7 @@ pos = [(0.27, 0.075), (0.63, 0.075), (0.27, 0.03), (0.63, 0.03)]
 for (t, c), (px, py), w in zip(leg, pos, ("semibold", "semibold", "normal", "normal")):
     fig.text(px, py, t, color=c, fontsize=d4.NOTE_PT, fontweight=w)
 d4.save(fig, OUT / "01-map-either-test.png")
-mapcsv = C[C.expansion][["fips", "NAME", "st", "cat", "unemp_primary", "cni_nojob_share"]]
+mapcsv = C[C.expansion][["fips", "NAME", "st", "cat", "unemp_latest", "cni_nojob_share"]]
 mapcsv.to_csv(OUT / "01-map-either-test.csv", index=False)
 d4.write_meta(
     OUT / "01-map-either-test",
@@ -102,7 +103,7 @@ d4.write_meta(
          f"high-unemployment exception's unemployment test, many in California, Michigan and Alaska. Another {counts['added']} "
          "would qualify if a county could also meet the test on its share of adults without a job. Most of "
          "those are in Kentucky, West Virginia, Virginia, Arkansas, Louisiana and South Dakota."),
-    width="full", data_through="January 2026 (unemployment); 2020-2024 (jobs)", cadence="Averages",
+    width="full", data_through="October 2026 (unemployment, preliminary); 2020-2024 (jobs)", cadence="Averages",
 )
 
 # ---------- 02 scatter ----------
@@ -111,14 +112,14 @@ fig, ax = d4.figure(1600, 1100)
 xmax = 14
 for k, col, z, s in (("neither", NEITHER, 1, 14), ("today", TODAY, 3, 22), ("added", ADDED, 3, 22)):
     d = X[X.cat == k]
-    ax.scatter(d.unemp_primary.clip(upper=xmax), d.cni_nojob_share, s=s, color=col, alpha=0.85,
+    ax.scatter(d.unemp_latest.clip(upper=xmax), d.cni_nojob_share, s=s, color=col, alpha=0.85,
                linewidths=0, zorder=z)
 ax.axvline(UCUT, color=d4.TEXT_MUTED, lw=1.2, ls="--", zorder=2)
 ax.axhline(NCUT, color=d4.TEXT_MUTED, lw=1.2, ls="--", zorder=2)
 ax.set_xlim(0, xmax + 0.3)
 ax.set_ylim(0, 75)
 ax.set_yticks(range(0, 71, 10))
-ax.set_xlabel("Unemployment rate, Feb. 2025 to Jan. 2026 (%)")
+ax.set_xlabel("Unemployment rate, Nov. 2025 to Oct. 2026 (%)")
 ax.set_ylabel("Adults 18 to 64 without a job (%)")
 ax.text(UCUT + 0.15, 1.5, f"Unemployment test: {UCUT:.1f}%", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT, va="bottom")
 ax.text(0.2, NCUT + 0.8, f"No-job test: {NCUT:.1f}%", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT,
@@ -130,11 +131,11 @@ ax.text(xmax + 0.2, 6, "Meets the unemployment test", color=d4.SERIES_TEXT[0], f
 for f, lab, dx, dy, ha in (("21189", "Owsley County, Ky.", -0.2, 0, "right"),
                            ("46102", "Oglala Lakota County, S.D.", -0.2, 0, "right")):
     r = X[X.fips == f].iloc[0]
-    ax.annotate(lab, (r.unemp_primary, r.cni_nojob_share), xytext=(r.unemp_primary + dx, r.cni_nojob_share + dy),
+    ax.annotate(lab, (r.unemp_latest, r.cni_nojob_share), xytext=(r.unemp_latest + dx, r.cni_nojob_share + dy),
                 fontsize=d4.NOTE_PT, color=d4.TEXT, va="center", ha=ha)
-n_clip = int((X.unemp_primary > xmax).sum())
+n_clip = int((X.unemp_latest > xmax).sum())
 d4.save(fig, OUT / "02-scatter-two-tests.png")
-X[["fips", "NAME", "st", "cat", "unemp_primary", "cni_nojob_share", "cni_nojob_moe"]].to_csv(
+X[["fips", "NAME", "st", "cat", "unemp_latest", "cni_nojob_share", "cni_nojob_moe"]].to_csv(
     OUT / "02-scatter-two-tests.csv", index=False)
 d4.write_meta(
     OUT / "02-scatter-two-tests",
@@ -146,6 +147,6 @@ d4.write_meta(
          "adults 18 to 64 without a job from about 5% to 67%. Counties right of the unemployment cut-off "
          f"({UCUT:.1f}%) meet the unemployment test. {counts['added']} counties sit above the no-job cut-off ({NCUT:.1f}%) "
          "but left of the unemployment cut-off, including Owsley County, Ky., and Oglala Lakota County, S.D."),
-    width="wide", data_through="January 2026 (unemployment); 2020-2024 (jobs)", cadence="Averages",
+    width="wide", data_through="October 2026 (unemployment, preliminary); 2020-2024 (jobs)", cadence="Averages",
 )
 print(counts, "clipped", n_clip)

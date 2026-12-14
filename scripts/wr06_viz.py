@@ -22,8 +22,8 @@ OUT = ROOT / "dist" / "workrule"
 OUT.mkdir(parents=True, exist_ok=True)
 C = pd.read_csv(ROOT / "analysis/workrule/county_table.csv", dtype={"fips": str})
 H = json.loads((ROOT / "analysis/workrule/headline.json").read_text())
-CUTS = {"unemp": H["cuts"]["primary"]["unemp_cut"], "nojob": H["cuts"]["primary"]["cni_nojob_cut"],
-        "us_unemp": H["national_unemp"]["primary"] if isinstance(H["national_unemp"], dict) else H["national_unemp"]}
+HW = H["headline_window"]  # "latest": Nov. 2025 to Oct. 2026 (Eric, Dec. 14, 2026)
+CUTS = {"unemp": H["cuts"][HW]["unemp_cut"], "nojob": H["cuts"][HW]["cni_nojob_cut"], "us_unemp": H["national_unemp"][HW]}
 CSS = (Path.home() / ".claude/d4tp-process/d4tp_chart.css").read_text()
 POST = "https://www.data4thepeople.com/p/medicaid-work-rule-counties"
 
@@ -109,11 +109,11 @@ def bbox(geom):
 
 
 # ---------- county rows ----------
-cat = np.where(~C.expansion, "x", np.where(C.q_unemp_primary, "t", np.where(C.q_nojob_cni, "a", "n")))
+cat = np.where(~C.expansion, "x", np.where(C.q_unemp_latest, "t", np.where(C.q_nojob_cni, "a", "n")))
 C["cat"] = cat
 rows = {}
 for r in C.itertuples():
-    rows[r.fips] = dict(n=r.NAME.split(",")[0], s=r.st, c=r.cat, u=round(r.unemp_primary, 1),
+    rows[r.fips] = dict(n=r.NAME.split(",")[0], s=r.st, c=r.cat, u=round(r.unemp_latest, 1),
                         j=round(r.cni_nojob_share, 1), m=round(r.cni_nojob_moe, 1),
                         p=int(round(r.pop2064)), d=int(round(r.medicaid1964)))
 counties = []
@@ -201,7 +201,7 @@ details p{margin:6px 0}
   <div class="hint">Hover or tap a county for its numbers. Click an expansion state to zoom in.</div>
   <details>
     <summary>Show notes and disclaimers</summary>
-    <p><b>Unemployment test.</b> Starting Jan. 1, 2027, adults 19 to 64 covered through the Medicaid expansion must show 80 hours a month of work or other approved activity. A state may exempt people in a county whose unemployment rate is at or above the lesser of 8% or 1.5 times the national rate. We averaged each county's monthly rate (Bureau of Labor Statistics, not seasonally adjusted) from February 2025 to January 2026, the window KFF used; October 2025 was never published. The national rate was __US__%, so the cut-off is __UC__%. CMS has not set a time window, so states may use others.</p>
+    <p><b>Unemployment test.</b> Starting Jan. 1, 2027, adults 19 to 64 covered through the Medicaid expansion must show 80 hours a month of work or other approved activity. A state may exempt people in a county whose unemployment rate is at or above the lesser of 8% or 1.5 times the national rate. We averaged each county's monthly rate (Bureau of Labor Statistics, not seasonally adjusted) over the latest 12 months, November 2025 to October 2026; October 2026 is preliminary. The national rate was __US__%, so the cut-off is __UC__%. CMS has not set a time window, so states may use others. KFF used February 2025 to January 2026.</p>
     <p><b>No-job test.</b> Share of civilian adults 18 to 64 not living in an institution who do not have a job (Census Bureau, American Community Survey 2020-2024, table C18120). People in prisons, jails and nursing homes are left out. A county passes at 150% of the national share, the same ratio the law uses for unemployment: __NC__%. The two measures cover different years.</p>
     <p><b>People.</b> People ages 20 to 64 (table B23001). People ages 19 to 64 with Medicaid or other means-tested coverage (table C27007); this is not a count of people subject to the rule, and it covers 2020 to 2024. Small counties have wide margins of error; tooltips flag counties whose 90% margin crosses the no-job cut-off.</p>
     <p><b>Places.</b> The 40 states and D.C. that expanded Medicaid. States choose whether to use the exception, county by county. Connecticut is drawn with its 2020 counties; none of its planning regions meets either test. Kalawao County, Hawaii, has no unemployment rate.</p>
@@ -348,15 +348,15 @@ html = (HTML.replace("__CSS__", CSS).replace("__DATA__", blob).replace("__POST__
         .replace("__US__", f"{CUTS['us_unemp']:.2f}").replace("__UC__", f"{CUTS['unemp']:.2f}")
         .replace("__NC__", f"{CUTS['nojob']:.1f}"))
 (OUT / "index.html").write_text(html)
-C[C.expansion][["fips", "NAME", "st", "cat", "unemp_primary", "cni_nojob_share", "cni_nojob_moe", "pop2064",
+C[C.expansion][["fips", "NAME", "st", "cat", "unemp_latest", "cni_nojob_share", "cni_nojob_moe", "pop2064",
                 "medicaid1964"]].to_csv(OUT / "workrule-counties.csv", index=False)
 meta = {"title": "Counties that meet the work rule exception test, and those a no-job test adds",
         "caption": "Counties in the 40 states and D.C. that expanded Medicaid. Click a state to zoom in.",
         "source": "Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024",
-        "alt": ("Interactive map of U.S. counties. 121 counties in expansion states meet the high-unemployment "
-                "exception's unemployment test; 114 more would qualify if a county's share of adults without a job "
+        "alt": (f"Interactive map of U.S. counties. {int((C.cat == 't').sum())} counties in expansion states meet the high-unemployment "
+                f"exception's unemployment test; {int((C.cat == 'a').sum())} more would qualify if a county's share of adults without a job "
                 "also counted, most of them in Kentucky, West Virginia, Virginia, Arkansas, Louisiana and South Dakota."),
-        "width": "full", "data_through": "January 2026 (unemployment); 2020-2024 (jobs)", "cadence": "Averages",
+        "width": "full", "data_through": "October 2026 (unemployment, preliminary); 2020-2024 (jobs)", "cadence": "Averages",
         "method_link": POST + "#how-we-built-this", "still": "posts/medicaid-work-rule-counties/images/01-map-either-test.png"}
 (OUT / "workrule.meta.json").write_text(json.dumps(meta, indent=2) + "\n")
 print("bytes", len(html.encode()), "counties", len(counties), "states", len(states), "viewBox", W, H_)

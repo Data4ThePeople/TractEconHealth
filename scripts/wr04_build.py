@@ -188,6 +188,12 @@ res["cuts"] = cuts
 
 cut_cni = min(N2 * 8 / nat["primary"], 1.5 * N2)
 cuts["primary"].update(cni_national_nojob=N2, cni_nojob_cut=cut_cni)
+cuts["latest"].update(cni_national_nojob=N2, cni_nojob_cut=min(N2 * 8 / nat["latest"], 1.5 * N2))
+assert abs(cuts["latest"]["cni_nojob_cut"] - cut_cni) < 1e-12  # 150% arm binds in both windows
+# Headline window (Eric, Dec. 14, 2026): the latest 12 months of county data, Nov. 2025 to Oct. 2026.
+# KFF's window (Feb. 2025 to Jan. 2026, "primary") stays as a check.
+HW = "latest"
+UH = f"q_unemp_{HW}"
 C["q_nojob_cni"] = C.cni_nojob_share >= cut_cni
 main = cuts["primary"]["nojob_cut_main"]
 C["ci_lo"] = C.nojob_share - C.nojob_moe
@@ -224,12 +230,14 @@ for nm, tcol, ucol in (("main_primary", "q_nojob_primary", "q_unemp_primary"),
                        ("sd_primary", "q_nojob_sd", "q_unemp_primary"),
                        ("pct_primary", "q_nojob_pct", "q_unemp_primary"),
                        ("main_primary_lowerbound", "q_nojob_lo", "q_unemp_primary"),
-                       ("cni_primary", "q_nojob_cni", "q_unemp_primary")):
+                       ("cni_primary", "q_nojob_cni", "q_unemp_primary"),
+                       ("cni_latest", "q_nojob_cni", "q_unemp_latest")):
     res["headline"][nm] = summarize(X, tcol, ucol)
 # Georgia (Pathways) and Wisconsin cover some adults under waivers; KFF's May 18, 2026 count includes them.
 XW = C[C.expansion | C.st.isin(["GA", "WI"])]
 res["with_ga_wi"] = {"main": summarize(XW, "q_nojob_primary", "q_unemp_primary"),
-                     "cni": summarize(XW, "q_nojob_cni", "q_unemp_primary"), "counties": int(len(XW))}
+                     "cni": summarize(XW, "q_nojob_cni", "q_unemp_primary"),
+                     "cni_latest": summarize(XW, "q_nojob_cni", "q_unemp_latest"), "counties": int(len(XW))}
 res["all_counties_unemp_primary"] = int(C.q_unemp_primary.sum())
 cu = cuts["primary"]["unemp_cut"]
 res["robust_unemp_primary_expansion"] = {
@@ -247,7 +255,7 @@ bx = X[bmask]
 res["b_disab_share_of_nojob_cni"] = float(100 * (bx.cni_nojob_disab_pct / 100 * bx.cni_nojob_share / 100 * bx.cni_pop1864).sum()
                                           / (bx.cni_nojob_share / 100 * bx.cni_pop1864).sum())
 res["us_disab_share_of_nojob_cni"] = float(KU.cni_nojob_disab_pct)
-bmask2 = X.q_nojob_cni & ~X.q_unemp_primary
+bmask2 = X.q_nojob_cni & ~X[UH]
 cross2 = (X.cni_nojob_share - X.cni_nojob_moe < cut_cni) & (X.cni_nojob_share + X.cni_nojob_moe >= cut_cni)
 res["b_cni_ci_crosses_cut"] = int((bmask2 & cross2).sum())
 res["b_cni_lowerbound_pass"] = int((bmask2 & (X.cni_nojob_share - X.cni_nojob_moe >= cut_cni)).sum())
@@ -259,6 +267,7 @@ res["us_age2024_pct"] = float(NUS.age2024_pct)
 res["b_cni_nojob_people_1864"] = float((bx2.cni_nojob_share / 100 * bx2.cni_pop1864).sum())
 
 ow = C[C.fips == "21189"].iloc[0]
+res["headline_window"] = HW
 res["owsley"] = {k: (float(ow[k]) if isinstance(ow[k], (int, float, np.floating, np.integer)) else
                      (bool(ow[k]) if isinstance(ow[k], (bool, np.bool_)) else ow[k]))
                  for k in ["NAME", "unemp_primary", "months_primary", "unemp_latest", "nojob_share", "nojob_moe",
@@ -280,7 +289,7 @@ top[["fips", "NAME", "st", "nojob_share", "nojob_moe", "unemp_primary", "pop2064
      "ci_crosses_cut", "cni_nojob_share", "q_nojob_cni"]].round(2).to_csv(OUT / "top25_nojob_only.csv", index=False)
 
 top2 = X[bmask2].sort_values("cni_nojob_share", ascending=False).head(25)
-top2[["fips", "NAME", "st", "cni_nojob_share", "cni_nojob_moe", "nojob_share", "unemp_primary", "pop2064",
+top2[["fips", "NAME", "st", "cni_nojob_share", "cni_nojob_moe", "nojob_share", "unemp_latest", "unemp_primary", "pop2064",
       "medicaid1964", "medicaid1964_moe", "age2024_pct"]].round(2).to_csv(OUT / "top25_nojob_only_cni.csv", index=False)
 
 rows = []
@@ -292,13 +301,16 @@ for st, d in X.groupby("st"):
                      nojob_only_pop2064=round(b.pop2064.sum()), nojob_only_medicaid1964=round(b.medicaid1964.sum()),
                      nojob_only_medicaid1964_moe=round(float(np.sqrt((b.medicaid1964_moe ** 2).sum()))),
                      cni_nojob_test=int(d.q_nojob_cni.sum()),
-                     cni_nojob_only=int((d.q_nojob_cni & ~d.q_unemp_primary).sum()),
-                     cni_unemp_only=int((d.q_unemp_primary & ~d.q_nojob_cni).sum()),
-                     cni_nojob_only_pop2064=round(d[d.q_nojob_cni & ~d.q_unemp_primary].pop2064.sum()),
-                     cni_nojob_only_medicaid1964=round(d[d.q_nojob_cni & ~d.q_unemp_primary].medicaid1964.sum()),
-                     cni_either=int((d.q_nojob_cni | d.q_unemp_primary).sum()),
-                     cni_either_pop2064=round(d[d.q_nojob_cni | d.q_unemp_primary].pop2064.sum()),
-                     cni_either_medicaid1964=round(d[d.q_nojob_cni | d.q_unemp_primary].medicaid1964.sum())))
+                     cni_unemp_test=int(d[UH].sum()),
+                     cni_nojob_only=int((d.q_nojob_cni & ~d[UH]).sum()),
+                     cni_unemp_only=int((d[UH] & ~d.q_nojob_cni).sum()),
+                     cni_nojob_only_pop2064=round(d[d.q_nojob_cni & ~d[UH]].pop2064.sum()),
+                     cni_nojob_only_medicaid1964=round(d[d.q_nojob_cni & ~d[UH]].medicaid1964.sum()),
+                     cni_either=int((d.q_nojob_cni | d[UH]).sum()),
+                     cni_either_pop2064=round(d[d.q_nojob_cni | d[UH]].pop2064.sum()),
+                     cni_either_medicaid1964=round(d[d.q_nojob_cni | d[UH]].medicaid1964.sum()),
+                     kff_window_unemp_test=int(d.q_unemp_primary.sum()),
+                     kff_window_cni_either=int((d.q_nojob_cni | d.q_unemp_primary).sum())))
 pd.DataFrame(rows).sort_values(["cni_nojob_only", "nojob_only"], ascending=False).to_csv(OUT / "state_table.csv", index=False)
 
 print(json.dumps({k: res[k] for k in ("national_unemp", "national_nojob_share", "n_counties_50dc", "n_pr_dropped",
