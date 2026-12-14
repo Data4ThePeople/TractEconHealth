@@ -1,6 +1,6 @@
 # Mailchimp email: three announcements (501(c)(3) status, the WOSU interview, the Ohio Capital Journal story)
 
-Sent Monday, December 14, 2026 (morning). Draft only; not sent. Announcements only, no posts.
+Approved by Eric and scheduled in Mailchimp for the morning of Monday, December 14, 2026. Announcements only, no posts.
 
 Links:
 - Ohio Capital Journal story (Dec. 8, 2026): https://ohiocapitaljournal.com/2026/12/08/jobsohio-made-big-commitments-mass-layoffs-closures-and-bankruptcies-followed/ (the site blocked automated reading; Eric pasted the text, Dec. 14, 2026)
