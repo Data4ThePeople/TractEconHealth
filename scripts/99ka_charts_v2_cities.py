@@ -245,10 +245,13 @@ if "city" not in C and not C.get("no_01b"):
     fig, ax = d4.figure()
     ax.plot(sp.index, sp.values, color=B, marker="o", ms=7, mec=d4.BG, mew=1.5)
     pk = sp.idxmax()
+    ix = list(sp.index)
     for x in sorted({sp.index[0], pk, sp.index[-1]}):
-        ax.annotate(f"{sp[x]:,.0f}", (x, sp[x]), xytext=(0, 12), textcoords="offset points", ha="center", color=d4.TEXT,
+        i_ = ix.index(x); nb = sp.iloc[i_ + 1] if i_ == 0 else sp.iloc[i_ - 1]
+        below = x != pk and nb > sp[x]  # neighbor higher: label under the point, clear of the line
+        ax.annotate(f"{sp[x]:,.0f}", (x, sp[x]), xytext=(0, -26 if below else 12), textcoords="offset points", ha="center", color=d4.TEXT,
                     fontsize=d4.LABEL_PT, fontweight="semibold")
-    ax.set_ylim(0, sp.max() * 1.18); ax.set_xlim(sp.index[0] - 4, 2024)
+    ax.set_ylim(0, sp.max() * 1.18); ax.set_xlim(sp.index[0] - 6, 2026)
     ax.set_xticks([yy for yy in range(1900, 2021, 20) if yy >= sp.index[0]]); ax.yaxis.set_major_formatter(com)
     t = f"{C['county_name']} peaked at {sp[pk]:,.0f} people in {pk}" if pk != sp.index[-1] else f"{C['county_name']} has grown since {sp.index[0]}"
     out(fig, "01b-county-population", [(str(k_), int(v), f"{C['county_name']} population") for k_, v in sp.items()], title=t,
