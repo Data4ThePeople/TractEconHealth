@@ -4,6 +4,14 @@ Three separate sets, one per announcement, drawn from the announcements email (`
 
 ## 1. Our own 501(c)(3)
 
+Image (exception to the text-only rule, Eric, Dec. 14, 2026; for LinkedIn and Bluesky, optional on X): `images/irs-determination-letter-crop.png`, the top of the letter through the first paragraph, with the IRS contact person's name, ID number and phone removed.
+
+Alt text (322 characters):
+
+```
+Top of the IRS determination letter to Data 4 The People, dated November 19, 2026. It says the IRS determined the organization is exempt from federal income tax under Internal Revenue Code Section 501(c)(3), that donors can deduct contributions, and that it is a public charity. Effective date of exemption: July 18, 2026.
+```
+
 ### X (188 characters, link counted as 23)
 
 ```
