@@ -83,11 +83,11 @@ states = allg.dissolve(by="STATEFP")
 states.boundary.plot(ax=ax, color="#8a939d", linewidth=0.5)
 ax.set_axis_off()
 ax.set_aspect("equal")
-leg = [("Qualifies today", d4.SERIES_TEXT[0]),
+leg = [("Meets the unemployment test", d4.SERIES_TEXT[0]),
        ("Added by the no-job test", d4.SERIES_TEXT[1]),
        ("Gray: neither test", d4.TEXT_MUTED),
        ("White: no Medicaid expansion", d4.TEXT_MUTED)]
-pos = [(0.33, 0.075), (0.62, 0.075), (0.33, 0.03), (0.62, 0.03)]
+pos = [(0.27, 0.075), (0.63, 0.075), (0.27, 0.03), (0.63, 0.03)]
 for (t, c), (px, py), w in zip(leg, pos, ("semibold", "semibold", "normal", "normal")):
     fig.text(px, py, t, color=c, fontsize=d4.NOTE_PT, fontweight=w)
 d4.save(fig, OUT / "01-map-either-test.png")
@@ -95,14 +95,13 @@ mapcsv = C[C.expansion][["fips", "NAME", "st", "cat", "unemp_primary", "cni_nojo
 mapcsv.to_csv(OUT / "01-map-either-test.csv", index=False)
 d4.write_meta(
     OUT / "01-map-either-test",
-    title="Counties exempt today, and those an either-test rule adds",
+    title="Counties that meet the exception test, and those a no-job test adds",
     caption="Counties in the 40 states and D.C. that expanded Medicaid.",
     source="Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024",
     alt=(f"Map of U.S. counties. In states that expanded Medicaid, {counts['today']} counties qualify for the "
-         f"high-unemployment exception today, many in California, Michigan and Alaska. Another {counts['added']} "
+         f"high-unemployment exception's unemployment test, many in California, Michigan and Alaska. Another {counts['added']} "
          "would qualify if a county could also meet the test on its share of adults without a job. Most of "
-         "those are in eastern Kentucky, southern West Virginia, southwest Virginia, Arkansas, Louisiana and "
-         "on reservations in South Dakota."),
+         "those are in Kentucky, West Virginia, Virginia, Arkansas, Louisiana and South Dakota."),
     width="full", data_through="January 2026 (unemployment); 2020-2024 (jobs)", cadence="Averages",
 )
 
@@ -126,7 +125,7 @@ ax.text(0.2, NCUT + 0.8, f"No-job test: {NCUT:.1f}%", color=d4.TEXT_MUTED, fonts
         ha="left", va="bottom")
 ax.text(0.2, 74, "Added by the no-job test", color=d4.SERIES_TEXT[1], fontsize=d4.NOTE_PT,
         fontweight="semibold", va="top")
-ax.text(xmax + 0.2, 6, "Qualifies today", color=d4.SERIES_TEXT[0], fontsize=d4.NOTE_PT,
+ax.text(xmax + 0.2, 6, "Meets the unemployment test", color=d4.SERIES_TEXT[0], fontsize=d4.NOTE_PT,
         fontweight="semibold", ha="right")
 for f, lab, dx, dy, ha in (("21189", "Owsley County, Ky.", -0.2, 0, "right"),
                            ("46102", "Oglala Lakota County, S.D.", -0.2, 0, "right")):
@@ -145,7 +144,7 @@ d4.write_meta(
     source="Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024",
     alt=(f"Scatter plot of {len(X):,} counties. Unemployment rates run from about 1% to 19%, and the share of "
          "adults 18 to 64 without a job from about 5% to 67%. Counties right of the unemployment cut-off "
-         f"({UCUT:.1f}%) qualify today. {counts['added']} counties sit above the no-job cut-off ({NCUT:.1f}%) "
+         f"({UCUT:.1f}%) meet the unemployment test. {counts['added']} counties sit above the no-job cut-off ({NCUT:.1f}%) "
          "but left of the unemployment cut-off, including Owsley County, Ky., and Oglala Lakota County, S.D."),
     width="wide", data_through="January 2026 (unemployment); 2020-2024 (jobs)", cadence="Averages",
 )
