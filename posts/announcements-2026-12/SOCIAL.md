@@ -12,31 +12,31 @@ Alt text (322 characters):
 Top of the IRS determination letter to Data 4 The People, dated November 19, 2026. It says the IRS determined the organization is exempt from federal income tax under Internal Revenue Code Section 501(c)(3), that donors can deduct contributions, and that it is a public charity. Effective date of exemption: July 18, 2026.
 ```
 
-### X (188 characters, link counted as 23)
+### X (191 characters, link counted as 23)
 
 ```
-Data 4 The People now has its own 501(c)(3) status. The IRS sent our determination letter last week.
+Data 4 The People now has its own 501(c)(3) status. We received our IRS determination letter last week.
 
 Your support helps us keep this work free for anyone to read.
 
 https://www.data4thepeople.com
 ```
 
-### Bluesky (195 characters)
+### Bluesky (198 characters)
 
 ```
-Data 4 The People now has its own 501(c)(3) status. The IRS sent our determination letter last week.
+Data 4 The People now has its own 501(c)(3) status. We received our IRS determination letter last week.
 
 Your support helps us keep this work free for anyone to read.
 
 https://www.data4thepeople.com
 ```
 
-### LinkedIn (402 characters)
+### LinkedIn (405 characters)
 
 ```
 Data 4 The People now has its own 501(c)(3) status.
-The IRS sent our determination letter last week.
+We received our IRS determination letter last week.
 
 We use public data to tell the stories of American places: how they got where they are, with a link to the source for each step, free for anyone to read.
 

@@ -1,5 +1,7 @@
 # Mailchimp email: three announcements (501(c)(3) status, the WOSU interview, the Ohio Capital Journal story)
 
+Note: the letter is dated Nov. 19, 2026 but arrived the week of Dec. 7; the email's "the IRS sent us" line went out as approved.
+
 Approved by Eric and scheduled in Mailchimp for the morning of Monday, December 14, 2026. Announcements only, no posts.
 
 Links:
