@@ -22,7 +22,7 @@ src81 = (Path(__file__).parent / "81_spotlight_charts.py").read_text()
 CFG = eval(src81[src81.index("CFG = {") + 6: src81.index("\n}\n") + 2])
 CID = sys.argv[1]; C = CFG[CID]; NAME = C["name"]
 A = ROOT / "analysis/spotlight"; POSTD = ROOT / "posts" / C["slug"]; OUT = POSTD / "images" / "v2"; OUT.mkdir(parents=True, exist_ok=True)
-POST = (POSTD / "POST.md").read_text()
+POST = (POSTD / "POST.md").read_text().replace("(images/v2/", "(images/")  # posts now point at v2
 d4.use()
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
@@ -146,8 +146,9 @@ if C.get("pop_early"):
 fig, ax = d4.figure()
 ax.plot(pop.x, pop.value, color=B, marker="o", ms=8, mec=d4.BG, mew=2)
 for i_, (x, v) in enumerate(zip(pop.x, pop.value)):
-    dn = 0 < i_ < len(pop) - 1 and pop.value.iloc[i_ - 1] > v * 1.25  # steep drop into this point: label to the right
-    ax.annotate(f"{v:,.0f}", (x, v), xytext=(10, 8) if dn else (0, 12), textcoords="offset points", ha="left" if dn else "center", color=d4.TEXT, fontsize=d4.NOTE_PT, fontweight="semibold")
+    first = i_ == 0 or v >= pop.value.iloc[i_ - 1]  # first point or rising into it: label above; falling into it: below and left, clear of the line
+    ax.annotate(f"{v:,.0f}", (x, v), xytext=(0, 12) if first else (-6, -8), textcoords="offset points", ha="center" if first else "right",
+                va="bottom" if first else "top", color=d4.TEXT, fontsize=d4.NOTE_PT, fontweight="semibold")
 ax.set_ylim(0, pop.value.max() * 1.18); ax.set_xlim(pop.x.min() - 4, 2027)
 ax.set_xticks(list(pop.x)); ax.set_xticklabels([("2020-24" if x == 2022 else str(int(x))) for x in pop.x]); ax.yaxis.set_major_formatter(com)
 first, last, y0 = pop.value.iloc[0], pop.value.iloc[-1], int(pop.x.iloc[0]); ch = 100 * (last / first - 1)
@@ -417,8 +418,8 @@ if CID in ("U047", "U039"):
             ax.annotate(f"{v:.0f}%", (i + dx, v), xytext=(0, 6), textcoords="offset points", ha="center", color=tc, fontsize=d4.LABEL_PT, fontweight="semibold")
     ax.set_xticks(x); ax.set_xticklabels([m[0] for m in M], fontsize=d4.NOTE_PT)
     ax.set_ylim(0, max(60, 10 * np.ceil((max(max(m[1], m[2]) for m in M) + 8) / 10))); ax.yaxis.set_major_formatter(pct); ax.set_yticks([0, 20, 40])
-    ax.annotate(f"{NAME} ({NW} tracts)", (0.04, 1.0), xycoords="axes fraction", color=BT, fontsize=d4.LABEL_PT, fontweight="bold", va="top")
-    ax.annotate("Nationwide", (0.04, 0.92), xycoords="axes fraction", color=d4.TEXT_MUTED, fontsize=d4.LABEL_PT, fontweight="bold", va="top")
+    lg = ax.annotate(f"{NAME} ({NW} tracts)", (0.0, 1.06), xycoords="axes fraction", color=BT, fontsize=d4.LABEL_PT, fontweight="bold", va="bottom")
+    ax.annotate("   Nationwide", (1.0, 0.5), xycoords=lg, color=d4.TEXT_MUTED, fontsize=d4.LABEL_PT, fontweight="bold", va="center")  # legend above the plot, clear of the bars
     rows = [(("2020-2024" if i == 0 else "2023"), round(v, 1), f"{who}: {lab.replace(chr(10), ' ')}") for i, (lab, here, cmp_) in enumerate(M)
             for who, v in ((NAME, here), ("Nationwide", cmp_))]
     out(fig, "05a-transport", rows,

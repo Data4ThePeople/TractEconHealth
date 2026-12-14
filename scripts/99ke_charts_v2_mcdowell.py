@@ -25,7 +25,7 @@ import d4tp_chart_style as d4
 d4.use()
 A = ROOT / "analysis/spotlight"; POSTD = ROOT / "posts/spotlight-mcdowell-county"; OUT = POSTD / "images" / "v2"
 OUT.mkdir(parents=True, exist_ok=True)
-POST = (POSTD / "POST.md").read_text()
+POST = (POSTD / "POST.md").read_text().replace("(images/v2/", "(images/")  # posts now point at v2
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
 pct = plt.FuncFormatter(lambda v, _: f"{v:.0f}%"); com = plt.FuncFormatter(lambda v, _: f"{v:,.0f}")
@@ -44,7 +44,8 @@ def out(fig, stem, rows, alt_fix=(), **meta):
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     alt = alt_of(f"{stem}.png")
     for a, b in alt_fix:
-        assert a in alt, (stem, a); alt = alt.replace(a, b); NOTES.append((stem, a, b))
+        if a not in alt: continue  # already fixed in POST.md
+        alt = alt.replace(a, b); NOTES.append((stem, a, b))
     d4.write_meta(OUT / stem, alt=alt, **meta)
     print("wrote", stem)
 
@@ -104,13 +105,14 @@ for _, r in pl.iterrows():
     ax.annotate(r.NAME, (p.x, p.y), xytext=(dx, dy), textcoords="offset points", ha="left" if dx > 0 else "right", va="center",
                 color=d4.TEXT, fontsize=d4.NOTE_PT, fontweight="bold" if r.NAME in ("Welch", "Gary") else "semibold", zorder=6,
                 bbox=dict(boxstyle="round,pad=0.12", fc=d4.BG, ec="none", alpha=0.75))
-for nm, lb, f, dx, dy in (("Tug Frk", "Tug Fork", 0.35, 0, -14), ("Dry Frk", "Dry Fork", 0.5, 0, -14), ("Elkhorn Crk", "Elkhorn Creek", 0.6, 22, -32)):
+for nm, lb, f, dx, dy in (("Tug Frk", "Tug Fork", 0.35, 0, -14), ("Dry Frk", "Dry Fork", 0.5, 0, -14), ("Elkhorn Crk", "Elkhorn Creek", 0.6, -95, -12)):
     s = streams[streams.FULLNAME == nm]
     if len(s):
         g = s.union_all()
         p = (g.geoms[len(g.geoms) // 2] if hasattr(g, "geoms") else g).interpolate(f, normalized=True)
         ax.annotate(lb, (p.x, p.y), xytext=(dx, dy), textcoords="offset points", ha="center", va="top", color=TT,
-                    fontsize=d4.NOTE_PT - 1, style="italic", fontweight="semibold", zorder=6)
+                    fontsize=d4.NOTE_PT - 1, style="italic", fontweight="semibold", zorder=6,
+                    bbox=dict(boxstyle="round,pad=0.12", fc=d4.BG, ec="none", alpha=0.75))  # clear of roads and lines, like the town labels
 lp = left.geometry.iloc[0].representative_point()
 ax.annotate("Left out: Welch, Kimball\nand the federal prison\n(dashed line)", (lp.x, lp.y), xytext=(lp.x - 4000, y1 + 500),
             color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT, arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=1), zorder=6)

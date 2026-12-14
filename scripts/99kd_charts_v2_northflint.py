@@ -24,7 +24,7 @@ from common import ROOT, RAW
 import d4tp_chart_style as d4
 
 A = ROOT / "analysis/spotlight"; POSTD = ROOT / "posts/spotlight-north-flint"; OUT = POSTD / "images" / "v2"; OUT.mkdir(parents=True, exist_ok=True)
-POST = (POSTD / "POST.md").read_text()
+POST = (POSTD / "POST.md").read_text().replace("(images/v2/", "(images/")  # posts now point at v2
 d4.use()
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
@@ -89,13 +89,13 @@ ax.annotate("Former Buick City\nsite address", buick, xytext=(buick[0] - 3300, b
             fontsize=d4.NOTE_PT, fontweight="semibold", arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=1))
 ax.annotate("North and East Flint", (c.x, c.y), xytext=(c.x + 1600, c.y + 4700), ha="center", color=BT, fontsize=d4.LABEL_PT, fontweight="bold",
             arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=1))
-ax.annotate("Flint River", (c.x - 6200, c.y - 2100), color=TT, fontsize=d4.NOTE_PT, fontweight="semibold")
+ax.annotate("Flint River", (c.x - 6200, c.y - 2100), xytext=(30, 40), textcoords="offset points", color=TT, fontsize=d4.NOTE_PT, fontweight="semibold")
 ax.annotate("I-475", (c.x - 900, c.y + 3700), color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT, fontweight="bold")
 ax.annotate("City of Flint\n(dashed line)", (c.x + 300, fy0 + 3100), color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT - 1)
 ins = fig.add_axes([0.80, 0.70, 0.18, 0.25]); mi = st[st.STUSPS == "MI"]
 mi.plot(ax=ins, color=d4.BG_SUBTLE, edgecolor=d4.TEXT_MUTED, lw=0.8)
 ins.plot([c.x], [c.y], marker="o", ms=7, color=B, mec=d4.BG); ins.set_axis_off(); ins.grid(False)
-ins.annotate("Michigan", (0.40, 0.02), xycoords="axes fraction", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT - 1, ha="center")
+ins.annotate("Michigan", (0.55, -0.16), xycoords="axes fraction", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT - 1, ha="center")
 out(fig, "00b-locator", [("2020", 8, "census tracts in this story")],
     alt_fix=(("census tracts shaded pink", "census tracts shaded blue"),),
     title="North and East Flint, around the old Buick plants",

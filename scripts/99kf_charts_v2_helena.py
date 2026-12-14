@@ -19,7 +19,7 @@ import d4tp_chart_style as d4
 
 A = ROOT / "analysis/spotlight"; POSTD = ROOT / "posts/spotlight-helena-elaine"; OUT = POSTD / "images" / "v2"
 OUT.mkdir(parents=True, exist_ok=True)
-POST = (POSTD / "POST.md").read_text()
+POST = (POSTD / "POST.md").read_text().replace("(images/v2/", "(images/")  # posts now point at v2
 d4.use()
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
@@ -41,7 +41,8 @@ def out(fig, stem, rows, alt_fix=(), **meta):
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     alt = alt_of(f"{stem}.png")
     for a, b in alt_fix:
-        assert a in alt, (stem, a); alt = alt.replace(a, b); NOTES.append((stem, a, b))
+        if a not in alt: continue  # already fixed in POST.md
+        alt = alt.replace(a, b); NOTES.append((stem, a, b))
     d4.write_meta(OUT / stem, alt=alt, **meta)
     print("wrote", stem)
 
@@ -75,14 +76,14 @@ tr.dissolve().boundary.plot(ax=ax, color=B, lw=2)
 ax.set_xlim(frame.bounds[0], frame.bounds[2]); ax.set_ylim(frame.bounds[1], frame.bounds[3]); ax.set_axis_off(); ax.set_aspect("equal")
 ax.annotate("Helena-West Helena\n(dashed line)", (h.x, h.y), xytext=(h.x - 30000, h.y + 16000), ha="center", color=d4.TEXT,
             fontsize=d4.LABEL_PT, fontweight="semibold", arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=1))
-ax.annotate("Elaine", (e.x, e.y), xytext=(e.x - 16000, e.y + 6000), ha="center", color=d4.TEXT, fontsize=d4.LABEL_PT,
+ax.annotate("Elaine", (e.x, e.y), xytext=(e.x - 24000, e.y + 6000), ha="center", color=d4.TEXT, fontsize=d4.LABEL_PT,
             fontweight="semibold", arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=1))
 p = rd.union_all().intersection(LineString([(x0 + 22000, y0), (x0 + 22000, y1)])).representative_point()
 ax.annotate("U.S. 49", (p.x, p.y), xytext=(0, 10), textcoords="offset points", color=d4.TEXT, fontsize=d4.NOTE_PT, fontweight="semibold")
 ax.annotate("Mississippi\nRiver", (h.x + 3500, h.y + 13000), ha="left", color=TT, fontsize=d4.NOTE_PT, fontweight="semibold")
 ax.annotate(f"Clarksdale, Miss., is about\n{round(mi_clk)} miles east,\nin a straight line", (x1 + 0.30 * W, h.y - 45000),
             ha="right", va="top", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT)
-ax.annotate("Phillips County", (x0 + 2500, y1 - 20000), va="top", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT)
+ax.annotate("Phillips County", (x0 + 2500, y1 - 15500), va="top", color=d4.TEXT_MUTED, fontsize=d4.NOTE_PT)
 ins = ax.inset_axes([0.0, 0.62, 0.20, 0.30]); ar = st[st.STUSPS == "AR"]
 ar.plot(ax=ins, color=d4.BG_SUBTLE, edgecolor=d4.TEXT_MUTED, lw=0.8)
 ins.plot([h.x], [h.y], marker="o", ms=8, color=B, mec=d4.BG); ins.set_axis_off(); ins.set_aspect("equal")
@@ -205,7 +206,7 @@ for y in (1995, 2009, 2024):
     v = int(PO.set_index("year").officers[y])
     ax.annotate(str(v), (y, v), xytext=(0, 5), textcoords="offset points", ha="center", color=d4.TEXT, fontsize=d4.LABEL_PT, fontweight="semibold")
 ax.annotate("Helena and West Helena\npolice departments,\nadded together", (1995, 43.5), ha="center", color=BT, fontsize=d4.LABEL_PT, fontweight="semibold")
-ax.annotate("Helena-West Helena\npolice department", (2016, 42.5), ha="center", color=OT, fontsize=d4.LABEL_PT, fontweight="semibold")
+ax.annotate("Helena-West Helena\npolice department", (2017.5, 42.5), ha="center", color=OT, fontsize=d4.LABEL_PT, fontweight="semibold")
 ax.axvline(2005.5, color=d4.CONTEXT, lw=1.2, ls=":")
 ax.set_ylim(0, 50); ax.set_xlim(1984, 2025.5); ax.set_yticks(range(0, 51, 10))
 out(fig, "10-police", [(int(r.year), int(r.officers), "Helena and West Helena, added together" if r.year < 2006 else "Helena-West Helena")

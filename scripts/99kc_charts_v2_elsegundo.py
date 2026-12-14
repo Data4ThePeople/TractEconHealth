@@ -22,7 +22,7 @@ import d4tp_chart_style as d4
 d4.use()
 A = ROOT / "analysis/spotlight"; POSTD = ROOT / "posts/spotlight-el-segundo-barrio"; OUT = POSTD / "images" / "v2"
 OUT.mkdir(parents=True, exist_ok=True)
-POST = (POSTD / "POST.md").read_text()
+POST = (POSTD / "POST.md").read_text().replace("(images/v2/", "(images/")  # posts now point at v2
 B, O, T = d4.SERIES[0], d4.SERIES[1], d4.SERIES[2]
 BT, OT, TT = d4.SERIES_TEXT[0], d4.SERIES_TEXT[1], d4.SERIES_TEXT[2]
 pct = plt.FuncFormatter(lambda v, _: f"{v:.0f}%")
@@ -43,7 +43,8 @@ def out(fig, stem, rows, alt_fix=(), **meta):
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     alt = alt_of(f"{stem}.png")
     for a, b in alt_fix:
-        assert a in alt, (stem, a); alt = alt.replace(a, b); NOTES.append((stem, a, b))
+        if a not in alt: continue  # already fixed in POST.md
+        alt = alt.replace(a, b); NOTES.append((stem, a, b))
     d4.write_meta(OUT / stem, alt=alt, **meta)
     print("wrote", stem)
 
@@ -76,7 +77,7 @@ ax.annotate("El Segundo Barrio\nand Chamizal", (c.x + 1500, c.y + 200), xytext=(
             color=BT, fontsize=d4.LABEL_PT, fontweight="bold", arrowprops=dict(arrowstyle="-", color=d4.TEXT_MUTED, lw=1))
 dx, dy = Transformer.from_crs("EPSG:4326", CRS, always_xy=True).transform(-106.4869, 31.7587)  # San Jacinto Plaza, downtown
 ax.plot([dx], [dy], marker="o", ms=7, color=d4.TEXT, mec=d4.BG, mew=1.5)
-ax.annotate("Downtown", (dx, dy), xytext=(-10, 12), textcoords="offset points", ha="right", color=d4.TEXT, fontsize=d4.NOTE_PT,
+ax.annotate("Downtown", (dx, dy), xytext=(-16, 30), textcoords="offset points", ha="right", color=d4.TEXT, fontsize=d4.NOTE_PT,
             fontweight="semibold", bbox=dict(boxstyle="round,pad=0.15", fc=d4.BG, ec="none", alpha=0.85))
 lab(c.x + 3600, c.y - 3300, "Rio Grande and\nU.S.-Mexico border", color=TT, fs=d4.NOTE_PT)
 ins = ax.inset_axes([0.01, 0.02, 0.22, 0.3]); tx = st[st.STUSPS == "TX"]
@@ -177,10 +178,10 @@ fig, ax = d4.figure(1600, 1000); rows = []
 for area, col, ls, tcol, name, dy in ((CO, d4.CONTEXT, "--", d4.TEXT_MUTED, "El Paso County", -2), (ES, B, "-", BT, "El Segundo Barrio\nand Chamizal", 6)):
     xs, ys = list(cr[area]), list(cr[area].values())
     ax.plot(xs, ys, color=col, ls=ls, marker="o", ms=8 if area == ES else 7, mec=d4.BG, mew=2)
-    for x, v in zip(xs, ys):
-        ax.annotate(f"{v:.0f}%", (x, v), xytext=((8, 10) if area == ES and x < 2022 else (0, 12)) if area == ES else (0, -22), textcoords="offset points", ha="left" if area == ES and x < 2022 else "center",
+    for x, v in zip(xs[:-1], ys[:-1]):  # the last value goes with the series name at the line's end
+        ax.annotate(f"{v:.0f}%", (x, v), xytext=((8, 10) if x < 2022 else (-10, 8)) if area == ES else ((0, -22) if x < 2022 else (-10, -22)), textcoords="offset points", ha=("left" if area == ES else "center") if x < 2022 else "right",
                     color=BT if area == ES else d4.TEXT_MUTED, fontsize=d4.NOTE_PT, fontweight="semibold")
-    ax.annotate(name, (2022, ys[-1]), xytext=(2024.5, ys[-1] + dy), textcoords="data", va="center", color=tcol,
+    ax.annotate(f"{name}, {ys[-1]:.0f}%", (2022, ys[-1]), xytext=(2024.0, ys[-1] + dy), textcoords="data", va="center", color=tcol,
                 fontsize=d4.LABEL_PT, fontweight="semibold", annotation_clip=False)
     rows += [(XL.get(x, str(x)), round(v, 1), "El Segundo Barrio and Chamizal" if area == ES else area) for x, v in zip(xs, ys)]
 ax.set_ylim(0, 65); ax.set_xlim(1955, 2024); ax.set_xticks([1960, 1970, 1980, 1990, 2000, 2010, 2022])

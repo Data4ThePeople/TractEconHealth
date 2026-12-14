@@ -26,7 +26,7 @@ POSTS = {}
 
 
 def post(slug):
-    if slug not in POSTS: POSTS[slug] = (ROOT / "posts" / slug / "POST.md").read_text()
+    if slug not in POSTS: POSTS[slug] = (ROOT / "posts" / slug / "POST.md").read_text().replace("(images/v2/", "(images/")
     return POSTS[slug]
 
 
@@ -45,7 +45,8 @@ def out(fig, slug, stem, rows, alt_fix=(), **meta):
     pd.DataFrame(rows, columns=["date", "value", "series"]).to_csv(OUT / f"{stem}.csv", index=False)
     alt = alt_of(slug, f"{stem}.png")
     for a, b in alt_fix:
-        assert a in alt, (stem, a); alt = alt.replace(a, b); NOTES.append((slug, stem, a, b))
+        if a not in alt: continue  # already fixed in POST.md
+        alt = alt.replace(a, b); NOTES.append((slug, stem, a, b))
     d4.write_meta(OUT / stem, alt=alt, **meta)
     print("wrote", slug, stem)
 
@@ -72,13 +73,21 @@ def work(slug, csv, area, cmp_area, cmp_lab, x0, title, cap, src, wb):
     cv = cep.set_index("x").value
     for s, col, tc, nm in ((lfp, O, OT, "lfp"), (ep, B, BT, "ep")):
         ax.plot(s.x, s.value, color=col, marker="o", ms=8, mec=d4.BG, mew=2)
+        evx = ep.set_index("x").value
         for x, v in zip(s.x, s.value):
+            dx, ha = 0, "center"
             if nm == "ep": o = -24
-            elif wb: o = 12
+            elif wb:  # West Baltimore: the city line runs just above the labor-force line from 1970 on
+                gap_up, gap_dn = cv.get(x, -99) - v, v - evx.get(x, -99)
+                if not (0 < gap_up < 10): o = 12
+                elif gap_dn > 7: o = -24
+                else: o, dx, ha = 0, 12, "left"  # no room above or below: label to the right of the point
             else: o = 12 if cv.get(x, 99) - v > 6 else -24  # same rule as 99k: below when the county line is close above
-            lab(ax, f"{v:.0f}%", (x, v), tc, dy=o, va="bottom" if o > 0 else "baseline", halo=True, zorder=5)
+            ax.annotate(f"{v:.0f}%", (x, v), xytext=(dx, o), textcoords="offset points", ha=ha, color=tc, fontsize=d4.NOTE_PT,
+                        fontweight="semibold", va="bottom" if o > 0 else ("center" if o == 0 else "baseline"),
+                        path_effects=[pe.withStroke(linewidth=5, foreground=d4.BG)], zorder=5)
     if wb: ends = [(lfp, "In the\nlabor force", OT, 0), (ep, "With\na job", BT, -3), (cep, cmp_lab, d4.TEXT_MUTED, 5)]
-    else: ends = [(lfp, "In the\nlabor force", OT, 2.5), (ep, "With\na job", BT, -3), (cep, cmp_lab, d4.TEXT_MUTED, 4)]
+    else: ends = [(lfp, "In the\nlabor force", OT, 4.5), (ep, "With\na job", BT, -4.5), (cep, cmp_lab, d4.TEXT_MUTED, 5)]
     for s, l, c, dy in ends:
         ax.annotate(l, (2022, s.value.iloc[-1]), xytext=(2026.3 if wb else 2025.0, s.value.iloc[-1] + dy), textcoords="data", va="center",
                     color=c, fontsize=d4.LABEL_PT, fontweight="semibold", annotation_clip=False)
@@ -184,8 +193,8 @@ ax.bar(x - w / 2 - 0.01, d.jobs_in_tracts, w, color=d4.CONTEXT)
 ax.bar(x + w / 2 + 0.01, d.held_by_residents, w, color=B)
 for i, rr in d.iterrows():
     lab(ax, f"{int(rr.jobs_in_tracts):,}", (i - w / 2 - 0.01, rr.jobs_in_tracts), d4.TEXT, dy=6, va="bottom", fontsize=d4.LABEL_PT)
-    lab(ax, f"{int(rr.held_by_residents):,}\n({rr.pct_held_by_residents:.1f}%)", (i + w / 2 + 0.01, rr.held_by_residents), BT, dy=6,
-        va="bottom", fontsize=d4.LABEL_PT, linespacing=1.15)
+    ax.annotate(f"{int(rr.held_by_residents):,}\n({rr.pct_held_by_residents:.1f}%)", (i + 0.01, rr.held_by_residents), xytext=(2, 6),
+                textcoords="offset points", ha="left", va="bottom", color=BT, fontsize=d4.LABEL_PT, fontweight="semibold", linespacing=1.15)  # starts at the blue bar's left edge, clear of the gray bar
 ax.set_xticks(x); ax.set_xticklabels(d.year.astype(str)); ax.set_ylim(0, 12000); ax.yaxis.set_major_formatter(com)
 ax.set_yticks([0, 4000, 8000, 12000])
 ax.annotate("Jobs located in the four tracts", (0.0, 1.17), xycoords="axes fraction", ha="left", va="bottom", color=d4.TEXT_MUTED, fontsize=d4.LABEL_PT, fontweight="bold")
@@ -206,7 +215,11 @@ fig, ax = d4.figure(1600, 1000)
 ax.plot(co.x, co.median_2024usd, color=d4.CONTEXT, lw=2.5, ls="--", marker="o", ms=7, mec=d4.BG, mew=2)
 ax.plot(nb.x, nb.median_2024usd, color=B, marker="o", ms=8, mec=d4.BG, mew=2)
 for s, c in ((nb, BT), (co, d4.TEXT_MUTED)):
-    for x, val in zip(s.x, s.median_2024usd): lab(ax, f"${val / 1000:,.0f}K", (x, val), c, dy=11, va="bottom", halo=True)
+    for x, val in zip(s.x, s.median_2024usd):
+        if x == s.x.iloc[-1]:  # last point: label to the left, clear of the series name at the line's end
+            ax.annotate(f"${val / 1000:,.0f}K", (x, val), xytext=(-10, 10), textcoords="offset points", ha="right", va="bottom", color=c,
+                        fontsize=d4.NOTE_PT, fontweight="semibold", path_effects=[pe.withStroke(linewidth=5, foreground=d4.BG)])
+        else: lab(ax, f"${val / 1000:,.0f}K", (x, val), c, dy=11, va="bottom", halo=True)
 for s, l, c in ((nb, "North\nBirmingham", BT), (co, "Jefferson\nCounty", d4.TEXT_MUTED)):
     ax.annotate(l, (2022, s.median_2024usd.iloc[-1]), xytext=(2025.0, s.median_2024usd.iloc[-1]), textcoords="data", va="center",
                 color=c, fontsize=d4.LABEL_PT, fontweight="semibold", annotation_clip=False)
