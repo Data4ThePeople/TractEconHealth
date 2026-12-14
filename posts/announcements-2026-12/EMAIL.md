@@ -19,7 +19,7 @@ The video's thumbnail, linked to the video. Mailchimp's video block builds it fr
 ## 2. Headline
 
 ```
-Three pieces of news
+Now a nonprofit, in the news and on the radio
 ```
 
 ## 3. Body
