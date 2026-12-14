@@ -1,0 +1,22 @@
+date,value,series
+1960,50505.0,People
+1970,34834.0,People
+1980,26619.0,People
+1990,24217.72,People
+2000,20461.05,People
+2010,18009.0,People
+2020,15195.0,People
+1960,13251.0,Homes
+1970,9512.0,Homes
+1980,7942.0,Homes
+1990,7366.0,Homes
+2000,6787.0,Homes
+2010,6274.0,Homes
+2020,6540.0,Homes
+1960,4.4,People per occupied home
+1970,3.87,People per occupied home
+1980,3.45,People per occupied home
+1990,3.54,People per occupied home
+2000,3.23,People per occupied home
+2010,3.02,People per occupied home
+2020,2.62,People per occupied home

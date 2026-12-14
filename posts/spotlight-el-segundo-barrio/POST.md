@@ -36,7 +36,9 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how El Segundo Barrio and Chamizal compare with the country today.
 
-![Table comparing El Segundo Barrio and Chamizal with the United States. Economy: median household income $18,300 vs. $80,700; people in poverty 58% vs. 12%; unemployment 11% vs. 5%; households on SNAP 54% vs. 12%; homes vacant 14% vs. 10%. Health: life expectancy 76.7 vs. 78.7 years; adults in fair or poor health 55% vs. 20%; diabetes 32% vs. 12%; high blood pressure 49% vs. 34%; frequent mental distress 22% vs. 17%.](images/00-key-measures.png)
+#### El Segundo Barrio and Chamizal by the numbers
+
+![Table comparing El Segundo Barrio and Chamizal with the United States. Economy: median household income $18,300 vs. $80,700; people in poverty 58% vs. 12%; unemployment 11% vs. 5%; households on SNAP 54% vs. 12%; homes vacant 14% vs. 10%. Health: life expectancy 76.7 vs. 78.7 years; adults in fair or poor health 55% vs. 20%; diabetes 32% vs. 12%; high blood pressure 49% vs. 34%; frequent mental distress 22% vs. 17%.](images/v2/00-key-measures.png)
 *Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 5px
@@ -50,7 +52,9 @@ For more than a century, this neighborhood was a first home for families arrivin
 
 The map below shows where the neighborhood sits, just south of downtown El Paso. No part of the six tracts is more than about 1.4 miles from the Rio Grande, the border with Ciudad Juárez, Mexico.
 
-![Map of El Paso and Ciudad Juárez with El Segundo Barrio and Chamizal's six census tracts shaded pink just south of downtown El Paso. The tracts run along the Rio Grande, which forms the U.S.-Mexico border, with Ciudad Juárez directly across the river. An inset shows the location at the far western tip of Texas.](images/00b-locator.png)
+#### The neighborhood sits on the border
+
+![Map of El Paso and Ciudad Juárez with El Segundo Barrio and Chamizal's six census tracts shaded blue just south of downtown El Paso. The tracts run along the Rio Grande, which forms the U.S.-Mexico border, with Ciudad Juárez directly across the river. An inset shows the location at the far western tip of Texas.](images/v2/00b-locator.png)
 *Census Bureau tract, state and road files. The border follows the river's current channel.*
 
 ## 1916 and 1917
@@ -73,7 +77,9 @@ In about 1936, the federal Home Owners' Loan Corporation mapped El Paso for mort
 
 The map below shows those grades with the six tracts in this story outlined.
 
-![Map of El Paso's 1936 Home Owners' Loan Corporation grades, with the six census tracts in this story outlined in white along the Rio Grande south and east of downtown. The graded land inside the outline is D, shown in red. A, B and C areas, in green, blue and yellow, lie to the north. Freeways are drawn in gray.](images/01-map.png)
+#### El Segundo Barrio and Chamizal on the 1936 federal mortgage map
+
+![Map of El Paso's 1936 Home Owners' Loan Corporation grades, with the six census tracts in this story outlined in black along the Rio Grande south and east of downtown. The graded land inside the outline is D, shown in red. A, B and C areas, in green, blue and yellow, lie to the north. Freeways are drawn in gray.](images/v2/01-map.png)
 *The grades come from Mapping Inequality. Freeways are today's, from the Census Bureau.*
 
 ## Public housing and a wider road
@@ -94,9 +100,11 @@ Between 1964 and 1967, one third of the Second Ward's land was cleared, includin
 
 The land formally passed to Mexico at 12:01 a.m. on Oct. 28, 1967 ([Chamizal Declaration, 1967](https://presidency.ucsb.edu/documents/text-the-chamizal-declaration-recognizing-the-transfer-lands-between-the-united-states-and)). About 5,600 people were moved out. Neighborhoods including Rio Linda, Cordova Gardens, Cotton Mill and El Jardín were removed, along with the two southernmost blocks of Segundo Barrio ([National Park Service](https://www.nps.gov/cham/learn/historyculture/implementation.htm); [Handbook of Texas](https://www.tshaonline.org/handbook/entries/chamizal-dispute)).
 
-The map below is a 1955 federal map of the area, made before the river was moved. Today's six tracts are outlined in pink, and today's border is the dashed blue line. U.S. land between the 1955 river and the blue line went to Mexico.
+The map below is a 1955 federal map of the area, made before the river was moved. Today's six tracts are outlined in blue, and today's border is the dashed teal line. U.S. land between the 1955 river and the teal line went to Mexico.
 
-![A 1955 U.S. Geological Survey map of South El Paso with today's six census tracts outlined in pink and today's border drawn as a dashed blue line. In 1955 the Rio Grande ran south of today's border. Streets and buildings shown between the old river and the blue line, west and east of Cordova Island, are now in Mexico. The outline wraps the northern part of Cordova Island, which became U.S. land.](images/01b-river-1955.png)
+#### Where the Rio Grande ran before 1963
+
+![A 1955 U.S. Geological Survey map of South El Paso with today's six census tracts outlined in blue and today's border drawn as a dashed teal line. In 1955 the Rio Grande ran south of today's border. Streets and buildings shown between the old river and the teal line, west and east of Cordova Island, are now in Mexico. The outline wraps the northern part of Cordova Island, which became U.S. land.](images/v2/01b-river-1955.png)
 *U.S. Geological Survey, El Paso and Ysleta NW map sheets, 1955. The border line is simplified from Census Bureau files.*
 
 ![A green overhead highway sign reading Bienvenidos a Mexico hangs over a bridge at the border crossing next to Chamizal National Memorial. A Mexican flag flies on a tall pole to the left, streetlights rise above the road, and leafy trees and a fence fill the foreground under a partly cloudy sky.](images/01c-chamizal-crossing-2016.jpg)
@@ -117,14 +125,18 @@ In 1973 and 1974, a city code enforcement drive called the Tenement Eradication 
 
 Crowding has fallen a long way since then. In 1960, 54% of occupied homes here had more than one person per room, compared with 25% across El Paso County. In 2020-2024, it was 9% here and 5% in the county. The chart below shows the change.
 
-![Line chart of the share of occupied homes with more than one person per room. El Segundo Barrio and Chamizal: 54% in 1960, 43% in 1970, 31% in 1980, 32% in 1990, 28% in 2000, 14% in 2008-2012 and 9% in 2020-2024. El Paso County, dashed: 25%, 18%, 13%, 15%, 14%, 7% and 5%.](images/03b-crowding.png)
+#### Crowding fell, but is still higher here than in the county
+
+![Line chart of the share of occupied homes with more than one person per room. El Segundo Barrio and Chamizal: 54% in 1960, 43% in 1970, 31% in 1980, 32% in 1990, 28% in 2000, 14% in 2008-2012 and 9% in 2020-2024. El Paso County, dashed: 25%, 18%, 13%, 15%, 14%, 7% and 5%.](images/v2/03b-crowding.png)
 *Earlier counts are fitted to today's tract lines. 2010 is from the 2008-2012 survey.*
 
 Some homes still lack basic plumbing. In 2020-2024, about 6.5% of homes here lacked complete plumbing, compared with 1.6% in the county. The margin of error is wide, from about 4% to 9% ([Census Bureau, American Community Survey 2020-2024](https://data.census.gov/table/ACSDT5Y2024.B25047)).
 
 The chart below counts the people and homes in the census tracts covering this area in each census, and how many people lived in each occupied home. The 1960 counts are fitted to today's tract lines, so they may include homes on land that went to Mexico in 1967.
 
-![Three stacked line charts for the six census tracts, census years 1960 to 2020. People: 50,505, 34,834, 26,619, 24,218, 20,461, 18,009 and 15,195. Homes: 13,251, 9,512, 7,942, 7,366, 6,787, 6,274 and 6,540. People per occupied home: 4.4, 3.9, 3.5, 3.5, 3.2, 3.0 and 2.6. The Chamizal clearance (1964-1967) and the tenement drive (1973-1974) are shaded. The 1960 counts may include homes on land that went to Mexico in 1967.](images/02-people-homes.png)
+#### 51% fewer homes than in 1960, and fewer people in each
+
+![Three stacked line charts for the six census tracts, census years 1960 to 2020. People: 50,505, 34,834, 26,619, 24,218, 20,461, 18,009 and 15,195. Homes: 13,251, 9,512, 7,942, 7,366, 6,787, 6,274 and 6,540. People per occupied home: 4.4, 3.9, 3.5, 3.5, 3.2, 3.0 and 2.6. The Chamizal clearance (1964-1967) and the tenement drive (1973-1974) are shaded. The 1960 counts may include homes on land that went to Mexico in 1967.](images/v2/02-people-homes.png)
 *Earlier counts are fitted to today's tract lines. 2010 and 2020 are census counts.*
 
 In 1960, the census tracts covering this area, which may include land that later went to Mexico, held about 50,500 people in about 13,300 homes. By 1970, there were about 34,800 people. By 2020, there were about 6,500 homes, 51% fewer than in 1960. From 1960 to 1980, most of the drop in people came from fewer occupied homes, not from smaller households. Since 2000, it has been the other way around. Households shrank from 3.2 people per home in 2000 to 2.6 in 2020, and the total number of homes rose a little after 2010, though fewer were occupied.
@@ -143,7 +155,9 @@ These are county jobs, and the National Register nomination says many garment wo
 
 Incomes here were low before the garment jobs left, and they stayed low after. The chart below shows the share of people with low incomes, meaning below 200% of the poverty line, and the share of homes standing empty in the six tracts. About 83% of people here have low incomes, compared with 28% nationwide.
 
-![Line chart of three shares for six tracts. People below 200% of the poverty line: 90% in 1990, 85% in 2000, 84% in 2008-2012 and 83% in 2020-2024. Homes vacant: 8% in 1990, 8% in 2000, 6% in 2010 and 14% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024.](images/03-low-income-vacancy.png)
+#### Fewer people with low incomes than in 1990, but more homes empty
+
+![Line chart of three shares for six tracts. People below 200% of the poverty line: 90% in 1990, 85% in 2000, 84% in 2008-2012 and 83% in 2020-2024. Homes vacant: 8% in 1990, 8% in 2000, 6% in 2010 and 14% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024.](images/v2/03-low-income-vacancy.png)
 *Low income here means below 200% of the federal poverty line. Income for 2010 is from the 2008-2012 survey.*
 
 Poverty was already above 50% in 1970, the first year in our data. It peaked in 1990, before NAFTA, and was lower in 2000, while clothing jobs were falling fastest. The city's 2008 plan for Chamizal, using 2000 census figures, put 58.1% of Chamizal residents below the poverty line, compared with 22.2% for El Paso as a whole ([City of El Paso, Chamizal plan, 2008, p. 14](https://www.elpasotexas.gov/assets/Documents/CoEP/Community-Development/Neighborhood-Associations/Neighborhood-Revitalization/CHAMIZAL-NRS.pdf)).
@@ -178,7 +192,9 @@ The census numbers do not fit that explanation well today. In every census from 
 
 Poverty here is also not limited to newcomers. The chart below compares the poverty rate of people born in the United States with that of people born in another country.
 
-![Bar chart of the share of people below the poverty line by place of birth, 2020-2024. El Segundo Barrio and Chamizal: born in the U.S. 59%, born outside the U.S. 57%. El Paso County: born in the U.S. 18%, born outside the U.S. 23%.](images/03c-poverty-birthplace.png)
+#### U.S.-born people here are as likely as immigrants to be poor
+
+![Bar chart of the share of people below the poverty line by place of birth, 2020-2024. El Segundo Barrio and Chamizal: born in the U.S. 59%, born outside the U.S. 57%. El Paso County: born in the U.S. 18%, born outside the U.S. 23%.](images/v2/03c-poverty-birthplace.png)
 *In the six tracts, margins of error are about 7 points for people born in the U.S. and 11 points for people born elsewhere.*
 
 About 59% of people born in the U.S. who live here are below the poverty line, compared with 18% in the county ([Census Bureau, American Community Survey 2020-2024](https://data.census.gov/table/ACSDT5Y2024.B17025)). These numbers cannot follow families over time. But they show that poverty here is shared by people born here as much as by people who came from Mexico.
@@ -189,12 +205,16 @@ About 59% of people born in the U.S. who live here are below the poverty line, c
 
 The health numbers in the table at the top are today's, and we have no tract health data from earlier decades. The chronic illness rates are CDC model estimates, not counts. Diabetes stands out. About 32% of adults here have been told they have diabetes, compared with 16% in El Paso County. The chart below compares the neighborhood with the county, Texas and the country.
 
-![Bar chart of the share of adults who have been told they have diabetes: El Segundo Barrio and Chamizal 32%, El Paso County 16%, Texas 13%, United States 12%.](images/04-diabetes.png)
+#### Diabetes is far more common in El Segundo Barrio and Chamizal
+
+![Bar chart of the share of adults who have been told they have diabetes: El Segundo Barrio and Chamizal 32%, El Paso County 16%, Texas 13%, United States 12%.](images/v2/04-diabetes.png)
 *CDC PLACES model estimates for 2023, weighted by adult population.*
 
 Part of the reason could be age. Adults here are older than in the county: 29% are 65 or older, compared with 18%. To check, we applied Texas's 2023 diabetes rate for each age group to the adults living here. The chart below shows the result.
 
-![Bar chart of the share of adults who have been told they have diabetes. CDC estimate for El Segundo Barrio and Chamizal: 32%. Expected here from age alone, using Texas rates for each age group: 14%. CDC estimate for El Paso County: 16%.](images/04b-diabetes-age.png)
+#### Older age explains only a small part of the diabetes rate
+
+![Bar chart of the share of adults who have been told they have diabetes. CDC estimate for El Segundo Barrio and Chamizal: 32%. Expected here from age alone, using Texas rates for each age group: 14%. CDC estimate for El Paso County: 16%.](images/v2/04b-diabetes-age.png)
 *Texas rates by age are from CDC's 2023 Behavioral Risk Factor Surveillance System. The rate for ages 18 to 24 is not published, so that group gets the rate for ages 25 to 34.*
 
 Age alone would put the rate at about 14%, less than half of CDC's estimate of 32% ([CDC BRFSS](https://www.cdc.gov/brfss/)). CDC's estimate is itself a model that uses age, sex, race and ethnicity, so it is not a direct count. Still, age explains only a small part of the gap.
@@ -205,7 +225,9 @@ Age alone would put the rate at about 14%, less than half of CDC's estimate of 3
 
 Almost a third of adults here have diabetes, and more than half say their health is fair or poor. Many of them have no health insurance. In 2020-2024, 58% of people ages 19 to 64 in the six tracts had no coverage of any kind, compared with 12% nationwide. The chart below compares the neighborhood with El Paso County, Texas and the country.
 
-![Bar chart of the share of people ages 19 to 64 with no health insurance, 2020-2024: El Segundo Barrio and Chamizal 58%, El Paso County 30%, Texas 23%, United States 12%.](images/07-uninsured.png)
+#### Most working-age adults here have no health insurance
+
+![Bar chart of the share of people ages 19 to 64 with no health insurance, 2020-2024: El Segundo Barrio and Chamizal 58%, El Paso County 30%, Texas 23%, United States 12%.](images/v2/07-uninsured.png)
 *The margin of error in the six tracts is about 8 points.*
 
 Children here are in a different position. About 78% of children are covered by Medicaid or the Children's Health Insurance Program, and 16% are uninsured. Among adults ages 19 to 64, 15% have Medicaid, about the national rate, and 11% have coverage only through an employer, compared with 57% nationwide ([Census Bureau, American Community Survey 2020-2024](https://data.census.gov/table/ACSDT5Y2024.B27010); [table C27007](https://data.census.gov/table/ACSDT5Y2024.C27007)).

@@ -1,0 +1,11 @@
+{
+  "title": "Older age explains only a small part of the diabetes rate",
+  "caption": "Share of adults ever told they have diabetes. 29% of adults here are 65 or older, compared with 18% in the county. The middle bar applies Texas's 2023 rate for each age group to the neighborhood's adults.",
+  "source": "CDC PLACES 2025 (2023 model estimates, weighted by adult population); CDC BRFSS 2023, Texas, by age group; Census Bureau, American Community Survey 2020-2024 (adults by age)",
+  "source_ids": [],
+  "alt": "Bar chart of the share of adults who have been told they have diabetes. CDC estimate for El Segundo Barrio and Chamizal: 32%. Expected here from age alone, using Texas rates for each age group: 14%. CDC estimate for El Paso County: 16%.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

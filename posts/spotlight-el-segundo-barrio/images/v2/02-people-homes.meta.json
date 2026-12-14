@@ -1,0 +1,11 @@
+{
+  "title": "51% fewer homes than in 1960, and fewer people in each",
+  "caption": "People, homes and people per occupied home in the census tracts covering this area, every 10 years, 1960 to 2020. The 1960 counts may include homes on land that went to Mexico in 1967. Shaded: the Chamizal clearance (1964-1967) and the tenement drive (1973-1974).",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1960-2000, fitted to today's tracts; Census Bureau 2010 and 2020 censuses",
+  "source_ids": [],
+  "alt": "Three stacked line charts for the six census tracts, census years 1960 to 2020. People: 50,505, 34,834, 26,619, 24,218, 20,461, 18,009 and 15,195. Homes: 13,251, 9,512, 7,942, 7,366, 6,787, 6,274 and 6,540. People per occupied home: 4.4, 3.9, 3.5, 3.5, 3.2, 3.0 and 2.6. The Chamizal clearance (1964-1967) and the tenement drive (1973-1974) are shaded. The 1960 counts may include homes on land that went to Mexico in 1967.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}
