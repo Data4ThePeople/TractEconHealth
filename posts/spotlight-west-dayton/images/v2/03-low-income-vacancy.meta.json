@@ -1,0 +1,11 @@
+{
+  "title": "Poverty here more than doubled since 1970, and more homes are empty",
+  "caption": "Share of people below the poverty line (1970 on) and below 200% of it (1990 on), and share of homes vacant.",
+  "source": "NHGIS (IPUMS) decennial census, 1970-2010, fitted to today's tracts; ACS 2008-2012 and 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart of three shares for West Dayton. People below the poverty line: 18% in 1970, 31% in 1980, 33% in 1990, 31% in 2000, 40% in 2008-2012 and 42% in 2020-2024. People below 200% of the poverty line: 58% in 1990, 56% in 2000, 66% in 2008-2012 and 67% in 2020-2024. Homes vacant: 11% in 1990, 15% in 2000, 25% in 2010 and 28% in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

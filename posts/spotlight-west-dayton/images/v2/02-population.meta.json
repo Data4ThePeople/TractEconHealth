@@ -1,0 +1,11 @@
+{
+  "title": "West Dayton has 74% fewer people than in 1970",
+  "caption": "People living in the six census tracts, counted on today's tract lines.",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1970-2010, matched to today's tracts; ACS 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart of the number of people living in West Dayton's six census tracts: 49,314 in 1970, 30,057 in 1980, 24,929 in 1990, 20,459 in 2000, 16,017 in 2010 and 12,915 in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": "every 10 years",
+  "method_link": null
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Fewer cars, less reliable transportation, more food insecurity",
+  "caption": "Share of households with no vehicle (2020-2024) and share of adults without reliable transportation or food in the past year (2023).",
+  "source": "Census Bureau, American Community Survey 2020-2024 (vehicles); CDC PLACES 2025 release, model estimates (transportation and food; nationwide means tracts in the 40 states with these measures, weighted by population)",
+  "source_ids": [],
+  "alt": "Bar chart comparing West Dayton's six census tracts with the nation. Households with no vehicle: 21% in West Dayton, 8% in the U.S. Adults without reliable transportation at some point in the past year: 24% and 9%. Adults who were food insecure in the past year: 47% and 17%.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

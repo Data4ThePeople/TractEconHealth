@@ -1,0 +1,11 @@
+{
+  "title": "West Dayton has been far less healthy than the U.S.",
+  "caption": "Share of adults, CDC model estimates by survey year. The thin line marks CDC's switch from 500 Cities to PLACES.",
+  "source": "CDC 500 Cities (2016-2019 releases) and PLACES (2020-2025 releases), tract estimates weighted by population; U.S.: 500 Cities national figure (BRFSS) through 2017, average of all tracts from 2018",
+  "source_ids": [],
+  "alt": "Four small line charts comparing West Dayton with the U.S., share of adults, from CDC estimates for 2013 or 2014 through 2023. Diabetes: West Dayton 25% to 29%, U.S. 10% to 12%. COPD: 13% to 15%, U.S. 7% both years. High blood pressure: 52% to 55%, U.S. 32% to 34%. Frequent mental distress: 19% to 23%, U.S. 12% to 17%. West Dayton is far above the U.S. on all four in every year.",
+  "width": "wide",
+  "data_through": "2023",
+  "cadence": "yearly",
+  "method_link": null
+}

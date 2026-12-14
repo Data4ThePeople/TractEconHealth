@@ -1,0 +1,13 @@
+date,value,series
+2026,0,"Full grocery store, inside"
+2026,3,"Full grocery store, within 1 mile"
+2026,0,"Gem City Market, inside"
+2026,1,"Gem City Market, within 1 mile"
+2026,2,"Smaller grocery store, inside"
+2026,8,"Smaller grocery store, within 1 mile"
+2026,11,"Convenience or dollar store, inside"
+2026,31,"Convenience or dollar store, within 1 mile"
+2026,2,"Fast food (OpenStreetMap), inside"
+2026,23,"Fast food (OpenStreetMap), within 1 mile"
+2026,1,"Closed full grocery (USDA), inside"
+2026,2,"Closed full grocery (USDA), within half a mile"
