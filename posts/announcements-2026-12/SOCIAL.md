@@ -32,15 +32,15 @@ Your support helps us keep this work free for anyone to read.
 https://donate.mazloweb.com/donate/support-data-4-the-people
 ```
 
-### LinkedIn (435 characters)
+### LinkedIn (405 characters)
 
 ```
 Data 4 The People now has its own 501(c)(3) status.
 We received our IRS determination letter last week.
 
-We use public data to tell the stories of American places: how they got where they are, with a link to the source for each step, free for anyone to read.
+Our goal is to bring public data to you in a form that can bring insight, spur discussion, and lead to positive change.
 
-Your support helps us keep it that way.
+Your support helps us keep doing this work.
 
 What place should we look at next?
 
