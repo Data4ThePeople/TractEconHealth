@@ -61,5 +61,61 @@
     "height": 992,
     "url": "https://images.prismic.io/data4thepeople/fsOFGSe5JlX5Z6sZ_05a-transport.png?auto=format,compress",
     "stamp": "120534:1795473823"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "dWGINxmhAOSk0f0O",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/dWGINxmhAOSk0f0O_00-key-measures.png?auto=format,compress",
+    "stamp": "212910:1797285807"
+  },
+  "images/v2/01-map.png": {
+    "id": "xJiNiA-GHD-Efc4U",
+    "width": 1600,
+    "height": 1368,
+    "url": "https://images.prismic.io/data4thepeople/xJiNiA-GHD-Efc4U_01-map.png?auto=format,compress",
+    "stamp": "255270:1797285807"
+  },
+  "images/v2/01c-then-now.png": {
+    "id": "WfPgVgcF3DOHoTSI",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/WfPgVgcF3DOHoTSI_01c-then-now.png?auto=format,compress",
+    "stamp": "101689:1797285807"
+  },
+  "images/v2/02-population.png": {
+    "id": "CGvUKbSE33uBNz-p",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/CGvUKbSE33uBNz-p_02-population.png?auto=format,compress",
+    "stamp": "83195:1797285807"
+  },
+  "images/v2/03-low-income-vacancy.png": {
+    "id": "4SYJzrXImI1Ld9jT",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/4SYJzrXImI1Ld9jT_03-low-income-vacancy.png?auto=format,compress",
+    "stamp": "119170:1797285807"
+  },
+  "images/v2/04-health-trend.png": {
+    "id": "ZGNDfrLwTjsVY-6X",
+    "width": 1600,
+    "height": 1300,
+    "url": "https://images.prismic.io/data4thepeople/ZGNDfrLwTjsVY-6X_04-health-trend.png?auto=format,compress",
+    "stamp": "155622:1797285807"
+  },
+  "images/v2/05-food-map.png": {
+    "id": "wXLMZY31aCmgqYdA",
+    "width": 1600,
+    "height": 1988,
+    "url": "https://images.prismic.io/data4thepeople/wXLMZY31aCmgqYdA_05-food-map.png?auto=format,compress",
+    "stamp": "266203:1797285809"
+  },
+  "images/v2/05a-transport.png": {
+    "id": "iSFAzl42KnqeHutz",
+    "width": 1600,
+    "height": 1050,
+    "url": "https://images.prismic.io/data4thepeople/iSFAzl42KnqeHutz_05a-transport.png?auto=format,compress",
+    "stamp": "91220:1797285809"
   }
 }

@@ -36,7 +36,9 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how West Dayton compares with the country today.
 
-![Table comparing West Dayton with the United States. Economy: median household income $29,600 vs. $80,700; people in poverty 42% vs. 12%; unemployment 10% vs. 5%; households on SNAP 41% vs. 12%; homes vacant 28% vs. 10%. Health: life expectancy 69.3 vs. 78.7 years; adults in fair or poor health 42% vs. 20%; diabetes 29% vs. 12%; high blood pressure 55% vs. 34%; frequent mental distress 23% vs. 17%.](images/00-key-measures.png)
+#### West Dayton by the numbers
+
+![Table comparing West Dayton with the United States. Economy: median household income $29,600 vs. $80,700; people in poverty 42% vs. 12%; unemployment 10% vs. 5%; households on SNAP 41% vs. 12%; homes vacant 28% vs. 10%. Health: life expectancy 69.3 vs. 78.7 years; adults in fair or poor health 42% vs. 20%; diabetes 29% vs. 12%; high blood pressure 55% vs. 34%; frequent mental distress 23% vs. 17%.](images/v2/00-key-measures.png)
 *Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
@@ -64,7 +66,9 @@ Economists at the Federal Reserve Bank of Chicago compared blocks on either side
 
 The map below shows the 1937 grades with the six tracts in this story outlined.
 
-![Map of Dayton's 1937 Home Owners' Loan Corporation grades, with West Dayton's six census tracts outlined in white. Most of the eastern part of the outline, near downtown, sits on areas graded D, shown in red. The western part was not graded. The I-75 and US-35 freeways, drawn in gray, run along and through the outline.](images/01-map.png)
+#### West Dayton on the 1937 federal mortgage map
+
+![Map of Dayton's 1937 Home Owners' Loan Corporation grades, with West Dayton's six census tracts outlined in black. Most of the eastern part of the outline, near downtown, sits on areas graded D, shown in red. The western part was not graded. The I-75 and US-35 freeways, drawn in gray, run along and through the outline.](images/v2/01-map.png)
 *The 1937 grades come from Mapping Inequality. Freeways are today's, from the Census Bureau.*
 
 The City of Dayton's own plans describe what followed. Starting in the 1950s, West Dayton became one of the few parts of the city where Black families could buy homes, because redlining kept them out of other neighborhoods until the late 1960s ([West Dayton Neighborhoods Vision, 2019, p. 2](https://www.daytonohio.gov/DocumentCenter/View/6763/West-Dayton-Neighborhoods-Vision-document)). Black families who could not buy in other middle-income areas built Pineview, more than 400 single-family homes, in the 1950s. DeSoto Bass Courts opened in 1945 as the first rental housing in Dayton open to Black residents, and for many years it was the only complex that would rent to Black families ([Renew Miami Chapel Transformation Plan, 2018, pp. 19 to 21](https://www.daytonohio.gov/DocumentCenter/View/5305/Miami-Chapel-Choice-Transformation-Plan)).
@@ -75,7 +79,9 @@ The 1940 census lets us follow the same land to today. On the land under West Da
 
 Dayton's other D areas, which were mostly white in 1940, went a different way. The chart below compares the D areas on the west side, which held most of the city's Black residents, with the other D areas and with the areas graded A, B and C. The west side D areas are not the same as the six tracts: they cover about a fifth of the tracts' land, mostly the eastern part, and reach east toward the river. Most of the rest of the tracts' land was not graded in 1937. In 1940, fewer homes were owned in the other D areas than on the west side: 24% compared with 31%. Today the other D areas are at 44% and the west side D areas at 38%. The west side D areas also lost 80% of their people, compared with 61% in the other D areas and 20% in the A, B and C areas.
 
-![Two bar charts comparing 1940 with 2020-2024 on the same land. Homes owned by the people living in them: west side D areas, 48% Black in 1940, 31% then and 38% now; other D areas, 4% Black in 1940, 24% then and 44% now; A, B and C areas 52% then and 55% now. People living there: west side D areas 27,800 then and 5,600 now; other D areas 30,100 and 11,900; A, B and C areas 114,600 and 91,600.](images/01c-then-now.png)
+#### Homeownership rose far more in Dayton's other D areas than on the west side
+
+![Two bar charts comparing 1940 with 2020-2024 on the same land. Homes owned by the people living in them: west side D areas, 48% Black in 1940, 31% then and 38% now; other D areas, 4% Black in 1940, 24% then and 44% now; A, B and C areas 52% then and 55% now. People living there: west side D areas 27,800 then and 5,600 now; other D areas 30,100 and 11,900; A, B and C areas 114,600 and 91,600.](images/v2/01c-then-now.png)
 *Census tract counts are split by the share of each tract's land in each HOLC area. "Black" in 1940 is the census count of nonwhite residents, almost all of them Black in Dayton.*
 
 ::: spacer 5px
@@ -104,7 +110,9 @@ A third freeway, I-675, was built through the suburbs. In 1979, the city told th
 
 Dayton as a whole peaked at 262,332 people in the 1960 census ([U.S. Census Bureau, 1998](https://www2.census.gov/library/working-papers/1998/demo/pop-twps0027/tab19.txt)). The chart below counts the people living inside today's six tract lines in each census.
 
-![Line chart of the number of people living in West Dayton's six census tracts: 49,314 in 1970, 30,057 in 1980, 24,929 in 1990, 20,459 in 2000, 16,017 in 2010 and 12,915 in 2020-2024.](images/02-population.png)
+#### West Dayton has 74% fewer people than in 1970
+
+![Line chart of the number of people living in West Dayton's six census tracts: 49,314 in 1970, 30,057 in 1980, 24,929 in 1990, 20,459 in 2000, 16,017 in 2010 and 12,915 in 2020-2024.](images/v2/02-population.png)
 *Earlier counts are fitted to today's tract lines. 2020-2024 is a five-year survey estimate.*
 
 Westwood, two of the six tracts, lost more than half its people from 1990 to 2020. The City's 2025 plan for Westwood says about a third of its homes are vacant and more than 180 homes have been torn down in recent years ([Westwood Neighborhood Plan, 2025, p. 6](https://www.daytonohio.gov/DocumentCenter/View/22894/Westwood-Neighborhood-Plan)).
@@ -119,7 +127,9 @@ GM's Moraine plant, south of the city, employed 4,300 people at its peak. About 
 
 The Moraine plant and NCR's headquarters were not in West Dayton, but many people who lived here worked in factories. In 2002, 1,076 West Dayton residents held manufacturing jobs, 14% of all the jobs they held. By 2010, 415 did, a drop of 61%. Over the same years, the number of residents with any job fell 43%, from 7,958 to 4,549, while the population fell about 22% ([Census Bureau, LEHD Origin-Destination Employment Statistics](https://lehd.ces.census.gov/data/)). The City's plan says Dayton lost thousands of factory jobs and businesses, and that West Dayton now has more poverty and joblessness than most of the rest of the city ([West Dayton Neighborhoods Vision, 2019, p. 2](https://www.daytonohio.gov/DocumentCenter/View/6763/West-Dayton-Neighborhoods-Vision-document)). The chart below shows the share of West Dayton residents with low incomes, meaning below 200% of the poverty line, and the share of homes standing empty over the same decades. Two in three people here now have low incomes, compared with fewer than three in ten nationwide. Poverty alone, below 100% of the line, went from 18% in 1970 to 42% in 2020-2024.
 
-![Line chart of three shares for West Dayton. People below the poverty line: 18% in 1970, 31% in 1980, 33% in 1990, 31% in 2000, 40% in 2008-2012 and 42% in 2020-2024. People below 200% of the poverty line: 58% in 1990, 56% in 2000, 66% in 2008-2012 and 67% in 2020-2024. Homes vacant: 11% in 1990, 15% in 2000, 25% in 2010 and 28% in 2020-2024.](images/03-low-income-vacancy.png)
+#### Poverty here more than doubled since 1970, and more homes are empty
+
+![Line chart of three shares for West Dayton. People below the poverty line: 18% in 1970, 31% in 1980, 33% in 1990, 31% in 2000, 40% in 2008-2012 and 42% in 2020-2024. People below 200% of the poverty line: 58% in 1990, 56% in 2000, 66% in 2008-2012 and 67% in 2020-2024. Homes vacant: 11% in 1990, 15% in 2000, 25% in 2010 and 28% in 2020-2024.](images/v2/03-low-income-vacancy.png)
 *Low income here means below 200% of the federal poverty line. Counts before 2010 are fitted to today's tract lines. Income for 2010 is from the 2008-2012 survey.*
 
 ## Health
@@ -128,7 +138,9 @@ The Moraine plant and NCR's headquarters were not in West Dayton, but many peopl
 
 The health numbers in the table at the top of this post are today's. Health estimates for census tracts start only with survey data from 2013 and 2014, when CDC's 500 Cities project produced them for the first time ([CDC, 500 Cities](https://www.cdc.gov/places/about/500-cities-2016-2019/index.html)). No source can show health in West Dayton in the 1970s or 1990s. CDC also says its method does not support tracking a tract's change over time ([CDC, PLACES FAQ](https://www.cdc.gov/places/faqs/index.html)). What every CDC release since then does show is the gap. The chart below follows four measures across all of them, and in every one West Dayton is far above the U.S. In the latest, 29% of adults here have diabetes, compared with 12% nationwide, and 15% have COPD, compared with 7%.
 
-![Four small line charts comparing West Dayton with the U.S., share of adults, from CDC estimates for 2013 or 2014 through 2023. Diabetes: West Dayton 25% to 29%, U.S. 10% to 12%. COPD: 13% to 15%, U.S. 7% both years. High blood pressure: 52% to 55%, U.S. 32% to 34%. Frequent mental distress: 19% to 23%, U.S. 12% to 17%. West Dayton is far above the U.S. on all four in every year.](images/04-health-trend.png)
+#### West Dayton has been far less healthy than the U.S.
+
+![Four small line charts comparing West Dayton with the U.S., share of adults, from CDC estimates for 2013 or 2014 through 2023. Diabetes: West Dayton 25% to 29%, U.S. 10% to 12%. COPD: 13% to 15%, U.S. 7% both years. High blood pressure: 52% to 55%, U.S. 32% to 34%. Frequent mental distress: 19% to 23%, U.S. 12% to 17%. West Dayton is far above the U.S. on all four in every year.](images/v2/04-health-trend.png)
 *CDC model estimates for adults in the six tracts. Compare the two lines within each year. CDC says these estimates should not be used to track change over time.*
 
 ## Food
@@ -139,12 +151,16 @@ Food is one of the clearest places where a neighborhood's economy and its health
 
 West Dayton has gone years without a full grocery store. The Kroger at 900 N. Gettysburg Ave., inside the six tracts, closed in 2008, and grocery companies "declined citing a potential lack of profits" to replace it ([WYSO, 2017](https://www.wyso.org/news/2017-12-04/planned-co-operative-grocery-store-aims-to-bring-fresh-fruits-and-veggies-back-to-daytons-west-side)). In 2019, the U.S. Department of Agriculture counted all six tracts as low income, and five of the six as low access, meaning many people lived more than half a mile from a supermarket ([USDA Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/)). In May 2021, residents opened Gem City Market, a grocery owned by its workers and members, on Salem Avenue, about half a mile outside the six tracts. In October 2026, its board warned that falling sales could close the store ([WHIO](https://www.k991fm.com/news/local/gem-city-market-seeks-boost-sales-ensure-long-term-survival/Y54RX6M5LVFCZPS3VIGKOAMIDY/)). The map below shows where people in and around West Dayton can buy food today.
 
-![Map of West Dayton's six census tracts and the stores around them. Inside the tracts there is no full grocery store, 2 smaller grocery stores, 11 convenience and dollar stores and 2 fast-food places. A Save A Lot sits just across Gettysburg Avenue on the edge. Gem City Market is about half a mile northeast, a Kroger about half a mile north and GG's about a mile south. X marks show the Kroger on Gettysburg Avenue that closed in 2008 and other closed stores nearby.](images/05-food-map.png)
+#### Inside West Dayton: no full grocery store, 11 convenience and dollar stores
+
+![Map of West Dayton's six census tracts and the stores around them. Inside the tracts there is no full grocery store, 2 smaller grocery stores, 11 convenience and dollar stores and 2 fast-food places. A Save A Lot sits just across Gettysburg Avenue on the edge. Gem City Market is about half a mile northeast, a Kroger about half a mile north and GG's about a mile south. X marks show the Kroger on Gettysburg Avenue that closed in 2008 and other closed stores nearby.](images/v2/05-food-map.png)
 *Every store shown accepts SNAP, from USDA's SNAP retailer list, November 2026. Fast food from OpenStreetMap, which may miss places. Full grocery stores are those USDA lists as supermarkets or superstores, plus GG's.*
 
 And it's not like West Daytonians can easily hop in their cars and drive to another community to buy food. In the six tracts, 21% of households have no vehicle, compared with 8% in Montgomery County and nationwide ([Census Bureau, American Community Survey 2020-2024](https://data.census.gov/table/ACSDT5Y2024.B25044)). CDC estimates that 24% of adults here went without reliable transportation at some point in the past year, and 47% were food insecure, compared with 9% and 17% in the 40 states where CDC has these measures ([CDC PLACES](https://www.cdc.gov/places/)). The chart below puts these side by side.
 
-![Bar chart comparing West Dayton's six census tracts with the nation. Households with no vehicle: 21% in West Dayton, 8% in the U.S. Adults without reliable transportation at some point in the past year: 24% and 9%. Adults who were food insecure in the past year: 47% and 17%.](images/05a-transport.png)
+#### Fewer cars, less reliable transportation, more food insecurity
+
+![Bar chart comparing West Dayton's six census tracts with the nation. Households with no vehicle: 21% in West Dayton, 8% in the U.S. Adults without reliable transportation at some point in the past year: 24% and 9%. Adults who were food insecure in the past year: 47% and 17%.](images/v2/05a-transport.png)
 *Vehicles from the Census Bureau, 2020-2024. Transportation and food are CDC model estimates for 2023; nationwide for these two means tracts in the 40 states CDC covers, weighted by population.*
 
 ## A hospital closes
