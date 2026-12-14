@@ -1,6 +1,6 @@
 # Social posts: announcements, December 14, 2026
 
-Three separate sets, one per announcement, drawn from the announcements email (`EMAIL.md`). Text and link only. Post 1 links to the donation page on Mazlo, the fiscal sponsor (Eric, Dec. 14, 2026).
+Three separate sets, one per announcement, drawn from the announcements email (`EMAIL.md`). Text and link only. "More than 140 posts and interactive charts": 142 pages under /p/ in the site's sitemap (https://www.data4thepeople.com/sitemap.xml), read Dec. 14, 2026; includes announcements and chart pages. Post 1 links to the donation page on Mazlo, the fiscal sponsor (Eric, Dec. 14, 2026).
 
 ## 1. Our own 501(c)(3)
 
@@ -32,13 +32,13 @@ Your support helps us keep this work free for anyone to read.
 https://donate.mazloweb.com/donate/support-data-4-the-people
 ```
 
-### LinkedIn (395 characters)
+### LinkedIn (476 characters)
 
 ```
 Data 4 The People now has its own 501(c)(3) status.
 We received our IRS determination letter last week.
 
-Our goal is to bring public data to you in a form that can bring insight, spur discussion, and lead to positive change.
+Our goal is to bring public data to you in a form that can bring insight, spur discussion, and lead to positive change. In our first year, we have published more than 140 posts and interactive charts.
 
 Your support makes that possible.
 
