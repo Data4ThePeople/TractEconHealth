@@ -293,3 +293,4 @@ None.
 - 2026-12-11 Work rule post: independent check of the either-test counts matches exactly. Left for Step 1: map, why check, close.
 - 2026-12-11 Work rule post, Step 4 list (Eric): add the state Medicaid agencies in the 19 states with added counties, alongside the lawmakers. Lawmaker emails alert, not advocate (501(c)(3)): district facts and the link, no ask.
 - 2026-12-14 Announcements email approved and scheduled by Eric for this morning (posts/announcements-2026-12/EMAIL.md): own 501(c)(3) status, Ohio Capital Journal JobsOhio story, WOSU All Sides interview. Donations still go through the fiscal sponsor (Mazlo) for now; email makes no tax claim.
+- 2026-12-14 Announcements social posts approved (posts/announcements-2026-12/SOCIAL.md): three sets (501(c)(3) with cropped IRS letter image and Mazlo donate link, Ohio Capital Journal, WOSU interview). Image on the 501(c)(3) post is a one-time exception to the text-only rule.

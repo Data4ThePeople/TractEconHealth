@@ -1,5 +1,7 @@
 # Social posts: announcements, December 14, 2026
 
+Approved by Eric, Dec. 14, 2026.
+
 Three separate sets, one per announcement, drawn from the announcements email (`EMAIL.md`). Text and link only. "More than 130 studies and interactive tools": 133 of the 142 pages under /p/ in the site's sitemap, after removing 9 news and media posts (list in `published_count.md`). First page Dec. 18, 2025. Post 1 links to the donation page on Mazlo, the fiscal sponsor (Eric, Dec. 14, 2026).
 
 ## 1. Our own 501(c)(3)
