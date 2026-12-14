@@ -103,5 +103,75 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/UxNgNofgWPq861kR_spotlight-mcdowell-county-hero-1680x1080.png?auto=format,compress",
     "stamp": "2714227:1796639884"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "LSRRPnlCSJkVq9UZ",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/LSRRPnlCSJkVq9UZ_00-key-measures.png?auto=format,compress",
+    "stamp": "222573:1797286285"
+  },
+  "images/v2/00b-locator.png": {
+    "id": "6WQt43OEjbzb7Us3",
+    "width": 1600,
+    "height": 1300,
+    "url": "https://images.prismic.io/data4thepeople/6WQt43OEjbzb7Us3_00b-locator.png?auto=format,compress",
+    "stamp": "314730:1797286593"
+  },
+  "images/v2/01b-county-population.png": {
+    "id": "UbQfa6QFxF5owpTv",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/UbQfa6QFxF5owpTv_01b-county-population.png?auto=format,compress",
+    "stamp": "84510:1797286285"
+  },
+  "images/v2/02-coal-jobs.png": {
+    "id": "qIk8xZVd3E4ZmzR8",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/qIk8xZVd3E4ZmzR8_02-coal-jobs.png?auto=format,compress",
+    "stamp": "200998:1797286593"
+  },
+  "images/v2/02b-coke-coal.png": {
+    "id": "iVtBWH36vb7A-iJ9",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/iVtBWH36vb7A-iJ9_02b-coke-coal.png?auto=format,compress",
+    "stamp": "188334:1797286594"
+  },
+  "images/v2/02c-jobs-other.png": {
+    "id": "F5dQ94Q4IDoBWfWv",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/F5dQ94Q4IDoBWfWv_02c-jobs-other.png?auto=format,compress",
+    "stamp": "126979:1797286594"
+  },
+  "images/v2/03-income.png": {
+    "id": "cibIwKL6AuMWZTu5",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/cibIwKL6AuMWZTu5_03-income.png?auto=format,compress",
+    "stamp": "149344:1797286594"
+  },
+  "images/v2/05-vacancy.png": {
+    "id": "elvnvtMXF2mtdweo",
+    "width": 1600,
+    "height": 1050,
+    "url": "https://images.prismic.io/data4thepeople/elvnvtMXF2mtdweo_05-vacancy.png?auto=format,compress",
+    "stamp": "140480:1797286594"
+  },
+  "images/v2/04-overdose.png": {
+    "id": "KriVsPQbMYxgBI7V",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/KriVsPQbMYxgBI7V_04-overdose.png?auto=format,compress",
+    "stamp": "86734:1797286285"
+  },
+  "images/v2/04-medicaid.png": {
+    "id": "wWS8YeDewGW7eE38",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/wWS8YeDewGW7eE38_04-medicaid.png?auto=format,compress",
+    "stamp": "50349:1797286594"
   }
 }

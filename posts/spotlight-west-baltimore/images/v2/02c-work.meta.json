@@ -1,0 +1,11 @@
+{
+  "title": "By 1980, only about a third of adults here had a job",
+  "caption": "Share of adults in the labor force (working or looking for work) and with a job, nine tracts, with Baltimore city dashed. Adults are 14 and over through 1960, 16 and over from 1970 (shaded break); 2010 is the 2008-2012 survey.",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1940-2000, fitted to today's tracts; ACS 2008-2012 and 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart of work in West Baltimore's nine census tracts, 1940 to 2020-2024. Share of adults in the labor force: 62% in 1940, 61% in 1950, 59% in 1960, 49% in 1970, 44% in 1980, 49% in 1990, 46% in 2000, 51% in 2010 and 49% in 2020-2024. Share with a job: 53%, 55%, 52%, 45%, 34%, 40%, 36%, 38% and 42%. Baltimore city, share with a job, dashed: 50% in 1940, 54% in 1950 and 1960, 56% in 1970, 51% in 1980 and 59% in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

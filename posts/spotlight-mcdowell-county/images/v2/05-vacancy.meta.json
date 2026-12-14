@@ -1,0 +1,11 @@
+{
+  "title": "Empty homes in McDowell rose from 7% to 16% in the 1980s",
+  "caption": "Share of all homes vacant, by census count (lines); open circles are the Census Bureau's survey. 1940 counts dwelling units.",
+  "source": "Census counts via NHGIS (IPUMS): 1940 county tables; time series A43 (county, U.S.) and CM9 (tracts, fitted to 2010 tract lines); American Community Survey 2008-2012 and 2020-2024, table B25002",
+  "source_ids": [],
+  "alt": "Line chart titled \"Empty homes in McDowell rose from 7% to 16% in the 1980s.\" Share of homes vacant, by census count. McDowell County: 1% in 1940, 7% in 1970 and 1980, 16% in 1990 and 20% in 2020, with no NHGIS county counts for 1950 or 1960. The five tracts: 16% in 1990 and 20% in 2020. United States, dashed: 8% in 1970 and 10% in 2020. Open circles show the Census Bureau's survey for the five tracts: 26% for 2008-2012 and 33% for 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": "every 10 years",
+  "method_link": null
+}

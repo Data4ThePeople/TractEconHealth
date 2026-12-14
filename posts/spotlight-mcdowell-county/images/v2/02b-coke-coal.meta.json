@@ -1,0 +1,11 @@
+{
+  "title": "1973 to 1982: coal for steel fell 57%, coal for power rose",
+  "caption": "U.S. coal use in millions of short tons, yearly, 1950-2020. Each panel has its own scale.",
+  "source": "U.S. Energy Information Administration, Monthly Energy Review, table 6.2 (coal consumption by sector)",
+  "source_ids": [],
+  "alt": "Two-panel line chart titled \"1973 to 1982: coal for steel fell 57%, coal for power rose.\" Top panel: U.S. coal used to make coke for steel, in millions of short tons: 104 in 1950, 94 in 1973, 41 in 1982, 29 in 2000 and 14 in 2020. Bottom panel: U.S. coal burned to make electricity: 92 in 1950, 389 in 1973, 594 in 1982, a peak of 1,045 in 2007 and 436 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "yearly",
+  "method_link": null
+}

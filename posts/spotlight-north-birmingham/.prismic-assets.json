@@ -75,5 +75,68 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/pzBOESz_waIm3ZbW_spotlight-north-birmingham-hero-1680x1080.png?auto=format,compress",
     "stamp": "2201652:1795608514"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "CSkZjaWG32CqUK-1",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/CSkZjaWG32CqUK-1_00-key-measures.png?auto=format,compress",
+    "stamp": "210750:1797286197"
+  },
+  "images/v2/01-map.png": {
+    "id": "AkSpsjaiwPKtJrZi",
+    "width": 1600,
+    "height": 1344,
+    "url": "https://images.prismic.io/data4thepeople/AkSpsjaiwPKtJrZi_01-map.png?auto=format,compress",
+    "stamp": "312428:1797286198"
+  },
+  "images/v2/02-people-income.png": {
+    "id": "kNjMb903mLVUmwba",
+    "width": 1600,
+    "height": 1300,
+    "url": "https://images.prismic.io/data4thepeople/kNjMb903mLVUmwba_02-people-income.png?auto=format,compress",
+    "stamp": "144507:1797286458"
+  },
+  "images/v2/02b-schools.png": {
+    "id": "IYgNqb4KH93vqRxO",
+    "width": 1600,
+    "height": 1250,
+    "url": "https://images.prismic.io/data4thepeople/IYgNqb4KH93vqRxO_02b-schools.png?auto=format,compress",
+    "stamp": "206892:1797286458"
+  },
+  "images/v2/02d-jobs-here.png": {
+    "id": "x1Hndck-c_2Ycjs9",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/x1Hndck-c_2Ycjs9_02d-jobs-here.png?auto=format,compress",
+    "stamp": "91251:1797286458"
+  },
+  "images/v2/02c-work.png": {
+    "id": "qY3rXVR_QiZNahS8",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/qY3rXVR_QiZNahS8_02c-work.png?auto=format,compress",
+    "stamp": "106363:1797286458"
+  },
+  "images/v2/05-home-values.png": {
+    "id": "kSZR46QKgfYljxFg",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/kSZR46QKgfYljxFg_05-home-values.png?auto=format,compress",
+    "stamp": "93797:1797286458"
+  },
+  "images/v2/04-copd.png": {
+    "id": "ldCcAVOh_aidMUhO",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/ldCcAVOh_aidMUhO_04-copd.png?auto=format,compress",
+    "stamp": "44591:1797286198"
+  },
+  "images/v2/06-food-insecurity.png": {
+    "id": "_OQkS_M6qU6aIz-5",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/_OQkS_M6qU6aIz-5_06-food-insecurity.png?auto=format,compress",
+    "stamp": "54035:1797286458"
   }
 }

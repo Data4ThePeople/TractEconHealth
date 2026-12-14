@@ -1,0 +1,217 @@
+date,value,series
+1969,2980,Farm jobs (SIC codes)
+1970,2896,Farm jobs (SIC codes)
+1971,2769,Farm jobs (SIC codes)
+1972,2674,Farm jobs (SIC codes)
+1973,2638,Farm jobs (SIC codes)
+1974,2660,Farm jobs (SIC codes)
+1975,2274,Farm jobs (SIC codes)
+1976,1989,Farm jobs (SIC codes)
+1977,1855,Farm jobs (SIC codes)
+1978,1652,Farm jobs (SIC codes)
+1979,1454,Farm jobs (SIC codes)
+1980,1640,Farm jobs (SIC codes)
+1981,1518,Farm jobs (SIC codes)
+1982,1400,Farm jobs (SIC codes)
+1983,1468,Farm jobs (SIC codes)
+1984,1346,Farm jobs (SIC codes)
+1985,1275,Farm jobs (SIC codes)
+1986,1143,Farm jobs (SIC codes)
+1987,1090,Farm jobs (SIC codes)
+1988,1160,Farm jobs (SIC codes)
+1989,1058,Farm jobs (SIC codes)
+1990,1025,Farm jobs (SIC codes)
+1991,973,Farm jobs (SIC codes)
+1992,915,Farm jobs (SIC codes)
+1993,949,Farm jobs (SIC codes)
+1994,826,Farm jobs (SIC codes)
+1995,856,Farm jobs (SIC codes)
+1996,844,Farm jobs (SIC codes)
+1997,853,Farm jobs (SIC codes)
+1998,738,Farm jobs (SIC codes)
+1999,716,Farm jobs (SIC codes)
+2000,711,Farm jobs (SIC codes)
+2001,672,Farm jobs (NAICS codes)
+2002,640,Farm jobs (NAICS codes)
+2003,629,Farm jobs (NAICS codes)
+2004,596,Farm jobs (NAICS codes)
+2005,577,Farm jobs (NAICS codes)
+2006,616,Farm jobs (NAICS codes)
+2007,581,Farm jobs (NAICS codes)
+2008,641,Farm jobs (NAICS codes)
+2009,628,Farm jobs (NAICS codes)
+2010,633,Farm jobs (NAICS codes)
+2011,600,Farm jobs (NAICS codes)
+2012,505,Farm jobs (NAICS codes)
+2013,571,Farm jobs (NAICS codes)
+2014,569,Farm jobs (NAICS codes)
+2015,613,Farm jobs (NAICS codes)
+2016,687,Farm jobs (NAICS codes)
+2017,650,Farm jobs (NAICS codes)
+2018,628,Farm jobs (NAICS codes)
+2019,734,Farm jobs (NAICS codes)
+2020,711,Farm jobs (NAICS codes)
+2021,677,Farm jobs (NAICS codes)
+2022,654,Farm jobs (NAICS codes)
+1969,2919,Manufacturing jobs (SIC codes)
+1970,2612,Manufacturing jobs (SIC codes)
+1971,2744,Manufacturing jobs (SIC codes)
+1972,2529,Manufacturing jobs (SIC codes)
+1973,2624,Manufacturing jobs (SIC codes)
+1974,2709,Manufacturing jobs (SIC codes)
+1975,2564,Manufacturing jobs (SIC codes)
+1976,2512,Manufacturing jobs (SIC codes)
+1977,2533,Manufacturing jobs (SIC codes)
+1978,2541,Manufacturing jobs (SIC codes)
+1979,2216,Manufacturing jobs (SIC codes)
+1980,2068,Manufacturing jobs (SIC codes)
+1981,2075,Manufacturing jobs (SIC codes)
+1982,1771,Manufacturing jobs (SIC codes)
+1983,1672,Manufacturing jobs (SIC codes)
+1984,1739,Manufacturing jobs (SIC codes)
+1985,1692,Manufacturing jobs (SIC codes)
+1986,1567,Manufacturing jobs (SIC codes)
+1987,1545,Manufacturing jobs (SIC codes)
+1988,1565,Manufacturing jobs (SIC codes)
+1989,1666,Manufacturing jobs (SIC codes)
+1990,1653,Manufacturing jobs (SIC codes)
+1991,1601,Manufacturing jobs (SIC codes)
+1992,1604,Manufacturing jobs (SIC codes)
+1993,1471,Manufacturing jobs (SIC codes)
+1994,1295,Manufacturing jobs (SIC codes)
+1995,1317,Manufacturing jobs (SIC codes)
+1996,1271,Manufacturing jobs (SIC codes)
+1997,1199,Manufacturing jobs (SIC codes)
+1998,1185,Manufacturing jobs (SIC codes)
+1999,1167,Manufacturing jobs (SIC codes)
+2000,1117,Manufacturing jobs (SIC codes)
+2001,823,Manufacturing jobs (NAICS codes)
+2002,696,Manufacturing jobs (NAICS codes)
+2003,575,Manufacturing jobs (NAICS codes)
+2004,496,Manufacturing jobs (NAICS codes)
+2005,442,Manufacturing jobs (NAICS codes)
+2006,420,Manufacturing jobs (NAICS codes)
+2007,402,Manufacturing jobs (NAICS codes)
+2008,383,Manufacturing jobs (NAICS codes)
+2009,317,Manufacturing jobs (NAICS codes)
+2010,353,Manufacturing jobs (NAICS codes)
+2011,377,Manufacturing jobs (NAICS codes)
+2012,399,Manufacturing jobs (NAICS codes)
+2013,366,Manufacturing jobs (NAICS codes)
+2014,392,Manufacturing jobs (NAICS codes)
+2015,364,Manufacturing jobs (NAICS codes)
+2016,391,Manufacturing jobs (NAICS codes)
+2017,416,Manufacturing jobs (NAICS codes)
+2018,423,Manufacturing jobs (NAICS codes)
+2019,435,Manufacturing jobs (NAICS codes)
+2020,443,Manufacturing jobs (NAICS codes)
+2021,439,Manufacturing jobs (NAICS codes)
+2022,448,Manufacturing jobs (NAICS codes)
+1969,1677,Government jobs (SIC codes)
+1970,1768,Government jobs (SIC codes)
+1971,1950,Government jobs (SIC codes)
+1972,1957,Government jobs (SIC codes)
+1973,1946,Government jobs (SIC codes)
+1974,2024,Government jobs (SIC codes)
+1975,2048,Government jobs (SIC codes)
+1976,2012,Government jobs (SIC codes)
+1977,1985,Government jobs (SIC codes)
+1978,1994,Government jobs (SIC codes)
+1979,2025,Government jobs (SIC codes)
+1980,2011,Government jobs (SIC codes)
+1981,1973,Government jobs (SIC codes)
+1982,1983,Government jobs (SIC codes)
+1983,1960,Government jobs (SIC codes)
+1984,1925,Government jobs (SIC codes)
+1985,1962,Government jobs (SIC codes)
+1986,1958,Government jobs (SIC codes)
+1987,1981,Government jobs (SIC codes)
+1988,2013,Government jobs (SIC codes)
+1989,2014,Government jobs (SIC codes)
+1990,2126,Government jobs (SIC codes)
+1991,2246,Government jobs (SIC codes)
+1992,2298,Government jobs (SIC codes)
+1993,2274,Government jobs (SIC codes)
+1994,2274,Government jobs (SIC codes)
+1995,2270,Government jobs (SIC codes)
+1996,2166,Government jobs (SIC codes)
+1997,2125,Government jobs (SIC codes)
+1998,2142,Government jobs (SIC codes)
+1999,2113,Government jobs (SIC codes)
+2000,2159,Government jobs (SIC codes)
+2001,2188,Government jobs (NAICS codes)
+2002,2152,Government jobs (NAICS codes)
+2003,2168,Government jobs (NAICS codes)
+2004,2171,Government jobs (NAICS codes)
+2005,2032,Government jobs (NAICS codes)
+2006,1929,Government jobs (NAICS codes)
+2007,1936,Government jobs (NAICS codes)
+2008,1932,Government jobs (NAICS codes)
+2009,1929,Government jobs (NAICS codes)
+2010,1970,Government jobs (NAICS codes)
+2011,1791,Government jobs (NAICS codes)
+2012,1723,Government jobs (NAICS codes)
+2013,1642,Government jobs (NAICS codes)
+2014,1648,Government jobs (NAICS codes)
+2015,1552,Government jobs (NAICS codes)
+2016,1433,Government jobs (NAICS codes)
+2017,1363,Government jobs (NAICS codes)
+2018,1330,Government jobs (NAICS codes)
+2019,1289,Government jobs (NAICS codes)
+2020,1241,Government jobs (NAICS codes)
+2021,1207,Government jobs (NAICS codes)
+2022,1231,Government jobs (NAICS codes)
+1969,13948,All jobs
+1970,13428,All jobs
+1971,13726,All jobs
+1972,13588,All jobs
+1973,13813,All jobs
+1974,14321,All jobs
+1975,13829,All jobs
+1976,13335,All jobs
+1977,13431,All jobs
+1978,13411,All jobs
+1979,12931,All jobs
+1980,13065,All jobs
+1981,12792,All jobs
+1982,12063,All jobs
+1983,11847,All jobs
+1984,11797,All jobs
+1985,11670,All jobs
+1986,10975,All jobs
+1987,10758,All jobs
+1988,11052,All jobs
+1989,11059,All jobs
+1990,11102,All jobs
+1991,11216,All jobs
+1992,11338,All jobs
+1993,11368,All jobs
+1994,11335,All jobs
+1995,11377,All jobs
+1996,11227,All jobs
+1997,11031,All jobs
+1998,10832,All jobs
+1999,10468,All jobs
+2000,10280,All jobs
+2001,10019,All jobs
+2002,9702,All jobs
+2003,9490,All jobs
+2004,9382,All jobs
+2005,8988,All jobs
+2006,8943,All jobs
+2007,8935,All jobs
+2008,9071,All jobs
+2009,9007,All jobs
+2010,9176,All jobs
+2011,8953,All jobs
+2012,8742,All jobs
+2013,8731,All jobs
+2014,8719,All jobs
+2015,8555,All jobs
+2016,8359,All jobs
+2017,8227,All jobs
+2018,8371,All jobs
+2019,8321,All jobs
+2020,7985,All jobs
+2021,7905,All jobs
+2022,7899,All jobs

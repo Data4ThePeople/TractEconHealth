@@ -36,7 +36,9 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how North and East Flint compares with the country today.
 
-![Table comparing North and East Flint with the United States. Economy: median household income $25,300 vs. $80,700; people in poverty 50% vs. 12%; unemployment 18% vs. 5%; households on SNAP 49% vs. 12%; homes vacant 20% vs. 10%. Health: life expectancy 69.9 vs. 78.7 years; adults in fair or poor health 40% vs. 20%; diabetes 20% vs. 12%; high blood pressure 47% vs. 34%; frequent mental distress 26% vs. 17%.](images/00-key-measures.png)
+#### North and East Flint by the numbers
+
+![Table comparing North and East Flint with the United States. Economy: median household income $25,300 vs. $80,700; people in poverty 50% vs. 12%; unemployment 18% vs. 5%; households on SNAP 49% vs. 12%; homes vacant 20% vs. 10%. Health: life expectancy 69.9 vs. 78.7 years; adults in fair or poor health 40% vs. 20%; diabetes 20% vs. 12%; high blood pressure 47% vs. 34%; frequent mental distress 26% vs. 17%.](images/v2/00-key-measures.png)
 *Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
@@ -48,7 +50,9 @@ North and East Flint took a long series of hits over almost a century. This post
 
 The map below shows where the eight tracts are.
 
-![Map of Flint, Michigan, with the eight North and East Flint census tracts shaded pink on the city's north and east sides. Interstate 475 runs north and south through the tracts, and the Flint River winds through the north end and then southwest past City Hall. A square marks an address RACER Trust lists for the former Buick City site, just west of the tracts. An inset shows the location in Michigan's Lower Peninsula.](images/00b-locator.png)
+#### North and East Flint, around the old Buick plants
+
+![Map of Flint, Michigan, with the eight North and East Flint census tracts shaded blue on the city's north and east sides. Interstate 475 runs north and south through the tracts, and the Flint River winds through the north end and then southwest past City Hall. A square marks an address RACER Trust lists for the former Buick City site, just west of the tracts. An inset shows the location in Michigan's Lower Peninsula.](images/v2/00b-locator.png)
 *Tracts, city boundary, freeways and water from the Census Bureau.*
 
 ## Another city gets redlined
@@ -63,7 +67,9 @@ In 1937, the federal Home Owners' Loan Corporation graded Flint's neighborhoods 
 
 The map below shows the 1937 grades with the eight tracts in this story outlined.
 
-![Map of Flint's 1937 Home Owners' Loan Corporation grades, with the eight North and East Flint census tracts outlined in white. More than half the land inside the outline was not graded. Most of the rest was graded D, shown in red, or C, shown in yellow. Areas graded B, in blue, sit mostly south and west of the outline. The I-475 freeway, drawn in gray, runs north through the outline.](images/01-map.png)
+#### North and East Flint on the 1937 federal mortgage map
+
+![Map of Flint's 1937 Home Owners' Loan Corporation grades, with the eight North and East Flint census tracts outlined in black. More than half the land inside the outline was not graded. Most of the rest was graded D, shown in red, or C, shown in yellow. Areas graded B, in blue, sit mostly south and west of the outline. The I-475 freeway, drawn in gray, runs north through the outline.](images/v2/01-map.png)
 *The 1937 grades come from Mapping Inequality. Freeways are today's, from the Census Bureau.*
 
 ## A freeway through St. John
@@ -101,7 +107,9 @@ Fewer people who live here have jobs. In 1990, about 7,000 people living in the 
 
 The chart below shows how much the number of people changed in each decade since 1990, here, in the rest of Flint and in Genesee County.
 
-![Bar chart of the percent change in the number of people in each decade. North and East Flint: down 13% from 1990 to 2000, down 20% from 2000 to 2010 and down 29% from 2010 to 2020. Rest of Flint: down 11%, 18% and 19%. Genesee County: up 1%, then down 2% and 5%.](images/02-loss-by-decade.png)
+#### The loss of people sped up in each decade
+
+![Bar chart of the percent change in the number of people in each decade. North and East Flint: down 13% from 1990 to 2000, down 20% from 2000 to 2010 and down 29% from 2010 to 2020. Rest of Flint: down 11%, 18% and 19%. Genesee County: up 1%, then down 2% and 5%.](images/v2/02-loss-by-decade.png)
 *Census counts on 2010 tract lines. The rest of Flint is the other tracts inside the city.*
 
 The eight tracts lost 13% of their people in the 1990s, 20% in the 2000s and 29% in the 2010s. The census counted 23,592 people here in 1990 and 11,704 in 2020. The rest of Flint lost 19% in the 2010s. That decade included the second state takeover and the water crisis, described below. These counts show when people left, not why.
@@ -110,17 +118,23 @@ The numbers of children and adults fell at about the same pace. From 2010 to 202
 
 The number of white residents fell first. From 1990 to 2010, the number of white residents fell from 15,027 to 7,913, while the number of Black residents stayed near 7,500. In the 2010s, the number of Black residents fell 25%, to 5,476. The chart below shows both groups.
 
-![Line chart of people in the eight tracts by race, 1990 to 2020. White residents: 15,027 in 1990, 11,528 in 2000, 7,913 in 2010 and 4,886 in 2020. Black residents: 7,588, 7,535, 7,266 and 5,476.](images/02c-race.png)
+#### White residents declined first, Black residents in the 2010s
+
+![Line chart of people in the eight tracts by race, 1990 to 2020. White residents: 15,027 in 1990, 11,528 in 2000, 7,913 in 2010 and 4,886 in 2020. Black residents: 7,588, 7,535, 7,266 and 5,476.](images/v2/02c-race.png)
 *Census counts on 2010 tract lines. White and Black alone; other groups are not shown.*
 
 The number of homes fell too. The eight tracts had 10,187 homes in 1990 and 5,794 in 2020, 43% fewer. About 2,500 of the homes lost were lost in the 2010s. Over that decade, the number of vacant homes fell from 2,008 to 968. That was not because people moved into them. The number of homes with people living in them also fell, from 6,289 to 4,826. The vacant homes went down because homes were removed. City records show part of it. Permit records posted on ArcGIS show permits to tear down houses on 519 parcels in the eight tracts from 2015 to 2019 ([Building Permits 2015-2019, ArcGIS](https://www.arcgis.com/home/item.html?id=f61da1745517400c93af76217795f35d)). Earlier in the decade, the Genesee County Land Bank used a federal grant to tear down more than 1,600 vacant houses across Flint by mid-2015 ([City of Flint, 2015](https://www.cityofflint.com/genesee-county-land-bank-wrapping-up-largest-blight-elimination-program-in-flint-history/)). We could not find address-level records for those years. The chart below shows all homes and vacant homes.
 
-![Two stacked line charts for the eight tracts, 1990 to 2020. All homes: 10,187 in 1990, 9,234 in 2000, 8,297 in 2010 and 5,794 in 2020. Vacant homes: 928, 1,274, 2,008 and 968.](images/02b-homes.png)
+#### 43% fewer homes than in 1990, and fewer standing empty
+
+![Two stacked line charts for the eight tracts, 1990 to 2020. All homes: 10,187 in 1990, 9,234 in 2000, 8,297 in 2010 and 5,794 in 2020. Vacant homes: 928, 1,274, 2,008 and 968.](images/v2/02b-homes.png)
 *Census counts on 2010 tract lines.*
 
 The people who stayed had less to live on. The chart below shows the share of people below 200% of the poverty line, which rose from 60% in 1990 to 73% in 2020-2024.
 
-![Line chart of the share of people below 200% of the poverty line. North and East Flint: 60% in 1990, 62% in 2000, 71% in 2008-2012 and 73% in 2020-2024. United States, dashed: 31%, 30%, 34% and 28%.](images/03-low-income.png)
+#### Nearly 3 in 4 people here live below 200% of the poverty line
+
+![Line chart of the share of people below 200% of the poverty line. North and East Flint: 60% in 1990, 62% in 2000, 71% in 2008-2012 and 73% in 2020-2024. United States, dashed: 31%, 30%, 34% and 28%.](images/v2/03-low-income.png)
 *Low income here means below 200% of the federal poverty line. Income for 2010 is from the 2008-2012 survey.*
 
 ## State control and the water
@@ -148,7 +162,9 @@ The health numbers in the table at the top are today's. Life expectancy differs 
 
 Food is part of health, and many adults here had trouble getting enough of it. CDC estimates that 47% of adults in the eight tracts were food insecure in the past 12 months, meaning the food they bought ran out and they did not have money to buy more, compared with 17% in the U.S. Across the eight tracts, the estimate ranges from 34% to 63%. Over the same 12 months, 54% of adults here got food stamps, and 25% lacked reliable transportation to get to work, appointments or daily needs ([CDC PLACES](https://www.cdc.gov/places/measure-definitions/health-related-social-needs.html)). The chart below compares the eight tracts with the county, the state and the country.
 
-![Bar chart of the share of adults who, in the past 12 months, were food insecure, got food stamps or lacked reliable transportation. Food insecure: 47% in North and East Flint, 21% in Genesee County, 17% in Michigan and 17% in the United States. Got food stamps: 54%, 21%, 16% and 14%. Lacked reliable transportation: 25%, 11%, 9% and 9%.](images/04-food.png)
+#### Nearly half the adults here were food insecure
+
+![Bar chart of the share of adults who, in the past 12 months, were food insecure, got food stamps or lacked reliable transportation. Food insecure: 47% in North and East Flint, 21% in Genesee County, 17% in Michigan and 17% in the United States. Got food stamps: 54%, 21%, 16% and 14%. Lacked reliable transportation: 25%, 11%, 9% and 9%.](images/v2/04-food.png)
 *CDC model estimates from a national survey, not counts. Each area is weighted by its tracts' adult populations.*
 
 Reaching a full grocery store is also harder here. The U.S. Department of Agriculture flags all eight tracts as low income and low access, meaning at least 500 people, or at least a third of residents, live more than half a mile from a supermarket or large grocery store. Four of the eight are also flagged at 1 mile ([USDA Food Access Research Atlas, 2019](https://www.ers.usda.gov/data-products/food-access-research-atlas/)). By May 2015, Flint had lost three grocery stores in about eight months, most recently the Kroger on Davison Road, just outside these tracts. That left a city of about 100,000 people with one major grocery store within city limits ([Marketplace, 2015](https://www.marketplace.org/story/2015/05/22/grocery-exodus-has-flint-shopping-answers)). Other grocers have run a store at the old Davison Road address since then. Royal Fresh Marketplace has been there since 2021. USDA records also list a Kroger on Richfield Road, inside the eight tracts at their eastern edge, that has taken food stamps since 1991 ([USDA SNAP retailer data](https://www.fns.usda.gov/snap/retailer/data)).
@@ -161,12 +177,16 @@ Most people in North and East Flint get health coverage through Medicaid. In 202
 
 The chart below compares the shares on Medicaid and with no insurance.
 
-![Bar chart of people ages 19 to 64 in 2020-2024. With Medicaid: 66% in North and East Flint, 30% in Genesee County, 20% in Michigan and 16% in the United States. With no health insurance: 11%, 8%, 7% and 12%.](images/07-medicaid.png)
+#### Two in three working-age adults here have Medicaid
+
+![Bar chart of people ages 19 to 64 in 2020-2024. With Medicaid: 66% in North and East Flint, 30% in Genesee County, 20% in Michigan and 16% in the United States. With no health insurance: 11%, 8%, 7% and 12%.](images/v2/07-medicaid.png)
 *Medicaid here includes other public coverage based on income. The margins of error for the eight tracts are about 5 points (Medicaid) and 3 points (uninsured).*
 
 Michigan is one of the states that expanded Medicaid to more low-income adults under the Affordable Care Act. Alabama and Texas have not ([KFF](https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/)). Among the five neighborhoods in this series, the three in expansion states had higher shares with Medicaid and lower shares with no insurance. In those three, [West Dayton](https://www.data4thepeople.com/p/spotlight-west-dayton), Ohio, [West Baltimore](https://www.data4thepeople.com/p/spotlight-west-baltimore), Maryland, and North and East Flint, Michigan, 50% to 66% of working-age adults had Medicaid, and 7% to 15% had no health insurance. In [North Birmingham](https://www.data4thepeople.com/p/spotlight-north-birmingham), Alabama, 37% had Medicaid and 28% had no insurance. In El Segundo Barrio, Texas, 15% had Medicaid and 58% had no insurance. These are five neighborhoods, not a study, and they differ in other ways too, such as how many residents are immigrants ([El Segundo Barrio](https://www.data4thepeople.com/p/spotlight-el-segundo-barrio)). The chart below compares them.
 
-![Bar chart of the shares of people ages 19 to 64 with Medicaid and with no health insurance in 2020-2024 in the five neighborhoods in this series. In states that expanded Medicaid: West Dayton, Ohio, 50% with Medicaid and 15% uninsured; West Baltimore, Maryland, 55% and 7%; North and East Flint, Michigan, 66% and 11%. In states that did not: North Birmingham, Alabama, 37% and 28%; El Segundo Barrio, Texas, 15% and 58%.](images/07b-expansion.png)
+#### In expansion states, a smaller share of adults was uninsured
+
+![Bar chart of the shares of people ages 19 to 64 with Medicaid and with no health insurance in 2020-2024 in the five neighborhoods in this series. In states that expanded Medicaid: West Dayton, Ohio, 50% with Medicaid and 15% uninsured; West Baltimore, Maryland, 55% and 7%; North and East Flint, Michigan, 66% and 11%. In states that did not: North Birmingham, Alabama, 37% and 28%; El Segundo Barrio, Texas, 15% and 58%.](images/v2/07b-expansion.png)
 *Census Bureau, American Community Survey 2020-2024, tables C27007 and B27010, summed across each neighborhood's tracts. Margins of error run from about 2 to 8 points.*
 
 Michigan's Medicaid expansion, the Healthy Michigan Plan, covers adults ages 19 to 64 with incomes at or below 133% of the poverty line ([Michigan Department of Health and Human Services](https://www.michigan.gov/healthymiplan)). About 625,000 people in Michigan are enrolled in it, according to an October 2026 state release ([MDHHS, 2026](https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2026/10/22/hmp-tool)). The census survey does not say which Medicaid program each person is in, so we cannot count how many adults here are in the plan.

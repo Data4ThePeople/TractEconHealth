@@ -61,5 +61,54 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/xoEf1iNcsD5MUV0U_spotlight-west-baltimore-hero-1680x1080.png?auto=format,compress",
     "stamp": "2869837:1795474197"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "o-cUwy9KJalWaDSm",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/o-cUwy9KJalWaDSm_00-key-measures.png?auto=format,compress",
+    "stamp": "214721:1797286196"
+  },
+  "images/v2/01-map.png": {
+    "id": "8vpRhbv_v36IxBBc",
+    "width": 1600,
+    "height": 1251,
+    "url": "https://images.prismic.io/data4thepeople/8vpRhbv_v36IxBBc_01-map.png?auto=format,compress",
+    "stamp": "217268:1797286196"
+  },
+  "images/v2/02-population.png": {
+    "id": "3iGhvTMRsxyQYlg8",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/3iGhvTMRsxyQYlg8_02-population.png?auto=format,compress",
+    "stamp": "98826:1797286196"
+  },
+  "images/v2/02c-work.png": {
+    "id": "rOHdQkrjbEIg7JjL",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/rOHdQkrjbEIg7JjL_02c-work.png?auto=format,compress",
+    "stamp": "147603:1797286458"
+  },
+  "images/v2/03-low-income-vacancy.png": {
+    "id": "8eiK0vN5o5aAR0fg",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/8eiK0vN5o5aAR0fg_03-low-income-vacancy.png?auto=format,compress",
+    "stamp": "118142:1797286196"
+  },
+  "images/v2/04-overdose.png": {
+    "id": "d0nHPRajdOILvlR6",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/d0nHPRajdOILvlR6_04-overdose.png?auto=format,compress",
+    "stamp": "84529:1797286196"
+  },
+  "images/v2/05a-transport.png": {
+    "id": "sxSBMrwCN50vooI7",
+    "width": 1600,
+    "height": 1050,
+    "url": "https://images.prismic.io/data4thepeople/sxSBMrwCN50vooI7_05a-transport.png?auto=format,compress",
+    "stamp": "90952:1797286196"
   }
 }

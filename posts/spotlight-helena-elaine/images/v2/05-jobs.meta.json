@@ -1,0 +1,11 @@
+{
+  "title": "Farm and factory jobs in Phillips County, 1969-2022",
+  "caption": "Jobs located in the county, yearly. Total jobs fell from 13,948 in 1969 to 7,899 in 2022.",
+  "source": "U.S. Bureau of Economic Analysis, CAEMP25S (SIC, 1969-2000) and CAEMP25N (NAICS, 2001-2022)",
+  "source_ids": [],
+  "alt": "Line chart titled \"Farm and factory jobs in Phillips County, 1969-2022.\" Jobs located in the county. Farm jobs fall from 2,980 in 1969 to 711 in 2000 and 654 in 2022. Manufacturing jobs fall from 2,919 in 1969 to 1,117 in 2000, then 448 in 2022 under new industry codes. Government jobs rise from 1,677 to about 2,200 in the 1990s, then fall to 1,231 in 2022. A dotted line marks the change in industry codes in 2001.",
+  "width": "column",
+  "data_through": "2022",
+  "cadence": "yearly",
+  "method_link": null
+}

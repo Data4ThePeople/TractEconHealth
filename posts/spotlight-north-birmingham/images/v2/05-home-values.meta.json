@@ -1,0 +1,11 @@
+{
+  "title": "Home values here have not grown since 1980",
+  "caption": "Typical (median) value of an owner's home, in 2024 dollars, as estimated by owners. 2010 is the 2008-2012 survey.",
+  "source": "NHGIS (IPUMS) decennial census, 1980-2000, fitted to today's tracts; ACS 2008-2012 and 2020-2024; CPI-U",
+  "source_ids": [],
+  "alt": "Line chart of the typical owner's home value in 2024 dollars, 1980 to 2020-2024. North Birmingham's four census tracts: $78,000 in 1980, $75,000 in 1990, $71,000 in 2000, $74,000 in 2010 and $73,000 in 2020-2024. Jefferson County, dashed: $149,000, $141,000, $165,000, $194,000 and $240,000.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

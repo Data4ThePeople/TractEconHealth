@@ -1,0 +1,11 @@
+{
+  "title": "43% fewer homes than in 1990, and fewer standing empty",
+  "caption": "Housing units in the eight tracts in each census, and how many were vacant, on 2010 tract lines.",
+  "source": "NHGIS (IPUMS) census counts, 1990-2020, standardized to 2010 tracts",
+  "source_ids": [],
+  "alt": "Two stacked line charts for the eight tracts, 1990 to 2020. All homes: 10,187 in 1990, 9,234 in 2000, 8,297 in 2010 and 5,794 in 2020. Vacant homes: 928, 1,274, 2,008 and 968.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}

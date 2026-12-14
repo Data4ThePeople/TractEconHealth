@@ -1,0 +1,11 @@
+{
+  "title": "Few of the jobs here went to people who live here",
+  "caption": "Jobs located in the four census tracts, and how many were held by people living in them. Counts are jobs, not people, and include only workers who live in Alabama.",
+  "source": "Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8), all jobs",
+  "source_ids": [],
+  "alt": "Bar chart of jobs located inside North Birmingham's four census tracts and how many were held by people living in them: 10,211 and 346 (3.4%) in 2002, 9,943 and 294 (3.0%) in 2008, 7,437 and 188 (2.5%) in 2015, and 6,617 and 128 (1.9%) in 2022.",
+  "width": "column",
+  "data_through": "2022",
+  "cadence": null,
+  "method_link": null
+}

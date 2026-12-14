@@ -110,5 +110,89 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/1ZSJRRmbvoemBDIw_spotlight-helena-elaine-hero-1680x1080.png?auto=format,compress",
     "stamp": "1297513:1796729239"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "Us5dZGowWvM7xaSQ",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/Us5dZGowWvM7xaSQ_00-key-measures.png?auto=format,compress",
+    "stamp": "211319:1797286286"
+  },
+  "images/v2/00b-locator.png": {
+    "id": "BvOz1e5M1l8udLY9",
+    "width": 1600,
+    "height": 1250,
+    "url": "https://images.prismic.io/data4thepeople/BvOz1e5M1l8udLY9_00b-locator.png?auto=format,compress",
+    "stamp": "180068:1797286436"
+  },
+  "images/v2/06-farm-owners.png": {
+    "id": "HOqIgG7gCl9cNG-o",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/HOqIgG7gCl9cNG-o_06-farm-owners.png?auto=format,compress",
+    "stamp": "136932:1797286436"
+  },
+  "images/v2/01b-county-population.png": {
+    "id": "4n_lv3hOZpCLq2rQ",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/4n_lv3hOZpCLq2rQ_01b-county-population.png?auto=format,compress",
+    "stamp": "82505:1797286286"
+  },
+  "images/v2/05-jobs.png": {
+    "id": "VgVQeegY9BEPgkaL",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/VgVQeegY9BEPgkaL_05-jobs.png?auto=format,compress",
+    "stamp": "125151:1797286436"
+  },
+  "images/v2/07-income-sources.png": {
+    "id": "tQyprsNkpb9WVhcF",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/tQyprsNkpb9WVhcF_07-income-sources.png?auto=format,compress",
+    "stamp": "140716:1797286436"
+  },
+  "images/v2/02-population.png": {
+    "id": "bxJQaouVyHDeF32r",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/bxJQaouVyHDeF32r_02-population.png?auto=format,compress",
+    "stamp": "78934:1797286286"
+  },
+  "images/v2/03-low-income-vacancy.png": {
+    "id": "MgQ5AGV3WOd9o7wx",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/MgQ5AGV3WOd9o7wx_03-low-income-vacancy.png?auto=format,compress",
+    "stamp": "113021:1797286286"
+  },
+  "images/v2/09-schools.png": {
+    "id": "RmSYTJDwiQuZ5WXN",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/RmSYTJDwiQuZ5WXN_09-schools.png?auto=format,compress",
+    "stamp": "122026:1797286436"
+  },
+  "images/v2/10-police.png": {
+    "id": "K37zYKUP2bswbyYn",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/K37zYKUP2bswbyYn_10-police.png?auto=format,compress",
+    "stamp": "83050:1797286436"
+  },
+  "images/v2/04-life-expectancy.png": {
+    "id": "vLub67YYPYM5iJxV",
+    "width": 1600,
+    "height": 750,
+    "url": "https://images.prismic.io/data4thepeople/vLub67YYPYM5iJxV_04-life-expectancy.png?auto=format,compress",
+    "stamp": "44494:1797286286"
+  },
+  "images/v2/08-medicaid.png": {
+    "id": "wgIonedfapyFA4xb",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/wgIonedfapyFA4xb_08-medicaid.png?auto=format,compress",
+    "stamp": "46295:1797286436"
   }
 }

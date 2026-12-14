@@ -89,5 +89,75 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/68eT4Jzjx5CFzD_o_spotlight-north-flint-hero-1680x1080.png?auto=format,compress",
     "stamp": "2544713:1795704305"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "jtKiUYDbG-L1iUWW",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/jtKiUYDbG-L1iUWW_00-key-measures.png?auto=format,compress",
+    "stamp": "212936:1797286201"
+  },
+  "images/v2/00b-locator.png": {
+    "id": "Fi8M8Te67QYd-doh",
+    "width": 1600,
+    "height": 1300,
+    "url": "https://images.prismic.io/data4thepeople/Fi8M8Te67QYd-doh_00b-locator.png?auto=format,compress",
+    "stamp": "198971:1797286436"
+  },
+  "images/v2/01-map.png": {
+    "id": "u_jwXczyzIhzEJFF",
+    "width": 1600,
+    "height": 1487,
+    "url": "https://images.prismic.io/data4thepeople/u_jwXczyzIhzEJFF_01-map.png?auto=format,compress",
+    "stamp": "261854:1797286201"
+  },
+  "images/v2/02-loss-by-decade.png": {
+    "id": "6zEViNDLhDuuS6Wb",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/6zEViNDLhDuuS6Wb_02-loss-by-decade.png?auto=format,compress",
+    "stamp": "90122:1797286436"
+  },
+  "images/v2/02c-race.png": {
+    "id": "-IhroyqjvV7zxMJe",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/-IhroyqjvV7zxMJe_02c-race.png?auto=format,compress",
+    "stamp": "101176:1797286436"
+  },
+  "images/v2/02b-homes.png": {
+    "id": "vMoxIKARfLsqE4k-",
+    "width": 1600,
+    "height": 1200,
+    "url": "https://images.prismic.io/data4thepeople/vMoxIKARfLsqE4k-_02b-homes.png?auto=format,compress",
+    "stamp": "124223:1797286436"
+  },
+  "images/v2/03-low-income.png": {
+    "id": "2zLiGYXIGm7u7fW_",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/2zLiGYXIGm7u7fW__03-low-income.png?auto=format,compress",
+    "stamp": "83558:1797286436"
+  },
+  "images/v2/04-food.png": {
+    "id": "IpXZ9BHGPfI8MgpD",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/IpXZ9BHGPfI8MgpD_04-food.png?auto=format,compress",
+    "stamp": "98929:1797286436"
+  },
+  "images/v2/07-medicaid.png": {
+    "id": "GTKrvoFoJkN0WS0C",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/GTKrvoFoJkN0WS0C_07-medicaid.png?auto=format,compress",
+    "stamp": "93221:1797286436"
+  },
+  "images/v2/07b-expansion.png": {
+    "id": "mVMfiqR3EhiN4unK",
+    "width": 1600,
+    "height": 1100,
+    "url": "https://images.prismic.io/data4thepeople/mVMfiqR3EhiN4unK_07b-expansion.png?auto=format,compress",
+    "stamp": "114720:1797286436"
   }
 }

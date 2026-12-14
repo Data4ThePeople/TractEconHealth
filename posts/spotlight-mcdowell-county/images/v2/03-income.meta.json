@@ -1,0 +1,11 @@
+{
+  "title": "In the 1980s, government payments passed wages in McDowell",
+  "caption": "Share of all personal income in McDowell County, yearly, 1969-2025. U.S. government payments dashed.",
+  "source": "U.S. Bureau of Economic Analysis, table CAINC4 (personal income by major component)",
+  "source_ids": [],
+  "alt": "Line chart titled \"In the 1980s, government payments passed wages in McDowell.\" Share of personal income in McDowell County. Wages and salaries from jobs in the county: 74% in 1969, 64% in 1981, 39% in 1989 and 35% in 2025. Government payments to people: 19% in 1969, 31% in 1981, 40% in 1989 and 55% in 2025. A dashed line shows the U.S. share of income from government payments, 19% in 2025.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": null
+}

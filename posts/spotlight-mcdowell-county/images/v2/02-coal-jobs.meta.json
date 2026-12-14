@@ -1,0 +1,11 @@
+{
+  "title": "From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%.",
+  "caption": "McDowell County. Coal mined in millions of tons, yearly, 1950-2008; mining jobs located in the county, yearly, 1969-2022.",
+  "source": "West Virginia Office of Miners' Health, Safety and Training, coal production 1883-2008; U.S. Bureau of Economic Analysis, tables CAEMP25S and CAEMP25N",
+  "source_ids": [],
+  "alt": "Two-panel line chart titled \"From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%.\" Top panel: coal mined in McDowell County, from state records, 20.8 million tons in 1950, 9.2 million in 1980, 7.3 million in 1990 and 3.0 million in 2008, when the state series we use ends. Bottom panel: mining jobs in the county, 6,465 in 1969, a peak of 9,523 in 1976, 7,601 in 1980, 1,676 in 1990 and 823 in 2022, with a gap where industry codes changed and some years are withheld.",
+  "width": "column",
+  "data_through": "2022",
+  "cadence": "yearly",
+  "method_link": null
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Since 1980, fewer than half of adults here have had a job",
+  "caption": "Share of adults 16 and over in the labor force (working or looking for work) and with a job, four tracts, with Jefferson County dashed. 2010 is the 2008-2012 survey.",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1980-2000, fitted to today's tracts; ACS 2008-2012 and 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart of work in North Birmingham's four census tracts, 1980 to 2020-2024. Share of adults in the labor force: 51% in 1980, 50% in 1990, 46% in 2000, 54% in 2010 and 46% in 2020-2024. Share with a job: 43%, 44%, 40%, 38% and 43%. Jefferson County, share with a job, dashed: 55% in 1980 and 59% in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

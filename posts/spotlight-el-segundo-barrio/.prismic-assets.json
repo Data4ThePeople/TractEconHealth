@@ -117,5 +117,82 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/Rf-5KeLXXTYFPDWF_spotlight-el-segundo-barrio-hero-1680x1080.png?auto=format,compress",
     "stamp": "2557382:1795702254"
+  },
+  "images/v2/00-key-measures.png": {
+    "id": "JgHb1t5AwWTAK7Zo",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/JgHb1t5AwWTAK7Zo_00-key-measures.png?auto=format,compress",
+    "stamp": "200054:1797286199"
+  },
+  "images/v2/00b-locator.png": {
+    "id": "OlzomIAYDei54g8R",
+    "width": 1600,
+    "height": 1180,
+    "url": "https://images.prismic.io/data4thepeople/OlzomIAYDei54g8R_00b-locator.png?auto=format,compress",
+    "stamp": "180608:1797286481"
+  },
+  "images/v2/01-map.png": {
+    "id": "81ZRfr0HSOLR4Fw9",
+    "width": 1600,
+    "height": 1252,
+    "url": "https://images.prismic.io/data4thepeople/81ZRfr0HSOLR4Fw9_01-map.png?auto=format,compress",
+    "stamp": "193402:1797286199"
+  },
+  "images/v2/01b-river-1955.png": {
+    "id": "6okKz_6mNZr2tNb6",
+    "width": 1600,
+    "height": 943,
+    "url": "https://images.prismic.io/data4thepeople/6okKz_6mNZr2tNb6_01b-river-1955.png?auto=format,compress",
+    "stamp": "2594358:1797286484"
+  },
+  "images/v2/03b-crowding.png": {
+    "id": "tj5AXGBvUulzyif2",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/tj5AXGBvUulzyif2_03b-crowding.png?auto=format,compress",
+    "stamp": "115703:1797286484"
+  },
+  "images/v2/02-people-homes.png": {
+    "id": "a3Ef-OKcMXLYwotD",
+    "width": 1600,
+    "height": 2000,
+    "url": "https://images.prismic.io/data4thepeople/a3Ef-OKcMXLYwotD_02-people-homes.png?auto=format,compress",
+    "stamp": "204112:1797286484"
+  },
+  "images/v2/03-low-income-vacancy.png": {
+    "id": "Cvw3ivMQVlkYwYIg",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/Cvw3ivMQVlkYwYIg_03-low-income-vacancy.png?auto=format,compress",
+    "stamp": "89320:1797286199"
+  },
+  "images/v2/03c-poverty-birthplace.png": {
+    "id": "M7NWkIKhYH5uDCdG",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/M7NWkIKhYH5uDCdG_03c-poverty-birthplace.png?auto=format,compress",
+    "stamp": "80779:1797286484"
+  },
+  "images/v2/04-diabetes.png": {
+    "id": "d0BIo-ua7GNrCxD7",
+    "width": 1600,
+    "height": 900,
+    "url": "https://images.prismic.io/data4thepeople/d0BIo-ua7GNrCxD7_04-diabetes.png?auto=format,compress",
+    "stamp": "50128:1797286200"
+  },
+  "images/v2/04b-diabetes-age.png": {
+    "id": "dRCbTAoPgE1Gdmh6",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/dRCbTAoPgE1Gdmh6_04b-diabetes-age.png?auto=format,compress",
+    "stamp": "83063:1797286484"
+  },
+  "images/v2/07-uninsured.png": {
+    "id": "HWj0lEEnRGpAdrj5",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/HWj0lEEnRGpAdrj5_07-uninsured.png?auto=format,compress",
+    "stamp": "63134:1797286484"
   }
 }

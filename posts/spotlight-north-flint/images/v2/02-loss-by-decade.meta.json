@@ -1,0 +1,11 @@
+{
+  "title": "The loss of people sped up in each decade",
+  "caption": "Percent change in the number of people living in each area over each decade, census counts.",
+  "source": "NHGIS (IPUMS) census counts, 1990-2020, on 2010 tract lines; city of Flint from Census Bureau 2020 place boundaries",
+  "source_ids": [],
+  "alt": "Bar chart of the percent change in the number of people in each decade. North and East Flint: down 13% from 1990 to 2000, down 20% from 2000 to 2010 and down 29% from 2010 to 2020. Rest of Flint: down 11%, 18% and 19%. Genesee County: up 1%, then down 2% and 5%.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}

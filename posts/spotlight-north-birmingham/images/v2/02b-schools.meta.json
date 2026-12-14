@@ -1,0 +1,11 @@
+{
+  "title": "10 public schools here in 1986, 3 today",
+  "caption": "Regular public schools in the four census tracts, from the first to the last school year each reported students. Blue: open in 2023-24.",
+  "source": "NCES Common Core of Data school directory, 1986-87 to 2023-24, via the Urban Institute; addresses placed with the Census geocoder",
+  "source_ids": [],
+  "alt": "Timeline bar chart of regular public schools inside North Birmingham's four census tracts. Closed or changed: Eagan and Shields (last year 1988-89), old Carver High (1997-98), Calloway (1998-99), Dupuy (1999-00), Riggins (2002-03), Kingston K-8 (2007-08), North Birmingham Elementary (2011-12) and Lewis (2015-16). Open in 2023-24: Hudson K-8 (554 students), the new Carver High (544) and i3 Academy (420).",
+  "width": "column",
+  "data_through": "2023-24",
+  "cadence": "school year",
+  "method_link": null
+}

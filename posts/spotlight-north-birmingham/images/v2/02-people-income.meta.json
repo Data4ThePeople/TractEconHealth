@@ -1,0 +1,11 @@
+{
+  "title": "67% fewer people, and most still have low incomes",
+  "caption": "People in the four census tracts, 1980 to 2020-2024, and share below 200% of the poverty line, 1990 to 2020-2024, with the U.S. dashed. Income for 2010 is from the 2008-2012 survey.",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1980-2010, matched to today's tracts; ACS 2008-2012 and 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Two stacked line charts for North Birmingham's four census tracts. Top, people living there: 29,946 in 1980, 21,071 in 1990, 15,545 in 2000, 11,467 in 2010 and 9,820 in 2020-2024. Bottom, share of people below 200% of the poverty line: 71% in 1990, 66% in 2000, 71% in 2008-2012 and 74% in 2020-2024, compared with about 28% to 34% nationwide, dashed.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": null,
+  "method_link": null
+}

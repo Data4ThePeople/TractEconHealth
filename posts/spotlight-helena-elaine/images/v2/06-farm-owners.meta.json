@@ -1,0 +1,11 @@
+{
+  "title": "Few Black farmers in the Delta owned their land, 1900-1935",
+  "caption": "Share of Black farm operators who owned all or part of the land they farmed. The rest rented or sharecropped. Six neighbors: Lee, Monroe, St. Francis, Crittenden, Desha and Chicot counties. Some years also include other nonwhite operators.",
+  "source": "U.S. Census of Agriculture county tables via IPUMS NHGIS",
+  "source_ids": [],
+  "alt": "Line chart titled \"Few Black farmers in the Delta owned their land, 1900-1935.\" Share of Black farm operators who owned all or part of their land. Arkansas falls from 25% in 1900 to 16% in 1935. Phillips County and six neighboring Arkansas Delta counties track each other closely, from about 15% in 1900 to 12% and 11% in 1935. Coahoma and Tunica counties in Mississippi fall from 7% to 3%. A dotted line marks 1919, the Elaine massacre.",
+  "width": "column",
+  "data_through": "1935",
+  "cadence": "census years",
+  "method_link": null
+}

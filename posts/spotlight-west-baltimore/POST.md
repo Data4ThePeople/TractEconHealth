@@ -36,7 +36,9 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how West Baltimore compares with the country today.
 
-![Table comparing West Baltimore with the United States. Economy: median household income $24,800 vs. $80,700; people in poverty 38% vs. 12%; unemployment 13% vs. 5%; households on SNAP 52% vs. 12%; homes vacant 24% vs. 10%. Health: life expectancy 68.9 vs. 78.7 years; adults in fair or poor health 39% vs. 20%; diabetes 24% vs. 12%; high blood pressure 53% vs. 34%; frequent mental distress 23% vs. 17%.](images/00-key-measures.png)
+#### West Baltimore by the numbers
+
+![Table comparing West Baltimore with the United States. Economy: median household income $24,800 vs. $80,700; people in poverty 38% vs. 12%; unemployment 13% vs. 5%; households on SNAP 52% vs. 12%; homes vacant 24% vs. 10%. Health: life expectancy 68.9 vs. 78.7 years; adults in fair or poor health 39% vs. 20%; diabetes 24% vs. 12%; high blood pressure 53% vs. 34%; frequent mental distress 23% vs. 17%.](images/v2/00-key-measures.png)
 *Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 5px
@@ -66,7 +68,9 @@ A low grade mattered because the federal government was building the modern home
 
 The map below shows the 1937 grades with the nine tracts in this story outlined.
 
-![Map of Baltimore's 1937 Home Owners' Loan Corporation grades, with West Baltimore's nine census tracts outlined in white. Nearly all the land inside the outline is graded D, shown in red, except a strip on the west side graded C, in yellow. B areas, in blue, lie farther northwest. Freeways are drawn in gray, including US-40, which runs east-west across the southern part of the outline.](images/01-map.png)
+#### West Baltimore on the 1937 federal mortgage map
+
+![Map of Baltimore's 1937 Home Owners' Loan Corporation grades, with West Baltimore's nine census tracts outlined in black. Nearly all the land inside the outline is graded D, shown in red, except a strip on the west side graded C, in yellow. B areas, in blue, lie farther northwest. Freeways are drawn in gray, including US-40, which runs east-west across the southern part of the outline.](images/v2/01-map.png)
 *The 1937 grades come from Mapping Inequality. Freeways are today's, from the Census Bureau.*
 
 The City of Baltimore makes the same connection. In a 2024 application for federal money to remove part of the highway, it wrote that residents of majority-Black neighborhoods along the corridor "could not access credit," and that "these patterns of red lining are echoed in today's maps of poverty, physical disrepair, crime, housing values, homeownership, and income" ([City of Baltimore, 2024, p. 8](https://www.mdot.maryland.gov/OPCP/Narrative_2024_West_Baltimore_United_Phase_1_RCP_Construction.pdf)).
@@ -96,7 +100,9 @@ In 1966, the city began condemning property for the Franklin-Mulberry expressway
 
 One way to see these decades together is to count the people who live here. The chart below counts the people living inside today's nine tract lines in each census.
 
-![Line chart of the number of people living in West Baltimore's nine census tracts: 81,689 in 1940, 85,527 in 1950, 63,574 in 1960, 46,121 in 1970, 37,579 in 1980, 35,551 in 1990, 25,420 in 2000, 22,609 in 2010 and 18,895 in 2020-2024.](images/02-population.png)
+#### West Baltimore has 78% fewer people than at its 1950 peak
+
+![Line chart of the number of people living in West Baltimore's nine census tracts: 81,689 in 1940, 85,527 in 1950, 63,574 in 1960, 46,121 in 1970, 37,579 in 1980, 35,551 in 1990, 25,420 in 2000, 22,609 in 2010 and 18,895 in 2020-2024.](images/v2/02-population.png)
 *Counts from 1940 to 2010 are fitted to today's tract lines. 2020-2024 is a five-year survey estimate. Census tract counts for 1910 and 1930 exist but do not line up closely enough with today's tracts to use.*
 
 The tracts held about 85,500 people in 1950, the most in any census we can match to today's lines. They lost about a quarter of their people in the 1950s and more than a quarter of the rest in the 1960s, before most of the highway's homes came down. Baltimore as a whole peaked in 1950 too, at about 950,000 people ([Federal Reserve Bank of Richmond, 2017](https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/econ_focus/2017/q2/district_digest_article.pdf)). The tracts lost another 19% in the 1970s, the decade the highway was cleared and built. Other things were happening at the same time. After Dr. Martin Luther King Jr. was killed in April 1968, looting began along Pennsylvania Avenue, two blocks of it inside these tracts. Across the city, six people died and there were 1,208 fires ([University of Baltimore, Baltimore '68 timeline](https://archives.ubalt.edu/bsr/timeline.htm)). No source we found separates these causes. From 1950 to 2020-2024, the tracts went from 85,527 people to 18,895, a drop of 78%. Since 1970 alone they have lost 59%, compared with 74% in West Dayton's tracts.
@@ -111,7 +117,9 @@ Unemployment in the nine tracts rose from 8% in 1970 to 22% in 1980, and it stay
 
 Unemployment counts only people who are looking for work, so it leaves out people who have stopped looking. The chart below shows two other measures back to 1940: the share of adults in the labor force, meaning working or looking for work, and the share of adults with a job.
 
-![Line chart of work in West Baltimore's nine census tracts, 1940 to 2020-2024. Share of adults in the labor force: 62% in 1940, 61% in 1950, 59% in 1960, 49% in 1970, 44% in 1980, 49% in 1990, 46% in 2000, 51% in 2010 and 49% in 2020-2024. Share with a job: 53%, 55%, 52%, 45%, 34%, 40%, 36%, 38% and 42%. Baltimore city, share with a job, dashed: 50% in 1940, 54% in 1950 and 1960, 56% in 1970, 51% in 1980 and 59% in 2020-2024.](images/02c-work.png)
+#### By 1980, only about a third of adults here had a job
+
+![Line chart of work in West Baltimore's nine census tracts, 1940 to 2020-2024. Share of adults in the labor force: 62% in 1940, 61% in 1950, 59% in 1960, 49% in 1970, 44% in 1980, 49% in 1990, 46% in 2000, 51% in 2010 and 49% in 2020-2024. Share with a job: 53%, 55%, 52%, 45%, 34%, 40%, 36%, 38% and 42%. Baltimore city, share with a job, dashed: 50% in 1940, 54% in 1950 and 1960, 56% in 1970, 51% in 1980 and 59% in 2020-2024.](images/v2/02c-work.png)
 *Adults are 14 and over through 1960 and 16 and over from 1970, following the census. Earlier years are fitted to today's tract lines. The 2010 point is from the 2008-2012 survey.*
 
 In 1950, 55% of adults here had a job, about the same as the 54% across Baltimore. By 1980, 34% did, compared with 51% citywide. The share in the labor force fell from 59% in 1960 to 44% in 1980, so many people were no longer working or looking for work at all.
@@ -132,7 +140,9 @@ Some things changed. Homeownership in the area rose from less than a quarter of 
 
 Poverty did not move much. The chart below shows the share of people in poverty since 1970, the share with low incomes, meaning below 200% of the poverty line, and the share of homes standing empty. Poverty stayed between 38% and 48% in every count. The low-income share held near 70% from 1990 to 2008-2012, then fell to 62% in 2020-2024.
 
-![Line chart of three shares for West Baltimore. People below the poverty line: 41% in 1970, 48% in 1980, 48% in 1990, 42% in 2000, 42% in 2010 and 38% in 2020-2024. People below 200% of the poverty line: 71% in 1990, 70% in 2000, 71% in 2010 and 62% in 2020-2024. Homes vacant: 18% in 1990, 24% in 2000, 30% in 2010 and 24% in 2020-2024.](images/03-low-income-vacancy.png)
+#### Poverty here has stayed between 38% and 48% since 1970
+
+![Line chart of three shares for West Baltimore. People below the poverty line: 41% in 1970, 48% in 1980, 48% in 1990, 42% in 2000, 42% in 2010 and 38% in 2020-2024. People below 200% of the poverty line: 71% in 1990, 70% in 2000, 71% in 2010 and 62% in 2020-2024. Homes vacant: 18% in 1990, 24% in 2000, 30% in 2010 and 24% in 2020-2024.](images/v2/03-low-income-vacancy.png)
 *Low income here means below 200% of the federal poverty line. Income for 2010 is from the 2008-2012 survey.*
 
 DeLuca and Rosenblatt compared Sandtown with similar neighborhoods that got no such effort. Poverty fell in some of them too, and they found "no impact of the NTI on the long-term neighborhood poverty rate," using the effort's formal name, the Neighborhood Transformation Initiative ([Rosenblatt and DeLuca, Urban Affairs Review, 2015](https://urbanaffairsreview.blogspot.com/2015/11/authors-blog-what-happened-in-sandtown.html)). The sources point to several reasons.
@@ -163,7 +173,9 @@ The Baltimore City Health Department tracks life expectancy by neighborhood. In 
 
 The chart below compares Baltimore's drug overdose death rate with the middle U.S. county.
 
-![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. Baltimore city rises from 33 in 2003 to about 81 in 2017, then climbs to 121 in 2021. The middle U.S. county rises from about 7 to 25.](images/04-overdose.png)
+#### Overdose deaths in Baltimore city rose far above the typical county
+
+![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. Baltimore city rises from 33 in 2003 to about 81 in 2017, then climbs to 121 in 2021. The middle U.S. county rises from about 7 to 25.](images/v2/04-overdose.png)
 *These are CDC model estimates for the whole city, not West Baltimore alone.*
 
 **Food.** Food is one of the clearest places where a neighborhood's economy and its health meet. A full grocery store is where most families find fresh fruit, vegetables and other healthy food at a fair price. The U.S. Department of Agriculture says that limited access to food sources "may make it harder for some people to eat a healthy diet" ([USDA Economic Research Service](https://www.ers.usda.gov/data-products/food-access-research-atlas/)).
@@ -172,7 +184,9 @@ In 2019, the USDA counted every tract here that it had data for as low income, a
 
 Getting to a store farther away is hard for many people here. In the nine tracts, 60% of households have no vehicle, compared with 27% in Baltimore as a whole, 21% in West Dayton and 8% nationwide ([Census Bureau, American Community Survey 2020-2024](https://data.census.gov/table/ACSDT5Y2024.B25044)). CDC estimates that 24% of adults here went without reliable transportation at some point in the past year, and 50% were food insecure, compared with 9% and 17% in the 40 states where CDC has these measures ([CDC PLACES](https://www.cdc.gov/places/)). The chart below puts these side by side.
 
-![Bar chart comparing West Baltimore's nine census tracts with the nation. Households with no vehicle: 60% in West Baltimore, 8% in the U.S. Adults without reliable transportation at some point in the past year: 24% and 9%. Adults who were food insecure in the past year: 50% and 17%.](images/05a-transport.png)
+#### Fewer cars, less reliable transportation, more food insecurity
+
+![Bar chart comparing West Baltimore's nine census tracts with the nation. Households with no vehicle: 60% in West Baltimore, 8% in the U.S. Adults without reliable transportation at some point in the past year: 24% and 9%. Adults who were food insecure in the past year: 50% and 17%.](images/v2/05a-transport.png)
 *Vehicles from the Census Bureau, 2020-2024. Transportation and food are CDC model estimates for 2023; nationwide for these two means tracts in the 40 states CDC covers, weighted by population.*
 
 **Prison and police.** In 2015, the Justice Policy Institute and the Prison Policy Initiative reported that in 2010, 458 people from the Sandtown-Winchester and Harlem Park area were in state prison, more than from any other Baltimore community, at a cost to the state of about $17 million a year. The report found the same community "also faces the most concentrated challenges related to work, education, health, and housing," but it did not claim one causes the other ([Justice Policy Institute and Prison Policy Initiative, 2015](https://static.prisonpolicy.org/origin/md/report.pdf)). On April 12, 2015, Freddie Gray, who lived in Sandtown-Winchester, was injured in police custody after his arrest on Presbury Street. He died a week later ([Court of Appeals of Maryland, 2016](https://cases.justia.com/maryland/court-of-appeals/2016-96-15-0.pdf); [Baltimore Brew, 2015](https://baltimorebrew.com/2015/05/01/freddie-grays-death-ruled-a-homicide-six-officers-charged/); [Urban Affairs Review, 2015](https://urbanaffairsreview.blogspot.com/2015/11/authors-blog-what-happened-in-sandtown.html)). In 2016, the Justice Department found that Baltimore police made about 44% of their stops in two small, mostly Black police districts that hold about 11% to 12% of the city's people. It described one man who was stopped 34 times in those two districts ([DOJ, 2016, pp. 6 and 26](https://www.justice.gov/crt/file/883296/download)). On April 7, 2017, a federal court approved a consent decree, a court-enforced agreement requiring the department to change how it polices ([U.S. District Court for Maryland](https://www.mdd.uscourts.gov/Baltimore-City-Consent-Decree)). The court oversees the department until it finds the department has fully met the agreement's terms. Nine years later, that has not happened. At an October 2026 hearing, the judge said the department had made progress but was still about 500 officers short of its staffing plan and had more than 900 misconduct cases waiting to be heard. The police commissioner said he hoped to end court oversight by the end of 2028 ([Baltimore Banner, 2026](https://www.thebanner.com/community/criminal-justice/bpd-shortage-misconduct-accountability-UMZDIGXSGVBGXJRWJPY5QF6MX4/)).

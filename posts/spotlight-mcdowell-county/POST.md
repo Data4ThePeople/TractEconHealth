@@ -34,7 +34,9 @@ Then ask a second: Is it fair to ignore what this community faces now? Or should
 
 Here is how McDowell County's coal camps compare with the country today.
 
-![Table comparing McDowell County's coal camps with the United States. Economy: median household income $33,300 vs. $80,700; people in poverty 33% vs. 12%; unemployment 6% vs. 5%; households on SNAP 38% vs. 12%; homes vacant 33% vs. 10%. Health: life expectancy for the whole county 65.5 vs. 77.6 years; adults in fair or poor health 39% vs. 20%; diabetes 23% vs. 12%; high blood pressure 53% vs. 34%; frequent mental distress 25% vs. 17%.](images/00-key-measures.png)
+#### McDowell's coal camps by the numbers
+
+![Table comparing McDowell County's coal camps with the United States. Economy: median household income $33,300 vs. $80,700; people in poverty 33% vs. 12%; unemployment 6% vs. 5%; households on SNAP 38% vs. 12%; homes vacant 33% vs. 10%. Health: life expectancy for the whole county 65.5 vs. 77.6 years; adults in fair or poor health 39% vs. 20%; diabetes 23% vs. 12%; high blood pressure 53% vs. 34%; frequent mental distress 25% vs. 17%.](images/v2/00-key-measures.png)
 *Census Bureau, CDC PLACES and USALEEP. Health figures are model estimates for adults. Unemployment is from the Census Bureau's 2020-2024 survey, which averages five years that include the COVID spike. It runs higher than the monthly rate from the Bureau of Labor Statistics.*
 
 ::: spacer 20px
@@ -46,7 +48,9 @@ McDowell was built largely to supply coal for American steel. Its mines, mostly 
 
 The map below shows where the five tracts sit in McDowell County.
 
-![Map titled "McDowell County's coal camps." McDowell County, West Virginia, sits between Kentucky to the west and Virginia to the south and east. Five census tracts shaded pink cover most of the county, including War, Davy, Northfork and most of Gary. A dashed line marks the tract with Welch, Kimball and the federal prison, which this story leaves out. The far west is not shaded. Blue lines show streams and gray lines show highways. An inset shows the county in West Virginia.](images/00b-locator.png)
+#### McDowell County's coal camps
+
+![Map titled "McDowell County's coal camps." McDowell County, West Virginia, sits between Kentucky to the west and Virginia to the south and east. Five census tracts shaded blue cover most of the county, including War, Davy, Northfork and most of Gary. A dashed line marks the tract with Welch, Kimball and the federal prison, which this story leaves out. The far west is not shaded. Green lines show streams and gray lines show highways. An inset shows the county in West Virginia.](images/v2/00b-locator.png)
 *Tract, place, road and water lines from the Census Bureau.*
 
 ## Built for coal
@@ -75,12 +79,16 @@ After 1950, the state encyclopedia says, machines in the mines led to widespread
 
 Coal output fell too. State mine records show McDowell's output fell 28% in one year, from 20.24 million tons in 1957 to 14.57 million tons in 1958 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx)). The county lost people in every census after 1950. From 1950 to 1970, its population fell by about half, to 50,666 ([U.S. Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv)). The chart below shows the county's population in every census since 1900.
 
-![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.](images/01b-county-population.png)
+#### McDowell County peaked at 98,887 people in 1950
+
+![Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.](images/v2/01b-county-population.png)
 *Whole county, not just the five tracts in this story.*
 
 In the 1970s, mining jobs in the county grew again, to a peak of 9,523 in 1976 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). Then the jobs fell much faster than the coal. From 1980 to 1990, the coal mined in the county fell 21%, from 9.2 million tons to 7.3 million. Mining jobs fell 78%, from 7,601 to 1,676 ([West Virginia Office of Miners' Health, Safety and Training](https://minesafety.wv.gov/PDFs/Spreadsheets/Coal%20Production%20in%20WV%201883-2021.xlsx); [U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows coal mined and mining jobs over time.
 
-![Two-panel line chart titled "From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%." Top panel: coal mined in McDowell County, from state records, 20.8 million tons in 1950, 9.2 million in 1980, 7.3 million in 1990 and 3.0 million in 2008, when the state series we use ends. Bottom panel: mining jobs in the county, 6,465 in 1969, a peak of 9,523 in 1976, 7,601 in 1980, 1,676 in 1990 and 823 in 2022, with a gap where industry codes changed and some years are withheld.](images/02-coal-jobs.png)
+#### From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%.
+
+![Two-panel line chart titled "From 1980 to 1990, coal output fell 21%. Mining jobs fell 78%." Top panel: coal mined in McDowell County, from state records, 20.8 million tons in 1950, 9.2 million in 1980, 7.3 million in 1990 and 3.0 million in 2008, when the state series we use ends. Bottom panel: mining jobs in the county, 6,465 in 1969, a peak of 9,523 in 1976, 7,601 in 1980, 1,676 in 1990 and 823 in 2022, with a gap where industry codes changed and some years are withheld.](images/v2/02-coal-jobs.png)
 *State coal records miss some mines, so the tons are a floor. Jobs are located in the county and include the self-employed.*
 
 The largest single loss came at Gary. In March 1982, U.S. Steel laid off about 550 miners there. By the end of that year, it had closed all of its mines in McDowell County, and Gary's unemployment rate neared 90% in March 1983 ([Charleston Gazette review of Ronald Garay's history of Gary, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). The company ended all its operations in Gary in 1984 ([e-WV, "U.S. Coal & Coke Company"](https://www.wvencyclopedia.org/entries/808)). The Gary No. 2 mine reopened in 1987 under a new owner ([Charleston Gazette, 2013](https://web.archive.org/web/20130529041545/http://www.wvgazette.com/Entertainment/Books/201302080136)). It changed hands three more times and was sealed in 1999. In 2025, the closest coal operation still producing was a site recovering coal from old mine waste, with an average of 11 workers ([Mine Safety and Health Administration, mine data](https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp)).
@@ -99,12 +107,16 @@ Third, the best coal at Gary was running out. "By 1980, the best metallurgical c
 
 The country did not stop using coal. Coal burned for electricity kept rising, with some dips, until it peaked in 2007. Coal used to make steel did not. The chart below shows both.
 
-![Two-panel line chart titled "From 1973 to 1982, coal used for steel fell 57%. Coal for power kept rising until 2007." Top panel: U.S. coal used to make coke for steel, in millions of short tons: 104 in 1950, 94 in 1973, 41 in 1982, 29 in 2000 and 14 in 2020. Bottom panel: U.S. coal burned to make electricity: 92 in 1950, 389 in 1973, 594 in 1982, a peak of 1,045 in 2007 and 436 in 2020.](images/02b-coke-coal.png)
+#### 1973 to 1982: coal for steel fell 57%, coal for power rose
+
+![Two-panel line chart titled "1973 to 1982: coal for steel fell 57%, coal for power rose." Top panel: U.S. coal used to make coke for steel, in millions of short tons: 104 in 1950, 94 in 1973, 41 in 1982, 29 in 2000 and 14 in 2020. Bottom panel: U.S. coal burned to make electricity: 92 in 1950, 389 in 1973, 594 in 1982, a peak of 1,045 in 2007 and 436 in 2020.](images/v2/02b-coke-coal.png)
 *U.S. totals, not McDowell County. Coke is made from metallurgical coal like McDowell's.*
 
 Much of the job loss came before 1970. In 1950, 27,595 residents had jobs. By 1970, 10,779 did, and about 44% of them worked in mining ([NHGIS (IPUMS)](https://www.nhgis.org/)). After that, other work did not grow to take the place of mining. In 1980, the county had 8,203 jobs outside mining. By 1990 it had 6,296, and by 2022 it had 4,071 ([U.S. Bureau of Economic Analysis, county jobs by industry](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows mining jobs and all other jobs from 1969, the first year of that series, to 2022.
 
-![Line chart titled "As mining jobs fell, other jobs in McDowell did not grow." Jobs located in McDowell County. Mining jobs: 6,465 in 1969, a peak of 9,523 in 1976, 1,676 in 1990 and 823 in 2022. All other jobs: 7,541 in 1969, 8,203 in 1980, 6,296 in 1990 and 4,071 in 2022. The lines break in 2001, when industry codes changed, and in years when the data is withheld.](images/02c-jobs-other.png)
+#### As mining jobs fell, other jobs in McDowell did not grow
+
+![Line chart titled "As mining jobs fell, other jobs in McDowell did not grow." Jobs located in McDowell County. Mining jobs: 6,465 in 1969, a peak of 9,523 in 1976, 1,676 in 1990 and 823 in 2022. All other jobs: 7,541 in 1969, 8,203 in 1980, 6,296 in 1990 and 4,071 in 2022. The lines break in 2001, when industry codes changed, and in years when the data is withheld.](images/v2/02c-jobs-other.png)
 *All other jobs means all jobs in the county minus mining jobs. Jobs include the self-employed.*
 
 As the mining jobs went, the makeup of the county's income changed.
@@ -115,7 +127,9 @@ As the mining jobs went, the makeup of the county's income changed.
 
 In 1981, wages and salaries from jobs in the county made up 64% of all personal income in McDowell. By 1989, they made up 39%. Over the same years, government payments to people, such as Social Security, Medicare, Medicaid, disability and food aid, rose from 31% of income to 40% ([U.S. Bureau of Economic Analysis, personal income by major component](https://apps.bea.gov/regional/downloadzip.htm)). The chart below shows both shares from 1969 to 2025.
 
-![Line chart titled "In the 1980s, government payments passed wages in McDowell's income." Share of personal income in McDowell County. Wages and salaries from jobs in the county: 74% in 1969, 64% in 1981, 39% in 1989 and 35% in 2025. Government payments to people: 19% in 1969, 31% in 1981, 40% in 1989 and 55% in 2025. A dashed line shows the U.S. share of income from government payments, 19% in 2025.](images/03-income.png)
+#### In the 1980s, government payments passed wages in McDowell
+
+![Line chart titled "In the 1980s, government payments passed wages in McDowell." Share of personal income in McDowell County. Wages and salaries from jobs in the county: 74% in 1969, 64% in 1981, 39% in 1989 and 35% in 2025. Government payments to people: 19% in 1969, 31% in 1981, 40% in 1989 and 55% in 2025. A dashed line shows the U.S. share of income from government payments, 19% in 2025.](images/v2/03-income.png)
 *Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, disability, food aid and other benefits.*
 
 In 2025, government payments made up 55% of the county's personal income, compared with 19% for the country ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). In the five tracts, 54% of households get Social Security, compared with 31% nationwide. And 18% get Supplemental Security Income, a federal payment for people with disabilities or low income who are older or blind, compared with 5% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The share of people with low incomes, meaning below 200% of the poverty line, has stayed near two in three since 1990. A quarter of the people in the five tracts are 65 or older, compared with 17% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)).
@@ -135,7 +149,9 @@ Inside the five tracts, the census counted 21,885 people in 1990 and 10,469 in 2
 
 Homes emptied out too. In 1940, the census counted 1% of the county's homes as vacant. In 1980 it was 7%, below the U.S. share of 9%. By 1990 it was 16%, and by 2020 it was 20%, compared with 10% nationwide. The five tracts in this story follow the county closely: 16% in 1990 and 20% in 2020 ([census counts via NHGIS (IPUMS)](https://www.nhgis.org/); [Census Bureau, 2020 census](https://api.census.gov/data/2020/dec/pl)). The chart below shows the share of empty homes from 1940 to 2020.
 
-![Line chart titled "The share of empty homes in McDowell rose from 7% to 16% in the 1980s." Share of homes vacant, by census count. McDowell County: 1% in 1940, 7% in 1970 and 1980, 16% in 1990 and 20% in 2020, with no NHGIS county counts for 1950 or 1960. The five tracts: 16% in 1990 and 20% in 2020. United States, dashed: 8% in 1970 and 10% in 2020. Open circles show the Census Bureau's survey for the five tracts: 26% for 2008-2012 and 33% for 2020-2024.](images/05-vacancy.png)
+#### Empty homes in McDowell rose from 7% to 16% in the 1980s
+
+![Line chart titled "Empty homes in McDowell rose from 7% to 16% in the 1980s." Share of homes vacant, by census count. McDowell County: 1% in 1940, 7% in 1970 and 1980, 16% in 1990 and 20% in 2020, with no NHGIS county counts for 1950 or 1960. The five tracts: 16% in 1990 and 20% in 2020. United States, dashed: 8% in 1970 and 10% in 2020. Open circles show the Census Bureau's survey for the five tracts: 26% for 2008-2012 and 33% for 2020-2024.](images/v2/05-vacancy.png)
 *Census counts of all homes, occupied or not. The 1940 census counted "dwelling units," an earlier term for homes. The survey figures are estimates and have run higher than the census count here.*
 
 Most of the empty homes are not on the market. In the 2020 census, 57% of the empty homes in the five tracts were "other vacant." That is the census term for empty homes that are not for rent or for sale, not waiting for a new owner or renter to move in, and not used for part of the year. Another 14% were seasonal homes ([census counts via NHGIS (IPUMS)](https://www.nhgis.org/)).
@@ -159,7 +175,9 @@ In the five tracts, 39% of adults say their health is fair or poor, compared wit
 
 From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to McDowell County, about 96 pills per resident each year. By our count of federal shipping data, that was the 66th highest rate of 3,034 counties ([DEA ARCOS data, as released by The Washington Post](https://github.com/wpinvestigative/arcos-api/tree/master/data)). The chart below compares McDowell County's drug overdose death rate with the middle U.S. county.
 
-![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. McDowell County rises from 45 in 2003 to 165 in 2021. The middle U.S. county rises from about 7 to 25.](images/04-overdose.png)
+#### Overdose deaths in McDowell County rose far above the typical county
+
+![Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. McDowell County rises from 45 in 2003 to 165 in 2021. The middle U.S. county rises from about 7 to 25.](images/v2/04-overdose.png)
 *These are CDC model estimates for the whole county.*
 
 ## Who pays for care
@@ -168,7 +186,9 @@ From 2006 to 2012, drug distributors shipped about 15.2 million opioid pills to 
 
 West Virginia expanded Medicaid to low-income adults in 2014 ([KFF State Health Facts, Medicaid expansion status](https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/)). In the five tracts, 53% of people ages 19 to 64 have Medicaid or other public coverage based on income, compared with 24% in West Virginia and 16% nationwide. About 15% of adults in that age group have no health insurance, compared with 12% nationwide ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The chart below compares the Medicaid shares.
 
-![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/04-medicaid.png)
+#### About half of working-age adults here are on Medicaid
+
+![Bar chart titled "About half of working-age adults here are on Medicaid." Share of people ages 19 to 64 with Medicaid or other public coverage based on income, 2020-2024: the five tracts 53%, McDowell County 50%, West Virginia 24%, United States 16%.](images/v2/04-medicaid.png)
 *The five tracts' figure has a margin of error of about 8 points.*
 
 A federal law passed in 2025 requires states to tie Medicaid expansion coverage to work. In West Virginia, the rule starts Jan. 1, 2027: some adults ages 19 to 64 must complete 80 hours a month of work or approved activities unless they are exempt ([West Virginia Bureau for Medical Services](https://bms.wv.gov/new-medicaid-rules-are-coming)). Statewide, about 40,000 of the nearly 160,000 adults covered through the expansion, 25%, are at risk of losing coverage because state records do not show that they meet the rule or are exempt ([West Virginia Center on Budget & Policy, Nov. 10, 2026](https://wvpolicy.org/medicaid-changes-are-coming-hr-1-and-what-it-means-for-west-virginians/)). When Arkansas tried a similar rule in 2018, 18,164 people lost coverage that year ([KFF, 2019](https://files.kff.org/attachment/State-Data-for-Medicaid-Work-Requirements-in-Arkansas)).
