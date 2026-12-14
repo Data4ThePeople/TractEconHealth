@@ -1,0 +1,11 @@
+{
+  "title": "West Baltimore has 78% fewer people than at its 1950 peak",
+  "caption": "People living in the nine census tracts, counted on today's tract lines.",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1940-2010, matched to today's tracts; ACS 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart of the number of people living in West Baltimore's nine census tracts: 81,689 in 1940, 85,527 in 1950, 63,574 in 1960, 46,121 in 1970, 37,579 in 1980, 35,551 in 1990, 25,420 in 2000, 22,609 in 2010 and 18,895 in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": "every 10 years",
+  "method_link": null
+}

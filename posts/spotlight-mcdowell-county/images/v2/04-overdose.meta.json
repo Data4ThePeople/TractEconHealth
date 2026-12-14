@@ -1,0 +1,11 @@
+{
+  "title": "Overdose deaths in McDowell County rose far above the typical county",
+  "caption": "Drug overdose deaths per 100,000 people, CDC model estimates, McDowell County and the middle U.S. county, 2003-2021.",
+  "source": "CDC National Center for Health Statistics, Drug Poisoning Mortality by County (model-based rates), data.cdc.gov",
+  "source_ids": [],
+  "alt": "Line chart of drug overdose deaths per 100,000 people from 2003 to 2021. McDowell County rises from 45 in 2003 to 165 in 2021. The middle U.S. county rises from about 7 to 25.",
+  "width": "column",
+  "data_through": "2021",
+  "cadence": "yearly",
+  "method_link": null
+}

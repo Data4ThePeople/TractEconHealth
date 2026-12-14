@@ -1,0 +1,11 @@
+{
+  "title": "Phillips County peaked at 46,254 people in 1950",
+  "caption": "People counted in each census, 1900-2020, for the whole county.",
+  "source": "Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
+  "source_ids": [],
+  "alt": "Line chart titled \"Phillips County peaked at 46,254 people in 1950.\" People counted in each census, 1900-2020. The county grows from 26,561 in 1900 to 44,530 in 1920, dips in 1930, and peaks at 46,254 in 1950. It then falls in every census, to 16,568 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}

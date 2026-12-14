@@ -1,0 +1,11 @@
+{
+  "title": "McDowell County peaked at 98,887 people in 1950",
+  "caption": "People counted in each census, 1900-2020, for the whole county.",
+  "source": "Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
+  "source_ids": [],
+  "alt": "Line chart of McDowell County's population in each census from 1900 to 2020. It rises from 18,747 in 1900 to a peak of 98,887 in 1950, then falls in every census after, to 19,111 in 2020.",
+  "width": "column",
+  "data_through": "2020",
+  "cadence": "every 10 years",
+  "method_link": null
+}

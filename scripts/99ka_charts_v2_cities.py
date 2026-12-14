@@ -232,6 +232,96 @@ if C.get("health4") == "TREND":
                "U.S.: 500 Cities national figure (BRFSS) through 2017, average of all tracts from 2018",
         width="wide", data_through="2023", cadence="yearly")
 
+# ---------- 01b county population (rural picks) ----------
+if "city" not in C and not C.get("no_01b"):
+    cc = pd.read_csv(RAW / "county_pop" / "cencounts.csv", dtype={"fips": str}, na_values=".")
+    cfips = C.get("od_fips", C["county"]); old = cc[cc.fips == cfips].iloc[0]
+    sp = {int(k_[3:]): old[k_] for k_ in cc.columns if k_.startswith("pop") and pd.notna(old[k_])}
+    new = pd.read_csv(RAW / "county_pop" / "county_pop_2000_2020.csv", dtype={"fips": str})
+    for yy in (2000, 2010, 2020):
+        v = new[(new.fips.isin([C["county"], cfips])) & (new.year == yy)]["pop"]
+        if len(v): sp[yy] = int(v.iloc[0])
+    sp = pd.Series(sp).sort_index().astype(float)
+    fig, ax = d4.figure()
+    ax.plot(sp.index, sp.values, color=B, marker="o", ms=7, mec=d4.BG, mew=1.5)
+    pk = sp.idxmax()
+    for x in sorted({sp.index[0], pk, sp.index[-1]}):
+        ax.annotate(f"{sp[x]:,.0f}", (x, sp[x]), xytext=(0, 12), textcoords="offset points", ha="center", color=d4.TEXT,
+                    fontsize=d4.LABEL_PT, fontweight="semibold")
+    ax.set_ylim(0, sp.max() * 1.18); ax.set_xlim(sp.index[0] - 4, 2024)
+    ax.set_xticks([yy for yy in range(1900, 2021, 20) if yy >= sp.index[0]]); ax.yaxis.set_major_formatter(com)
+    t = f"{C['county_name']} peaked at {sp[pk]:,.0f} people in {pk}" if pk != sp.index[-1] else f"{C['county_name']} has grown since {sp.index[0]}"
+    out(fig, "01b-county-population", [(str(k_), int(v), f"{C['county_name']} population") for k_, v in sp.items()], title=t,
+        caption=f"People counted in each census, {sp.index[0]}-2020, for the whole county.",
+        source="Census Bureau decennial census county counts (1900-1990 file via NBER; 2000-2020 Census API)",
+        width="column", data_through="2020", cadence="every 10 years")
+
+# ---------- 04 overdose (county vs. middle U.S. county) ----------
+if not C.get("health4"):
+    OD = pd.read_parquet(RAW / "cdc" / "overdose_county_model.parquet")
+    OD["fips"] = OD.fips.astype(str).str.zfill(5); OD["year"] = OD.year.astype(int); OD["r"] = pd.to_numeric(OD.model_based_death_rate, errors="coerce")
+    MID = OD.groupby("year").r.median()
+    here = OD[OD.fips == C.get("od_fips", C["county"])].sort_values("year").set_index("year").r
+    lab_here = C["county_name"] if not C["county_name"].endswith("Baltimore") else "Baltimore city"
+    fig, ax = d4.figure()
+    ax.plot(here.index, here.values, color=B, marker="o", ms=6, mec=d4.BG, mew=1.5)
+    ax.plot(MID.index, MID.values, color=d4.CONTEXT, lw=2.5, ls="--")
+    gap = abs(here.iloc[-1] - MID.iloc[-1]) / max(here.max(), MID.max())
+    for i_, (dd, lab, c) in enumerate(((here, lab_here, BT), (MID, "Middle U.S. county", d4.TEXT_MUTED))):
+        other = (MID if i_ == 0 else here).iloc[-1]
+        off = 0 if gap > 0.12 else (16 if dd.iloc[-1] >= other else -16)
+        ax.annotate(f"{lab}\n{dd.iloc[-1]:.0f} per 100,000", (dd.index[-1], dd.iloc[-1]), xytext=(10, off), textcoords="offset points",
+                    va="center", color=c, fontsize=d4.LABEL_PT, fontweight="semibold", annotation_clip=False)
+    ax.annotate(f"{here.iloc[0]:.0f}", (here.index[0], here.iloc[0]), xytext=(0, 10 if here.iloc[0] >= MID.iloc[0] else -18),
+                textcoords="offset points", ha="center", color=BT, fontsize=d4.NOTE_PT, fontweight="semibold")
+    ax.set_ylim(0, max(here.max(), MID.max()) * 1.15); ax.set_xticks(range(2003, 2022, 6)); ax.set_xlim(2002, 2021.5)
+    r_ = here.iloc[-1] / MID.iloc[-1]
+    verb = ("rose far above the typical county" if r_ >= 1.5 else "rose above the typical county" if r_ >= 1.15 else
+            "stayed below the typical county" if r_ <= 0.85 else "tracked the typical county")
+    rows = [(int(k_), round(v, 1), lab_here) for k_, v in here.items()] + [(int(k_), round(v, 1), "Middle U.S. county") for k_, v in MID.items()]
+    out(fig, "04-overdose", rows, title=f"Overdose deaths in {lab_here} {verb}",
+        caption=f"Drug overdose deaths per 100,000 people, CDC model estimates, {lab_here} and the middle U.S. county, 2003-2021."
+                + (f" {'Citywide' if 'city' in lab_here.lower() else 'County-wide'}, not {NAME} alone." if NAME != C["county_name"] else ""),
+        source="CDC National Center for Health Statistics, Drug Poisoning Mortality by County (model-based rates), data.cdc.gov",
+        width="column", data_through="2021", cadence="yearly")
+
+# ---------- 04 health bars (life expectancy or one PLACES measure) ----------
+if C.get("health4") and C["health4"] != "TREND":
+    STATE = {"01": "Alabama", "48": "Texas", "28": "Mississippi", "46": "South Dakota", "54": "West Virginia", "21": "Kentucky", "05": "Arkansas", "51": "Virginia"}
+    PNAME = {"COPD": ("COPD", "Adults who have ever been told they have COPD (chronic obstructive pulmonary disease)"),
+             "DIABETES": ("diabetes", "Adults who have ever been told they have diabetes")}
+    st = C["county"][:2]
+    if C["health4"] == "LE":
+        chr_ = pd.read_csv(RAW / "chr" / "analytic_supplement_20260325.csv", dtype={"fipscode": str}, low_memory=False).set_index("fipscode")
+        le = pd.to_numeric(chr_["v147_rawvalue"], errors="coerce")
+        hrows = [(C["county_name"], le[C["county"]]), (STATE[st], le[st + "000"]), ("United States", le["00000"])]
+        hf = lambda v: f"{v:.1f} years"; stem = "04-life-expectancy"; dt = "2021-2023"
+        title = f"Life expectancy in {C['county_name']} is {round(le['00000'], 1) - round(le[C['county']], 1):.1f} years below the U.S."
+        cap = f"Life expectancy at birth, 2021-2023, {C['county_name']}, {STATE[st]} and the United States."
+        srcx = "County Health Rankings & Roadmaps, 2026 supplemental release (life expectancy, 2021-2023, from National Vital Statistics deaths)"
+    else:
+        m = C["health4"]
+        plc = pd.read_parquet(RAW / "places" / "places_tract_2025.parquet", columns=["locationname", "measureid", "data_value", "totalpop18plus"])
+        plc = plc[plc.measureid == m].copy(); plc["v"] = pd.to_numeric(plc.data_value, errors="coerce"); plc["w"] = pd.to_numeric(plc.totalpop18plus, errors="coerce")
+        def wa(dd): dd = dd.dropna(subset=["v", "w"]); return float((dd.v * dd.w).sum() / dd.w.sum())
+        hrows = [(C.get("bar_name", NAME), wa(plc[plc.locationname.isin(TR)])), (C["county_name"], wa(plc[plc.locationname.str[:5] == C["county"]])),
+                 (STATE[st], wa(plc[plc.locationname.str[:2] == st])), ("United States", wa(plc))]
+        hf = lambda v: f"{v:.0f}%"; stem = f"04-{PNAME[m][0].lower()}"; dt = "2023"
+        title = f"{PNAME[m][0][0].upper() + PNAME[m][0][1:]} is far more common in {NAME}"
+        cap = f"{PNAME[m][1]}, CDC model estimates for 2023. Each area is the average of its census tracts, weighted by adult population."
+        srcx = "CDC PLACES 2025 census tract estimates (adult crude prevalence), weighted by adult population"
+    fig, ax = d4.figure(1600, 300 + 150 * len(hrows))
+    ys = list(range(len(hrows)))[::-1]
+    for yy, (lab, v) in zip(ys, hrows):
+        first = yy == ys[0]
+        ax.barh(yy, v, height=0.6, color=B if first else d4.CONTEXT)
+        ax.annotate(hf(v), (v, yy), xytext=(8, 0), textcoords="offset points", va="center", color=BT if first else d4.TEXT,
+                    fontsize=d4.LABEL_PT, fontweight="bold" if first else "semibold")
+    ax.set_yticks(ys); ax.set_yticklabels([r_[0] for r_ in hrows], fontsize=d4.LABEL_PT); ax.set_xticks([]); ax.grid(False)
+    ax.spines["left"].set_visible(False); ax.spines["bottom"].set_visible(False); ax.tick_params(length=0)
+    ax.set_xlim(0, max(v for _, v in hrows) * 1.2)
+    out(fig, stem, [(dt, round(v, 1), lab) for lab, v in hrows], title=title, caption=cap, source=srcx, width="column", data_through=dt[-4:])
+
 # ---------- West Dayton specials ----------
 if CID == "U047":
     # 01c then and now, from scripts/89 (analysis/spotlight/holc_zones_then_now.csv)

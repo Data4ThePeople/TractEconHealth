@@ -1,0 +1,11 @@
+{
+  "title": "Helena and Elaine has 50% fewer people than in 1990",
+  "caption": "People living in the 4 census tracts, counted on today's tract lines.",
+  "source": "NHGIS (IPUMS) decennial census tract counts, 1990-2010, matched to today's tracts; ACS 2020-2024 five-year estimates",
+  "source_ids": [],
+  "alt": "Line chart titled \"Helena and Elaine has 50% fewer people than in 1990.\" People living in the four census tracts: 17,626 in 1990, 15,651 in 2000, 12,667 in 2010 and 8,867 in 2020-2024.",
+  "width": "column",
+  "data_through": "2024",
+  "cadence": "every 10 years",
+  "method_link": null
+}
