@@ -1,0 +1,153 @@
+# Published count for the announcements posts
+
+Source: https://www.data4thepeople.com/sitemap.xml and each page's title, read Dec. 14, 2026. First page published Dec. 18, 2025.
+
+All pages under /p/: 142. News and media posts removed (Eric, Dec. 14, 2026): 9. Counted: 133.
+
+## Removed (news and media)
+
+- d4tp-another-jacob-rant: Podcast: Data 4 The People + Another Jacob Rant
+- data-4-the-people-guardian: The Guardian Dismantles Food Assistance Falsehoods
+- data-4-the-people-indieco-podcast: Data 4 The People on the IndieCo Podcast
+- data-4-the-people-osv-fellowship: Data 4 The People is awarded an O'Shaughnessy Fellowship
+- ocj-ten-dollar-diesel: $10 Diesel? Ohio Capital Journal Covers Our Research
+- ohio-capital-journal-snap-coverage: "Millions of Americans, including Ohioans, don’t get SNAP even though they’re eligible"
+- pressing-pause: Data 4 The People Is Pausing Daily Emails to Build AI Data-Journalism Tools
+- sharing-feelings-on-talking-billions: Data 4 The People joins Talking Billions Podcast
+- welcome-to-data4thepeople: What Is Data 4 The People? Our Mission.
+
+## Counted
+
+- 2025-12-18 snap-county-box-whisker: SNAP Coverage of the Poverty Population by County and Political Party Trifecta
+- 2025-12-18 snap-county-heat-map: SNAP Coverage of the Poverty Population by County
+- 2025-12-18 snap-poverty-initiation: Has America given up fighting the War on Poverty?
+- 2025-12-18 snap-state-box-whisker: SNAP Coverage of the Poverty Population by State and Party Trifecta
+- 2025-12-18 snap-state-map-viz: SNAP Coverage of the Poverty Population by State
+- 2026-01-30 american-income-fragility: American Income Fragility
+- 2026-02-19 renters-are-falling-behind: Squeezed on Both Ends: Why Renting Is Becoming an Impossible Math Problem
+- 2026-03-16 viral-labor-force-decline: Mapping The Viral Spread of Labor Force Decline
+- 2026-05-04 iran-war-tax-v-war-windfall: The Iran War: A War Tax for the Average American, a Windfall for the 1%
+- 2026-05-19 you-hear-that-social-securitys-clock-is-ticking: This One Chart Keeps Me Up at Night
+- 2026-05-20 huddled-masses-higher-work-rates: Immigration: Don't Let the Facts Get In the Way
+- 2026-05-21 mental-health-jobs: The fastest growing industry in America - and what it tells us
+- 2026-05-22 america-has-a-mix-problem: America has a mix problem
+- 2026-05-25 the-us-manufacturing-job-renaissance: The U.S. Manufacturing Job Renaissance Is a Pipe Dream - Here's Why
+- 2026-05-26 frozen-in-1963: Frozen in 1963: How America's Poverty Formula Fails the People It Was Built to Protect
+- 2026-05-27 the-wages-bls-used-to-hide-now-uncovered: The wages BLS used to hide, now uncovered
+- 2026-05-28 what-happened-to-routine-healthcare-visits: The structural decline in routine doctor check-ups
+- 2026-05-29 where-the-heat-poverty-narrative-holds---and-where: I tried to prove a popular narrative. The data pushed back.
+- 2026-06-01 exxon-says-150-oil-is-weeks-away.-heres-why-im-not: Exxon says $150 oil is weeks away. Here's why I'm not dismissing it.
+- 2026-06-02 methodology-the-petroleum-inventory-seasonality-ch: US Oil, Gas & Diesel Inventories: 44-Year Seasonal Chart
+- 2026-06-02 sometimes-you-dont-need-new-data: Sometimes you don't need new data. Just a new angle.
+- 2026-06-03 crack-spread-chart: 3-2-1 Crack Spread: Live Interactive Chart & Data
+- 2026-06-03 even-if-oil-falls-your-gas-might-not: Even if oil falls, your gas might not. Here's why.
+- 2026-06-05 healthcare-is-becoming-eldercare: Healthcare is becoming eldercare
+- 2026-06-08 one-workforce-four-stories: One workforce. Four Stories.
+- 2026-06-09 a-census-map-for-2026.: How many kids live in poverty in your school district?
+- 2026-06-10 geographic-virus-accelerating: Labor-Force Decline Spread to 1,160 U.S. Counties
+- 2026-06-12 core-cpi-is-data-4-investors: Data 4 Investors, Not People: What "Core" Inflation Leaves Out
+- 2026-06-15 the-oil-inventory-contraction-deepens: Don't Look Up: Global Oil Inventories Are Flashing Red
+- 2026-06-17 back-to-the-future-grid: The Grid Is Quietly Tilting Back to Gas
+- 2026-06-20 medicaid-care-economy-post: America's Aging Is Concentrating Job Growth, by State
+- 2026-06-20 medicaid-care-economy-viz: Medicaid Care Economy: Concentration of State Job Growth
+- 2026-06-23 who-takes-care-of-manhattan: Who Takes Care of Manhattan? | Data 4 The People
+- 2026-06-24 dayton-rental-affordability: Half of Dayton's cheapest apartments are gone | Data 4 The People
+- 2026-06-24 jobsohio-benchmarking: Benchmarking JobsOhio's Target Industry Growth
+- 2026-06-25 oil-prices-are-in-freefall-so-are-oil-inventories: Oil Prices Are Falling. Your Gas Price Isn't. Here's Why.
+- 2026-06-25 the-wage-ledger: The Wage Ledger
+- 2026-06-26 turning-over-rocks: What People Near You Really Earn | Data 4 The People
+- 2026-06-28 child-poverty-native-land: Child Poverty on Native Land | Data 4 The People
+- 2026-06-29 accountability-is-patriotism-native-land: Accountability Is Patriotism: Child Poverty on Native Land | Data 4 The People
+- 2026-06-29 visualizing-the-food-basket: Visualizing the Food Basket That Decides SNAP Benefits
+- 2026-06-30 accountability-is-patriotism: 1,342 Foods Set SNAP Benefits. You Can't Buy Most of Them.
+- 2026-07-01 jobsohio-post: Did JobsOhio Work? Benchmarking Ohio's Job Growth, 2013–2025
+- 2026-07-03 oil-circus: The Magic Oil Disappearing Act | Data 4 The People
+- 2026-07-04 fighting-entropy: Accountability Is Patriotism | Data 4 The People
+- 2026-07-06 beyond-the-unemployment-rate: Beyond the Unemployment Rate: A CPS Data Explorer
+- 2026-07-06 giants-walk-among-us: Health Care Drove 9 in 10 New U.S. Jobs Since 2024 | Data 4 The People
+- 2026-07-07 cps-intro-post: We Built the Labor-Market Tool That Didn't Exist | Data 4 The People
+- 2026-07-08 america-isnt-black-and-white: America Isn't Black and White: What a Quiet Data Update Revealed
+- 2026-07-09 she-carried-the-jobs-recovery: The New Rosie Wears Scrubs | D4TP
+- 2026-07-10 america-is-older-than-we-thought: America Is Older Than We Thought | D4TP
+- 2026-07-13 lng: Can America Have its "Cake" and Export it too? | D4TP
+- 2026-07-14 cheaper-for-generation-then-the-surge: Inflation-adjusted Power Prices by State: Falling for 30 Years, Until Now
+- 2026-07-15 county-income-histograms: How U.S. County Incomes Have Shifted, 1969–2024
+- 2026-07-15 jackson-holy-shhh: Investment Income Went Vertical. Watch It Happen.
+- 2026-07-16 america-grew-a-tail: America grew a tail | D4TP
+- 2026-07-23 rip-us-energy-strategy: RIP: U.S. Energy Strategy | Data 4 The People
+- 2026-08-07 the-line-the-bls-buried: Labor Force Participation Falls to Lowest July Since 1975
+- 2026-08-13 cpi-merry-go-round: Why Core CPI Isn't Measuring Real Health Care Inflation
+- 2026-08-14 war-tax-viz: War Tax Calculator: What the Iran War Has Cost You | D4TP
+- 2026-08-17 snap-retailer-map: SNAP Retailer Map: 661,456 Stores, 2006–2025
+- 2026-08-18 the-stores-that-stayed-intro: The Stores That Stayed: 20 Years of SNAP Retailers
+- 2026-08-19 small-grocery-stores: One in Four of the Smallest Grocery Stores Is Gone
+- 2026-08-20 dollar-store-domination: Dollar Stores Cracked the Code Small Grocers Could Not
+- 2026-08-21 convenience-stores: Convenience stores and the advantage hiding in plain sight
+- 2026-08-23 running-out-of-diesel: We May Be Running Out of the Fuel That Runs Our Economy
+- 2026-08-24 super-stores: Super Stores for Some, Dollar and Convenience for the Rest
+- 2026-08-26 chain-pharmacies: Chain Pharmacies: The One Chain That Did Not Work
+- 2026-08-27 diverging-two-americas: Twenty Years Drive Two Americas Further Apart
+- 2026-08-28 stocking-rule: The Imminent Stocking Rule and the Risk to SNAP
+- 2026-08-30 the-men-who-vanished: The Men Who Vanished: Testing Labor Market Displacement
+- 2026-09-01 us-fertility-rate-by-county: US Fertility Rate by County, 1982-2024 | Interactive Map
+- 2026-09-02 rural-fertility-gap: The fertility decline is real, recent, and everywhere
+- 2026-09-03 what-broke-rural-america-1980s: The collapse of the fertility rate in rural America in the 1980s
+- 2026-09-04 nonfarm-payrolls-by-industry: Nonfarm Payrolls by Industry: Which Months Are Unusual
+- 2026-09-08 sterile-water: Fried Foot, and the Price of Water
+- 2026-09-09 diesel-cpi-44-percent: Gasoline gets all the attention. Diesel is the price that really matters.
+- 2026-09-13 climate-globe: Global Warming Map: Temperature Change Since 1880, by Month
+- 2026-09-14 supertanker-rates: VLCC Time Charter Rates, Updated Weekly
+- 2026-09-15 labor-force-history-viz: Labor Force by County: 20-Year Change Map, 2010 to Today
+- 2026-09-16 five-takeaways-labor-force-decline: Labor Force Decline by County: Five Charts for 2026
+- 2026-09-20 betting-the-house-on-billionaires: Labor Force Decline in Nebraska and Arkansas, 2026
+- 2026-09-21 dayton-ombudsman-child-care: Child care is now the top complaint at Dayton's ombudsman
+- 2026-09-22 kroger-shelf-vs-cpi-thrifty-food-plan: CPI vs. Real Grocery Prices: We Checked 321 Kroger Stores
+- 2026-09-23 fuel-surcharge-impact-viz: Diesel Fuel Surcharge Calculator: Freight Costs and CPI
+- 2026-09-24 gasoline-share-of-income: What gas really costs: your income vs. the CPI
+- 2026-09-27 lorenz-chart-viz: Wage Inequality by City and State: Interactive Chart
+- 2026-09-28 five-takeaways-wage-inequality: Wage Inequality by State and City: 5 Takeaways
+- 2026-09-30 children-poverty-viz: Child Poverty by School District: Map & Trends 2005-2024
+- 2026-10-02 six-takeaways-child-poverty: Child Poverty by School District: 6 Takeaways
+- 2026-10-05 september-2026-jobs-report: How to Analyze the Jobs Report: September 2026
+- 2026-10-05 stress-test-viz: Can a Family Live on One Income? Map by City, 2015-2025
+- 2026-10-07 five-takeaways-single-income: Living on One Income: 5 Takeaways From 521 U.S. Areas
+- 2026-10-08 rentals-within-reach: Rent Affordability by County: Free Map, 2005 to 2024
+- 2026-10-08 sulfur-shortage: Sulfur shortage: sulfur prices up over 1,000% since 2024
+- 2026-10-11 spr-exchange: How the Strategic Petroleum Reserve (SPR) Works in 2026
+- 2026-10-13 spr-sale-vs-loan: Where the 2022 SPR Oil Sale Money Went, and Who Got the Oil
+- 2026-10-14 lexington-tyson-plant-closure: Lexington, Nebraska, After the Tyson Beef Plant Closed
+- 2026-10-15 what-is-driving-cpi: What's driving CPI? Every item, every month since 2016
+- 2026-10-16 oil-draw-update: Oil Inventories: Biggest Commercial Crude Draw of the War
+- 2026-10-19 ppi-scuba-diver: Producer Price Index (PPI) by Item, Every Month Since 2016
+- 2026-10-20 ppi-september-2026: September 2026 PPI: 5 Takeaways on Wholesale Prices
+- 2026-10-21 world-river-levels: World River Levels Map: Rhine, Colorado and More
+- 2026-10-22 gwinnett-county-rents: Gwinnett County Rents Outran Renter Income, 2005-2024
+- 2026-10-23 national-parks-data-gap: National Park Funding by Park: Budgets, Staff and Visits
+- 2026-11-02 educational-attainment: Educational Attainment and Pay by County and Metro, 2025
+- 2026-11-03 spr-below-the-floor: How Low Can the Strategic Petroleum Reserve Go?
+- 2026-11-04 labor-force-september-2026: Labor Force Decline by County: September 2026 Update
+- 2026-11-04 substance-use-treatment-viz: Substance Use Treatment by State: Map, 2001-2024
+- 2026-11-05 fentanyl-deaths-by-county: Fentanyl Deaths by County: Interactive Map, 1999-2024
+- 2026-11-09 tanker-rates: Tanker Rates Hit Records: What It Means for Energy Prices
+- 2026-11-10 snap-stores-leaving-2026: SNAP Stores Leaving in 2026: 8.8% Left the Program
+- 2026-11-11 va-vs-medicare-drug-prices: VA vs. Medicare Part D Drug Prices and Copays
+- 2026-11-12 disease-vaccination-viz: Measles Cases and Vaccination by State: Map, 1920-2026
+- 2026-11-12 measles-public-data-warning: Utah's Measles Outbreak Was in the Data a Decade Early
+- 2026-11-13 alcohol-deaths-data-for-thought: Has Alcoholism Declined in America? Yes. But Deaths Rose
+- 2026-11-16 ppi-october-2026: October 2026 PPI: 6 Takeaways on Wholesale Prices
+- 2026-11-17 jobsohio-grants: JobsOhio Grants Database: Every Award, 2014 to 2025
+- 2026-11-17 ohio-income-health: JobsOhio Grants by County: Income and Health in Ohio
+- 2026-11-19 west-virginia-ascend: Ascend WV: Paying Remote Workers to Move to West Virginia
+- 2026-11-20 income-health-viz: Income and Health by Census Tract: Interactive Chart
+- 2026-11-23 spotlight-west-dayton: West Dayton: Redlining, Highways, Lost Jobs and Health
+- 2026-11-24 spotlight-west-baltimore: West Baltimore: Redlining, Highway to Nowhere, Lost Jobs
+- 2026-11-25 spotlight-north-birmingham: North Birmingham: Coke Plants, Poisoned Yards, Few Jobs
+- 2026-11-26 spotlight-el-segundo-barrio: El Segundo Barrio, El Paso: History, Poverty and Health
+- 2026-11-27 spotlight-north-flint: North Flint: The Water Crisis, Buick City and Medicaid
+- 2026-12-07 spotlight-mcdowell-county: McDowell County, WV: Coal, Steel, Lost Jobs and Medicaid
+- 2026-12-08 spotlight-helena-elaine: Helena and Elaine, AR: Cotton, a Massacre and Medicaid
+- 2026-12-09 spotlight-pine-ridge: Pine Ridge Reservation: Broken Treaties, Land, and Health
+- 2026-12-10 spotlight-martinsville-henry: Martinsville, VA: Sweatshirts, Lost Jobs and Unemployment
+- 2026-12-11 spotlight-owsley-county: Owsley County, KY: Lowest Income, Tobacco and Medicaid
+- [2026-06-1 thrifty-food-plan-snap-grocery-receipt: The government says $229 a week feeds a family
+- ⟨2026-07-0 date-night-post: A 1966 Date Night Cost $7.44. Today It's $97. | Data 4 The People
