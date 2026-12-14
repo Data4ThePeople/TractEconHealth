@@ -1,0 +1,2174 @@
+fips,NAME,st,cat,unemp_latest,cni_nojob_share,cni_nojob_moe,pop2064,medicaid1964
+02013,"Aleutians East Borough, Alaska",AK,n,3.525,24.029,4.055,2495.0,339.0
+02016,"Aleutians West Census Area, Alaska",AK,n,3.083,14.752,3.923,4240.0,346.0
+02020,"Anchorage Municipality, Alaska",AK,n,3.725,23.541,0.835,176944.0,26215.0
+02050,"Bethel Census Area, Alaska",AK,t,10.75,39.684,1.871,9912.0,4998.0
+02060,"Bristol Bay Borough, Alaska",AK,n,5.792,30.847,15.432,605.0,77.0
+02063,"Chugach Census Area, Alaska",AK,n,6.117,26.633,2.549,4295.0,537.0
+02066,"Copper River Census Area, Alaska",AK,t,8.175,28.183,5.268,1234.0,184.0
+02068,"Denali Borough, Alaska",AK,t,7.258,11.307,3.592,1417.0,70.0
+02070,"Dillingham Census Area, Alaska",AK,t,7.883,38.642,6.717,2573.0,1041.0
+02090,"Fairbanks North Star Borough, Alaska",AK,n,4.0,28.512,2.08,58375.0,6769.0
+02100,"Haines Borough, Alaska",AK,t,9.017,26.724,6.394,1159.0,153.0
+02105,"Hoonah-Angoon Census Area, Alaska",AK,t,7.25,29.668,4.87,1231.0,249.0
+02110,"Juneau City and Borough, Alaska",AK,n,3.217,21.332,2.432,19379.0,2533.0
+02122,"Kenai Peninsula Borough, Alaska",AK,n,4.967,31.724,1.902,33823.0,7178.0
+02130,"Ketchikan Gateway Borough, Alaska",AK,n,3.9,23.029,2.586,8164.0,1392.0
+02150,"Kodiak Island Borough, Alaska",AK,n,3.85,22.655,3.113,7676.0,1403.0
+02158,"Kusilvak Census Area, Alaska",AK,t,17.917,48.031,2.995,3911.0,2590.0
+02164,"Lake and Peninsula Borough, Alaska",AK,t,7.267,21.589,4.462,638.0,150.0
+02170,"Matanuska-Susitna Borough, Alaska",AK,n,4.625,31.016,0.918,65857.0,12133.0
+02180,"Nome Census Area, Alaska",AK,t,9.0,38.474,2.218,5387.0,2045.0
+02185,"North Slope Borough, Alaska",AK,n,3.15,24.778,3.177,6839.0,1137.0
+02188,"Northwest Arctic Borough, Alaska",AK,t,9.733,41.956,4.543,3827.0,1472.0
+02195,"Petersburg Borough, Alaska",AK,n,3.725,19.089,5.545,1887.0,363.0
+02198,"Prince of Wales-Hyder Census Area, Alaska",AK,t,8.592,30.136,3.177,3193.0,937.0
+02220,"Sitka City and Borough, Alaska",AK,n,2.983,20.835,3.604,5123.0,618.0
+02230,"Skagway Municipality, Alaska",AK,t,10.267,19.581,10.849,798.0,102.0
+02240,"Southeast Fairbanks Census Area, Alaska",AK,t,6.608,33.742,4.781,4101.0,934.0
+02275,"Wrangell City and Borough, Alaska",AK,n,4.875,28.885,5.139,1060.0,243.0
+02282,"Yakutat City and Borough, Alaska",AK,n,5.8,16.404,9.348,319.0,21.0
+02290,"Yukon-Koyukuk Census Area, Alaska",AK,t,10.25,22.599,4.527,2903.0,750.0
+04001,"Apache County, Arizona",AZ,t,8.35,51.598,1.536,35486.0,14502.0
+04003,"Cochise County, Arizona",AZ,n,6.025,36.098,1.382,65458.0,16289.0
+04005,"Coconino County, Arizona",AZ,n,5.3,30.411,1.021,85221.0,16347.0
+04007,"Gila County, Arizona",AZ,n,4.583,34.816,2.683,26245.0,6309.0
+04009,"Graham County, Arizona",AZ,n,4.517,33.513,2.116,22262.0,5468.0
+04011,"Greenlee County, Arizona",AZ,n,3.242,32.809,5.513,5513.0,596.0
+04012,"La Paz County, Arizona",AZ,t,6.608,33.333,4.578,6864.0,1516.0
+04013,"Maricopa County, Arizona",AZ,n,4.192,23.745,0.23,2673894.0,374220.0
+04015,"Mohave County, Arizona",AZ,n,6.075,36.431,1.207,109465.0,26652.0
+04017,"Navajo County, Arizona",AZ,t,6.925,43.488,1.839,56673.0,18004.0
+04019,"Pima County, Arizona",AZ,n,4.942,28.23,0.605,591305.0,114197.0
+04021,"Pinal County, Arizona",AZ,n,4.958,29.507,0.899,257198.0,41671.0
+04023,"Santa Cruz County, Arizona",AZ,t,7.158,33.838,2.475,25542.0,7951.0
+04025,"Yavapai County, Arizona",AZ,n,4.858,30.939,1.031,118865.0,20342.0
+04027,"Yuma County, Arizona",AZ,t,14.592,31.835,1.13,110066.0,28366.0
+05001,"Arkansas County, Arkansas",AR,n,4.7,30.51,3.829,8983.0,2238.0
+05003,"Ashley County, Arkansas",AR,n,5.642,38.4,3.76,9882.0,2682.0
+05005,"Baxter County, Arkansas",AR,n,4.342,37.505,2.901,20968.0,5116.0
+05007,"Benton County, Arkansas",AR,n,3.192,21.713,0.936,177389.0,18279.0
+05009,"Boone County, Arkansas",AR,n,4.05,27.144,2.996,20641.0,3993.0
+05011,"Bradley County, Arkansas",AR,n,5.458,37.968,5.897,5426.0,1284.0
+05013,"Calhoun County, Arkansas",AR,n,3.967,36.055,5.303,2550.0,618.0
+05015,"Carroll County, Arkansas",AR,n,4.05,31.49,2.272,14867.0,3268.0
+05017,"Chicot County, Arkansas",AR,t,6.542,40.534,3.922,5203.0,1437.0
+05019,"Clark County, Arkansas",AR,n,4.508,34.316,3.382,11862.0,2411.0
+05021,"Clay County, Arkansas",AR,n,4.342,31.236,3.188,7835.0,1723.0
+05023,"Cleburne County, Arkansas",AR,n,4.658,38.1,3.442,13039.0,3446.0
+05025,"Cleveland County, Arkansas",AR,a,4.483,39.434,5.285,4062.0,798.0
+05027,"Columbia County, Arkansas",AR,n,4.833,32.838,3.151,12477.0,3060.0
+05029,"Conway County, Arkansas",AR,n,4.2,35.188,3.797,11885.0,3651.0
+05031,"Craighead County, Arkansas",AR,n,3.817,27.739,1.515,65225.0,14146.0
+05033,"Crawford County, Arkansas",AR,n,4.183,32.385,2.083,34215.0,7800.0
+05035,"Crittenden County, Arkansas",AR,n,5.375,31.793,2.41,26103.0,7004.0
+05037,"Cross County, Arkansas",AR,n,4.175,31.306,2.968,9157.0,2428.0
+05039,"Dallas County, Arkansas",AR,n,4.317,27.91,4.9,3315.0,776.0
+05041,"Desha County, Arkansas",AR,t,6.933,43.125,4.274,5649.0,1954.0
+05043,"Drew County, Arkansas",AR,n,4.717,38.544,4.937,9480.0,2587.0
+05045,"Faulkner County, Arkansas",AR,n,3.683,27.226,1.37,76635.0,12156.0
+05047,"Franklin County, Arkansas",AR,n,4.25,33.469,3.687,9564.0,2258.0
+05049,"Fulton County, Arkansas",AR,a,5.067,40.999,4.852,6365.0,2057.0
+05051,"Garland County, Arkansas",AR,n,4.158,30.125,1.464,53449.0,11902.0
+05053,"Grant County, Arkansas",AR,n,3.458,30.305,3.715,10640.0,2049.0
+05055,"Greene County, Arkansas",AR,n,4.525,32.71,2.776,26691.0,7272.0
+05057,"Hempstead County, Arkansas",AR,a,4.492,39.585,4.108,10694.0,2725.0
+05059,"Hot Spring County, Arkansas",AR,n,4.375,32.378,3.51,19423.0,4132.0
+05061,"Howard County, Arkansas",AR,n,5.117,32.728,3.219,6654.0,1742.0
+05063,"Independence County, Arkansas",AR,n,3.475,30.979,2.487,20963.0,4872.0
+05065,"Izard County, Arkansas",AR,a,5.883,40.158,4.442,7716.0,1971.0
+05067,"Jackson County, Arkansas",AR,n,4.317,37.366,3.541,9946.0,2728.0
+05069,"Jefferson County, Arkansas",AR,n,6.1,34.611,2.0,36599.0,9663.0
+05071,"Johnson County, Arkansas",AR,n,5.333,35.736,3.072,14467.0,3712.0
+05073,"Lafayette County, Arkansas",AR,a,4.875,42.996,4.372,3296.0,892.0
+05075,"Lawrence County, Arkansas",AR,n,4.042,34.348,2.7,9052.0,2531.0
+05077,"Lee County, Arkansas",AR,a,6.017,47.101,8.348,4823.0,1334.0
+05079,"Lincoln County, Arkansas",AR,n,5.433,28.806,4.069,8788.0,959.0
+05081,"Little River County, Arkansas",AR,n,4.383,30.27,3.736,6402.0,1310.0
+05083,"Logan County, Arkansas",AR,n,4.283,30.341,2.914,12075.0,2515.0
+05085,"Lonoke County, Arkansas",AR,n,3.6,27.712,2.214,44002.0,7574.0
+05087,"Madison County, Arkansas",AR,n,3.233,30.357,4.026,9587.0,2495.0
+05089,"Marion County, Arkansas",AR,a,5.875,39.085,4.188,8770.0,2094.0
+05091,"Miller County, Arkansas",AR,n,4.8,37.801,2.75,24074.0,6864.0
+05093,"Mississippi County, Arkansas",AR,n,4.55,32.177,2.755,22138.0,5898.0
+05095,"Monroe County, Arkansas",AR,a,5.525,40.483,4.845,3428.0,1044.0
+05097,"Montgomery County, Arkansas",AR,n,5.075,36.634,4.582,4504.0,1173.0
+05099,"Nevada County, Arkansas",AR,n,6.0,34.336,6.239,4328.0,1130.0
+05101,"Newton County, Arkansas",AR,n,4.925,30.869,6.027,3715.0,753.0
+05103,"Ouachita County, Arkansas",AR,n,4.725,37.314,3.666,11957.0,3420.0
+05105,"Perry County, Arkansas",AR,n,4.458,33.757,3.761,5555.0,1186.0
+05107,"Phillips County, Arkansas",AR,t,7.425,44.403,5.361,7761.0,3037.0
+05109,"Pike County, Arkansas",AR,n,4.483,36.654,3.571,5483.0,1219.0
+05111,"Poinsett County, Arkansas",AR,n,4.225,35.86,2.386,12366.0,4122.0
+05113,"Polk County, Arkansas",AR,n,4.575,33.877,3.487,10198.0,2972.0
+05115,"Pope County, Arkansas",AR,n,4.825,32.828,2.18,36254.0,8147.0
+05117,"Prairie County, Arkansas",AR,n,4.067,30.347,4.205,4366.0,877.0
+05119,"Pulaski County, Arkansas",AR,n,4.233,26.981,0.949,231082.0,39220.0
+05121,"Randolph County, Arkansas",AR,n,3.775,34.686,3.762,10189.0,3368.0
+05123,"St. Francis County, Arkansas",AR,n,5.592,38.393,3.516,13172.0,4150.0
+05125,"Saline County, Arkansas",AR,n,3.425,23.57,1.487,71861.0,9583.0
+05127,"Scott County, Arkansas",AR,n,4.008,38.047,6.033,5361.0,1520.0
+05129,"Searcy County, Arkansas",AR,n,4.2,35.646,4.775,4152.0,1101.0
+05131,"Sebastian County, Arkansas",AR,n,4.0,28.273,1.5,73359.0,15010.0
+05133,"Sevier County, Arkansas",AR,n,3.425,31.881,3.352,8291.0,1930.0
+05135,"Sharp County, Arkansas",AR,a,4.45,41.293,3.513,9265.0,3137.0
+05137,"Stone County, Arkansas",AR,a,5.375,42.526,5.795,6303.0,2215.0
+05139,"Union County, Arkansas",AR,n,4.958,31.907,2.568,20744.0,5079.0
+05141,"Van Buren County, Arkansas",AR,a,5.042,38.919,4.477,8307.0,2973.0
+05143,"Washington County, Arkansas",AR,n,3.283,26.886,1.1,153110.0,20362.0
+05145,"White County, Arkansas",AR,n,4.042,35.228,1.973,44063.0,10228.0
+05147,"Woodruff County, Arkansas",AR,n,3.642,30.116,5.098,3073.0,852.0
+05149,"Yell County, Arkansas",AR,n,4.075,27.636,3.115,11437.0,2783.0
+06001,"Alameda County, California",CA,n,4.458,24.194,0.365,1029604.0,170016.0
+06003,"Alpine County, California",CA,t,8.542,25.577,12.176,905.0,244.0
+06005,"Amador County, California",CA,n,5.742,30.69,2.491,23101.0,4143.0
+06007,"Butte County, California",CA,n,5.975,31.963,0.899,120037.0,36911.0
+06009,"Calaveras County, California",CA,n,6.167,35.036,2.895,24256.0,6062.0
+06011,"Colusa County, California",CA,t,12.758,29.05,4.019,12260.0,4077.0
+06013,"Contra Costa County, California",CA,n,4.592,25.744,0.491,682616.0,121200.0
+06015,"Del Norte County, California",CA,n,6.283,32.263,3.568,15524.0,4837.0
+06017,"El Dorado County, California",CA,n,4.858,27.059,1.133,105993.0,17411.0
+06019,"Fresno County, California",CA,t,8.108,31.403,0.611,574135.0,191006.0
+06021,"Glenn County, California",CA,t,7.033,30.304,2.628,15283.0,5246.0
+06023,"Humboldt County, California",CA,n,5.133,35.275,1.674,78372.0,30102.0
+06025,"Imperial County, California",CA,t,18.858,39.352,1.677,99129.0,39189.0
+06027,"Inyo County, California",CA,n,4.5,23.592,2.705,9988.0,2477.0
+06029,"Kern County, California",CA,t,8.575,33.716,0.626,519003.0,174427.0
+06031,"Kings County, California",CA,t,8.883,35.165,1.36,91549.0,24742.0
+06033,"Lake County, California",CA,t,7.225,40.157,2.027,35787.0,14149.0
+06035,"Lassen County, California",CA,t,6.642,36.11,3.063,19153.0,3436.0
+06037,"Los Angeles County, California",CA,n,5.117,28.064,0.157,6057481.0,1508792.0
+06039,"Madera County, California",CA,t,7.65,34.323,1.546,89326.0,29530.0
+06041,"Marin County, California",CA,n,4.042,25.073,0.983,140900.0,20143.0
+06043,"Mariposa County, California",CA,n,6.033,26.468,4.731,8938.0,2046.0
+06045,"Mendocino County, California",CA,n,5.6,33.156,2.325,47324.0,16475.0
+06047,"Merced County, California",CA,t,9.35,35.806,1.107,161668.0,56783.0
+06049,"Modoc County, California",CA,t,7.108,36.51,5.487,4062.0,1191.0
+06051,"Mono County, California",CA,n,4.183,19.248,5.461,8387.0,1433.0
+06053,"Monterey County, California",CA,t,7.392,30.008,0.733,246709.0,59831.0
+06055,"Napa County, California",CA,n,4.267,24.152,0.481,76899.0,12558.0
+06057,"Nevada County, California",CA,n,4.725,28.889,1.812,53373.0,12096.0
+06059,"Orange County, California",CA,n,4.033,25.155,0.279,1902398.0,348875.0
+06061,"Placer County, California",CA,n,4.208,24.795,0.751,233032.0,32994.0
+06063,"Plumas County, California",CA,t,7.367,38.169,3.812,9730.0,2599.0
+06065,"Riverside County, California",CA,n,5.442,29.509,0.315,1429399.0,356602.0
+06067,"Sacramento County, California",CA,n,4.9,27.457,0.421,948929.0,232034.0
+06069,"San Benito County, California",CA,n,6.258,23.921,1.57,39190.0,8006.0
+06071,"San Bernardino County, California",CA,n,5.208,30.685,0.322,1299700.0,350856.0
+06073,"San Diego County, California",CA,n,4.492,25.873,0.321,2002684.0,336838.0
+06075,"San Francisco County, California",CA,n,3.875,21.395,0.456,556240.0,83398.0
+06077,"San Joaquin County, California",CA,n,6.375,30.252,0.576,458971.0,118867.0
+06079,"San Luis Obispo County, California",CA,n,4.333,28.853,0.989,156083.0,24520.0
+06081,"San Mateo County, California",CA,n,3.675,21.734,0.555,449954.0,62328.0
+06083,"Santa Barbara County, California",CA,n,4.558,29.007,0.877,250216.0,53102.0
+06085,"Santa Clara County, California",CA,n,3.992,23.547,0.315,1182679.0,153056.0
+06087,"Santa Cruz County, California",CA,n,5.925,28.453,1.079,153198.0,29856.0
+06089,"Shasta County, California",CA,n,5.258,31.345,1.269,99415.0,27305.0
+06091,"Sierra County, California",CA,n,5.075,32.043,9.418,1173.0,220.0
+06093,"Siskiyou County, California",CA,t,7.617,34.558,2.394,21765.0,6518.0
+06095,"Solano County, California",CA,n,5.158,27.611,0.73,264378.0,50763.0
+06097,"Sonoma County, California",CA,n,4.258,23.905,0.715,276802.0,50503.0
+06099,"Stanislaus County, California",CA,t,6.925,30.693,0.716,314951.0,89942.0
+06101,"Sutter County, California",CA,t,8.383,30.504,1.676,55222.0,16164.0
+06103,"Tehama County, California",CA,n,6.0,33.026,2.028,34823.0,12311.0
+06105,"Trinity County, California",CA,a,5.725,44.485,6.131,8065.0,3671.0
+06107,"Tulare County, California",CA,t,10.425,33.128,0.784,264664.0,103714.0
+06109,"Tuolumne County, California",CA,n,5.392,32.695,2.723,28847.0,7109.0
+06111,"Ventura County, California",CA,n,4.658,25.601,0.534,487776.0,86377.0
+06113,"Yolo County, California",CA,n,5.642,31.943,1.041,132300.0,24056.0
+06115,"Yuba County, California",CA,t,6.667,31.955,1.735,48213.0,13427.0
+08001,"Adams County, Colorado",CO,n,4.325,20.236,0.709,324991.0,49808.0
+08003,"Alamosa County, Colorado",CO,n,4.675,25.619,3.285,9150.0,3525.0
+08005,"Arapahoe County, Colorado",CO,n,4.0,19.544,0.518,401103.0,52351.0
+08007,"Archuleta County, Colorado",CO,n,3.608,33.081,4.783,7354.0,1354.0
+08009,"Baca County, Colorado",CO,n,3.0,25.628,4.712,1760.0,614.0
+08011,"Bent County, Colorado",CO,a,4.642,40.657,6.24,3553.0,1031.0
+08013,"Boulder County, Colorado",CO,n,4.0,24.573,0.754,200189.0,22048.0
+08014,"Broomfield County, Colorado",CO,n,3.925,17.996,1.38,47221.0,3785.0
+08015,"Chaffee County, Colorado",CO,n,3.583,22.636,3.881,12047.0,1151.0
+08017,"Cheyenne County, Colorado",CO,n,2.5,15.285,4.365,1000.0,246.0
+08019,"Clear Creek County, Colorado",CO,n,3.625,18.453,4.319,5647.0,464.0
+08021,"Conejos County, Colorado",CO,n,3.958,28.311,3.9,3936.0,1204.0
+08023,"Costilla County, Colorado",CO,t,7.433,41.592,5.017,1850.0,700.0
+08025,"Crowley County, Colorado",CO,a,4.125,44.449,5.81,3779.0,840.0
+08027,"Custer County, Colorado",CO,a,3.733,39.914,5.56,2617.0,478.0
+08029,"Delta County, Colorado",CO,n,5.542,29.892,2.56,15990.0,4215.0
+08031,"Denver County, Colorado",CO,n,4.225,18.403,0.458,485619.0,70807.0
+08033,"Dolores County, Colorado",CO,n,5.067,20.456,8.42,1279.0,261.0
+08035,"Douglas County, Colorado",CO,n,3.708,18.739,0.753,227460.0,12624.0
+08037,"Eagle County, Colorado",CO,n,3.492,19.928,2.74,34441.0,3278.0
+08039,"Elbert County, Colorado",CO,n,3.558,21.018,2.048,16151.0,1136.0
+08041,"El Paso County, Colorado",CO,n,4.242,24.444,0.535,446867.0,64923.0
+08043,"Fremont County, Colorado",CO,n,5.333,32.351,2.87,29597.0,5658.0
+08045,"Garfield County, Colorado",CO,n,3.267,16.656,1.964,36301.0,4426.0
+08047,"Gilpin County, Colorado",CO,n,3.533,14.457,7.15,3597.0,452.0
+08049,"Grand County, Colorado",CO,n,3.242,16.317,3.741,9956.0,784.0
+08051,"Gunnison County, Colorado",CO,n,3.517,20.017,3.293,11398.0,1444.0
+08053,"Hinsdale County, Colorado",CO,n,3.392,19.685,7.464,500.0,132.0
+08055,"Huerfano County, Colorado",CO,t,6.65,42.599,7.935,3159.0,1221.0
+08057,"Jackson County, Colorado",CO,n,3.55,22.562,13.389,677.0,148.0
+08059,"Jefferson County, Colorado",CO,n,3.833,18.614,0.458,356149.0,38865.0
+08061,"Kiowa County, Colorado",CO,n,3.033,17.08,7.154,757.0,158.0
+08063,"Kit Carson County, Colorado",CO,n,2.642,20.181,3.462,3685.0,642.0
+08065,"Lake County, Colorado",CO,n,3.792,14.309,3.266,4626.0,435.0
+08067,"La Plata County, Colorado",CO,n,3.65,22.075,1.718,32949.0,5726.0
+08069,"Larimer County, Colorado",CO,n,3.85,22.709,0.856,221662.0,29341.0
+08071,"Las Animas County, Colorado",CO,n,6.2,33.875,3.265,7688.0,2299.0
+08073,"Lincoln County, Colorado",CO,n,4.967,24.692,4.639,3493.0,586.0
+08075,"Logan County, Colorado",CO,n,3.558,26.958,2.612,12465.0,3224.0
+08077,"Mesa County, Colorado",CO,n,4.167,25.417,1.259,88272.0,18417.0
+08079,"Mineral County, Colorado",CO,n,4.342,30.521,12.487,404.0,89.0
+08081,"Moffat County, Colorado",CO,n,4.658,25.315,3.483,7548.0,1793.0
+08083,"Montezuma County, Colorado",CO,n,5.15,29.619,3.741,13838.0,4290.0
+08085,"Montrose County, Colorado",CO,n,4.158,26.054,2.88,22763.0,5689.0
+08087,"Morgan County, Colorado",CO,n,4.258,25.632,2.764,16824.0,3546.0
+08089,"Otero County, Colorado",CO,n,5.725,33.703,3.375,9661.0,3110.0
+08091,"Ouray County, Colorado",CO,n,4.208,19.559,2.494,2621.0,248.0
+08093,"Park County, Colorado",CO,n,4.033,23.336,3.561,11079.0,1271.0
+08095,"Phillips County, Colorado",CO,n,2.892,19.792,4.034,2375.0,361.0
+08097,"Pitkin County, Colorado",CO,n,3.758,19.052,3.706,10587.0,784.0
+08099,"Prowers County, Colorado",CO,n,4.258,28.829,3.594,6183.0,2101.0
+08101,"Pueblo County, Colorado",CO,n,5.85,30.857,1.282,95218.0,28191.0
+08103,"Rio Blanco County, Colorado",CO,n,3.833,26.813,4.827,3695.0,573.0
+08105,"Rio Grande County, Colorado",CO,n,4.433,29.557,4.94,6306.0,1641.0
+08107,"Routt County, Colorado",CO,n,3.6,17.213,2.255,15642.0,1292.0
+08109,"Saguache County, Colorado",CO,n,4.608,31.391,5.468,3615.0,1020.0
+08111,"San Juan County, Colorado",CO,n,3.858,19.115,14.518,497.0,58.0
+08113,"San Miguel County, Colorado",CO,n,4.258,16.099,5.05,5045.0,434.0
+08115,"Sedgwick County, Colorado",CO,n,3.55,23.12,5.541,1167.0,281.0
+08117,"Summit County, Colorado",CO,n,3.4,15.74,2.533,20720.0,2278.0
+08119,"Teller County, Colorado",CO,n,3.917,26.824,2.87,14432.0,2124.0
+08121,"Washington County, Colorado",CO,n,3.717,24.234,3.337,2632.0,661.0
+08123,"Weld County, Colorado",CO,n,4.45,21.552,0.667,206158.0,32209.0
+08125,"Yuma County, Colorado",CO,n,2.458,20.601,4.467,5186.0,450.0
+09110,"Capitol Planning Region, Connecticut",CT,n,5.133,22.837,0.428,574966.0,107489.0
+09120,"Greater Bridgeport Planning Region, Connecticut",CT,n,5.717,25.978,0.951,192229.0,40285.0
+09130,"Lower Connecticut River Valley Planning Region, Connecticut",CT,n,4.258,21.164,0.873,102809.0,14768.0
+09140,"Naugatuck Valley Planning Region, Connecticut",CT,n,5.708,23.645,0.754,265565.0,59191.0
+09150,"Northeastern Connecticut Planning Region, Connecticut",CT,n,5.175,23.379,1.247,57681.0,10802.0
+09160,"Northwest Hills Planning Region, Connecticut",CT,n,4.542,22.667,1.659,64654.0,11598.0
+09170,"South Central Connecticut Planning Region, Connecticut",CT,n,5.092,25.162,0.773,334146.0,68823.0
+09180,"Southeastern Connecticut Planning Region, Connecticut",CT,n,4.783,23.676,0.915,163415.0,32500.0
+09190,"Western Connecticut Planning Region, Connecticut",CT,n,4.408,22.436,0.617,366949.0,50061.0
+10001,"Kent County, Delaware",DE,n,5.433,27.001,1.2,104892.0,21051.0
+10003,"New Castle County, Delaware",DE,n,4.858,23.181,0.593,339895.0,52853.0
+10005,"Sussex County, Delaware",DE,n,4.875,26.934,0.788,127872.0,24904.0
+11001,"District of Columbia, District of Columbia",DC,n,5.9,23.186,0.593,447460.0,87307.0
+15001,"Hawaii County, Hawaii",HI,n,3.033,30.707,1.316,110359.0,26048.0
+15003,"Honolulu County, Hawaii",HI,n,2.508,24.018,0.441,578220.0,79242.0
+15007,"Kauai County, Hawaii",HI,n,2.767,21.513,1.602,40220.0,7536.0
+15009,"Maui County, Hawaii",HI,n,2.708,23.649,1.212,92870.0,15039.0
+16001,"Ada County, Idaho",ID,n,3.325,21.146,0.531,306974.0,32482.0
+16003,"Adams County, Idaho",ID,t,6.725,34.62,5.215,2371.0,334.0
+16005,"Bannock County, Idaho",ID,n,4.1,24.621,1.439,50534.0,9980.0
+16007,"Bear Lake County, Idaho",ID,n,3.208,22.87,3.645,3183.0,485.0
+16009,"Benewah County, Idaho",ID,n,5.4,29.98,3.644,5333.0,868.0
+16011,"Bingham County, Idaho",ID,n,3.633,26.862,2.434,26501.0,4588.0
+16013,"Blaine County, Idaho",ID,n,3.208,15.338,3.166,13706.0,1028.0
+16015,"Boise County, Idaho",ID,n,4.058,30.468,4.199,4383.0,525.0
+16017,"Bonner County, Idaho",ID,n,5.258,30.772,2.307,26722.0,3912.0
+16019,"Bonneville County, Idaho",ID,n,3.317,24.703,1.285,69819.0,11294.0
+16021,"Boundary County, Idaho",ID,n,5.083,35.245,3.758,6739.0,1429.0
+16023,"Butte County, Idaho",ID,n,3.792,34.49,7.746,1373.0,305.0
+16025,"Camas County, Idaho",ID,n,4.242,31.311,11.252,597.0,162.0
+16027,"Canyon County, Idaho",ID,n,3.625,24.188,1.103,140423.0,20939.0
+16029,"Caribou County, Idaho",ID,n,3.875,23.805,4.18,3817.0,563.0
+16031,"Cassia County, Idaho",ID,n,3.35,22.468,2.951,13298.0,1975.0
+16033,"Clark County, Idaho",ID,n,4.0,30.924,11.335,479.0,88.0
+16035,"Clearwater County, Idaho",ID,t,6.433,29.749,2.955,4900.0,800.0
+16037,"Custer County, Idaho",ID,n,4.708,35.243,7.938,2196.0,302.0
+16039,"Elmore County, Idaho",ID,n,4.267,32.07,2.624,16944.0,2433.0
+16041,"Franklin County, Idaho",ID,n,3.208,23.711,3.551,7904.0,955.0
+16043,"Fremont County, Idaho",ID,n,3.333,27.161,3.469,7722.0,1492.0
+16045,"Gem County, Idaho",ID,n,3.625,25.599,3.132,10870.0,1523.0
+16047,"Gooding County, Idaho",ID,n,3.442,23.443,3.261,8415.0,1447.0
+16049,"Idaho County, Idaho",ID,n,4.508,29.781,3.361,8591.0,1550.0
+16051,"Jefferson County, Idaho",ID,n,3.025,23.002,2.167,17616.0,2613.0
+16053,"Jerome County, Idaho",ID,n,3.3,25.241,2.526,13681.0,2373.0
+16055,"Kootenai County, Idaho",ID,n,4.392,24.991,1.205,101305.0,13565.0
+16057,"Latah County, Idaho",ID,n,3.225,32.178,2.124,23977.0,2509.0
+16059,"Lemhi County, Idaho",ID,n,4.358,27.897,4.746,4025.0,1090.0
+16061,"Lewis County, Idaho",ID,n,4.408,32.635,3.263,1780.0,375.0
+16063,"Lincoln County, Idaho",ID,n,4.175,21.838,4.122,3023.0,578.0
+16065,"Madison County, Idaho",ID,n,3.775,32.857,2.497,28285.0,5631.0
+16067,"Minidoka County, Idaho",ID,n,3.508,22.721,3.02,11831.0,1980.0
+16069,"Nez Perce County, Idaho",ID,n,3.55,25.12,2.465,23427.0,3514.0
+16071,"Oneida County, Idaho",ID,n,2.967,20.938,4.728,2440.0,177.0
+16073,"Owyhee County, Idaho",ID,n,3.792,28.434,3.398,6755.0,1255.0
+16075,"Payette County, Idaho",ID,n,4.358,27.373,2.633,14063.0,3126.0
+16077,"Power County, Idaho",ID,n,3.258,27.184,5.241,3998.0,757.0
+16079,"Shoshone County, Idaho",ID,n,5.1,31.784,2.916,7479.0,1651.0
+16081,"Teton County, Idaho",ID,n,2.725,16.209,3.368,7640.0,775.0
+16083,"Twin Falls County, Idaho",ID,n,3.467,21.233,1.552,50921.0,8042.0
+16085,"Valley County, Idaho",ID,n,4.183,32.335,6.459,6588.0,798.0
+16087,"Washington County, Idaho",ID,n,4.817,35.897,4.345,5364.0,1036.0
+17001,"Adams County, Illinois",IL,n,3.358,20.127,1.749,35300.0,5967.0
+17003,"Alexander County, Illinois",IL,n,6.092,38.608,4.46,2478.0,856.0
+17005,"Bond County, Illinois",IL,n,4.275,29.826,3.167,9710.0,1711.0
+17007,"Boone County, Illinois",IL,n,5.442,24.623,2.211,30161.0,4893.0
+17009,"Brown County, Illinois",IL,n,3.175,22.677,4.84,4197.0,374.0
+17011,"Bureau County, Illinois",IL,n,4.975,20.615,1.502,17735.0,2892.0
+17013,"Calhoun County, Illinois",IL,n,4.533,25.402,6.085,2281.0,466.0
+17015,"Carroll County, Illinois",IL,n,4.467,23.702,2.793,8795.0,1363.0
+17017,"Cass County, Illinois",IL,n,4.333,29.35,3.243,7104.0,1146.0
+17019,"Champaign County, Illinois",IL,n,4.217,32.52,1.19,125726.0,16932.0
+17021,"Christian County, Illinois",IL,n,4.275,26.494,2.136,19650.0,3801.0
+17023,"Clark County, Illinois",IL,n,5.0,22.736,2.797,8472.0,1444.0
+17025,"Clay County, Illinois",IL,n,4.617,28.927,3.456,6911.0,1744.0
+17027,"Clinton County, Illinois",IL,n,3.242,19.773,2.034,21330.0,2150.0
+17029,"Coles County, Illinois",IL,n,3.717,29.573,2.017,27386.0,6933.0
+17031,"Cook County, Illinois",IL,n,5.183,25.345,0.249,3139305.0,506847.0
+17033,"Crawford County, Illinois",IL,n,3.833,26.78,2.474,10774.0,2045.0
+17035,"Cumberland County, Illinois",IL,n,3.608,18.197,3.024,5655.0,867.0
+17037,"DeKalb County, Illinois",IL,n,4.425,25.371,1.553,59907.0,11227.0
+17039,"De Witt County, Illinois",IL,n,3.858,24.183,2.562,8670.0,1269.0
+17041,"Douglas County, Illinois",IL,n,3.667,20.096,1.97,10751.0,1198.0
+17043,"DuPage County, Illinois",IL,n,4.217,21.201,0.452,540555.0,49087.0
+17045,"Edgar County, Illinois",IL,n,4.308,25.493,3.132,8881.0,2152.0
+17047,"Edwards County, Illinois",IL,t,8.125,25.898,3.374,3233.0,705.0
+17049,"Effingham County, Illinois",IL,n,3.733,19.252,2.403,19075.0,2903.0
+17051,"Fayette County, Illinois",IL,n,5.067,29.899,3.16,12236.0,2622.0
+17053,"Ford County, Illinois",IL,n,4.158,24.144,3.211,7385.0,1622.0
+17055,"Franklin County, Illinois",IL,n,4.975,33.889,2.17,20563.0,5951.0
+17057,"Fulton County, Illinois",IL,n,4.833,28.951,2.304,18881.0,3941.0
+17059,"Gallatin County, Illinois",IL,n,4.55,31.26,3.84,2540.0,721.0
+17061,"Greene County, Illinois",IL,n,3.783,30.727,2.831,6468.0,1532.0
+17063,"Grundy County, Illinois",IL,n,4.667,22.307,1.787,31076.0,3382.0
+17065,"Hamilton County, Illinois",IL,n,4.542,27.018,4.886,4256.0,775.0
+17067,"Hancock County, Illinois",IL,n,3.675,23.631,1.95,9076.0,1546.0
+17069,"Hardin County, Illinois",IL,n,4.717,38.311,4.676,1952.0,642.0
+17071,"Henderson County, Illinois",IL,n,3.983,30.457,3.873,3235.0,550.0
+17073,"Henry County, Illinois",IL,n,4.808,22.041,1.93,26586.0,4077.0
+17075,"Iroquois County, Illinois",IL,n,4.892,26.055,1.989,14234.0,2635.0
+17077,"Jackson County, Illinois",IL,n,4.9,36.7,2.051,31555.0,7185.0
+17079,"Jasper County, Illinois",IL,n,3.6,17.947,3.896,4950.0,639.0
+17081,"Jefferson County, Illinois",IL,n,5.125,27.005,1.816,20344.0,4422.0
+17083,"Jersey County, Illinois",IL,n,3.767,24.83,2.811,12134.0,1907.0
+17085,"Jo Daviess County, Illinois",IL,n,3.85,20.654,2.504,10981.0,1687.0
+17087,"Johnson County, Illinois",IL,n,4.942,35.989,4.794,7943.0,1342.0
+17089,"Kane County, Illinois",IL,n,4.733,20.008,0.687,299654.0,33230.0
+17091,"Kankakee County, Illinois",IL,n,5.433,26.592,1.247,60155.0,11535.0
+17093,"Kendall County, Illinois",IL,n,4.383,19.143,1.331,81226.0,7917.0
+17095,"Knox County, Illinois",IL,n,5.258,27.053,2.096,26725.0,5263.0
+17097,"Lake County, Illinois",IL,n,4.725,22.709,0.523,412833.0,41480.0
+17099,"LaSalle County, Illinois",IL,n,5.3,24.101,1.283,61681.0,11166.0
+17101,"Lawrence County, Illinois",IL,n,4.717,30.713,3.961,9156.0,1910.0
+17103,"Lee County, Illinois",IL,n,4.567,25.436,2.715,19399.0,3109.0
+17105,"Livingston County, Illinois",IL,n,3.958,22.741,2.133,19844.0,3198.0
+17107,"Logan County, Illinois",IL,n,4.642,24.72,2.272,16313.0,2721.0
+17109,"McDonough County, Illinois",IL,n,4.475,30.462,2.365,15206.0,2913.0
+17111,"McHenry County, Illinois",IL,n,4.45,19.193,0.769,182494.0,18045.0
+17113,"McLean County, Illinois",IL,n,3.9,25.112,1.064,101764.0,10614.0
+17115,"Macon County, Illinois",IL,n,5.817,28.83,1.265,54952.0,12078.0
+17117,"Macoupin County, Illinois",IL,n,4.483,27.801,2.048,24658.0,5420.0
+17119,"Madison County, Illinois",IL,n,3.967,25.004,0.833,151392.0,23993.0
+17121,"Marion County, Illinois",IL,n,4.783,29.196,1.808,20082.0,4896.0
+17123,"Marshall County, Illinois",IL,n,4.983,26.797,2.719,6276.0,1071.0
+17125,"Mason County, Illinois",IL,n,4.642,30.336,3.804,6907.0,1479.0
+17127,"Massac County, Illinois",IL,n,4.1,29.515,4.056,7611.0,1824.0
+17129,"Menard County, Illinois",IL,n,4.275,24.794,2.832,6758.0,1130.0
+17131,"Mercer County, Illinois",IL,n,4.708,22.507,2.488,8524.0,1085.0
+17133,"Monroe County, Illinois",IL,n,2.858,15.039,1.683,19829.0,1467.0
+17135,"Montgomery County, Illinois",IL,n,4.533,28.193,2.107,15781.0,3126.0
+17137,"Morgan County, Illinois",IL,n,4.167,28.38,2.653,18564.0,3538.0
+17139,"Moultrie County, Illinois",IL,n,3.575,25.164,2.883,7783.0,1325.0
+17141,"Ogle County, Illinois",IL,n,4.625,24.323,1.8,28566.0,4348.0
+17143,"Peoria County, Illinois",IL,n,5.158,26.195,0.92,99121.0,19485.0
+17145,"Perry County, Illinois",IL,n,4.992,28.237,3.533,11887.0,2332.0
+17147,"Piatt County, Illinois",IL,n,3.517,18.449,1.967,9257.0,914.0
+17149,"Pike County, Illinois",IL,n,4.533,23.609,2.582,7685.0,1408.0
+17151,"Pope County, Illinois",IL,a,5.808,42.177,4.596,2046.0,648.0
+17153,"Pulaski County, Illinois",IL,a,6.025,43.173,5.099,2620.0,1048.0
+17155,"Putnam County, Illinois",IL,n,4.825,22.518,3.931,3021.0,391.0
+17157,"Randolph County, Illinois",IL,n,3.75,25.222,1.976,17049.0,2821.0
+17159,"Richland County, Illinois",IL,n,3.925,23.089,2.941,8469.0,1951.0
+17161,"Rock Island County, Illinois",IL,n,5.108,24.228,1.126,77813.0,13849.0
+17163,"St. Clair County, Illinois",IL,n,4.433,26.403,0.92,145185.0,26048.0
+17165,"Saline County, Illinois",IL,n,4.433,35.243,3.12,13033.0,3552.0
+17167,"Sangamon County, Illinois",IL,n,4.417,26.046,1.181,110106.0,20000.0
+17169,"Schuyler County, Illinois",IL,n,5.008,33.29,4.275,3789.0,925.0
+17171,"Scott County, Illinois",IL,n,4.592,26.314,3.52,2642.0,544.0
+17173,"Shelby County, Illinois",IL,n,3.975,18.983,2.34,11034.0,1999.0
+17175,"Stark County, Illinois",IL,n,5.0,23.842,3.076,2855.0,485.0
+17177,"Stephenson County, Illinois",IL,n,4.333,23.185,1.951,22955.0,4938.0
+17179,"Tazewell County, Illinois",IL,n,4.442,21.399,1.138,73082.0,10714.0
+17181,"Union County, Illinois",IL,n,4.55,33.189,3.71,9088.0,2962.0
+17183,"Vermilion County, Illinois",IL,n,5.45,28.586,1.361,39193.0,10197.0
+17185,"Wabash County, Illinois",IL,n,4.4,29.236,3.56,6020.0,1357.0
+17187,"Warren County, Illinois",IL,n,4.275,26.662,2.797,8814.0,1859.0
+17189,"Washington County, Illinois",IL,n,3.392,21.982,2.535,7514.0,1009.0
+17191,"Wayne County, Illinois",IL,n,4.883,26.787,2.476,8514.0,1660.0
+17193,"White County, Illinois",IL,n,4.717,29.285,3.352,7235.0,1832.0
+17195,"Whiteside County, Illinois",IL,n,4.542,22.159,1.547,29809.0,4890.0
+17197,"Will County, Illinois",IL,n,4.842,21.779,0.566,415096.0,44700.0
+17199,"Williamson County, Illinois",IL,n,4.167,26.684,1.681,38340.0,7812.0
+17201,"Winnebago County, Illinois",IL,n,5.383,27.401,0.978,157773.0,35449.0
+17203,"Woodford County, Illinois",IL,n,3.675,21.782,1.895,20759.0,2102.0
+18001,"Adams County, Indiana",IN,n,3.042,24.281,2.035,18169.0,2233.0
+18003,"Allen County, Indiana",IN,n,3.167,22.983,0.754,221887.0,36110.0
+18005,"Bartholomew County, Indiana",IN,n,3.225,21.781,1.809,47681.0,6107.0
+18007,"Benton County, Indiana",IN,n,2.967,28.767,3.439,4916.0,968.0
+18009,"Blackford County, Indiana",IN,n,3.742,24.24,3.442,6354.0,1319.0
+18011,"Boone County, Indiana",IN,n,2.675,18.352,1.556,42902.0,3066.0
+18013,"Brown County, Indiana",IN,n,3.158,24.601,3.578,8639.0,1185.0
+18015,"Carroll County, Indiana",IN,n,2.917,22.267,2.699,11427.0,1551.0
+18017,"Cass County, Indiana",IN,n,3.667,27.199,2.339,21055.0,3645.0
+18019,"Clark County, Indiana",IN,n,3.358,22.273,1.487,73699.0,10228.0
+18021,"Clay County, Indiana",IN,n,3.225,25.35,2.752,14836.0,2419.0
+18023,"Clinton County, Indiana",IN,n,2.858,20.369,2.0,17904.0,2369.0
+18025,"Crawford County, Indiana",IN,n,3.875,35.83,4.165,5967.0,1285.0
+18027,"Daviess County, Indiana",IN,n,2.8,24.362,1.967,17445.0,2583.0
+18029,"Dearborn County, Indiana",IN,n,3.1,21.805,1.858,28924.0,4149.0
+18031,"Decatur County, Indiana",IN,n,3.083,18.082,2.114,14900.0,1963.0
+18033,"DeKalb County, Indiana",IN,n,2.95,20.218,1.76,24674.0,3229.0
+18035,"Delaware County, Indiana",IN,n,3.8,31.016,1.517,65721.0,15961.0
+18037,"Dubois County, Indiana",IN,n,2.783,18.416,2.226,24006.0,2390.0
+18039,"Elkhart County, Indiana",IN,n,3.392,24.065,1.059,113012.0,15919.0
+18041,"Fayette County, Indiana",IN,n,3.892,29.779,3.151,12845.0,3540.0
+18043,"Floyd County, Indiana",IN,n,3.317,23.774,1.517,46490.0,6820.0
+18045,"Fountain County, Indiana",IN,n,3.2,23.738,2.544,9338.0,1712.0
+18047,"Franklin County, Indiana",IN,n,2.933,22.594,2.488,12899.0,1490.0
+18049,"Fulton County, Indiana",IN,n,3.608,28.602,3.187,10987.0,2359.0
+18051,"Gibson County, Indiana",IN,n,2.833,23.052,1.819,18461.0,2835.0
+18053,"Grant County, Indiana",IN,n,3.692,30.714,1.85,36888.0,8975.0
+18055,"Greene County, Indiana",IN,n,3.425,28.798,2.253,17471.0,3844.0
+18057,"Hamilton County, Indiana",IN,n,2.725,18.345,0.854,213506.0,14199.0
+18059,"Hancock County, Indiana",IN,n,2.833,17.144,1.762,48261.0,3791.0
+18061,"Harrison County, Indiana",IN,n,3.367,24.909,2.428,22590.0,3201.0
+18063,"Hendricks County, Indiana",IN,n,2.733,16.493,0.999,106611.0,8966.0
+18065,"Henry County, Indiana",IN,n,3.267,27.908,2.177,28525.0,6370.0
+18067,"Howard County, Indiana",IN,n,4.858,27.92,1.528,46386.0,9746.0
+18069,"Huntington County, Indiana",IN,n,3.008,22.815,1.996,20933.0,3823.0
+18071,"Jackson County, Indiana",IN,n,2.958,22.554,2.02,26167.0,3143.0
+18073,"Jasper County, Indiana",IN,n,3.583,27.863,2.278,18586.0,2954.0
+18075,"Jay County, Indiana",IN,n,3.05,26.974,2.257,10866.0,2825.0
+18077,"Jefferson County, Indiana",IN,n,3.25,28.423,3.153,19198.0,3144.0
+18079,"Jennings County, Indiana",IN,n,3.125,27.999,2.677,15827.0,3156.0
+18081,"Johnson County, Indiana",IN,n,2.858,19.924,1.252,96183.0,12255.0
+18083,"Knox County, Indiana",IN,n,3.217,25.581,2.756,20081.0,4086.0
+18085,"Kosciusko County, Indiana",IN,n,3.1,21.448,1.588,44737.0,5201.0
+18087,"LaGrange County, Indiana",IN,n,2.942,28.426,1.726,20806.0,1880.0
+18089,"Lake County, Indiana",IN,n,4.592,28.203,0.795,283181.0,52481.0
+18091,"LaPorte County, Indiana",IN,n,3.75,26.788,1.426,64302.0,11352.0
+18093,"Lawrence County, Indiana",IN,n,3.267,23.78,2.128,25375.0,4500.0
+18095,"Madison County, Indiana",IN,n,3.458,26.491,1.265,75772.0,18088.0
+18097,"Marion County, Indiana",IN,n,3.383,22.927,0.604,578892.0,115523.0
+18099,"Marshall County, Indiana",IN,n,3.117,22.69,1.813,24915.0,3013.0
+18101,"Martin County, Indiana",IN,n,2.908,24.492,3.977,5403.0,777.0
+18103,"Miami County, Indiana",IN,n,3.742,30.315,2.452,20976.0,4442.0
+18105,"Monroe County, Indiana",IN,n,3.192,31.819,1.342,85729.0,11845.0
+18107,"Montgomery County, Indiana",IN,n,2.742,22.349,1.831,21344.0,2834.0
+18109,"Morgan County, Indiana",IN,n,3.092,25.827,1.589,41863.0,6626.0
+18111,"Newton County, Indiana",IN,n,3.617,31.445,3.169,7947.0,1177.0
+18113,"Noble County, Indiana",IN,n,3.175,24.604,1.849,26805.0,3737.0
+18115,"Ohio County, Indiana",IN,n,3.158,22.808,3.892,3274.0,505.0
+18117,"Orange County, Indiana",IN,n,3.158,25.059,3.099,10771.0,2343.0
+18119,"Owen County, Indiana",IN,n,3.283,25.718,2.26,12179.0,2555.0
+18121,"Parke County, Indiana",IN,n,3.667,29.198,3.042,9057.0,1908.0
+18123,"Perry County, Indiana",IN,n,3.167,24.818,3.119,11161.0,2014.0
+18125,"Pike County, Indiana",IN,n,3.375,24.081,3.504,6579.0,1185.0
+18127,"Porter County, Indiana",IN,n,3.625,25.123,1.224,101341.0,14273.0
+18129,"Posey County, Indiana",IN,n,2.967,20.075,2.465,13974.0,1710.0
+18131,"Pulaski County, Indiana",IN,n,2.625,24.535,3.101,6707.0,1369.0
+18133,"Putnam County, Indiana",IN,n,3.15,28.332,1.98,22227.0,2748.0
+18135,"Randolph County, Indiana",IN,n,3.258,27.684,3.119,13294.0,3143.0
+18137,"Ripley County, Indiana",IN,n,3.008,22.423,1.852,16135.0,2698.0
+18139,"Rush County, Indiana",IN,n,3.175,23.961,3.324,9389.0,2027.0
+18141,"St. Joseph County, Indiana",IN,n,3.7,25.872,0.883,153963.0,25421.0
+18143,"Scott County, Indiana",IN,n,3.85,27.327,3.524,14123.0,3623.0
+18145,"Shelby County, Indiana",IN,n,3.058,22.712,1.9,25806.0,4802.0
+18147,"Spencer County, Indiana",IN,n,2.983,20.858,2.392,11137.0,1410.0
+18149,"Starke County, Indiana",IN,n,4.275,31.175,2.977,12838.0,3103.0
+18151,"Steuben County, Indiana",IN,n,3.183,27.012,2.143,18984.0,2961.0
+18153,"Sullivan County, Indiana",IN,n,3.125,25.492,2.817,12578.0,2456.0
+18155,"Switzerland County, Indiana",IN,n,3.667,28.45,3.536,5459.0,993.0
+18157,"Tippecanoe County, Indiana",IN,n,3.1,30.497,1.103,113410.0,12699.0
+18159,"Tipton County, Indiana",IN,n,3.225,21.365,3.307,8496.0,1104.0
+18161,"Union County, Indiana",IN,n,2.6,23.189,4.343,3838.0,617.0
+18163,"Vanderburgh County, Indiana",IN,n,3.3,23.849,0.961,103186.0,19444.0
+18165,"Vermillion County, Indiana",IN,n,3.842,32.104,3.134,8665.0,2051.0
+18167,"Vigo County, Indiana",IN,n,3.558,31.055,1.485,61512.0,13969.0
+18169,"Wabash County, Indiana",IN,n,3.175,24.114,2.438,16772.0,2285.0
+18171,"Warren County, Indiana",IN,n,2.892,20.492,3.205,4666.0,666.0
+18173,"Warrick County, Indiana",IN,n,2.975,21.233,1.567,36531.0,4982.0
+18175,"Washington County, Indiana",IN,n,3.267,25.244,2.273,15982.0,2918.0
+18177,"Wayne County, Indiana",IN,n,3.467,29.672,1.81,36577.0,9228.0
+18179,"Wells County, Indiana",IN,n,2.658,18.091,1.786,15468.0,1851.0
+18181,"White County, Indiana",IN,n,3.242,23.717,2.192,13213.0,1794.0
+18183,"Whitley County, Indiana",IN,n,2.85,19.725,2.291,19360.0,2486.0
+19001,"Adair County, Iowa",IA,n,2.175,18.741,2.742,3932.0,755.0
+19003,"Adams County, Iowa",IA,n,2.6,21.184,3.585,1876.0,339.0
+19005,"Allamakee County, Iowa",IA,n,4.35,20.117,2.878,7131.0,1043.0
+19007,"Appanoose County, Iowa",IA,n,3.7,27.492,4.067,6404.0,1365.0
+19009,"Audubon County, Iowa",IA,n,2.442,19.326,3.665,2899.0,629.0
+19011,"Benton County, Iowa",IA,n,3.108,17.954,1.962,14181.0,1620.0
+19013,"Black Hawk County, Iowa",IA,n,3.85,21.155,1.333,74499.0,13669.0
+19015,"Boone County, Iowa",IA,n,2.733,16.817,2.352,15273.0,2235.0
+19017,"Bremer County, Iowa",IA,n,3.125,18.749,2.214,13552.0,1786.0
+19019,"Buchanan County, Iowa",IA,n,3.192,17.702,1.739,11138.0,1721.0
+19021,"Buena Vista County, Iowa",IA,n,2.658,20.589,2.571,11264.0,1806.0
+19023,"Butler County, Iowa",IA,n,3.592,17.63,2.021,7504.0,1152.0
+19025,"Calhoun County, Iowa",IA,n,2.925,23.5,2.605,5168.0,1058.0
+19027,"Carroll County, Iowa",IA,n,2.367,17.423,2.323,10806.0,1882.0
+19029,"Cass County, Iowa",IA,n,3.008,16.683,2.756,6750.0,1540.0
+19031,"Cedar County, Iowa",IA,n,2.975,18.274,2.702,10212.0,1745.0
+19033,"Cerro Gordo County, Iowa",IA,n,3.217,18.401,1.877,22815.0,4010.0
+19035,"Cherokee County, Iowa",IA,n,2.375,13.265,3.173,5893.0,958.0
+19037,"Chickasaw County, Iowa",IA,n,2.708,15.575,2.246,6115.0,618.0
+19039,"Clarke County, Iowa",IA,n,2.9,22.083,5.05,4966.0,835.0
+19041,"Clay County, Iowa",IA,n,2.833,16.877,2.89,8700.0,1446.0
+19043,"Clayton County, Iowa",IA,n,3.717,21.121,1.952,8745.0,1559.0
+19045,"Clinton County, Iowa",IA,n,4.175,24.298,1.913,25301.0,5323.0
+19047,"Crawford County, Iowa",IA,n,4.225,21.139,3.467,8845.0,1690.0
+19049,"Dallas County, Iowa",IA,n,2.95,14.462,1.12,63372.0,5590.0
+19051,"Davis County, Iowa",IA,n,3.1,25.237,3.137,4558.0,763.0
+19053,"Decatur County, Iowa",IA,n,3.05,22.933,2.994,3981.0,750.0
+19055,"Delaware County, Iowa",IA,n,2.842,14.357,2.612,9318.0,1310.0
+19057,"Des Moines County, Iowa",IA,n,3.983,22.053,1.954,20928.0,4784.0
+19059,"Dickinson County, Iowa",IA,n,3.125,15.754,2.192,9312.0,1507.0
+19061,"Dubuque County, Iowa",IA,n,3.242,19.334,1.173,54647.0,7689.0
+19063,"Emmet County, Iowa",IA,n,3.6,16.832,3.296,4763.0,746.0
+19065,"Fayette County, Iowa",IA,n,3.467,22.585,2.653,10209.0,2049.0
+19067,"Floyd County, Iowa",IA,n,3.5,20.882,3.252,7962.0,1685.0
+19069,"Franklin County, Iowa",IA,n,3.333,25.99,3.904,5120.0,636.0
+19071,"Fremont County, Iowa",IA,n,2.992,22.944,2.719,3439.0,510.0
+19073,"Greene County, Iowa",IA,n,3.358,21.604,3.107,4498.0,746.0
+19075,"Grundy County, Iowa",IA,n,2.967,18.19,2.319,6628.0,708.0
+19077,"Guthrie County, Iowa",IA,n,3.075,18.404,2.304,5624.0,895.0
+19079,"Hamilton County, Iowa",IA,n,2.617,19.968,2.891,7922.0,1148.0
+19081,"Hancock County, Iowa",IA,n,3.033,16.967,3.039,5694.0,963.0
+19083,"Hardin County, Iowa",IA,n,3.008,23.503,2.433,9081.0,1847.0
+19085,"Harrison County, Iowa",IA,n,2.675,18.0,2.149,8012.0,1051.0
+19087,"Henry County, Iowa",IA,n,3.308,20.434,2.396,11234.0,2067.0
+19089,"Howard County, Iowa",IA,n,2.992,16.723,3.002,4900.0,588.0
+19091,"Humboldt County, Iowa",IA,n,2.942,20.264,2.959,5031.0,951.0
+19093,"Ida County, Iowa",IA,n,2.65,16.371,3.164,3518.0,667.0
+19095,"Iowa County, Iowa",IA,n,3.392,17.548,2.068,8992.0,1156.0
+19097,"Jackson County, Iowa",IA,n,3.892,22.651,2.655,10436.0,1700.0
+19099,"Jasper County, Iowa",IA,n,3.292,22.699,2.195,21214.0,3554.0
+19101,"Jefferson County, Iowa",IA,n,3.267,32.776,3.201,8508.0,1861.0
+19103,"Johnson County, Iowa",IA,n,2.675,22.704,1.209,96630.0,10559.0
+19105,"Jones County, Iowa",IA,n,3.517,22.009,2.996,11787.0,2497.0
+19107,"Keokuk County, Iowa",IA,n,3.058,24.101,3.226,5277.0,1256.0
+19109,"Kossuth County, Iowa",IA,n,2.767,16.406,2.545,7359.0,1065.0
+19111,"Lee County, Iowa",IA,n,3.583,24.972,2.239,18010.0,4273.0
+19113,"Linn County, Iowa",IA,n,3.508,18.949,0.919,132633.0,20692.0
+19115,"Louisa County, Iowa",IA,n,3.408,22.017,2.696,5949.0,884.0
+19117,"Lucas County, Iowa",IA,n,3.7,24.427,3.559,4616.0,1016.0
+19119,"Lyon County, Iowa",IA,n,2.367,16.418,2.677,6119.0,777.0
+19121,"Madison County, Iowa",IA,n,3.008,16.123,2.392,9275.0,1123.0
+19123,"Mahaska County, Iowa",IA,n,2.592,21.716,1.889,11929.0,2374.0
+19125,"Marion County, Iowa",IA,n,2.633,18.33,1.7,18253.0,2845.0
+19127,"Marshall County, Iowa",IA,n,5.792,18.52,1.852,21587.0,3725.0
+19129,"Mills County, Iowa",IA,n,2.992,23.503,2.49,8092.0,1290.0
+19131,"Mitchell County, Iowa",IA,n,2.742,15.375,2.595,5583.0,788.0
+19133,"Monona County, Iowa",IA,n,2.958,19.991,2.762,4381.0,886.0
+19135,"Monroe County, Iowa",IA,n,3.225,22.62,4.549,4119.0,858.0
+19137,"Montgomery County, Iowa",IA,n,2.833,27.809,4.785,5373.0,1475.0
+19139,"Muscatine County, Iowa",IA,n,3.625,21.076,1.907,23651.0,4304.0
+19141,"O'Brien County, Iowa",IA,n,2.317,16.194,3.359,7421.0,1403.0
+19143,"Osceola County, Iowa",IA,n,2.158,16.722,2.796,3157.0,455.0
+19145,"Page County, Iowa",IA,n,2.6,24.691,2.844,8345.0,1813.0
+19147,"Palo Alto County, Iowa",IA,n,2.6,17.992,3.11,4621.0,952.0
+19149,"Plymouth County, Iowa",IA,n,2.567,14.437,2.179,13720.0,1766.0
+19151,"Pocahontas County, Iowa",IA,n,3.083,22.144,3.513,3563.0,765.0
+19153,"Polk County, Iowa",IA,n,3.408,18.581,0.7,298300.0,45832.0
+19155,"Pottawattamie County, Iowa",IA,n,3.633,24.336,1.06,51802.0,9620.0
+19157,"Poweshiek County, Iowa",IA,n,2.933,21.414,2.536,9953.0,1320.0
+19159,"Ringgold County, Iowa",IA,n,2.492,19.314,4.603,2376.0,463.0
+19161,"Sac County, Iowa",IA,n,2.783,15.762,2.692,5084.0,876.0
+19163,"Scott County, Iowa",IA,n,4.033,21.175,1.083,99338.0,16911.0
+19165,"Shelby County, Iowa",IA,n,2.658,21.851,3.649,6029.0,964.0
+19167,"Sioux County, Iowa",IA,n,2.275,16.186,1.664,18918.0,1962.0
+19169,"Story County, Iowa",IA,n,2.875,26.93,1.379,60228.0,5075.0
+19171,"Tama County, Iowa",IA,n,4.483,22.408,2.18,8959.0,1683.0
+19173,"Taylor County, Iowa",IA,n,2.158,20.145,3.422,3066.0,604.0
+19175,"Union County, Iowa",IA,n,3.308,28.237,4.296,6439.0,1653.0
+19177,"Van Buren County, Iowa",IA,n,3.125,29.274,4.32,3648.0,776.0
+19179,"Wapello County, Iowa",IA,n,3.95,25.491,2.311,19498.0,3815.0
+19181,"Warren County, Iowa",IA,n,2.992,17.644,1.414,30470.0,3572.0
+19183,"Washington County, Iowa",IA,n,2.55,16.131,2.348,12029.0,1951.0
+19185,"Wayne County, Iowa",IA,n,2.858,21.605,2.501,3247.0,669.0
+19187,"Webster County, Iowa",IA,n,3.408,23.055,2.091,20150.0,4378.0
+19189,"Winnebago County, Iowa",IA,n,3.442,19.34,3.297,5694.0,865.0
+19191,"Winneshiek County, Iowa",IA,n,2.792,18.21,2.364,10580.0,1341.0
+19193,"Woodbury County, Iowa",IA,n,3.383,22.599,1.263,58750.0,12164.0
+19195,"Worth County, Iowa",IA,n,2.775,14.95,2.781,4094.0,513.0
+19197,"Wright County, Iowa",IA,n,2.608,22.02,2.8,6383.0,916.0
+21001,"Adair County, Kentucky",KY,n,4.375,35.175,3.579,10778.0,3240.0
+21003,"Allen County, Kentucky",KY,n,4.158,30.47,2.705,12193.0,2942.0
+21005,"Anderson County, Kentucky",KY,n,4.133,26.619,2.776,14185.0,2859.0
+21007,"Ballard County, Kentucky",KY,n,4.717,29.084,3.588,4348.0,965.0
+21009,"Barren County, Kentucky",KY,n,4.658,34.824,2.86,25205.0,7546.0
+21011,"Bath County, Kentucky",KY,n,5.558,34.647,4.368,7190.0,2268.0
+21013,"Bell County, Kentucky",KY,a,5.783,49.692,4.073,13495.0,5671.0
+21015,"Boone County, Kentucky",KY,n,3.808,20.32,1.01,80142.0,10049.0
+21017,"Bourbon County, Kentucky",KY,n,4.0,30.18,3.215,11251.0,3153.0
+21019,"Boyd County, Kentucky",KY,n,5.133,34.696,1.976,26977.0,7506.0
+21021,"Boyle County, Kentucky",KY,n,4.517,31.466,2.355,17474.0,3742.0
+21023,"Bracken County, Kentucky",KY,n,4.767,30.287,4.658,4732.0,1330.0
+21025,"Breathitt County, Kentucky",KY,a,5.742,51.401,4.537,7769.0,4287.0
+21027,"Breckinridge County, Kentucky",KY,n,5.05,34.172,3.084,11308.0,3533.0
+21029,"Bullitt County, Kentucky",KY,n,4.675,23.131,1.335,49943.0,8530.0
+21031,"Butler County, Kentucky",KY,n,5.025,35.041,3.655,6883.0,1972.0
+21033,"Caldwell County, Kentucky",KY,n,4.025,30.427,4.853,6695.0,1518.0
+21035,"Calloway County, Kentucky",KY,n,4.808,32.897,2.748,22464.0,4716.0
+21037,"Campbell County, Kentucky",KY,n,3.758,21.609,1.419,55673.0,7026.0
+21039,"Carlisle County, Kentucky",KY,n,4.383,28.766,4.172,2603.0,725.0
+21041,"Carroll County, Kentucky",KY,n,3.942,32.389,4.882,5910.0,1369.0
+21043,"Carter County, Kentucky",KY,t,6.725,39.849,3.592,14650.0,4025.0
+21045,"Casey County, Kentucky",KY,a,4.617,40.475,4.24,8612.0,2754.0
+21047,"Christian County, Kentucky",KY,n,5.533,35.52,2.129,40321.0,7960.0
+21049,"Clark County, Kentucky",KY,n,4.008,28.732,2.746,21303.0,5184.0
+21051,"Clay County, Kentucky",KY,a,5.817,46.664,3.804,12302.0,4972.0
+21053,"Clinton County, Kentucky",KY,n,5.233,29.38,3.593,5141.0,1910.0
+21055,"Crittenden County, Kentucky",KY,n,4.708,36.776,3.763,4794.0,1272.0
+21057,"Cumberland County, Kentucky",KY,a,4.033,40.067,6.462,3169.0,1357.0
+21059,"Daviess County, Kentucky",KY,n,3.975,25.664,1.589,57535.0,13335.0
+21061,"Edmonson County, Kentucky",KY,a,5.458,41.598,4.602,7231.0,2109.0
+21063,"Elliott County, Kentucky",KY,t,7.475,43.937,7.113,4194.0,1382.0
+21065,"Estill County, Kentucky",KY,a,5.692,42.268,3.958,8043.0,3107.0
+21067,"Fayette County, Kentucky",KY,n,3.667,22.787,0.838,196917.0,31884.0
+21069,"Fleming County, Kentucky",KY,n,4.983,37.726,3.656,8554.0,3102.0
+21071,"Floyd County, Kentucky",KY,a,5.783,48.819,3.051,19821.0,7809.0
+21073,"Franklin County, Kentucky",KY,n,3.808,26.167,2.083,29825.0,6182.0
+21075,"Fulton County, Kentucky",KY,a,4.933,39.644,6.532,3574.0,1145.0
+21077,"Gallatin County, Kentucky",KY,n,4.275,29.22,3.683,5136.0,949.0
+21079,"Garrard County, Kentucky",KY,n,4.142,34.059,3.426,10139.0,3083.0
+21081,"Grant County, Kentucky",KY,n,4.25,25.265,2.691,14374.0,3615.0
+21083,"Graves County, Kentucky",KY,n,3.917,31.204,2.823,20147.0,5333.0
+21085,"Grayson County, Kentucky",KY,n,5.85,34.471,2.746,14983.0,4557.0
+21087,"Green County, Kentucky",KY,n,4.733,37.482,3.847,6203.0,2221.0
+21089,"Greenup County, Kentucky",KY,n,5.683,36.906,2.591,19434.0,4881.0
+21091,"Hancock County, Kentucky",KY,n,4.442,29.848,3.238,4982.0,1407.0
+21093,"Hardin County, Kentucky",KY,n,5.092,29.56,1.807,65067.0,12802.0
+21095,"Harlan County, Kentucky",KY,a,6.133,49.823,3.201,14170.0,6210.0
+21097,"Harrison County, Kentucky",KY,n,3.967,28.766,3.054,10561.0,2739.0
+21099,"Hart County, Kentucky",KY,n,4.425,35.246,3.747,10976.0,3442.0
+21101,"Henderson County, Kentucky",KY,n,4.458,28.812,2.257,24865.0,6991.0
+21103,"Henry County, Kentucky",KY,n,4.225,31.983,3.146,8892.0,2311.0
+21105,"Hickman County, Kentucky",KY,n,4.717,26.79,4.63,2428.0,801.0
+21107,"Hopkins County, Kentucky",KY,n,4.542,34.178,2.224,25120.0,7323.0
+21109,"Jackson County, Kentucky",KY,t,6.908,40.998,6.032,7146.0,2578.0
+21111,"Jefferson County, Kentucky",KY,n,4.533,24.088,0.695,456826.0,94788.0
+21113,"Jessamine County, Kentucky",KY,n,3.808,27.139,1.918,31240.0,6948.0
+21115,"Johnson County, Kentucky",KY,a,6.033,40.722,3.475,12652.0,5819.0
+21117,"Kenton County, Kentucky",KY,n,3.808,21.116,1.066,100869.0,16162.0
+21119,"Knott County, Kentucky",KY,a,5.983,50.31,4.754,7747.0,3555.0
+21121,"Knox County, Kentucky",KY,a,5.858,51.632,3.802,16905.0,8679.0
+21123,"Larue County, Kentucky",KY,n,4.467,29.906,3.496,8704.0,2173.0
+21125,"Laurel County, Kentucky",KY,n,5.425,34.154,2.217,36687.0,11951.0
+21127,"Lawrence County, Kentucky",KY,t,6.658,43.383,4.656,8741.0,3343.0
+21129,"Lee County, Kentucky",KY,n,4.775,36.72,5.087,4398.0,1562.0
+21131,"Leslie County, Kentucky",KY,a,5.0,45.486,6.163,5942.0,2390.0
+21133,"Letcher County, Kentucky",KY,a,5.108,45.143,4.064,11540.0,5595.0
+21135,"Lewis County, Kentucky",KY,t,7.917,42.147,3.601,7204.0,2819.0
+21137,"Lincoln County, Kentucky",KY,n,4.933,35.389,3.009,13489.0,4443.0
+21139,"Livingston County, Kentucky",KY,n,5.042,29.897,5.069,4908.0,1287.0
+21141,"Logan County, Kentucky",KY,n,4.692,30.88,3.136,15351.0,3932.0
+21143,"Lyon County, Kentucky",KY,n,4.808,28.638,4.98,5324.0,647.0
+21145,"McCracken County, Kentucky",KY,n,4.258,26.688,1.581,37600.0,9388.0
+21147,"McCreary County, Kentucky",KY,a,5.817,50.63,4.867,10188.0,4332.0
+21149,"McLean County, Kentucky",KY,n,4.492,31.203,3.976,5026.0,895.0
+21151,"Madison County, Kentucky",KY,n,4.858,28.005,1.334,56911.0,13668.0
+21153,"Magoffin County, Kentucky",KY,t,7.992,56.894,5.679,6528.0,3517.0
+21155,"Marion County, Kentucky",KY,n,5.025,28.662,2.905,11262.0,2835.0
+21157,"Marshall County, Kentucky",KY,n,4.825,30.119,2.321,17613.0,3507.0
+21159,"Martin County, Kentucky",KY,t,8.25,50.208,6.314,6788.0,2644.0
+21161,"Mason County, Kentucky",KY,n,5.475,34.179,3.263,9500.0,3373.0
+21163,"Meade County, Kentucky",KY,n,4.725,27.855,2.958,18193.0,3667.0
+21165,"Menifee County, Kentucky",KY,a,6.267,47.072,6.277,3334.0,1283.0
+21167,"Mercer County, Kentucky",KY,n,4.508,28.331,3.082,13033.0,2965.0
+21169,"Metcalfe County, Kentucky",KY,n,4.233,35.822,4.741,5696.0,2144.0
+21171,"Monroe County, Kentucky",KY,n,4.508,29.288,3.925,6240.0,1951.0
+21173,"Montgomery County, Kentucky",KY,n,4.8,29.713,3.072,16445.0,4578.0
+21175,"Morgan County, Kentucky",KY,a,5.558,40.564,3.758,8531.0,2176.0
+21177,"Muhlenberg County, Kentucky",KY,n,5.417,34.466,3.38,17376.0,4912.0
+21179,"Nelson County, Kentucky",KY,n,4.475,23.451,1.993,27389.0,5136.0
+21181,"Nicholas County, Kentucky",KY,n,4.292,33.791,5.387,4357.0,1446.0
+21183,"Ohio County, Kentucky",KY,n,5.117,32.074,3.352,13053.0,4251.0
+21185,"Oldham County, Kentucky",KY,n,3.817,20.171,1.346,40190.0,3632.0
+21187,"Owen County, Kentucky",KY,n,4.142,30.582,4.61,6322.0,1774.0
+21189,"Owsley County, Kentucky",KY,a,4.992,57.739,8.169,2318.0,1333.0
+21191,"Pendleton County, Kentucky",KY,n,4.183,31.48,4.605,8341.0,2091.0
+21193,"Perry County, Kentucky",KY,a,4.533,42.001,4.029,15607.0,8054.0
+21195,"Pike County, Kentucky",KY,a,6.258,46.087,2.131,32480.0,11612.0
+21197,"Powell County, Kentucky",KY,a,4.583,38.711,4.848,7311.0,2524.0
+21199,"Pulaski County, Kentucky",KY,n,4.7,35.122,1.769,37169.0,12833.0
+21201,"Robertson County, Kentucky",KY,a,5.342,43.023,8.691,1268.0,444.0
+21203,"Rockcastle County, Kentucky",KY,a,5.025,39.841,2.877,9268.0,3394.0
+21205,"Rowan County, Kentucky",KY,n,5.142,32.652,3.318,14013.0,3659.0
+21207,"Russell County, Kentucky",KY,n,4.325,33.524,4.231,9753.0,3771.0
+21209,"Scott County, Kentucky",KY,n,3.7,23.214,1.6,35433.0,4611.0
+21211,"Shelby County, Kentucky",KY,n,3.867,25.069,2.367,29085.0,4584.0
+21213,"Simpson County, Kentucky",KY,n,4.567,28.421,3.745,11618.0,2494.0
+21215,"Spencer County, Kentucky",KY,n,4.408,26.531,3.182,12056.0,1961.0
+21217,"Taylor County, Kentucky",KY,n,4.767,31.95,3.652,14533.0,4228.0
+21219,"Todd County, Kentucky",KY,n,3.658,32.539,4.065,6709.0,1469.0
+21221,"Trigg County, Kentucky",KY,n,4.783,35.818,3.889,7722.0,1887.0
+21223,"Trimble County, Kentucky",KY,n,4.042,31.696,6.346,4958.0,1291.0
+21225,"Union County, Kentucky",KY,n,4.15,34.79,3.539,7754.0,1566.0
+21227,"Warren County, Kentucky",KY,n,4.083,25.746,1.427,83453.0,17535.0
+21229,"Washington County, Kentucky",KY,n,3.958,29.158,4.054,6758.0,1848.0
+21231,"Wayne County, Kentucky",KY,a,6.167,39.941,3.786,10933.0,4222.0
+21233,"Webster County, Kentucky",KY,n,4.375,34.281,2.749,7171.0,1795.0
+21235,"Whitley County, Kentucky",KY,n,4.433,38.623,3.314,20093.0,8050.0
+21237,"Wolfe County, Kentucky",KY,t,8.4,60.858,7.034,3557.0,2455.0
+21239,"Woodford County, Kentucky",KY,n,3.383,20.396,2.363,14935.0,2100.0
+22001,"Acadia Parish, Louisiana",LA,n,4.067,37.035,2.48,31528.0,10697.0
+22003,"Allen Parish, Louisiana",LA,n,4.708,35.011,4.871,13463.0,3598.0
+22005,"Ascension Parish, Louisiana",LA,n,3.542,22.153,1.825,76501.0,13059.0
+22007,"Assumption Parish, Louisiana",LA,n,4.242,31.241,3.681,11736.0,2938.0
+22009,"Avoyelles Parish, Louisiana",LA,n,4.625,36.997,2.322,21767.0,8160.0
+22011,"Beauregard Parish, Louisiana",LA,n,4.25,32.793,2.533,20640.0,4860.0
+22013,"Bienville Parish, Louisiana",LA,a,5.442,40.537,4.18,6850.0,2527.0
+22015,"Bossier Parish, Louisiana",LA,n,3.817,29.58,1.709,74772.0,15368.0
+22017,"Caddo Parish, Louisiana",LA,n,4.3,34.382,1.295,127343.0,41436.0
+22019,"Calcasieu Parish, Louisiana",LA,n,4.342,29.738,1.522,117515.0,27578.0
+22021,"Caldwell Parish, Louisiana",LA,a,4.917,43.435,5.748,5518.0,2261.0
+22023,"Cameron Parish, Louisiana",LA,n,4.125,29.062,5.122,2747.0,696.0
+22025,"Catahoula Parish, Louisiana",LA,a,4.967,41.172,4.849,4909.0,1543.0
+22027,"Claiborne Parish, Louisiana",LA,a,6.042,45.217,5.126,7756.0,2914.0
+22029,"Concordia Parish, Louisiana",LA,a,5.975,44.517,4.213,9988.0,3612.0
+22031,"De Soto Parish, Louisiana",LA,n,4.492,35.829,3.241,15022.0,4933.0
+22033,"East Baton Rouge Parish, Louisiana",LA,n,4.05,30.765,1.023,262450.0,60032.0
+22035,"East Carroll Parish, Louisiana",LA,t,11.633,34.877,9.574,4375.0,1378.0
+22037,"East Feliciana Parish, Louisiana",LA,n,4.225,36.025,4.26,11730.0,2475.0
+22039,"Evangeline Parish, Louisiana",LA,n,4.5,37.587,3.039,17859.0,6444.0
+22041,"Franklin Parish, Louisiana",LA,n,5.35,36.912,3.341,10339.0,3494.0
+22043,"Grant Parish, Louisiana",LA,n,4.058,31.855,3.825,13606.0,3126.0
+22045,"Iberia Parish, Louisiana",LA,n,4.483,33.943,2.141,38202.0,13062.0
+22047,"Iberville Parish, Louisiana",LA,n,4.675,33.932,3.749,17976.0,3670.0
+22049,"Jackson Parish, Louisiana",LA,a,4.6,40.734,4.748,8401.0,2438.0
+22051,"Jefferson Parish, Louisiana",LA,n,3.933,26.593,0.726,245723.0,57402.0
+22053,"Jefferson Davis Parish, Louisiana",LA,n,4.375,33.52,3.624,17780.0,4608.0
+22055,"Lafayette Parish, Louisiana",LA,n,3.617,26.669,1.192,146559.0,29740.0
+22057,"Lafourche Parish, Louisiana",LA,n,3.833,32.327,1.558,55856.0,14665.0
+22059,"LaSalle Parish, Louisiana",LA,n,3.583,29.408,4.579,8578.0,1949.0
+22061,"Lincoln Parish, Louisiana",LA,a,4.383,42.656,2.705,28268.0,8185.0
+22063,"Livingston Parish, Louisiana",LA,n,3.7,26.97,1.507,86378.0,17936.0
+22065,"Madison Parish, Louisiana",LA,a,6.3,39.665,5.228,5154.0,1925.0
+22067,"Morehouse Parish, Louisiana",LA,n,5.767,37.31,3.871,13289.0,4923.0
+22069,"Natchitoches Parish, Louisiana",LA,a,5.533,38.833,1.968,20067.0,6972.0
+22071,"Orleans Parish, Louisiana",LA,n,4.667,32.244,0.971,225080.0,59451.0
+22073,"Ouachita Parish, Louisiana",LA,n,4.208,30.823,1.379,90215.0,27239.0
+22075,"Plaquemines Parish, Louisiana",LA,n,3.892,25.891,3.493,13504.0,2120.0
+22077,"Pointe Coupee Parish, Louisiana",LA,n,4.467,32.635,3.254,10937.0,3094.0
+22079,"Rapides Parish, Louisiana",LA,n,3.917,30.823,1.449,71166.0,21248.0
+22081,"Red River Parish, Louisiana",LA,a,5.058,39.088,6.204,4082.0,1428.0
+22083,"Richland Parish, Louisiana",LA,n,4.892,38.569,3.787,11023.0,4488.0
+22085,"Sabine Parish, Louisiana",LA,a,4.75,40.292,2.828,11659.0,3995.0
+22087,"St. Bernard Parish, Louisiana",LA,n,4.55,33.571,2.884,25927.0,8887.0
+22089,"St. Charles Parish, Louisiana",LA,n,3.825,26.975,2.755,29988.0,4557.0
+22091,"St. Helena Parish, Louisiana",LA,t,6.517,42.604,6.828,6218.0,2885.0
+22093,"St. James Parish, Louisiana",LA,n,4.85,28.374,3.166,10799.0,2431.0
+22095,"St. John the Baptist Parish, Louisiana",LA,n,5.125,34.62,2.904,23764.0,6721.0
+22097,"St. Landry Parish, Louisiana",LA,n,4.992,38.195,2.038,44218.0,14895.0
+22099,"St. Martin Parish, Louisiana",LA,n,4.05,30.052,1.875,29208.0,8799.0
+22101,"St. Mary Parish, Louisiana",LA,n,4.833,36.094,2.863,26190.0,8856.0
+22103,"St. Tammany Parish, Louisiana",LA,n,3.875,25.422,1.039,151872.0,26847.0
+22105,"Tangipahoa Parish, Louisiana",LA,n,4.958,31.971,2.036,77833.0,24541.0
+22107,"Tensas Parish, Louisiana",LA,t,7.125,55.536,7.177,1835.0,821.0
+22109,"Terrebonne Parish, Louisiana",LA,n,3.833,30.185,1.965,60406.0,14821.0
+22111,"Union Parish, Louisiana",LA,n,4.933,37.298,3.774,11054.0,3766.0
+22113,"Vermilion Parish, Louisiana",LA,n,3.9,32.487,2.307,31964.0,9156.0
+22115,"Vernon Parish, Louisiana",LA,n,5.058,36.324,1.676,27384.0,5813.0
+22117,"Washington Parish, Louisiana",LA,a,4.592,40.137,2.847,24902.0,9410.0
+22119,"Webster Parish, Louisiana",LA,n,4.925,37.878,3.21,19561.0,7718.0
+22121,"West Baton Rouge Parish, Louisiana",LA,n,4.083,25.08,3.545,16513.0,2805.0
+22123,"West Carroll Parish, Louisiana",LA,t,6.575,36.157,4.193,5156.0,2146.0
+22125,"West Feliciana Parish, Louisiana",LA,n,2.992,23.81,5.954,10102.0,1074.0
+22127,"Winn Parish, Louisiana",LA,n,4.842,36.2,5.806,8092.0,2585.0
+23001,"Androscoggin County, Maine",ME,n,3.358,23.916,1.256,64902.0,13173.0
+23003,"Aroostook County, Maine",ME,n,4.667,29.988,1.611,36008.0,9466.0
+23005,"Cumberland County, Maine",ME,n,2.6,18.52,0.654,182842.0,19509.0
+23007,"Franklin County, Maine",ME,n,3.95,30.128,2.196,16799.0,3987.0
+23009,"Hancock County, Maine",ME,n,3.625,25.059,1.802,30981.0,5347.0
+23011,"Kennebec County, Maine",ME,n,3.125,26.367,1.555,72623.0,14377.0
+23013,"Knox County, Maine",ME,n,3.275,22.614,2.407,21923.0,3323.0
+23015,"Lincoln County, Maine",ME,n,3.292,24.53,2.257,18905.0,3126.0
+23017,"Oxford County, Maine",ME,n,3.783,30.249,2.255,33529.0,7934.0
+23019,"Penobscot County, Maine",ME,n,3.467,27.854,1.123,91066.0,19936.0
+23021,"Piscataquis County, Maine",ME,n,5.15,29.801,2.927,9602.0,2263.0
+23023,"Sagadahoc County, Maine",ME,n,2.592,22.533,2.53,20912.0,3202.0
+23025,"Somerset County, Maine",ME,n,4.467,30.781,1.915,28978.0,7801.0
+23027,"Waldo County, Maine",ME,n,3.683,27.661,1.975,22033.0,4508.0
+23029,"Washington County, Maine",ME,n,5.167,32.479,1.485,16531.0,4606.0
+23031,"York County, Maine",ME,n,2.942,20.329,0.964,125468.0,15357.0
+24001,"Allegany County, Maryland",MD,n,5.533,32.826,1.847,39165.0,9927.0
+24003,"Anne Arundel County, Maryland",MD,n,3.525,19.735,0.719,356177.0,37533.0
+24005,"Baltimore County, Maryland",MD,n,4.125,23.08,0.569,486810.0,81371.0
+24009,"Calvert County, Maryland",MD,n,3.525,21.753,1.468,55078.0,5020.0
+24011,"Caroline County, Maryland",MD,n,3.967,25.332,1.976,19121.0,5606.0
+24013,"Carroll County, Maryland",MD,n,3.133,19.417,0.904,101031.0,9236.0
+24015,"Cecil County, Maryland",MD,n,4.167,26.768,1.816,61466.0,10718.0
+24017,"Charles County, Maryland",MD,n,4.533,21.419,1.095,102584.0,12157.0
+24019,"Dorchester County, Maryland",MD,n,4.675,28.631,3.053,17607.0,5938.0
+24021,"Frederick County, Maryland",MD,n,3.592,19.541,0.713,169035.0,17430.0
+24023,"Garrett County, Maryland",MD,n,4.192,26.545,2.416,16003.0,3787.0
+24025,"Harford County, Maryland",MD,n,3.642,20.417,0.993,153667.0,19008.0
+24027,"Howard County, Maryland",MD,n,3.542,19.545,0.703,197416.0,18416.0
+24029,"Kent County, Maryland",MD,n,4.275,23.456,2.651,10142.0,1986.0
+24031,"Montgomery County, Maryland",MD,n,3.8,20.158,0.449,618301.0,74624.0
+24033,"Prince George's County, Maryland",MD,n,4.667,23.282,0.545,577576.0,91566.0
+24035,"Queen Anne's County, Maryland",MD,n,3.225,19.56,1.758,29117.0,3650.0
+24037,"St. Mary's County, Maryland",MD,n,3.55,21.784,1.682,68422.0,9176.0
+24039,"Somerset County, Maryland",MD,n,4.742,36.496,3.989,14798.0,3590.0
+24041,"Talbot County, Maryland",MD,n,3.95,24.928,2.21,18911.0,3773.0
+24043,"Washington County, Maryland",MD,n,4.35,25.522,1.348,90297.0,19086.0
+24045,"Wicomico County, Maryland",MD,n,4.433,25.296,1.55,59484.0,13766.0
+24047,"Worcester County, Maryland",MD,n,5.517,25.878,1.961,28147.0,5814.0
+24510,"Baltimore city, Maryland",MD,n,5.483,28.622,0.647,350153.0,94274.0
+25001,"Barnstable County, Massachusetts",MA,n,5.083,23.379,1.061,118180.0,23855.0
+25003,"Berkshire County, Massachusetts",MA,n,4.525,26.806,1.475,72082.0,19342.0
+25005,"Bristol County, Massachusetts",MA,n,5.05,24.581,0.635,345076.0,90967.0
+25007,"Dukes County, Massachusetts",MA,n,5.392,20.615,4.246,11492.0,3696.0
+25009,"Essex County, Massachusetts",MA,n,4.575,22.126,0.522,472657.0,111596.0
+25011,"Franklin County, Massachusetts",MA,n,4.275,24.24,1.365,40475.0,10968.0
+25013,"Hampden County, Massachusetts",MA,n,5.475,30.094,0.889,268068.0,88512.0
+25015,"Hampshire County, Massachusetts",MA,n,4.108,30.093,1.068,93074.0,16815.0
+25017,"Middlesex County, Massachusetts",MA,n,4.042,20.814,0.345,1005536.0,152057.0
+25019,"Nantucket County, Massachusetts",MA,t,7.675,19.459,3.956,9029.0,964.0
+25021,"Norfolk County, Massachusetts",MA,n,4.05,20.374,0.471,433211.0,59177.0
+25023,"Plymouth County, Massachusetts",MA,n,4.533,20.78,0.729,306352.0,60356.0
+25025,"Suffolk County, Massachusetts",MA,n,4.358,24.802,0.436,520076.0,128317.0
+25027,"Worcester County, Massachusetts",MA,n,4.525,23.586,0.53,517018.0,115376.0
+26001,"Alcona County, Michigan",MI,t,8.292,36.04,3.295,5137.0,1353.0
+26003,"Alger County, Michigan",MI,t,7.475,35.84,3.68,4914.0,1102.0
+26005,"Allegan County, Michigan",MI,n,3.983,24.806,1.159,68200.0,10130.0
+26007,"Alpena County, Michigan",MI,n,5.125,31.286,2.442,15776.0,4849.0
+26009,"Antrim County, Michigan",MI,n,5.55,27.249,1.891,12662.0,2549.0
+26011,"Arenac County, Michigan",MI,t,7.125,30.737,2.022,7921.0,2142.0
+26013,"Baraga County, Michigan",MI,n,6.292,32.283,2.729,4744.0,907.0
+26015,"Barry County, Michigan",MI,n,4.583,27.245,2.006,35815.0,5751.0
+26017,"Bay County, Michigan",MI,n,5.558,24.904,1.358,58223.0,13795.0
+26019,"Benzie County, Michigan",MI,n,5.008,26.14,2.007,9623.0,1549.0
+26021,"Berrien County, Michigan",MI,n,4.742,27.71,1.305,84488.0,18476.0
+26023,"Branch County, Michigan",MI,n,3.992,28.849,1.924,24870.0,5428.0
+26025,"Calhoun County, Michigan",MI,n,5.117,29.585,0.994,74928.0,16725.0
+26027,"Cass County, Michigan",MI,n,4.617,27.491,1.871,28201.0,5536.0
+26029,"Charlevoix County, Michigan",MI,n,4.658,22.805,1.75,13948.0,2171.0
+26031,"Cheboygan County, Michigan",MI,t,8.083,33.073,1.862,13868.0,3917.0
+26033,"Chippewa County, Michigan",MI,n,6.217,27.658,1.813,21686.0,4648.0
+26035,"Clare County, Michigan",MI,t,6.633,42.627,2.449,16655.0,5784.0
+26037,"Clinton County, Michigan",MI,n,3.85,21.987,1.355,45911.0,5756.0
+26039,"Crawford County, Michigan",MI,t,6.508,36.4,3.643,7178.0,2258.0
+26041,"Delta County, Michigan",MI,n,5.717,32.037,2.656,19445.0,4459.0
+26043,"Dickinson County, Michigan",MI,n,4.5,23.403,2.37,14033.0,2302.0
+26045,"Eaton County, Michigan",MI,n,4.217,22.701,1.167,62422.0,10567.0
+26047,"Emmet County, Michigan",MI,n,5.358,22.425,1.501,18702.0,3105.0
+26049,"Genesee County, Michigan",MI,n,5.933,31.408,0.808,228905.0,69344.0
+26051,"Gladwin County, Michigan",MI,n,6.308,36.772,2.219,13354.0,3485.0
+26053,"Gogebic County, Michigan",MI,n,5.942,28.841,3.329,7551.0,2236.0
+26055,"Grand Traverse County, Michigan",MI,n,3.642,21.298,1.388,54158.0,7808.0
+26057,"Gratiot County, Michigan",MI,n,5.283,26.478,1.986,24557.0,4380.0
+26059,"Hillsdale County, Michigan",MI,n,4.733,29.413,1.421,24735.0,5305.0
+26061,"Houghton County, Michigan",MI,n,5.092,33.813,1.916,20525.0,3957.0
+26063,"Huron County, Michigan",MI,n,5.408,26.144,1.374,16177.0,3524.0
+26065,"Ingham County, Michigan",MI,n,4.533,28.66,0.934,170751.0,31601.0
+26067,"Ionia County, Michigan",MI,n,4.258,25.75,1.875,40426.0,7314.0
+26069,"Iosco County, Michigan",MI,t,7.233,33.542,2.132,12817.0,3691.0
+26071,"Iron County, Michigan",MI,t,7.125,32.938,2.807,5793.0,1577.0
+26073,"Isabella County, Michigan",MI,n,5.075,30.578,1.613,39160.0,8689.0
+26075,"Jackson County, Michigan",MI,n,4.875,27.536,1.438,92262.0,19480.0
+26077,"Kalamazoo County, Michigan",MI,n,4.258,24.793,0.989,155050.0,25912.0
+26079,"Kalkaska County, Michigan",MI,n,5.408,29.31,2.492,10281.0,2431.0
+26081,"Kent County, Michigan",MI,n,3.992,20.709,0.619,391129.0,57146.0
+26083,"Keweenaw County, Michigan",MI,t,6.442,32.205,6.911,1030.0,213.0
+26085,"Lake County, Michigan",MI,t,6.517,41.246,2.654,6955.0,2540.0
+26087,"Lapeer County, Michigan",MI,n,5.458,26.708,1.413,51361.0,9518.0
+26089,"Leelanau County, Michigan",MI,n,4.108,27.997,1.908,11212.0,1319.0
+26091,"Lenawee County, Michigan",MI,n,4.792,27.359,1.395,55480.0,10183.0
+26093,"Livingston County, Michigan",MI,n,4.008,21.631,1.072,113519.0,10979.0
+26095,"Luce County, Michigan",MI,t,6.775,37.633,3.923,3645.0,763.0
+26097,"Mackinac County, Michigan",MI,t,10.217,33.746,3.078,5991.0,1512.0
+26099,"Macomb County, Michigan",MI,n,5.208,24.811,0.575,519759.0,101821.0
+26101,"Manistee County, Michigan",MI,n,5.658,31.245,2.076,13630.0,3024.0
+26103,"Marquette County, Michigan",MI,n,5.2,25.055,1.482,38572.0,7016.0
+26105,"Mason County, Michigan",MI,n,5.992,27.253,1.924,15254.0,3534.0
+26107,"Mecosta County, Michigan",MI,n,5.767,32.24,1.945,23166.0,5548.0
+26109,"Menominee County, Michigan",MI,n,4.283,26.315,2.227,12322.0,2402.0
+26111,"Midland County, Michigan",MI,n,4.717,25.77,1.435,47469.0,8569.0
+26113,"Missaukee County, Michigan",MI,n,4.992,28.56,1.902,8197.0,1886.0
+26115,"Monroe County, Michigan",MI,n,4.883,27.458,1.453,88744.0,14731.0
+26117,"Montcalm County, Michigan",MI,n,4.533,30.573,1.946,40200.0,8731.0
+26119,"Montmorency County, Michigan",MI,t,7.342,41.911,3.389,4820.0,1530.0
+26121,"Muskegon County, Michigan",MI,n,5.075,28.334,1.147,100113.0,25540.0
+26123,"Newaygo County, Michigan",MI,n,5.125,31.261,1.427,28127.0,6920.0
+26125,"Oakland County, Michigan",MI,n,4.325,22.458,0.417,758316.0,94137.0
+26127,"Oceana County, Michigan",MI,t,6.55,31.564,1.661,14610.0,3995.0
+26129,"Ogemaw County, Michigan",MI,t,7.75,38.269,2.137,10966.0,3326.0
+26131,"Ontonagon County, Michigan",MI,t,6.792,34.064,2.92,2872.0,723.0
+26133,"Osceola County, Michigan",MI,n,5.842,34.259,1.942,12468.0,3043.0
+26135,"Oscoda County, Michigan",MI,t,9.792,41.62,3.19,4165.0,1236.0
+26137,"Otsego County, Michigan",MI,n,4.967,20.551,2.211,14100.0,2353.0
+26139,"Ottawa County, Michigan",MI,n,3.842,20.75,0.923,169246.0,17724.0
+26141,"Presque Isle County, Michigan",MI,t,8.492,34.976,2.522,6545.0,1619.0
+26143,"Roscommon County, Michigan",MI,t,7.45,39.323,2.724,11835.0,3324.0
+26145,"Saginaw County, Michigan",MI,n,5.85,29.567,1.161,104590.0,27183.0
+26147,"St. Clair County, Michigan",MI,n,5.258,26.174,1.052,91677.0,18192.0
+26149,"St. Joseph County, Michigan",MI,n,4.65,27.166,1.805,33460.0,6723.0
+26151,"Sanilac County, Michigan",MI,n,5.808,30.955,1.408,21758.0,5440.0
+26153,"Schoolcraft County, Michigan",MI,t,7.625,31.745,3.148,4252.0,1107.0
+26155,"Shiawassee County, Michigan",MI,n,4.983,25.946,1.623,39118.0,8341.0
+26157,"Tuscola County, Michigan",MI,n,5.675,31.642,1.669,29719.0,7300.0
+26159,"Van Buren County, Michigan",MI,n,4.983,28.277,1.251,41778.0,8550.0
+26161,"Washtenaw County, Michigan",MI,n,3.908,28.269,0.788,223794.0,28857.0
+26163,"Wayne County, Michigan",MI,n,6.35,33.579,0.456,1019996.0,322466.0
+26165,"Wexford County, Michigan",MI,n,5.267,30.199,1.731,18517.0,5140.0
+27001,"Aitkin County, Minnesota",MN,t,7.4,31.611,2.128,7745.0,2004.0
+27003,"Anoka County, Minnesota",MN,n,4.517,18.565,0.796,217505.0,34020.0
+27005,"Becker County, Minnesota",MN,n,5.092,24.239,1.594,18258.0,4060.0
+27007,"Beltrami County, Minnesota",MN,n,5.667,24.963,1.582,25108.0,6295.0
+27009,"Benton County, Minnesota",MN,n,5.383,16.923,1.75,24342.0,4557.0
+27011,"Big Stone County, Minnesota",MN,n,4.983,21.972,3.285,2555.0,637.0
+27013,"Blue Earth County, Minnesota",MN,n,3.975,21.788,1.449,41047.0,6816.0
+27015,"Brown County, Minnesota",MN,n,4.375,17.576,1.958,13757.0,1640.0
+27017,"Carlton County, Minnesota",MN,n,5.533,24.586,1.654,21103.0,3828.0
+27019,"Carver County, Minnesota",MN,n,3.908,16.107,0.965,63568.0,5233.0
+27021,"Cass County, Minnesota",MN,t,7.058,28.301,1.045,15726.0,3885.0
+27023,"Chippewa County, Minnesota",MN,n,4.867,21.269,2.965,6510.0,1470.0
+27025,"Chisago County, Minnesota",MN,n,4.975,20.316,1.258,33983.0,4004.0
+27027,"Clay County, Minnesota",MN,n,4.142,20.081,1.518,37712.0,6479.0
+27029,"Clearwater County, Minnesota",MN,t,9.067,29.804,2.245,4463.0,969.0
+27031,"Cook County, Minnesota",MN,n,5.617,18.45,4.456,3015.0,593.0
+27033,"Cottonwood County, Minnesota",MN,n,4.867,16.489,2.437,5686.0,1120.0
+27035,"Crow Wing County, Minnesota",MN,n,5.458,23.628,1.577,36018.0,8267.0
+27037,"Dakota County, Minnesota",MN,n,4.217,16.951,0.565,258510.0,33631.0
+27039,"Dodge County, Minnesota",MN,n,4.333,16.622,2.113,11931.0,1587.0
+27041,"Douglas County, Minnesota",MN,n,4.217,17.621,1.342,20699.0,2815.0
+27043,"Faribault County, Minnesota",MN,n,5.125,20.316,2.079,7275.0,1489.0
+27045,"Fillmore County, Minnesota",MN,n,4.092,15.521,1.111,11024.0,1839.0
+27047,"Freeborn County, Minnesota",MN,n,4.542,22.194,1.723,16238.0,3491.0
+27049,"Goodhue County, Minnesota",MN,n,4.575,19.98,1.497,26634.0,4874.0
+27051,"Grant County, Minnesota",MN,n,5.25,22.062,2.501,3150.0,867.0
+27053,"Hennepin County, Minnesota",MN,n,4.217,18.746,0.388,767305.0,108992.0
+27055,"Houston County, Minnesota",MN,n,3.775,15.582,2.145,9878.0,1094.0
+27057,"Hubbard County, Minnesota",MN,n,6.225,23.352,1.568,10979.0,2500.0
+27059,"Isanti County, Minnesota",MN,n,5.7,20.027,1.808,24517.0,3892.0
+27061,"Itasca County, Minnesota",MN,t,6.717,28.481,1.43,23531.0,5268.0
+27063,"Jackson County, Minnesota",MN,n,4.45,14.328,1.929,5276.0,697.0
+27065,"Kanabec County, Minnesota",MN,t,8.342,25.911,1.894,8925.0,1967.0
+27067,"Kandiyohi County, Minnesota",MN,n,4.9,19.779,1.752,23288.0,4941.0
+27069,"Kittson County, Minnesota",MN,n,4.567,22.364,4.779,2047.0,344.0
+27071,"Koochiching County, Minnesota",MN,n,6.358,23.015,2.666,6175.0,1107.0
+27073,"Lac qui Parle County, Minnesota",MN,n,3.842,19.208,2.27,3330.0,583.0
+27075,"Lake County, Minnesota",MN,n,4.725,24.496,3.47,5672.0,1046.0
+27077,"Lake of the Woods County, Minnesota",MN,n,5.733,12.524,4.342,2030.0,320.0
+27079,"Le Sueur County, Minnesota",MN,n,5.725,17.214,1.53,16329.0,2208.0
+27081,"Lincoln County, Minnesota",MN,n,5.075,17.421,2.468,2866.0,456.0
+27083,"Lyon County, Minnesota",MN,n,4.4,18.702,2.269,13559.0,2363.0
+27085,"McLeod County, Minnesota",MN,n,4.7,16.876,1.431,20468.0,3068.0
+27087,"Mahnomen County, Minnesota",MN,t,6.492,33.406,2.725,2600.0,859.0
+27089,"Marshall County, Minnesota",MN,t,6.692,21.151,1.98,4606.0,783.0
+27091,"Martin County, Minnesota",MN,n,4.358,17.81,2.385,10016.0,2561.0
+27093,"Meeker County, Minnesota",MN,n,5.133,19.423,1.629,12544.0,1998.0
+27095,"Mille Lacs County, Minnesota",MN,t,6.792,22.504,1.631,15271.0,3775.0
+27097,"Morrison County, Minnesota",MN,t,6.417,22.1,1.361,18421.0,3567.0
+27099,"Mower County, Minnesota",MN,n,4.267,23.157,1.754,21745.0,4117.0
+27101,"Murray County, Minnesota",MN,n,5.483,18.71,2.078,4044.0,644.0
+27103,"Nicollet County, Minnesota",MN,n,3.65,18.845,1.766,18884.0,3416.0
+27105,"Nobles County, Minnesota",MN,n,3.95,22.91,1.768,11199.0,1684.0
+27107,"Norman County, Minnesota",MN,n,4.467,21.919,2.373,3377.0,615.0
+27109,"Olmsted County, Minnesota",MN,n,3.583,16.99,0.962,94174.0,10392.0
+27111,"Otter Tail County, Minnesota",MN,n,5.25,21.894,1.3,30769.0,5969.0
+27113,"Pennington County, Minnesota",MN,n,6.042,16.5,1.825,7963.0,1008.0
+27115,"Pine County, Minnesota",MN,t,7.9,26.284,1.459,16744.0,3364.0
+27117,"Pipestone County, Minnesota",MN,n,4.467,18.834,3.78,4713.0,1036.0
+27119,"Polk County, Minnesota",MN,n,4.567,18.594,1.755,16464.0,3500.0
+27121,"Pope County, Minnesota",MN,n,4.508,16.813,1.988,5861.0,898.0
+27123,"Ramsey County, Minnesota",MN,n,4.45,21.495,0.651,317234.0,66615.0
+27125,"Red Lake County, Minnesota",MN,t,6.533,15.559,2.578,2004.0,269.0
+27127,"Redwood County, Minnesota",MN,n,4.35,22.635,2.407,7776.0,1643.0
+27129,"Renville County, Minnesota",MN,n,5.958,20.405,1.757,7602.0,1501.0
+27131,"Rice County, Minnesota",MN,n,4.475,22.676,1.461,38374.0,6538.0
+27133,"Rock County, Minnesota",MN,n,3.383,16.461,2.353,5030.0,727.0
+27135,"Roseau County, Minnesota",MN,n,4.325,19.795,1.74,8418.0,1177.0
+27137,"St. Louis County, Minnesota",MN,n,5.175,24.532,0.74,113406.0,21611.0
+27139,"Scott County, Minnesota",MN,n,4.033,15.289,0.988,91376.0,8681.0
+27141,"Sherburne County, Minnesota",MN,n,4.75,15.95,1.318,59936.0,6433.0
+27143,"Sibley County, Minnesota",MN,n,5.217,20.113,1.772,8384.0,1429.0
+27145,"Stearns County, Minnesota",MN,n,4.617,19.564,1.003,90296.0,15777.0
+27147,"Steele County, Minnesota",MN,n,5.258,18.368,2.158,20288.0,3498.0
+27149,"Stevens County, Minnesota",MN,n,3.45,23.479,2.455,5325.0,1020.0
+27151,"Swift County, Minnesota",MN,n,5.675,24.702,2.479,5070.0,976.0
+27153,"Todd County, Minnesota",MN,n,5.942,23.32,1.751,13042.0,2537.0
+27155,"Traverse County, Minnesota",MN,n,3.825,24.406,4.865,1647.0,509.0
+27157,"Wabasha County, Minnesota",MN,n,4.158,15.814,1.379,11429.0,1517.0
+27159,"Wadena County, Minnesota",MN,t,6.592,23.433,3.085,7303.0,2241.0
+27161,"Waseca County, Minnesota",MN,n,5.075,19.004,2.191,10543.0,1841.0
+27163,"Washington County, Minnesota",MN,n,4.1,17.474,0.864,158020.0,16490.0
+27165,"Watonwan County, Minnesota",MN,n,4.492,23.577,2.764,5725.0,923.0
+27167,"Wilkin County, Minnesota",MN,n,4.008,24.608,3.803,3507.0,696.0
+27169,"Winona County, Minnesota",MN,n,3.792,19.027,1.555,28694.0,3920.0
+27171,"Wright County, Minnesota",MN,n,4.5,14.979,1.003,84303.0,9621.0
+27173,"Yellow Medicine County, Minnesota",MN,n,5.017,19.981,1.785,5066.0,1021.0
+29001,"Adair County, Missouri",MO,a,4.6,39.353,3.28,14796.0,1658.0
+29003,"Andrew County, Missouri",MO,n,3.4,21.937,2.477,9876.0,800.0
+29005,"Atchison County, Missouri",MO,n,2.733,23.859,3.646,2711.0,253.0
+29007,"Audrain County, Missouri",MO,n,3.642,29.517,3.018,13752.0,1887.0
+29009,"Barry County, Missouri",MO,n,4.125,30.583,2.375,18503.0,2714.0
+29011,"Barton County, Missouri",MO,n,3.4,33.271,5.728,6248.0,1364.0
+29013,"Bates County, Missouri",MO,n,3.6,30.032,2.536,8985.0,1186.0
+29015,"Benton County, Missouri",MO,a,4.808,40.373,3.557,10030.0,2450.0
+29017,"Bollinger County, Missouri",MO,n,3.45,25.728,3.417,5839.0,1016.0
+29019,"Boone County, Missouri",MO,n,3.217,25.44,1.046,114577.0,9875.0
+29021,"Buchanan County, Missouri",MO,n,3.875,27.302,1.431,48019.0,6083.0
+29023,"Butler County, Missouri",MO,n,4.7,33.028,2.182,23013.0,5204.0
+29025,"Caldwell County, Missouri",MO,n,3.55,25.015,2.787,4825.0,426.0
+29027,"Callaway County, Missouri",MO,n,3.125,26.282,2.267,26077.0,2805.0
+29029,"Camden County, Missouri",MO,n,4.292,31.976,2.66,22428.0,2682.0
+29031,"Cape Girardeau County, Missouri",MO,n,3.383,22.783,1.522,47166.0,4964.0
+29033,"Carroll County, Missouri",MO,n,3.833,27.074,4.558,4537.0,579.0
+29035,"Carter County, Missouri",MO,n,4.442,32.302,5.881,2812.0,678.0
+29037,"Cass County, Missouri",MO,n,3.25,19.995,1.16,62476.0,3998.0
+29039,"Cedar County, Missouri",MO,n,4.067,31.614,4.339,7523.0,1075.0
+29041,"Chariton County, Missouri",MO,n,3.45,22.278,2.775,3652.0,410.0
+29043,"Christian County, Missouri",MO,n,3.258,22.271,1.67,52127.0,4857.0
+29045,"Clark County, Missouri",MO,n,3.833,31.44,4.665,3441.0,434.0
+29047,"Clay County, Missouri",MO,n,3.325,20.3,0.955,152365.0,10554.0
+29049,"Clinton County, Missouri",MO,n,3.658,26.385,2.41,11944.0,1323.0
+29051,"Cole County, Missouri",MO,n,3.008,20.196,1.452,44162.0,3406.0
+29053,"Cooper County, Missouri",MO,n,3.483,21.266,2.575,9430.0,807.0
+29055,"Crawford County, Missouri",MO,n,4.233,32.033,2.61,12438.0,2430.0
+29057,"Dade County, Missouri",MO,n,3.642,27.856,2.889,4043.0,706.0
+29059,"Dallas County, Missouri",MO,a,4.333,39.711,4.554,9381.0,1644.0
+29061,"Daviess County, Missouri",MO,n,3.017,24.754,2.265,4345.0,501.0
+29063,"DeKalb County, Missouri",MO,n,3.85,21.696,4.291,6417.0,463.0
+29065,"Dent County, Missouri",MO,n,3.775,33.291,3.114,7797.0,1275.0
+29067,"Douglas County, Missouri",MO,n,4.308,34.852,4.357,6008.0,1103.0
+29069,"Dunklin County, Missouri",MO,n,5.283,32.622,2.675,14616.0,2990.0
+29071,"Franklin County, Missouri",MO,n,3.5,24.144,1.267,59858.0,6035.0
+29073,"Gasconade County, Missouri",MO,n,3.325,24.804,3.107,8007.0,1025.0
+29075,"Gentry County, Missouri",MO,n,3.0,26.092,3.092,3323.0,552.0
+29077,"Greene County, Missouri",MO,n,3.458,24.024,0.924,178997.0,21078.0
+29079,"Grundy County, Missouri",MO,n,3.808,28.139,3.339,4866.0,593.0
+29081,"Harrison County, Missouri",MO,n,3.542,31.361,4.563,4198.0,788.0
+29083,"Henry County, Missouri",MO,n,3.6,28.861,2.89,11890.0,2052.0
+29085,"Hickory County, Missouri",MO,a,5.717,46.722,5.813,4224.0,771.0
+29087,"Holt County, Missouri",MO,n,3.5,22.627,2.625,2155.0,235.0
+29089,"Howard County, Missouri",MO,n,3.592,30.695,4.125,5374.0,614.0
+29091,"Howell County, Missouri",MO,n,4.308,31.451,2.525,21713.0,4268.0
+29093,"Iron County, Missouri",MO,n,4.517,35.028,3.279,5179.0,954.0
+29095,"Jackson County, Missouri",MO,n,3.783,22.795,0.597,421765.0,43132.0
+29097,"Jasper County, Missouri",MO,n,3.5,25.284,1.354,70417.0,10450.0
+29099,"Jefferson County, Missouri",MO,n,3.425,21.242,0.905,135083.0,11849.0
+29101,"Johnson County, Missouri",MO,n,3.742,27.283,2.095,32846.0,2736.0
+29103,"Knox County, Missouri",MO,n,4.267,24.49,4.153,1907.0,260.0
+29105,"Laclede County, Missouri",MO,n,4.708,28.066,2.893,19894.0,3708.0
+29107,"Lafayette County, Missouri",MO,n,3.525,23.163,3.051,18397.0,2407.0
+29109,"Lawrence County, Missouri",MO,n,3.808,27.001,2.23,20828.0,2690.0
+29111,"Lewis County, Missouri",MO,n,4.4,29.294,3.61,5432.0,696.0
+29113,"Lincoln County, Missouri",MO,n,3.725,23.547,2.069,36552.0,3624.0
+29115,"Linn County, Missouri",MO,n,3.392,22.613,3.105,6243.0,900.0
+29117,"Livingston County, Missouri",MO,n,3.167,21.63,2.742,8076.0,1053.0
+29119,"McDonald County, Missouri",MO,n,4.258,35.402,2.885,13465.0,2635.0
+29121,"Macon County, Missouri",MO,n,4.108,27.351,2.717,7949.0,1115.0
+29123,"Madison County, Missouri",MO,n,4.342,31.804,3.601,7001.0,1301.0
+29125,"Maries County, Missouri",MO,n,3.333,32.81,4.497,4674.0,895.0
+29127,"Marion County, Missouri",MO,n,3.75,28.001,2.595,15507.0,2522.0
+29129,"Mercer County, Missouri",MO,n,3.467,26.587,5.458,1786.0,287.0
+29131,"Miller County, Missouri",MO,n,3.658,29.092,2.782,13747.0,2224.0
+29133,"Mississippi County, Missouri",MO,n,5.5,31.792,3.882,6819.0,1426.0
+29135,"Moniteau County, Missouri",MO,n,2.975,23.077,2.353,8514.0,550.0
+29137,"Monroe County, Missouri",MO,n,3.742,30.327,3.825,4468.0,558.0
+29139,"Montgomery County, Missouri",MO,n,3.3,28.257,3.202,6351.0,890.0
+29141,"Morgan County, Missouri",MO,n,4.575,37.721,3.74,11157.0,2086.0
+29143,"New Madrid County, Missouri",MO,n,4.55,33.883,2.725,8608.0,1864.0
+29145,"Newton County, Missouri",MO,n,3.6,29.484,1.922,32975.0,4757.0
+29147,"Nodaway County, Missouri",MO,n,2.833,28.808,2.08,11684.0,1019.0
+29149,"Oregon County, Missouri",MO,n,3.917,35.332,4.365,4545.0,802.0
+29151,"Osage County, Missouri",MO,n,2.767,22.438,2.701,7433.0,575.0
+29153,"Ozark County, Missouri",MO,n,5.858,37.904,4.511,4378.0,967.0
+29155,"Pemiscot County, Missouri",MO,a,5.517,40.573,4.098,7874.0,2068.0
+29157,"Perry County, Missouri",MO,n,2.967,25.159,2.827,10556.0,1526.0
+29159,"Pettis County, Missouri",MO,n,3.783,26.763,2.1,23862.0,3585.0
+29161,"Phelps County, Missouri",MO,n,3.7,34.879,2.059,25879.0,3928.0
+29163,"Pike County, Missouri",MO,n,4.208,29.541,3.795,10113.0,1497.0
+29165,"Platte County, Missouri",MO,n,3.108,19.341,1.398,64860.0,3194.0
+29167,"Polk County, Missouri",MO,n,3.717,30.506,2.903,17936.0,2387.0
+29169,"Pulaski County, Missouri",MO,n,4.05,29.335,2.543,31460.0,2628.0
+29171,"Putnam County, Missouri",MO,n,3.208,25.792,5.359,2397.0,463.0
+29173,"Ralls County, Missouri",MO,n,3.442,32.483,4.543,5489.0,752.0
+29175,"Randolph County, Missouri",MO,n,3.625,25.158,3.236,14174.0,2004.0
+29177,"Ray County, Missouri",MO,n,3.642,24.444,2.213,12986.0,1377.0
+29179,"Reynolds County, Missouri",MO,a,4.333,39.389,4.205,3256.0,631.0
+29181,"Ripley County, Missouri",MO,n,4.225,36.749,4.0,5762.0,1022.0
+29183,"St. Charles County, Missouri",MO,n,3.225,17.566,0.543,241373.0,12644.0
+29185,"St. Clair County, Missouri",MO,n,3.875,31.231,3.001,4873.0,803.0
+29186,"Ste. Genevieve County, Missouri",MO,n,3.0,22.604,3.167,10237.0,1097.0
+29187,"St. Francois County, Missouri",MO,n,4.283,32.061,2.462,39946.0,6350.0
+29189,"St. Louis County, Missouri",MO,n,3.892,22.202,0.486,562131.0,49383.0
+29195,"Saline County, Missouri",MO,n,3.425,30.446,3.297,12859.0,1920.0
+29197,"Schuyler County, Missouri",MO,n,3.1,35.92,4.916,2060.0,436.0
+29199,"Scotland County, Missouri",MO,n,3.133,25.726,4.018,2244.0,196.0
+29201,"Scott County, Missouri",MO,n,3.708,23.884,2.207,20869.0,3351.0
+29203,"Shannon County, Missouri",MO,a,5.425,41.635,4.746,3768.0,674.0
+29205,"Shelby County, Missouri",MO,n,3.067,29.887,4.393,3073.0,470.0
+29207,"Stoddard County, Missouri",MO,n,4.025,29.373,2.542,15755.0,3166.0
+29209,"Stone County, Missouri",MO,n,5.25,31.98,3.233,15927.0,2317.0
+29211,"Sullivan County, Missouri",MO,n,4.0,28.697,3.68,3103.0,395.0
+29213,"Taney County, Missouri",MO,n,5.7,27.372,2.039,30227.0,3930.0
+29215,"Texas County, Missouri",MO,n,4.117,34.546,2.942,13699.0,2207.0
+29217,"Vernon County, Missouri",MO,n,3.5,30.354,2.883,10350.0,1877.0
+29219,"Warren County, Missouri",MO,n,3.583,24.98,2.918,21033.0,1775.0
+29221,"Washington County, Missouri",MO,n,4.367,34.964,3.011,13266.0,2577.0
+29223,"Wayne County, Missouri",MO,a,5.283,41.273,4.441,5781.0,1625.0
+29225,"Webster County, Missouri",MO,n,3.642,28.119,2.263,22002.0,2908.0
+29227,"Worth County, Missouri",MO,n,3.067,20.38,3.116,953.0,105.0
+29229,"Wright County, Missouri",MO,n,4.508,31.596,3.057,9885.0,1814.0
+29510,"St. Louis city, Missouri",MO,n,4.267,25.12,0.954,184208.0,27235.0
+30001,"Beaverhead County, Montana",MT,n,2.5,27.099,3.873,5419.0,1187.0
+30003,"Big Horn County, Montana",MT,a,6.125,42.259,3.98,6640.0,2385.0
+30005,"Blaine County, Montana",MT,n,3.258,35.143,3.185,3611.0,1138.0
+30007,"Broadwater County, Montana",MT,n,2.858,21.53,4.794,4124.0,439.0
+30009,"Carbon County, Montana",MT,n,2.933,26.326,3.946,5872.0,846.0
+30011,"Carter County, Montana",MT,n,1.825,27.952,1.757,634.0,108.0
+30013,"Cascade County, Montana",MT,n,3.308,23.56,1.403,47486.0,9420.0
+30015,"Chouteau County, Montana",MT,n,2.833,35.728,3.788,3114.0,1068.0
+30017,"Custer County, Montana",MT,n,2.783,22.06,2.84,6835.0,1501.0
+30019,"Daniels County, Montana",MT,n,2.392,14.19,6.815,719.0,59.0
+30021,"Dawson County, Montana",MT,n,2.883,22.815,4.279,4925.0,679.0
+30023,"Deer Lodge County, Montana",MT,n,4.025,25.435,5.106,5804.0,1483.0
+30025,"Fallon County, Montana",MT,n,2.433,23.45,4.985,1485.0,264.0
+30027,"Fergus County, Montana",MT,n,3.408,19.121,3.239,6168.0,1027.0
+30029,"Flathead County, Montana",MT,n,3.492,22.839,1.298,61337.0,9195.0
+30031,"Gallatin County, Montana",MT,n,2.575,19.451,1.291,79066.0,7798.0
+30033,"Garfield County, Montana",MT,n,2.892,23.062,4.863,521.0,85.0
+30035,"Glacier County, Montana",MT,a,5.433,42.241,4.905,7336.0,3044.0
+30037,"Golden Valley County, Montana",MT,n,2.725,32.563,7.177,433.0,108.0
+30039,"Granite County, Montana",MT,n,5.65,26.412,6.091,1789.0,339.0
+30041,"Hill County, Montana",MT,n,3.225,28.493,2.9,8441.0,2223.0
+30043,"Jefferson County, Montana",MT,n,3.008,24.746,3.535,7050.0,983.0
+30045,"Judith Basin County, Montana",MT,n,2.725,17.669,7.068,1011.0,188.0
+30047,"Lake County, Montana",MT,n,3.933,32.47,2.419,16943.0,3767.0
+30049,"Lewis and Clark County, Montana",MT,n,3.117,21.379,1.821,41407.0,6825.0
+30051,"Liberty County, Montana",MT,n,2.183,26.231,7.673,974.0,385.0
+30053,"Lincoln County, Montana",MT,t,6.458,39.074,3.909,10706.0,2476.0
+30055,"McCone County, Montana",MT,n,3.233,17.571,7.21,837.0,119.0
+30057,"Madison County, Montana",MT,n,6.258,26.181,3.8,4608.0,449.0
+30059,"Meagher County, Montana",MT,n,2.825,17.078,10.361,1028.0,223.0
+30061,"Mineral County, Montana",MT,n,4.575,27.323,4.736,2457.0,619.0
+30063,"Missoula County, Montana",MT,n,3.133,18.826,1.21,74435.0,11030.0
+30065,"Musselshell County, Montana",MT,n,4.867,30.287,8.354,2519.0,686.0
+30067,"Park County, Montana",MT,n,2.992,21.97,2.255,10073.0,1743.0
+30069,"Petroleum County, Montana",MT,n,4.542,17.255,10.676,255.0,27.0
+30071,"Phillips County, Montana",MT,n,3.7,26.706,6.38,2204.0,323.0
+30073,"Pondera County, Montana",MT,n,3.592,32.233,3.535,3138.0,1129.0
+30075,"Powder River County, Montana",MT,n,1.942,19.864,2.707,890.0,160.0
+30077,"Powell County, Montana",MT,n,4.175,25.732,4.685,4529.0,481.0
+30079,"Prairie County, Montana",MT,n,2.017,22.701,10.472,487.0,95.0
+30081,"Ravalli County, Montana",MT,n,3.758,27.396,2.363,24577.0,5079.0
+30083,"Richland County, Montana",MT,n,2.533,18.822,3.357,6136.0,1082.0
+30085,"Roosevelt County, Montana",MT,a,4.55,41.259,4.066,5394.0,1107.0
+30087,"Rosebud County, Montana",MT,n,3.908,36.165,4.636,4222.0,1001.0
+30089,"Sanders County, Montana",MT,a,5.675,41.495,4.427,6161.0,1842.0
+30091,"Sheridan County, Montana",MT,n,2.633,21.995,5.295,1966.0,359.0
+30093,"Silver Bow County, Montana",MT,n,3.85,25.547,2.927,20565.0,4474.0
+30095,"Stillwater County, Montana",MT,n,3.017,18.321,3.359,4756.0,545.0
+30097,"Sweet Grass County, Montana",MT,n,2.45,20.856,4.643,1902.0,180.0
+30099,"Teton County, Montana",MT,n,2.7,22.885,2.953,3189.0,572.0
+30101,"Toole County, Montana",MT,n,2.6,28.283,5.312,3011.0,590.0
+30103,"Treasure County, Montana",MT,n,2.042,23.341,11.805,426.0,54.0
+30105,"Valley County, Montana",MT,n,3.117,20.01,3.489,3795.0,637.0
+30107,"Wheatland County, Montana",MT,n,4.225,25.749,8.513,989.0,238.0
+30109,"Wibaux County, Montana",MT,n,2.725,18.919,9.2,567.0,60.0
+30111,"Yellowstone County, Montana",MT,n,3.183,19.976,1.289,95619.0,16002.0
+31001,"Adams County, Nebraska",NE,n,2.85,16.751,1.559,16690.0,2416.0
+31003,"Antelope County, Nebraska",NE,n,2.467,16.255,3.224,2992.0,270.0
+31005,"Arthur County, Nebraska",NE,n,3.15,21.097,11.304,226.0,39.0
+31007,"Banner County, Nebraska",NE,n,3.742,26.042,11.936,371.0,27.0
+31009,"Blaine County, Nebraska",NE,n,2.633,19.588,9.811,194.0,32.0
+31011,"Boone County, Nebraska",NE,n,2.067,19.557,3.48,2704.0,341.0
+31013,"Box Butte County, Nebraska",NE,n,3.075,20.628,4.913,5645.0,674.0
+31015,"Boyd County, Nebraska",NE,n,2.808,27.194,6.713,799.0,134.0
+31017,"Brown County, Nebraska",NE,n,2.225,21.844,4.475,1400.0,240.0
+31019,"Buffalo County, Nebraska",NE,n,2.433,15.799,1.456,28585.0,2895.0
+31021,"Burt County, Nebraska",NE,n,3.158,20.579,2.981,3473.0,410.0
+31023,"Butler County, Nebraska",NE,n,2.258,19.503,2.926,4477.0,433.0
+31025,"Cass County, Nebraska",NE,n,2.833,16.459,1.606,15225.0,1413.0
+31027,"Cedar County, Nebraska",NE,n,2.283,12.843,1.921,4145.0,346.0
+31029,"Chase County, Nebraska",NE,n,2.642,15.236,4.189,1826.0,84.0
+31031,"Cherry County, Nebraska",NE,n,2.05,15.775,3.576,2854.0,268.0
+31033,"Cheyenne County, Nebraska",NE,n,2.783,21.433,3.38,5247.0,956.0
+31035,"Clay County, Nebraska",NE,n,2.783,16.611,3.044,3227.0,307.0
+31037,"Colfax County, Nebraska",NE,n,2.617,18.112,3.585,5664.0,567.0
+31039,"Cuming County, Nebraska",NE,n,2.05,14.84,2.766,4629.0,241.0
+31041,"Custer County, Nebraska",NE,n,2.483,19.881,3.464,5376.0,749.0
+31043,"Dakota County, Nebraska",NE,n,3.317,20.064,3.341,11862.0,1438.0
+31045,"Dawes County, Nebraska",NE,n,2.967,22.16,4.816,4471.0,558.0
+31047,"Dawson County, Nebraska",NE,t,13.042,16.946,2.338,13013.0,1305.0
+31049,"Deuel County, Nebraska",NE,n,2.942,23.834,4.542,974.0,189.0
+31051,"Dixon County, Nebraska",NE,n,2.592,15.521,2.821,2797.0,232.0
+31053,"Dodge County, Nebraska",NE,n,2.758,20.172,2.078,19959.0,2651.0
+31055,"Douglas County, Nebraska",NE,n,3.083,19.822,0.523,342634.0,37611.0
+31057,"Dundy County, Nebraska",NE,n,1.95,14.421,7.512,937.0,151.0
+31059,"Fillmore County, Nebraska",NE,n,2.233,15.024,2.646,3079.0,328.0
+31061,"Franklin County, Nebraska",NE,n,2.458,21.955,4.754,1429.0,227.0
+31063,"Frontier County, Nebraska",NE,n,3.2,22.804,5.209,1195.0,158.0
+31065,"Furnas County, Nebraska",NE,n,2.483,23.96,3.614,2346.0,281.0
+31067,"Gage County, Nebraska",NE,n,2.683,19.314,2.846,11551.0,2005.0
+31069,"Garden County, Nebraska",NE,n,3.183,28.129,8.607,839.0,207.0
+31071,"Garfield County, Nebraska",NE,n,2.608,12.485,6.844,839.0,64.0
+31073,"Gosper County, Nebraska",NE,n,3.283,19.462,4.401,1096.0,85.0
+31075,"Grant County, Nebraska",NE,n,2.667,19.883,1.616,333.0,14.0
+31077,"Greeley County, Nebraska",NE,n,3.042,24.932,4.081,1069.0,184.0
+31079,"Hall County, Nebraska",NE,n,3.317,20.594,1.573,34047.0,4458.0
+31081,"Hamilton County, Nebraska",NE,n,2.242,16.773,3.095,5009.0,323.0
+31083,"Harlan County, Nebraska",NE,n,2.067,18.026,4.848,1334.0,153.0
+31085,"Hayes County, Nebraska",NE,n,3.0,17.897,7.136,442.0,54.0
+31087,"Hitchcock County, Nebraska",NE,n,3.15,28.081,4.791,1237.0,155.0
+31089,"Holt County, Nebraska",NE,n,2.092,18.881,2.911,5045.0,676.0
+31091,"Hooker County, Nebraska",NE,n,4.45,24.194,6.212,378.0,17.0
+31093,"Howard County, Nebraska",NE,n,2.492,19.27,3.758,3289.0,286.0
+31095,"Jefferson County, Nebraska",NE,n,2.883,24.866,4.751,3673.0,564.0
+31097,"Johnson County, Nebraska",NE,n,3.367,23.532,4.261,3143.0,360.0
+31099,"Kearney County, Nebraska",NE,n,2.433,10.534,2.677,3629.0,255.0
+31101,"Keith County, Nebraska",NE,n,2.508,17.866,3.641,4191.0,486.0
+31103,"Keya Paha County, Nebraska",NE,n,3.583,21.602,4.373,381.0,67.0
+31105,"Kimball County, Nebraska",NE,n,2.225,23.228,3.857,1624.0,310.0
+31107,"Knox County, Nebraska",NE,n,2.642,19.388,2.163,3987.0,524.0
+31109,"Lancaster County, Nebraska",NE,n,2.717,18.606,0.774,191478.0,19745.0
+31111,"Lincoln County, Nebraska",NE,n,2.558,19.324,2.13,18023.0,2528.0
+31113,"Logan County, Nebraska",NE,n,3.683,14.706,14.604,370.0,31.0
+31115,"Loup County, Nebraska",NE,n,3.758,13.961,8.69,295.0,34.0
+31117,"McPherson County, Nebraska",NE,n,4.125,22.263,13.733,244.0,30.0
+31119,"Madison County, Nebraska",NE,n,2.675,18.899,2.273,19376.0,2233.0
+31121,"Merrick County, Nebraska",NE,n,2.417,15.395,3.666,4153.0,477.0
+31123,"Morrill County, Nebraska",NE,n,2.9,20.706,4.653,2327.0,274.0
+31125,"Nance County, Nebraska",NE,n,2.508,20.1,4.008,1772.0,165.0
+31127,"Nemaha County, Nebraska",NE,n,3.242,25.044,3.804,3742.0,454.0
+31129,"Nuckolls County, Nebraska",NE,n,2.4,15.395,4.471,2043.0,235.0
+31131,"Otoe County, Nebraska",NE,n,2.75,17.494,2.435,8620.0,1029.0
+31133,"Pawnee County, Nebraska",NE,n,2.992,25.828,4.245,1098.0,144.0
+31135,"Perkins County, Nebraska",NE,n,2.217,13.973,2.953,1399.0,120.0
+31137,"Phelps County, Nebraska",NE,n,2.25,14.741,2.442,4706.0,542.0
+31139,"Pierce County, Nebraska",NE,n,2.192,16.349,2.822,3847.0,247.0
+31141,"Platte County, Nebraska",NE,n,2.45,16.521,1.667,18210.0,1981.0
+31143,"Polk County, Nebraska",NE,n,2.558,12.971,2.49,2738.0,239.0
+31145,"Red Willow County, Nebraska",NE,n,2.458,19.687,3.508,5740.0,430.0
+31147,"Richardson County, Nebraska",NE,n,2.642,22.061,3.243,4049.0,562.0
+31149,"Rock County, Nebraska",NE,n,2.117,15.453,5.396,646.0,71.0
+31151,"Saline County, Nebraska",NE,n,3.417,16.606,3.665,7958.0,704.0
+31153,"Sarpy County, Nebraska",NE,n,2.733,17.569,0.888,115301.0,7226.0
+31155,"Saunders County, Nebraska",NE,n,2.358,15.191,1.678,12589.0,873.0
+31157,"Scotts Bluff County, Nebraska",NE,n,3.35,20.065,2.106,18848.0,2334.0
+31159,"Seward County, Nebraska",NE,n,2.508,17.819,2.116,9248.0,617.0
+31161,"Sheridan County, Nebraska",NE,n,2.5,21.411,4.501,2472.0,338.0
+31163,"Sherman County, Nebraska",NE,n,2.808,19.642,4.789,1439.0,194.0
+31165,"Sioux County, Nebraska",NE,n,3.008,21.523,11.813,555.0,56.0
+31167,"Stanton County, Nebraska",NE,n,2.367,15.749,3.24,3051.0,118.0
+31169,"Thayer County, Nebraska",NE,n,2.35,15.877,2.153,2464.0,285.0
+31171,"Thomas County, Nebraska",NE,n,4.358,4.626,5.029,281.0,21.0
+31173,"Thurston County, Nebraska",NE,n,2.975,29.343,3.184,3300.0,651.0
+31175,"Valley County, Nebraska",NE,n,2.3,14.76,3.593,2042.0,343.0
+31177,"Washington County, Nebraska",NE,n,2.525,18.54,1.864,11554.0,808.0
+31179,"Wayne County, Nebraska",NE,n,2.758,23.128,4.039,5268.0,573.0
+31181,"Webster County, Nebraska",NE,n,2.567,15.165,3.04,1811.0,207.0
+31183,"Wheeler County, Nebraska",NE,n,2.208,10.731,1.641,427.0,41.0
+31185,"York County, Nebraska",NE,n,2.425,18.785,3.176,7713.0,893.0
+32001,"Churchill County, Nevada",NV,n,4.342,30.437,2.833,14032.0,2113.0
+32003,"Clark County, Nevada",NV,n,5.267,28.033,0.336,1391442.0,226891.0
+32005,"Douglas County, Nevada",NV,n,4.058,29.843,2.104,25182.0,2617.0
+32007,"Elko County, Nevada",NV,n,3.433,23.356,2.366,31608.0,3979.0
+32009,"Esmeralda County, Nevada",NV,a,6.2,47.559,16.527,641.0,116.0
+32011,"Eureka County, Nevada",NV,a,4.958,50.976,8.509,832.0,208.0
+32013,"Humboldt County, Nevada",NV,n,3.367,25.031,3.72,9566.0,1083.0
+32015,"Lander County, Nevada",NV,n,4.175,28.829,7.256,3221.0,568.0
+32017,"Lincoln County, Nevada",NV,n,4.683,37.135,12.382,2256.0,246.0
+32019,"Lyon County, Nevada",NV,n,4.442,30.134,2.272,34637.0,6041.0
+32021,"Mineral County, Nevada",NV,t,8.817,34.081,6.384,2351.0,514.0
+32023,"Nye County, Nevada",NV,a,6.25,41.726,2.514,27716.0,7479.0
+32027,"Pershing County, Nevada",NV,n,3.767,28.348,8.021,4106.0,614.0
+32029,"Storey County, Nevada",NV,n,5.483,30.59,9.383,2033.0,249.0
+32031,"Washoe County, Nevada",NV,n,3.975,23.284,0.756,294390.0,34405.0
+32033,"White Pine County, Nevada",NV,n,4.217,22.28,5.501,4977.0,590.0
+32510,"Carson City, Nevada",NV,n,3.933,23.564,1.769,33207.0,4184.0
+33001,"Belknap County, New Hampshire",NH,n,2.625,21.202,1.653,36813.0,4433.0
+33003,"Carroll County, New Hampshire",NH,n,2.458,23.942,1.969,27440.0,4022.0
+33005,"Cheshire County, New Hampshire",NH,n,2.717,23.167,1.424,43574.0,5302.0
+33007,"Coos County, New Hampshire",NH,n,2.792,28.349,2.043,17634.0,3333.0
+33009,"Grafton County, New Hampshire",NH,n,2.342,26.145,1.519,52431.0,6444.0
+33011,"Hillsborough County, New Hampshire",NH,n,3.1,18.825,0.706,259476.0,24054.0
+33013,"Merrimack County, New Hampshire",NH,n,2.458,22.541,1.16,91861.0,10791.0
+33015,"Rockingham County, New Hampshire",NH,n,3.042,19.415,0.972,189043.0,13282.0
+33017,"Strafford County, New Hampshire",NH,n,2.467,21.986,1.152,79447.0,9388.0
+33019,"Sullivan County, New Hampshire",NH,n,2.267,25.085,2.614,24755.0,4773.0
+34001,"Atlantic County, New Jersey",NJ,n,5.733,27.601,1.112,157170.0,31386.0
+34003,"Bergen County, New Jersey",NJ,n,3.75,23.04,0.447,564708.0,57700.0
+34005,"Burlington County, New Jersey",NJ,n,4.158,21.349,0.579,276301.0,30717.0
+34007,"Camden County, New Jersey",NJ,n,4.925,24.786,0.763,308936.0,58372.0
+34009,"Cape May County, New Jersey",NJ,t,8.0,25.888,1.726,49238.0,6195.0
+34011,"Cumberland County, New Jersey",NJ,t,7.05,29.531,1.322,88134.0,18380.0
+34013,"Essex County, New Jersey",NJ,n,5.425,27.82,0.568,514721.0,96520.0
+34015,"Gloucester County, New Jersey",NJ,n,4.367,23.511,0.832,181514.0,24868.0
+34017,"Hudson County, New Jersey",NJ,n,4.108,23.116,0.52,471868.0,75153.0
+34019,"Hunterdon County, New Jersey",NJ,n,3.65,21.788,1.173,75465.0,4642.0
+34021,"Mercer County, New Jersey",NJ,n,4.55,26.312,0.928,227006.0,29061.0
+34023,"Middlesex County, New Jersey",NJ,n,4.492,24.083,0.48,517458.0,61787.0
+34025,"Monmouth County, New Jersey",NJ,n,4.075,23.203,0.617,372102.0,35422.0
+34027,"Morris County, New Jersey",NJ,n,3.767,20.758,0.685,302777.0,20035.0
+34029,"Ocean County, New Jersey",NJ,n,4.533,25.779,0.72,329917.0,60707.0
+34031,"Passaic County, New Jersey",NJ,n,5.133,26.605,0.634,301332.0,66377.0
+34033,"Salem County, New Jersey",NJ,n,5.725,29.465,1.678,37129.0,7911.0
+34035,"Somerset County, New Jersey",NJ,n,3.925,19.305,0.689,208602.0,14059.0
+34037,"Sussex County, New Jersey",NJ,n,4.242,20.651,0.987,86597.0,8863.0
+34039,"Union County, New Jersey",NJ,n,4.733,22.583,0.583,342037.0,45975.0
+34041,"Warren County, New Jersey",NJ,n,4.292,21.5,1.275,65356.0,7792.0
+35001,"Bernalillo County, New Mexico",NM,n,4.458,27.023,0.693,397262.0,100364.0
+35003,"Catron County, New Mexico",NM,a,6.333,48.06,12.45,1715.0,842.0
+35005,"Chaves County, New Mexico",NM,n,4.85,33.425,2.184,35696.0,12953.0
+35006,"Cibola County, New Mexico",NM,a,5.9,46.605,4.23,15240.0,6301.0
+35007,"Colfax County, New Mexico",NM,n,4.917,29.909,4.775,6327.0,2398.0
+35009,"Curry County, New Mexico",NM,n,3.983,34.23,2.412,27454.0,7922.0
+35011,"De Baca County, New Mexico",NM,n,5.2,24.495,15.901,855.0,268.0
+35013,"Doña Ana County, New Mexico",NM,n,5.45,31.336,1.21,125389.0,38783.0
+35015,"Eddy County, New Mexico",NM,n,3.617,28.842,3.219,35205.0,7529.0
+35017,"Grant County, New Mexico",NM,a,4.825,38.932,4.005,13627.0,5171.0
+35019,"Guadalupe County, New Mexico",NM,n,4.792,27.571,8.231,2611.0,999.0
+35021,"Harding County, New Mexico",NM,n,3.817,37.96,7.419,319.0,36.0
+35023,"Hidalgo County, New Mexico",NM,t,6.408,31.768,6.549,2142.0,676.0
+35025,"Lea County, New Mexico",NM,n,4.2,31.33,2.226,41150.0,11071.0
+35027,"Lincoln County, New Mexico",NM,n,4.8,32.398,3.647,10391.0,2898.0
+35028,"Los Alamos County, New Mexico",NM,n,2.208,14.618,2.818,11330.0,944.0
+35029,"Luna County, New Mexico",NM,t,13.617,40.367,4.559,12790.0,5700.0
+35031,"McKinley County, New Mexico",NM,t,6.467,46.587,1.5,39578.0,20479.0
+35033,"Mora County, New Mexico",NM,n,6.367,37.278,11.425,1954.0,628.0
+35035,"Otero County, New Mexico",NM,n,4.942,36.822,2.317,39844.0,10445.0
+35037,"Quay County, New Mexico",NM,n,4.8,32.007,7.03,4446.0,1839.0
+35039,"Rio Arriba County, New Mexico",NM,n,4.7,34.464,3.015,21285.0,5656.0
+35041,"Roosevelt County, New Mexico",NM,n,4.2,29.17,4.324,10380.0,2912.0
+35043,"Sandoval County, New Mexico",NM,n,4.725,28.923,1.303,85848.0,21109.0
+35045,"San Juan County, New Mexico",NM,n,5.158,37.897,1.657,67161.0,24539.0
+35047,"San Miguel County, New Mexico",NM,n,4.817,36.736,3.567,14611.0,5532.0
+35049,"Santa Fe County, New Mexico",NM,n,4.15,27.171,1.23,84060.0,18551.0
+35051,"Sierra County, New Mexico",NM,t,6.442,42.313,5.229,5201.0,2173.0
+35053,"Socorro County, New Mexico",NM,a,5.317,46.108,7.421,7973.0,3276.0
+35055,"Taos County, New Mexico",NM,n,5.25,29.84,3.602,18187.0,5739.0
+35057,"Torrance County, New Mexico",NM,n,6.083,34.052,4.618,8314.0,3132.0
+35059,"Union County, New Mexico",NM,n,3.883,36.778,7.174,2185.0,739.0
+35061,"Valencia County, New Mexico",NM,n,5.175,36.374,1.853,44100.0,14724.0
+36001,"Albany County, New York",NY,n,3.583,25.861,0.874,189457.0,36090.0
+36003,"Allegany County, New York",NY,n,4.85,36.113,1.419,25026.0,6730.0
+36005,"Bronx County, New York",NY,t,7.017,37.421,0.521,822807.0,388095.0
+36007,"Broome County, New York",NY,n,4.358,33.748,1.079,110898.0,30534.0
+36009,"Cattaraugus County, New York",NY,n,4.392,32.287,1.288,41572.0,13147.0
+36011,"Cayuga County, New York",NY,n,3.792,25.262,1.542,42993.0,10095.0
+36013,"Chautauqua County, New York",NY,n,4.633,32.178,1.437,69201.0,21628.0
+36015,"Chemung County, New York",NY,n,3.983,28.615,1.533,46354.0,11494.0
+36017,"Chenango County, New York",NY,n,3.717,28.791,2.196,25514.0,7120.0
+36019,"Clinton County, New York",NY,n,4.108,27.471,1.363,46621.0,10047.0
+36021,"Columbia County, New York",NY,n,3.467,27.575,1.944,34399.0,8330.0
+36023,"Cortland County, New York",NY,n,4.55,29.055,1.607,26713.0,6942.0
+36025,"Delaware County, New York",NY,n,4.492,33.862,2.244,23762.0,6864.0
+36027,"Dutchess County, New York",NY,n,3.517,25.665,0.766,176878.0,29279.0
+36029,"Erie County, New York",NY,n,4.167,25.62,0.539,551081.0,131795.0
+36031,"Essex County, New York",NY,n,3.775,25.361,1.733,20915.0,4385.0
+36033,"Franklin County, New York",NY,n,4.233,30.488,2.006,27235.0,6990.0
+36035,"Fulton County, New York",NY,n,4.367,26.198,1.855,30019.0,8968.0
+36037,"Genesee County, New York",NY,n,3.583,24.039,1.758,33118.0,7095.0
+36039,"Greene County, New York",NY,n,3.983,26.003,1.885,27538.0,6090.0
+36041,"Hamilton County, New York",NY,n,5.717,34.158,3.842,2657.0,723.0
+36043,"Herkimer County, New York",NY,n,4.4,27.104,2.222,32853.0,7795.0
+36045,"Jefferson County, New York",NY,n,4.683,28.901,1.232,67302.0,13826.0
+36047,"Kings County, New York",NY,n,5.275,28.337,0.343,1590125.0,511649.0
+36049,"Lewis County, New York",NY,n,4.425,27.227,2.115,14587.0,3984.0
+36051,"Livingston County, New York",NY,n,4.083,31.284,1.915,35238.0,6856.0
+36053,"Madison County, New York",NY,n,4.075,31.228,1.348,37755.0,8003.0
+36055,"Monroe County, New York",NY,n,4.067,25.506,0.554,435243.0,100009.0
+36057,"Montgomery County, New York",NY,n,4.433,25.45,2.004,27343.0,7344.0
+36059,"Nassau County, New York",NY,n,3.467,24.102,0.416,798849.0,110233.0
+36061,"New York County, New York",NY,n,4.675,27.012,0.414,1071241.0,213167.0
+36063,"Niagara County, New York",NY,n,4.608,26.478,0.992,120552.0,29564.0
+36065,"Oneida County, New York",NY,n,4.017,28.376,0.97,128417.0,35129.0
+36067,"Onondaga County, New York",NY,n,3.817,26.576,0.654,268503.0,60430.0
+36069,"Ontario County, New York",NY,n,3.617,24.798,1.098,63059.0,11399.0
+36071,"Orange County, New York",NY,n,3.967,28.069,0.782,230110.0,54519.0
+36073,"Orleans County, New York",NY,n,4.208,27.937,2.171,23529.0,5199.0
+36075,"Oswego County, New York",NY,n,4.458,31.381,1.177,67476.0,17561.0
+36077,"Otsego County, New York",NY,n,4.475,35.254,1.957,33653.0,8292.0
+36079,"Putnam County, New York",NY,n,3.208,24.457,1.542,58196.0,7814.0
+36081,"Queens County, New York",NY,n,4.65,27.965,0.316,1410975.0,410694.0
+36083,"Rensselaer County, New York",NY,n,3.742,25.441,1.199,94889.0,19093.0
+36085,"Richmond County, New York",NY,n,4.575,30.065,0.768,291683.0,64411.0
+36087,"Rockland County, New York",NY,n,3.417,27.692,0.818,177594.0,51455.0
+36089,"St. Lawrence County, New York",NY,n,4.817,35.123,1.418,60054.0,14871.0
+36091,"Saratoga County, New York",NY,n,3.092,20.688,0.85,139984.0,20018.0
+36093,"Schenectady County, New York",NY,n,3.942,25.882,1.304,92724.0,19833.0
+36095,"Schoharie County, New York",NY,n,4.35,30.679,2.074,16402.0,3959.0
+36097,"Schuyler County, New York",NY,n,4.417,31.501,2.883,9870.0,2955.0
+36099,"Seneca County, New York",NY,n,3.883,27.995,1.738,18468.0,4093.0
+36101,"Steuben County, New York",NY,n,4.225,28.021,1.452,51602.0,12824.0
+36103,"Suffolk County, New York",NY,n,3.717,23.765,0.449,898983.0,132089.0
+36105,"Sullivan County, New York",NY,n,3.85,29.854,2.261,45299.0,12857.0
+36107,"Tioga County, New York",NY,n,3.758,28.006,1.945,26771.0,6770.0
+36109,"Tompkins County, New York",NY,n,3.758,36.114,1.476,60285.0,11160.0
+36111,"Ulster County, New York",NY,n,3.758,30.941,1.18,107489.0,23584.0
+36113,"Warren County, New York",NY,n,3.95,24.267,1.533,36964.0,7648.0
+36115,"Washington County, New York",NY,n,3.692,26.496,1.615,35232.0,8156.0
+36117,"Wayne County, New York",NY,n,3.758,25.21,1.495,51290.0,11045.0
+36119,"Westchester County, New York",NY,n,3.575,25.036,0.463,580036.0,98838.0
+36121,"Wyoming County, New York",NY,n,3.958,23.097,1.914,23622.0,4439.0
+36123,"Yates County, New York",NY,n,3.392,31.169,2.232,12874.0,2723.0
+37001,"Alamance County, North Carolina",NC,n,3.642,26.244,1.159,101147.0,12819.0
+37003,"Alexander County, North Carolina",NC,n,3.4,28.624,3.52,20907.0,3054.0
+37005,"Alleghany County, North Carolina",NC,n,3.725,33.56,4.611,5751.0,842.0
+37007,"Anson County, North Carolina",NC,n,4.333,31.803,4.324,13102.0,2384.0
+37009,"Ashe County, North Carolina",NC,n,2.983,30.385,3.28,14569.0,2170.0
+37011,"Avery County, North Carolina",NC,n,3.15,35.001,3.092,10229.0,1155.0
+37013,"Beaufort County, North Carolina",NC,n,3.492,28.108,2.43,23774.0,4067.0
+37015,"Bertie County, North Carolina",NC,n,4.6,30.966,4.483,9667.0,1455.0
+37017,"Bladen County, North Carolina",NC,n,4.925,38.174,3.332,15811.0,3235.0
+37019,"Brunswick County, North Carolina",NC,n,4.067,31.132,1.467,77628.0,8618.0
+37021,"Buncombe County, North Carolina",NC,n,3.375,27.391,1.347,160979.0,19426.0
+37023,"Burke County, North Carolina",NC,n,3.417,27.692,1.599,50879.0,6750.0
+37025,"Cabarrus County, North Carolina",NC,n,3.467,21.945,0.971,138915.0,15956.0
+37027,"Caldwell County, North Carolina",NC,n,3.575,27.917,2.248,45686.0,7410.0
+37029,"Camden County, North Carolina",NC,n,2.9,22.97,3.677,6271.0,401.0
+37031,"Carteret County, North Carolina",NC,n,3.3,27.761,1.448,37540.0,4407.0
+37033,"Caswell County, North Carolina",NC,n,3.525,31.67,2.904,12728.0,2383.0
+37035,"Catawba County, North Carolina",NC,n,3.483,26.24,1.38,93705.0,10614.0
+37037,"Chatham County, North Carolina",NC,n,3.125,23.785,1.988,42872.0,3260.0
+37039,"Cherokee County, North Carolina",NC,n,3.825,31.879,2.975,15160.0,2042.0
+37041,"Chowan County, North Carolina",NC,n,3.392,30.481,5.648,7326.0,1520.0
+37043,"Clay County, North Carolina",NC,n,3.433,35.871,5.804,5612.0,532.0
+37045,"Cleveland County, North Carolina",NC,n,4.258,29.976,1.693,56742.0,10649.0
+37047,"Columbus County, North Carolina",NC,n,4.117,34.98,2.23,28359.0,5836.0
+37049,"Craven County, North Carolina",NC,n,3.742,28.501,1.792,57038.0,8059.0
+37051,"Cumberland County, North Carolina",NC,n,4.475,33.531,0.721,199485.0,31660.0
+37053,"Currituck County, North Carolina",NC,n,2.758,21.1,2.626,17813.0,1427.0
+37055,"Dare County, North Carolina",NC,n,4.075,22.51,2.314,20858.0,1400.0
+37057,"Davidson County, North Carolina",NC,n,3.542,27.074,1.487,98950.0,12874.0
+37059,"Davie County, North Carolina",NC,n,3.392,23.883,2.122,24320.0,2702.0
+37061,"Duplin County, North Carolina",NC,n,3.133,28.057,2.365,26513.0,4115.0
+37063,"Durham County, North Carolina",NC,n,3.25,22.707,0.781,207070.0,17786.0
+37065,"Edgecombe County, North Carolina",NC,n,5.45,31.731,2.825,26255.0,5733.0
+37067,"Forsyth County, North Carolina",NC,n,3.767,27.094,0.685,223212.0,28014.0
+37069,"Franklin County, North Carolina",NC,n,3.242,27.052,1.696,43304.0,6497.0
+37071,"Gaston County, North Carolina",NC,n,3.733,26.783,0.929,138228.0,18990.0
+37073,"Gates County, North Carolina",NC,n,3.383,33.663,4.543,5699.0,869.0
+37075,"Graham County, North Carolina",NC,n,3.617,35.318,5.825,4352.0,1071.0
+37077,"Granville County, North Carolina",NC,n,3.358,29.66,2.448,36490.0,4762.0
+37079,"Greene County, North Carolina",NC,n,3.208,30.325,4.093,12468.0,2258.0
+37081,"Guilford County, North Carolina",NC,n,4.017,26.21,0.732,316789.0,42921.0
+37083,"Halifax County, North Carolina",NC,n,5.25,37.164,2.593,26122.0,6693.0
+37085,"Harnett County, North Carolina",NC,n,3.825,32.365,1.353,81253.0,11141.0
+37087,"Haywood County, North Carolina",NC,n,3.217,26.813,2.072,34403.0,5180.0
+37089,"Henderson County, North Carolina",NC,n,3.025,24.737,1.522,62914.0,7847.0
+37091,"Hertford County, North Carolina",NC,n,4.017,34.865,2.477,10656.0,2416.0
+37093,"Hoke County, North Carolina",NC,n,4.45,36.307,1.936,31939.0,5252.0
+37095,"Hyde County, North Carolina",NC,n,6.025,37.047,10.364,2854.0,344.0
+37097,"Iredell County, North Carolina",NC,n,3.375,24.114,1.127,115457.0,12270.0
+37099,"Jackson County, North Carolina",NC,n,3.242,34.255,2.789,24927.0,3578.0
+37101,"Johnston County, North Carolina",NC,n,3.067,24.03,1.137,138214.0,15046.0
+37103,"Jones County, North Carolina",NC,n,3.708,30.689,3.867,5221.0,744.0
+37105,"Lee County, North Carolina",NC,n,3.542,27.438,2.123,37496.0,4681.0
+37107,"Lenoir County, North Carolina",NC,n,3.75,32.962,2.563,29612.0,7029.0
+37109,"Lincoln County, North Carolina",NC,n,3.25,25.382,1.667,53751.0,5819.0
+37111,"McDowell County, North Carolina",NC,n,3.717,30.869,2.521,25841.0,4224.0
+37113,"Macon County, North Carolina",NC,n,3.417,27.072,3.214,19692.0,2134.0
+37115,"Madison County, North Carolina",NC,n,3.45,29.184,3.095,12296.0,1660.0
+37117,"Martin County, North Carolina",NC,n,3.875,27.142,3.511,11303.0,1929.0
+37119,"Mecklenburg County, North Carolina",NC,n,3.7,20.73,0.463,723605.0,60991.0
+37121,"Mitchell County, North Carolina",NC,n,3.708,29.915,4.014,8115.0,1272.0
+37123,"Montgomery County, North Carolina",NC,n,3.85,30.945,3.048,14419.0,2742.0
+37125,"Moore County, North Carolina",NC,n,3.233,28.363,1.502,55042.0,5861.0
+37127,"Nash County, North Carolina",NC,n,4.575,27.999,1.789,54320.0,7649.0
+37129,"New Hanover County, North Carolina",NC,n,3.242,22.977,1.097,140901.0,13746.0
+37131,"Northampton County, North Carolina",NC,n,4.6,32.496,4.009,8664.0,1470.0
+37133,"Onslow County, North Carolina",NC,n,3.85,32.387,1.572,126129.0,14356.0
+37135,"Orange County, North Carolina",NC,n,3.242,29.603,1.14,87320.0,5194.0
+37137,"Pamlico County, North Carolina",NC,n,3.392,35.464,3.978,6506.0,889.0
+37139,"Pasquotank County, North Carolina",NC,n,3.725,29.598,2.318,22953.0,3055.0
+37141,"Pender County, North Carolina",NC,n,3.35,26.944,1.826,37364.0,4872.0
+37143,"Perquimans County, North Carolina",NC,n,3.825,28.672,4.472,6635.0,693.0
+37145,"Person County, North Carolina",NC,n,3.267,26.552,2.89,21830.0,3821.0
+37147,"Pitt County, North Carolina",NC,n,3.925,31.541,1.283,104316.0,14480.0
+37149,"Polk County, North Carolina",NC,n,3.2,25.674,2.73,10105.0,1158.0
+37151,"Randolph County, North Carolina",NC,n,3.517,26.98,1.518,83675.0,12782.0
+37153,"Richmond County, North Carolina",NC,n,3.867,35.701,3.449,23970.0,5545.0
+37155,"Robeson County, North Carolina",NC,a,4.95,39.665,1.248,64043.0,14778.0
+37157,"Rockingham County, North Carolina",NC,n,3.833,30.764,1.987,52038.0,10508.0
+37159,"Rowan County, North Carolina",NC,n,3.508,29.32,1.456,86589.0,14693.0
+37161,"Rutherford County, North Carolina",NC,n,4.225,32.961,2.305,36116.0,5782.0
+37163,"Sampson County, North Carolina",NC,n,3.708,31.547,2.274,32693.0,4599.0
+37165,"Scotland County, North Carolina",NC,n,4.725,36.803,2.421,18625.0,4459.0
+37167,"Stanly County, North Carolina",NC,n,2.958,27.496,1.884,36788.0,4987.0
+37169,"Stokes County, North Carolina",NC,n,3.458,29.712,2.627,25568.0,4062.0
+37171,"Surry County, North Carolina",NC,n,3.242,29.202,1.781,40167.0,6176.0
+37173,"Swain County, North Carolina",NC,n,3.225,33.63,4.323,7948.0,1247.0
+37175,"Transylvania County, North Carolina",NC,n,3.35,30.243,2.833,17207.0,2072.0
+37177,"Tyrrell County, North Carolina",NC,n,4.925,32.048,12.406,1783.0,269.0
+37179,"Union County, North Carolina",NC,n,3.242,22.582,0.991,144783.0,11722.0
+37181,"Vance County, North Carolina",NC,n,4.425,30.812,3.033,23153.0,5109.0
+37183,"Wake County, North Carolina",NC,n,3.092,21.398,0.508,724240.0,50090.0
+37185,"Warren County, North Carolina",NC,n,4.533,33.85,3.661,9931.0,2092.0
+37187,"Washington County, North Carolina",NC,a,4.483,46.285,6.235,5422.0,1558.0
+37189,"Watauga County, North Carolina",NC,n,3.267,37.325,2.168,32354.0,3295.0
+37191,"Wayne County, North Carolina",NC,n,3.783,28.843,1.511,67377.0,10107.0
+37193,"Wilkes County, North Carolina",NC,n,3.675,30.019,2.014,36413.0,6428.0
+37195,"Wilson County, North Carolina",NC,n,4.708,30.649,1.918,44005.0,6499.0
+37197,"Yadkin County, North Carolina",NC,n,3.167,27.521,2.296,21273.0,3002.0
+37199,"Yancey County, North Carolina",NC,n,3.217,30.84,3.546,10147.0,1661.0
+38001,"Adams County, North Dakota",ND,n,2.225,23.567,5.191,1017.0,185.0
+38003,"Barnes County, North Dakota",ND,n,2.65,22.534,2.994,5763.0,624.0
+38005,"Benson County, North Dakota",ND,n,3.092,36.758,4.353,2781.0,879.0
+38007,"Billings County, North Dakota",ND,n,2.075,14.617,3.775,529.0,14.0
+38009,"Bottineau County, North Dakota",ND,n,2.583,22.27,3.239,3072.0,343.0
+38011,"Bowman County, North Dakota",ND,n,1.658,17.234,4.474,1389.0,62.0
+38013,"Burke County, North Dakota",ND,n,1.858,23.703,5.22,1097.0,106.0
+38015,"Burleigh County, North Dakota",ND,n,2.117,18.114,1.404,56106.0,5395.0
+38017,"Cass County, North Dakota",ND,n,2.267,15.232,0.845,117307.0,9391.0
+38019,"Cavalier County, North Dakota",ND,n,2.675,18.722,4.405,1701.0,157.0
+38021,"Dickey County, North Dakota",ND,n,1.242,20.372,4.31,2631.0,247.0
+38023,"Divide County, North Dakota",ND,n,2.042,22.502,5.77,1186.0,107.0
+38025,"Dunn County, North Dakota",ND,n,2.683,20.439,4.016,2145.0,191.0
+38027,"Eddy County, North Dakota",ND,n,2.617,14.878,3.221,1225.0,170.0
+38029,"Emmons County, North Dakota",ND,n,3.625,23.289,3.358,1578.0,141.0
+38031,"Foster County, North Dakota",ND,n,1.742,10.215,3.384,1804.0,190.0
+38033,"Golden Valley County, North Dakota",ND,n,1.942,25.778,7.918,755.0,134.0
+38035,"Grand Forks County, North Dakota",ND,n,2.0,19.358,1.415,43264.0,3813.0
+38037,"Grant County, North Dakota",ND,n,2.125,24.1,4.328,1061.0,245.0
+38039,"Griggs County, North Dakota",ND,n,2.05,16.667,3.619,1086.0,89.0
+38041,"Hettinger County, North Dakota",ND,n,2.217,16.639,4.545,1307.0,128.0
+38043,"Kidder County, North Dakota",ND,n,3.558,18.03,4.772,1193.0,186.0
+38045,"LaMoure County, North Dakota",ND,n,2.092,17.65,4.402,1995.0,178.0
+38047,"Logan County, North Dakota",ND,n,2.817,22.039,5.049,873.0,111.0
+38049,"McHenry County, North Dakota",ND,n,3.733,20.662,3.004,2711.0,343.0
+38051,"McIntosh County, North Dakota",ND,n,2.058,19.534,6.731,1217.0,199.0
+38053,"McKenzie County, North Dakota",ND,n,2.408,19.374,3.519,8256.0,440.0
+38055,"McLean County, North Dakota",ND,n,2.375,20.004,2.812,4981.0,290.0
+38057,"Mercer County, North Dakota",ND,n,3.025,25.661,3.969,4339.0,215.0
+38059,"Morton County, North Dakota",ND,n,2.35,14.506,2.06,19672.0,1576.0
+38061,"Mountrail County, North Dakota",ND,n,2.683,25.716,4.241,5218.0,558.0
+38063,"Nelson County, North Dakota",ND,n,2.1,17.612,5.07,1487.0,150.0
+38065,"Oliver County, North Dakota",ND,n,3.242,16.434,6.496,833.0,59.0
+38067,"Pembina County, North Dakota",ND,n,3.625,20.872,2.984,3397.0,376.0
+38069,"Pierce County, North Dakota",ND,n,2.417,12.449,4.471,2019.0,189.0
+38071,"Ramsey County, North Dakota",ND,n,2.117,14.688,3.826,6117.0,957.0
+38073,"Ransom County, North Dakota",ND,n,2.158,20.503,4.083,3105.0,340.0
+38075,"Renville County, North Dakota",ND,n,2.133,20.923,3.294,1296.0,118.0
+38077,"Richland County, North Dakota",ND,n,2.333,17.518,1.943,8668.0,799.0
+38079,"Rolette County, North Dakota",ND,a,5.025,42.948,4.079,6146.0,1995.0
+38081,"Sargent County, North Dakota",ND,n,2.183,13.229,2.549,2065.0,166.0
+38083,"Sheridan County, North Dakota",ND,n,3.583,15.639,5.604,658.0,99.0
+38085,"Sioux County, North Dakota",ND,a,2.892,50.505,4.322,1949.0,740.0
+38087,"Slope County, North Dakota",ND,n,2.15,21.462,7.428,424.0,23.0
+38089,"Stark County, North Dakota",ND,n,2.425,19.943,2.324,18740.0,2019.0
+38091,"Steele County, North Dakota",ND,n,3.008,17.471,9.533,830.0,50.0
+38093,"Stutsman County, North Dakota",ND,n,2.258,24.416,2.564,12147.0,1714.0
+38095,"Towner County, North Dakota",ND,n,2.225,12.281,5.193,1057.0,127.0
+38097,"Traill County, North Dakota",ND,n,2.175,18.963,2.205,4290.0,327.0
+38099,"Walsh County, North Dakota",ND,n,2.967,21.18,2.546,5615.0,661.0
+38101,"Ward County, North Dakota",ND,n,2.317,21.608,1.781,40724.0,3165.0
+38103,"Wells County, North Dakota",ND,n,2.717,19.117,4.613,1913.0,260.0
+38105,"Williams County, North Dakota",ND,n,2.617,20.133,2.783,22932.0,2155.0
+39001,"Adams County, Ohio",OH,a,5.067,39.286,3.694,15008.0,4455.0
+39003,"Allen County, Ohio",OH,n,3.933,27.045,1.393,55505.0,12122.0
+39005,"Ashland County, Ohio",OH,n,3.658,24.528,2.01,28687.0,5262.0
+39007,"Ashtabula County, Ohio",OH,n,3.308,29.534,1.437,54201.0,12566.0
+39009,"Athens County, Ohio",OH,n,4.392,36.702,1.931,37125.0,7573.0
+39011,"Auglaize County, Ohio",OH,n,2.9,16.399,1.504,25031.0,2355.0
+39013,"Belmont County, Ohio",OH,n,4.3,29.829,1.611,37285.0,8374.0
+39015,"Brown County, Ohio",OH,n,4.158,31.202,2.586,24591.0,5823.0
+39017,"Butler County, Ohio",OH,n,3.683,26.116,0.783,225362.0,35712.0
+39019,"Carroll County, Ohio",OH,n,4.042,31.073,2.778,14627.0,3312.0
+39021,"Champaign County, Ohio",OH,n,3.608,23.622,2.27,21977.0,3343.0
+39023,"Clark County, Ohio",OH,n,4.275,29.849,1.373,74154.0,16716.0
+39025,"Clermont County, Ohio",OH,n,3.55,23.61,1.223,121148.0,17402.0
+39027,"Clinton County, Ohio",OH,n,3.367,25.806,2.011,23460.0,4987.0
+39029,"Columbiana County, Ohio",OH,n,4.125,27.097,1.377,56297.0,11175.0
+39031,"Coshocton County, Ohio",OH,n,4.067,30.516,2.436,19904.0,5632.0
+39033,"Crawford County, Ohio",OH,n,4.175,23.244,2.03,22910.0,4977.0
+39035,"Cuyahoga County, Ohio",OH,n,3.183,25.648,0.474,720282.0,163712.0
+39037,"Darke County, Ohio",OH,n,3.583,24.397,1.991,27768.0,4771.0
+39039,"Defiance County, Ohio",OH,n,3.417,23.174,1.906,20881.0,2798.0
+39041,"Delaware County, Ohio",OH,n,3.083,18.717,0.863,130746.0,7287.0
+39043,"Erie County, Ohio",OH,n,4.25,23.67,1.691,40819.0,7038.0
+39045,"Fairfield County, Ohio",OH,n,3.375,22.309,1.066,93697.0,13104.0
+39047,"Fayette County, Ohio",OH,n,3.808,30.355,2.835,16364.0,3571.0
+39049,"Franklin County, Ohio",OH,n,3.4,22.705,0.415,811934.0,133682.0
+39051,"Fulton County, Ohio",OH,n,4.1,21.688,1.744,23304.0,3384.0
+39053,"Gallia County, Ohio",OH,n,4.175,33.475,3.003,15762.0,4120.0
+39055,"Geauga County, Ohio",OH,n,2.683,21.837,1.461,50854.0,3832.0
+39057,"Greene County, Ohio",OH,n,3.483,25.962,1.148,96782.0,12758.0
+39059,"Guernsey County, Ohio",OH,n,4.475,30.511,2.056,21374.0,4660.0
+39061,"Hamilton County, Ohio",OH,n,3.633,23.654,0.525,478548.0,81678.0
+39063,"Hancock County, Ohio",OH,n,3.367,21.81,1.683,42509.0,5765.0
+39065,"Hardin County, Ohio",OH,n,4.025,28.594,2.679,17030.0,2781.0
+39067,"Harrison County, Ohio",OH,n,4.233,33.966,3.898,7767.0,1443.0
+39069,"Henry County, Ohio",OH,n,3.975,20.753,2.239,15081.0,1682.0
+39071,"Highland County, Ohio",OH,n,4.275,25.222,2.305,23825.0,4964.0
+39073,"Hocking County, Ohio",OH,n,4.217,29.938,3.188,15665.0,4074.0
+39075,"Holmes County, Ohio",OH,n,2.517,26.934,1.947,23387.0,1988.0
+39077,"Huron County, Ohio",OH,n,4.567,25.65,1.967,32325.0,6164.0
+39079,"Jackson County, Ohio",OH,n,4.658,31.757,4.256,18316.0,4905.0
+39081,"Jefferson County, Ohio",OH,n,4.483,30.884,1.484,35677.0,7855.0
+39083,"Knox County, Ohio",OH,n,3.533,25.675,1.753,34319.0,5567.0
+39085,"Lake County, Ohio",OH,n,2.925,18.532,0.837,132109.0,15558.0
+39087,"Lawrence County, Ohio",OH,n,4.267,33.033,1.94,32598.0,9307.0
+39089,"Licking County, Ohio",OH,n,3.417,24.187,1.333,103728.0,17795.0
+39091,"Logan County, Ohio",OH,n,3.358,27.438,2.227,25707.0,4150.0
+39093,"Lorain County, Ohio",OH,n,3.325,24.436,0.859,178295.0,29969.0
+39095,"Lucas County, Ohio",OH,n,4.742,27.079,0.751,243606.0,58132.0
+39097,"Madison County, Ohio",OH,n,3.233,21.384,2.185,27452.0,3288.0
+39099,"Mahoning County, Ohio",OH,n,4.892,28.995,1.172,124750.0,32921.0
+39101,"Marion County, Ohio",OH,n,3.775,29.843,1.99,37641.0,9188.0
+39103,"Medina County, Ohio",OH,n,2.658,18.322,0.815,104306.0,10699.0
+39105,"Meigs County, Ohio",OH,a,5.35,41.613,2.745,12303.0,4132.0
+39107,"Mercer County, Ohio",OH,n,2.633,16.828,2.018,22463.0,2302.0
+39109,"Miami County, Ohio",OH,n,3.383,21.645,1.307,61423.0,9111.0
+39111,"Monroe County, Ohio",OH,n,5.017,30.409,3.222,7157.0,1494.0
+39113,"Montgomery County, Ohio",OH,n,4.0,25.612,0.84,304543.0,59701.0
+39115,"Morgan County, Ohio",OH,n,4.683,33.19,3.487,7466.0,1704.0
+39117,"Morrow County, Ohio",OH,n,3.608,25.45,2.208,20152.0,3506.0
+39119,"Muskingum County, Ohio",OH,n,3.808,27.977,1.756,48840.0,12406.0
+39121,"Noble County, Ohio",OH,n,5.233,29.882,5.756,7252.0,995.0
+39123,"Ottawa County, Ohio",OH,n,4.917,23.399,2.093,21220.0,2547.0
+39125,"Paulding County, Ohio",OH,n,3.3,24.119,2.883,10304.0,1673.0
+39127,"Perry County, Ohio",OH,n,4.333,30.746,2.279,19997.0,4271.0
+39129,"Pickaway County, Ohio",OH,n,3.608,24.553,2.004,35778.0,5396.0
+39131,"Pike County, Ohio",OH,n,5.425,37.276,3.983,14991.0,5300.0
+39133,"Portage County, Ohio",OH,n,3.767,25.319,1.11,96081.0,15821.0
+39135,"Preble County, Ohio",OH,n,3.383,23.771,1.595,22531.0,3732.0
+39137,"Putnam County, Ohio",OH,n,3.042,17.52,1.779,18364.0,1642.0
+39139,"Richland County, Ohio",OH,n,4.3,26.896,1.309,69981.0,13470.0
+39141,"Ross County, Ohio",OH,n,4.8,28.58,1.917,45167.0,8991.0
+39143,"Sandusky County, Ohio",OH,n,4.367,27.447,2.02,33088.0,6956.0
+39145,"Scioto County, Ohio",OH,a,5.15,38.879,2.279,41440.0,12868.0
+39147,"Seneca County, Ohio",OH,n,3.817,25.306,1.504,30466.0,5823.0
+39149,"Shelby County, Ohio",OH,n,3.225,19.94,1.866,26479.0,3272.0
+39151,"Stark County, Ohio",OH,n,3.925,23.859,0.922,208003.0,39893.0
+39153,"Summit County, Ohio",OH,n,3.892,23.1,0.71,310494.0,59522.0
+39155,"Trumbull County, Ohio",OH,n,5.192,30.068,1.033,110730.0,27080.0
+39157,"Tuscarawas County, Ohio",OH,n,3.467,25.203,1.39,50461.0,9439.0
+39159,"Union County, Ohio",OH,n,2.9,17.861,1.408,40652.0,2798.0
+39161,"Van Wert County, Ohio",OH,n,3.225,21.041,1.995,15846.0,2459.0
+39163,"Vinton County, Ohio",OH,n,4.808,36.566,3.912,7247.0,2029.0
+39165,"Warren County, Ohio",OH,n,3.292,20.364,1.244,145355.0,11403.0
+39167,"Washington County, Ohio",OH,n,3.992,28.04,1.97,32584.0,7206.0
+39169,"Wayne County, Ohio",OH,n,3.242,25.913,1.377,62811.0,9234.0
+39171,"Williams County, Ohio",OH,n,3.917,23.391,2.034,20479.0,3941.0
+39173,"Wood County, Ohio",OH,n,3.633,24.057,1.302,77280.0,9708.0
+39175,"Wyandot County, Ohio",OH,n,3.033,20.23,2.619,11811.0,1555.0
+40001,"Adair County, Oklahoma",OK,n,4.733,36.077,2.708,10906.0,2623.0
+40003,"Alfalfa County, Oklahoma",OK,n,3.225,26.595,3.433,3422.0,293.0
+40005,"Atoka County, Oklahoma",OK,n,4.383,33.481,2.224,8302.0,1210.0
+40007,"Beaver County, Oklahoma",OK,n,3.233,26.168,5.323,2589.0,264.0
+40009,"Beckham County, Oklahoma",OK,n,3.858,32.249,4.047,13055.0,1746.0
+40011,"Blaine County, Oklahoma",OK,n,3.817,32.969,3.241,4624.0,527.0
+40013,"Bryan County, Oklahoma",OK,n,4.108,29.756,1.539,27191.0,3826.0
+40015,"Caddo County, Oklahoma",OK,n,3.85,33.592,1.899,15567.0,2036.0
+40017,"Canadian County, Oklahoma",OK,n,3.608,22.368,1.23,98929.0,8520.0
+40019,"Carter County, Oklahoma",OK,n,5.917,28.677,1.404,27075.0,4156.0
+40021,"Cherokee County, Oklahoma",OK,n,3.983,33.04,1.8,27365.0,4615.0
+40023,"Choctaw County, Oklahoma",OK,n,4.05,34.644,2.537,7489.0,1489.0
+40025,"Cimarron County, Oklahoma",OK,n,3.017,25.35,7.747,1091.0,146.0
+40027,"Cleveland County, Oklahoma",OK,n,3.675,26.342,0.917,181855.0,19088.0
+40029,"Coal County, Oklahoma",OK,n,4.983,37.808,3.391,2736.0,485.0
+40031,"Comanche County, Oklahoma",OK,n,4.625,33.724,1.399,71743.0,9753.0
+40033,"Cotton County, Oklahoma",OK,n,3.683,30.548,5.265,2981.0,484.0
+40035,"Craig County, Oklahoma",OK,n,4.317,35.931,2.586,8017.0,1388.0
+40037,"Creek County, Oklahoma",OK,n,4.192,29.763,1.018,40824.0,6081.0
+40039,"Custer County, Oklahoma",OK,n,3.233,21.78,1.979,16088.0,2212.0
+40041,"Delaware County, Oklahoma",OK,n,4.2,36.78,1.908,21730.0,4505.0
+40043,"Dewey County, Oklahoma",OK,n,2.458,27.475,3.734,2197.0,242.0
+40045,"Ellis County, Oklahoma",OK,n,3.0,33.569,4.169,1881.0,192.0
+40047,"Garfield County, Oklahoma",OK,n,3.792,23.903,1.67,33850.0,4709.0
+40049,"Garvin County, Oklahoma",OK,n,4.517,31.229,1.961,14188.0,2165.0
+40051,"Grady County, Oklahoma",OK,n,3.817,28.694,1.609,32366.0,4245.0
+40053,"Grant County, Oklahoma",OK,n,3.342,29.191,3.724,2130.0,248.0
+40055,"Greer County, Oklahoma",OK,n,4.025,33.504,7.685,3340.0,471.0
+40057,"Harmon County, Oklahoma",OK,n,2.717,36.926,7.289,1255.0,162.0
+40059,"Harper County, Oklahoma",OK,n,2.775,27.386,5.437,1712.0,109.0
+40061,"Haskell County, Oklahoma",OK,n,5.2,33.44,2.664,6351.0,1201.0
+40063,"Hughes County, Oklahoma",OK,n,6.15,36.535,3.641,7729.0,1115.0
+40065,"Jackson County, Oklahoma",OK,n,3.342,26.689,2.628,13992.0,1944.0
+40067,"Jefferson County, Oklahoma",OK,n,5.592,35.475,3.454,2779.0,564.0
+40069,"Johnston County, Oklahoma",OK,n,5.733,38.449,3.08,5564.0,1232.0
+40071,"Kay County, Oklahoma",OK,n,4.1,28.855,1.626,23118.0,3995.0
+40073,"Kingfisher County, Oklahoma",OK,n,3.092,23.334,3.166,8429.0,978.0
+40075,"Kiowa County, Oklahoma",OK,n,3.925,33.509,3.744,4496.0,882.0
+40077,"Latimer County, Oklahoma",OK,a,4.675,41.21,3.453,5035.0,924.0
+40079,"Le Flore County, Oklahoma",OK,n,4.658,36.712,1.522,27087.0,4613.0
+40081,"Lincoln County, Oklahoma",OK,n,4.108,30.242,1.586,18813.0,3089.0
+40083,"Logan County, Oklahoma",OK,n,4.008,30.197,2.144,29788.0,3890.0
+40085,"Love County, Oklahoma",OK,t,6.642,31.061,2.622,5612.0,670.0
+40087,"McClain County, Oklahoma",OK,n,3.45,25.009,1.706,25809.0,1914.0
+40089,"McCurtain County, Oklahoma",OK,n,4.683,35.566,2.264,16490.0,3582.0
+40091,"McIntosh County, Oklahoma",OK,a,5.867,42.98,2.913,10157.0,1748.0
+40093,"Major County, Oklahoma",OK,n,3.542,24.024,3.424,3952.0,439.0
+40095,"Marshall County, Oklahoma",OK,n,4.708,32.525,2.789,8216.0,1095.0
+40097,"Mayes County, Oklahoma",OK,n,3.942,31.383,1.748,22104.0,3568.0
+40099,"Murray County, Oklahoma",OK,n,4.492,26.947,2.919,7457.0,977.0
+40101,"Muskogee County, Oklahoma",OK,n,5.367,32.578,1.578,37131.0,6748.0
+40103,"Noble County, Oklahoma",OK,n,3.417,24.489,3.378,5811.0,778.0
+40105,"Nowata County, Oklahoma",OK,n,4.333,34.521,2.874,5180.0,888.0
+40107,"Okfuskee County, Oklahoma",OK,n,4.917,38.044,3.179,6450.0,1432.0
+40109,"Oklahoma County, Oklahoma",OK,n,4.033,25.416,0.551,464625.0,56584.0
+40111,"Okmulgee County, Oklahoma",OK,n,5.225,36.422,1.917,20328.0,4087.0
+40113,"Osage County, Oklahoma",OK,n,4.525,30.839,1.487,25506.0,3934.0
+40115,"Ottawa County, Oklahoma",OK,n,4.375,33.466,1.38,16173.0,3001.0
+40117,"Pawnee County, Oklahoma",OK,n,4.725,33.296,2.117,8606.0,1624.0
+40119,"Payne County, Oklahoma",OK,n,3.967,34.882,1.691,48846.0,5724.0
+40121,"Pittsburg County, Oklahoma",OK,n,5.075,31.401,1.612,23925.0,3633.0
+40123,"Pontotoc County, Oklahoma",OK,n,3.658,25.518,1.546,21293.0,2876.0
+40125,"Pottawatomie County, Oklahoma",OK,n,4.558,33.373,1.412,41992.0,6718.0
+40127,"Pushmataha County, Oklahoma",OK,n,5.058,36.42,2.957,5814.0,1129.0
+40129,"Roger Mills County, Oklahoma",OK,n,3.133,29.359,3.676,1746.0,181.0
+40131,"Rogers County, Oklahoma",OK,n,3.717,25.545,0.902,56392.0,5776.0
+40133,"Seminole County, Oklahoma",OK,a,5.808,39.793,2.085,12782.0,2209.0
+40135,"Sequoyah County, Oklahoma",OK,n,4.733,36.227,1.863,21980.0,4848.0
+40137,"Stephens County, Oklahoma",OK,n,4.525,32.763,1.844,23682.0,3966.0
+40139,"Texas County, Oklahoma",OK,n,2.525,28.135,3.442,11663.0,1157.0
+40141,"Tillman County, Oklahoma",OK,n,4.5,36.332,3.506,3661.0,829.0
+40143,"Tulsa County, Oklahoma",OK,n,4.075,25.19,0.403,389638.0,45393.0
+40145,"Wagoner County, Oklahoma",OK,n,3.867,24.897,1.076,49351.0,4341.0
+40147,"Washington County, Oklahoma",OK,n,4.592,29.129,1.794,28411.0,4397.0
+40149,"Washita County, Oklahoma",OK,n,3.183,30.054,3.208,5786.0,939.0
+40151,"Woods County, Oklahoma",OK,n,3.283,25.031,5.059,4990.0,344.0
+40153,"Woodward County, Oklahoma",OK,n,3.517,23.517,3.504,11528.0,1195.0
+41001,"Baker County, Oregon",OR,n,5.317,30.619,3.269,8610.0,1996.0
+41003,"Benton County, Oregon",OR,n,4.217,32.332,1.765,57674.0,10478.0
+41005,"Clackamas County, Oregon",OR,n,4.775,23.281,0.717,242815.0,38071.0
+41007,"Clatsop County, Oregon",OR,n,4.867,28.265,2.922,22968.0,5514.0
+41009,"Columbia County, Oregon",OR,n,5.833,28.855,2.374,30792.0,5494.0
+41011,"Coos County, Oregon",OR,n,5.583,34.028,2.223,33939.0,10407.0
+41013,"Crook County, Oregon",OR,n,5.842,27.425,3.284,14170.0,3269.0
+41015,"Curry County, Oregon",OR,n,6.092,34.413,3.946,11309.0,3664.0
+41017,"Deschutes County, Oregon",OR,n,4.725,22.236,1.153,119768.0,20382.0
+41019,"Douglas County, Oregon",OR,n,6.017,34.822,1.278,58863.0,19159.0
+41021,"Gilliam County, Oregon",OR,n,5.067,26.228,8.091,936.0,226.0
+41023,"Grant County, Oregon",OR,t,6.808,30.352,4.499,3554.0,819.0
+41025,"Harney County, Oregon",OR,n,4.842,30.792,4.223,4003.0,1242.0
+41027,"Hood River County, Oregon",OR,n,3.825,18.716,2.528,13504.0,1982.0
+41029,"Jackson County, Oregon",OR,n,5.642,27.221,1.013,120338.0,32888.0
+41031,"Jefferson County, Oregon",OR,n,5.433,32.452,3.31,13993.0,3921.0
+41033,"Josephine County, Oregon",OR,t,6.817,32.896,1.844,45625.0,16144.0
+41035,"Klamath County, Oregon",OR,t,7.033,38.782,2.084,37537.0,12391.0
+41037,"Lake County, Oregon",OR,n,5.867,28.873,5.111,4635.0,907.0
+41039,"Lane County, Oregon",OR,n,5.05,28.759,0.865,222902.0,54631.0
+41041,"Lincoln County, Oregon",OR,n,5.792,35.891,2.443,25919.0,7455.0
+41043,"Linn County, Oregon",OR,n,5.267,28.047,1.472,73715.0,17732.0
+41045,"Malheur County, Oregon",OR,n,4.358,30.267,2.73,17578.0,4162.0
+41047,"Marion County, Oregon",OR,n,4.892,25.651,0.845,199034.0,44671.0
+41049,"Morrow County, Oregon",OR,n,4.558,28.578,2.531,6540.0,1534.0
+41051,"Multnomah County, Oregon",OR,n,5.008,22.17,0.53,526144.0,104830.0
+41053,"Polk County, Oregon",OR,n,4.775,27.064,1.908,50237.0,11919.0
+41055,"Sherman County, Oregon",OR,n,4.783,37.291,5.988,1029.0,388.0
+41057,"Tillamook County, Oregon",OR,n,5.1,30.118,2.74,14447.0,3722.0
+41059,"Umatilla County, Oregon",OR,n,5.125,26.158,1.824,45264.0,10458.0
+41061,"Union County, Oregon",OR,n,5.0,28.479,2.363,14228.0,3551.0
+41063,"Wallowa County, Oregon",OR,n,5.85,23.976,2.978,3760.0,856.0
+41065,"Wasco County, Oregon",OR,n,5.092,28.577,2.85,14718.0,3511.0
+41067,"Washington County, Oregon",OR,n,4.817,21.53,0.514,371535.0,49009.0
+41069,"Wheeler County, Oregon",OR,n,4.333,37.158,6.99,700.0,170.0
+41071,"Yamhill County, Oregon",OR,n,4.7,26.776,1.467,62076.0,11959.0
+42001,"Adams County, Pennsylvania",PA,n,3.25,22.078,1.223,58788.0,7724.0
+42003,"Allegheny County, Pennsylvania",PA,n,3.617,23.435,0.361,723944.0,106459.0
+42005,"Armstrong County, Pennsylvania",PA,n,4.292,26.129,1.254,35751.0,6899.0
+42007,"Beaver County, Pennsylvania",PA,n,4.025,23.549,1.05,93199.0,15205.0
+42009,"Bedford County, Pennsylvania",PA,n,3.8,26.24,1.567,25977.0,5310.0
+42011,"Berks County, Pennsylvania",PA,n,4.05,25.319,0.738,246337.0,43198.0
+42013,"Blair County, Pennsylvania",PA,n,3.675,27.549,1.07,67001.0,15355.0
+42015,"Bradford County, Pennsylvania",PA,n,3.742,29.967,1.642,32116.0,6043.0
+42017,"Bucks County, Pennsylvania",PA,n,3.492,20.972,0.571,371810.0,39328.0
+42019,"Butler County, Pennsylvania",PA,n,3.417,24.577,1.124,112482.0,13434.0
+42021,"Cambria County, Pennsylvania",PA,n,4.408,29.375,1.175,71141.0,16288.0
+42023,"Cameron County, Pennsylvania",PA,n,5.683,31.1,5.403,2280.0,804.0
+42025,"Carbon County, Pennsylvania",PA,n,4.325,25.635,1.744,36942.0,7626.0
+42027,"Centre County, Pennsylvania",PA,n,2.933,35.824,1.285,95866.0,11220.0
+42029,"Chester County, Pennsylvania",PA,n,2.967,20.821,0.573,313691.0,26956.0
+42031,"Clarion County, Pennsylvania",PA,n,4.067,27.318,1.46,20703.0,4075.0
+42033,"Clearfield County, Pennsylvania",PA,n,3.967,27.743,1.844,45732.0,10640.0
+42035,"Clinton County, Pennsylvania",PA,n,4.233,29.103,1.937,21210.0,4315.0
+42037,"Columbia County, Pennsylvania",PA,n,4.533,30.237,2.104,37372.0,5930.0
+42039,"Crawford County, Pennsylvania",PA,n,3.892,30.96,1.385,44753.0,9703.0
+42041,"Cumberland County, Pennsylvania",PA,n,3.1,21.882,0.837,152937.0,15964.0
+42043,"Dauphin County, Pennsylvania",PA,n,3.9,23.04,0.837,166204.0,26778.0
+42045,"Delaware County, Pennsylvania",PA,n,3.825,25.671,0.676,331785.0,53894.0
+42047,"Elk County, Pennsylvania",PA,n,3.808,23.801,2.308,16803.0,3579.0
+42049,"Erie County, Pennsylvania",PA,n,4.042,28.425,1.073,151472.0,34173.0
+42051,"Fayette County, Pennsylvania",PA,n,4.908,32.516,1.319,70912.0,18969.0
+42053,"Forest County, Pennsylvania",PA,n,5.567,36.054,4.894,4724.0,772.0
+42055,"Franklin County, Pennsylvania",PA,n,3.375,23.295,1.268,87734.0,12232.0
+42057,"Fulton County, Pennsylvania",PA,n,3.575,25.03,1.948,8061.0,1394.0
+42059,"Greene County, Pennsylvania",PA,n,4.308,33.435,2.327,20037.0,4083.0
+42061,"Huntingdon County, Pennsylvania",PA,n,4.358,30.331,1.553,24887.0,4362.0
+42063,"Indiana County, Pennsylvania",PA,n,4.2,32.692,1.613,46141.0,9919.0
+42065,"Jefferson County, Pennsylvania",PA,n,4.092,26.333,1.41,23865.0,5117.0
+42067,"Juniata County, Pennsylvania",PA,n,4.125,23.598,1.959,12786.0,2063.0
+42069,"Lackawanna County, Pennsylvania",PA,n,4.242,27.944,1.002,121323.0,24870.0
+42071,"Lancaster County, Pennsylvania",PA,n,2.975,20.642,0.58,304781.0,39730.0
+42073,"Lawrence County, Pennsylvania",PA,n,4.275,28.081,1.373,46169.0,10183.0
+42075,"Lebanon County, Pennsylvania",PA,n,3.425,22.854,1.278,78723.0,11710.0
+42077,"Lehigh County, Pennsylvania",PA,n,4.217,23.972,0.752,217649.0,39225.0
+42079,"Luzerne County, Pennsylvania",PA,n,4.883,27.515,0.935,187118.0,40732.0
+42081,"Lycoming County, Pennsylvania",PA,n,4.042,26.519,1.297,63448.0,13180.0
+42083,"McKean County, Pennsylvania",PA,n,4.417,29.676,1.619,22516.0,5132.0
+42085,"Mercer County, Pennsylvania",PA,n,4.175,30.223,1.298,60294.0,13295.0
+42087,"Mifflin County, Pennsylvania",PA,n,3.325,24.895,1.814,24597.0,5196.0
+42089,"Monroe County, Pennsylvania",PA,n,4.608,29.015,1.144,98113.0,17520.0
+42091,"Montgomery County, Pennsylvania",PA,n,3.225,19.844,0.515,499366.0,46583.0
+42093,"Montour County, Pennsylvania",PA,n,2.992,23.143,2.73,10191.0,1163.0
+42095,"Northampton County, Pennsylvania",PA,n,3.958,23.854,0.738,181236.0,25302.0
+42097,"Northumberland County, Pennsylvania",PA,n,4.158,25.364,1.365,50924.0,10422.0
+42099,"Perry County, Pennsylvania",PA,n,3.467,23.584,1.208,26163.0,3642.0
+42101,"Philadelphia County, Pennsylvania",PA,n,4.892,30.142,0.571,964126.0,258313.0
+42103,"Pike County, Pennsylvania",PA,n,4.608,31.297,1.859,34305.0,5810.0
+42105,"Potter County, Pennsylvania",PA,n,5.242,27.415,1.932,8460.0,1686.0
+42107,"Schuylkill County, Pennsylvania",PA,n,4.625,25.537,0.973,81895.0,14714.0
+42109,"Snyder County, Pennsylvania",PA,n,3.483,24.119,1.476,21577.0,3583.0
+42111,"Somerset County, Pennsylvania",PA,n,4.142,25.489,1.623,40893.0,6696.0
+42113,"Sullivan County, Pennsylvania",PA,n,3.717,32.376,3.366,3238.0,583.0
+42115,"Susquehanna County, Pennsylvania",PA,n,4.058,30.666,1.379,20735.0,4450.0
+42117,"Tioga County, Pennsylvania",PA,n,4.242,28.242,1.605,22122.0,5201.0
+42119,"Union County, Pennsylvania",PA,n,3.625,30.88,1.801,24102.0,2450.0
+42121,"Venango County, Pennsylvania",PA,n,4.267,29.275,1.394,27087.0,6566.0
+42123,"Warren County, Pennsylvania",PA,n,4.0,28.275,1.675,20425.0,3930.0
+42125,"Washington County, Pennsylvania",PA,n,3.742,24.237,1.009,117959.0,18748.0
+42127,"Wayne County, Pennsylvania",PA,n,4.033,30.954,1.997,28910.0,5356.0
+42129,"Westmoreland County, Pennsylvania",PA,n,3.767,24.312,0.767,195605.0,34859.0
+42131,"Wyoming County, Pennsylvania",PA,n,4.108,27.984,1.775,14313.0,2714.0
+42133,"York County, Pennsylvania",PA,n,3.625,21.01,0.638,264023.0,38005.0
+44001,"Bristol County, Rhode Island",RI,n,3.242,23.028,1.952,28734.0,3336.0
+44003,"Kent County, Rhode Island",RI,n,3.575,20.722,1.192,102240.0,17026.0
+44005,"Newport County, Rhode Island",RI,n,3.5,22.953,1.704,47202.0,5457.0
+44007,"Providence County, Rhode Island",RI,n,4.408,25.816,0.665,401378.0,96197.0
+44009,"Washington County, Rhode Island",RI,n,3.283,25.682,1.602,73563.0,9417.0
+46003,"Aurora County, South Dakota",SD,n,1.7,16.492,3.58,1384.0,99.0
+46005,"Beadle County, South Dakota",SD,n,1.933,17.515,2.238,9942.0,1232.0
+46007,"Bennett County, South Dakota",SD,a,2.775,49.186,9.422,1571.0,309.0
+46009,"Bon Homme County, South Dakota",SD,n,2.092,18.1,3.547,4133.0,284.0
+46011,"Brookings County, South Dakota",SD,n,2.042,21.951,2.04,20253.0,960.0
+46013,"Brown County, South Dakota",SD,n,1.967,19.644,2.285,21217.0,1844.0
+46015,"Brule County, South Dakota",SD,n,1.575,21.644,4.592,2763.0,319.0
+46017,"Buffalo County, South Dakota",SD,a,4.067,46.788,6.984,853.0,151.0
+46019,"Butte County, South Dakota",SD,n,1.908,17.197,3.123,5683.0,638.0
+46021,"Campbell County, South Dakota",SD,n,2.783,16.327,6.228,830.0,50.0
+46023,"Charles Mix County, South Dakota",SD,n,2.125,26.452,2.902,4409.0,479.0
+46025,"Clark County, South Dakota",SD,n,2.033,24.524,8.426,1782.0,151.0
+46027,"Clay County, South Dakota",SD,n,2.075,29.596,3.229,8669.0,893.0
+46029,"Codington County, South Dakota",SD,n,1.9,15.37,2.215,15739.0,691.0
+46031,"Corson County, South Dakota",SD,a,3.842,51.378,3.621,1820.0,625.0
+46033,"Custer County, South Dakota",SD,n,2.283,22.334,4.458,4649.0,215.0
+46035,"Davison County, South Dakota",SD,n,1.867,14.659,2.607,10566.0,1283.0
+46037,"Day County, South Dakota",SD,n,2.325,23.485,4.215,2621.0,216.0
+46039,"Deuel County, South Dakota",SD,n,2.467,18.295,3.41,2185.0,145.0
+46041,"Dewey County, South Dakota",SD,n,4.192,38.117,3.877,2535.0,509.0
+46043,"Douglas County, South Dakota",SD,n,2.025,10.832,3.645,1366.0,58.0
+46045,"Edmunds County, South Dakota",SD,n,1.917,20.009,4.341,2122.0,94.0
+46047,"Fall River County, South Dakota",SD,n,2.892,21.845,4.58,3624.0,372.0
+46049,"Faulk County, South Dakota",SD,n,1.65,22.629,6.213,1040.0,65.0
+46051,"Grant County, South Dakota",SD,n,2.767,15.023,3.8,3942.0,399.0
+46053,"Gregory County, South Dakota",SD,n,1.9,16.65,3.573,1869.0,150.0
+46055,"Haakon County, South Dakota",SD,n,1.767,14.302,2.228,840.0,65.0
+46057,"Hamlin County, South Dakota",SD,n,1.792,14.381,1.893,3171.0,118.0
+46059,"Hand County, South Dakota",SD,n,1.858,10.599,9.684,1559.0,86.0
+46061,"Hanson County, South Dakota",SD,n,2.583,17.838,3.676,1801.0,99.0
+46063,"Harding County, South Dakota",SD,n,1.342,13.501,17.266,621.0,17.0
+46065,"Hughes County, South Dakota",SD,n,1.775,15.006,2.778,10008.0,506.0
+46067,"Hutchinson County, South Dakota",SD,n,1.85,15.524,2.813,3717.0,272.0
+46069,"Hyde County, South Dakota",SD,n,1.475,16.85,8.869,625.0,29.0
+46071,"Jackson County, South Dakota",SD,a,3.75,50.947,8.362,1507.0,213.0
+46073,"Jerauld County, South Dakota",SD,n,1.792,10.584,5.774,812.0,37.0
+46075,"Jones County, South Dakota",SD,n,3.117,11.591,2.837,407.0,24.0
+46077,"Kingsbury County, South Dakota",SD,n,2.142,18.36,1.983,2625.0,199.0
+46079,"Lake County, South Dakota",SD,n,1.775,19.25,2.951,5681.0,403.0
+46081,"Lawrence County, South Dakota",SD,n,1.9,19.744,2.827,14968.0,1033.0
+46083,"Lincoln County, South Dakota",SD,n,1.85,11.438,1.464,40050.0,1443.0
+46085,"Lyman County, South Dakota",SD,n,2.467,34.631,3.881,1932.0,213.0
+46087,"McCook County, South Dakota",SD,n,1.858,15.166,2.659,2916.0,141.0
+46089,"McPherson County, South Dakota",SD,n,2.275,15.407,4.032,1004.0,76.0
+46091,"Marshall County, South Dakota",SD,n,2.217,16.505,4.668,2117.0,116.0
+46093,"Meade County, South Dakota",SD,n,2.042,19.238,2.191,18209.0,1400.0
+46095,"Mellette County, South Dakota",SD,a,3.317,44.168,9.182,1036.0,190.0
+46097,"Miner County, South Dakota",SD,n,2.117,18.159,3.723,1157.0,77.0
+46099,"Minnehaha County, South Dakota",SD,n,2.083,14.235,0.872,119157.0,8605.0
+46101,"Moody County, South Dakota",SD,n,2.467,19.537,2.516,3274.0,209.0
+46102,"Oglala Lakota County, South Dakota",SD,a,5.008,67.441,5.964,7195.0,1433.0
+46103,"Pennington County, South Dakota",SD,n,2.008,21.149,1.481,62987.0,5357.0
+46105,"Perkins County, South Dakota",SD,n,1.9,18.783,4.035,1473.0,140.0
+46107,"Potter County, South Dakota",SD,n,2.908,19.109,4.03,1101.0,52.0
+46109,"Roberts County, South Dakota",SD,n,3.308,26.958,2.91,4964.0,554.0
+46111,"Sanborn County, South Dakota",SD,n,1.575,16.286,4.068,1232.0,111.0
+46115,"Spink County, South Dakota",SD,n,2.108,18.952,3.756,3258.0,216.0
+46117,"Stanley County, South Dakota",SD,n,1.675,12.188,4.958,1602.0,99.0
+46119,"Sully County, South Dakota",SD,n,1.483,10.992,4.847,811.0,33.0
+46121,"Todd County, South Dakota",SD,a,5.167,55.479,5.794,4573.0,1315.0
+46123,"Tripp County, South Dakota",SD,n,1.75,24.938,3.805,2802.0,443.0
+46125,"Turner County, South Dakota",SD,n,1.892,14.792,2.29,4648.0,339.0
+46127,"Union County, South Dakota",SD,n,2.208,16.904,2.716,9321.0,351.0
+46129,"Walworth County, South Dakota",SD,n,2.525,18.858,5.486,2781.0,207.0
+46135,"Yankton County, South Dakota",SD,n,1.875,16.735,2.464,12880.0,1281.0
+46137,"Ziebach County, South Dakota",SD,a,2.875,45.26,4.794,1441.0,326.0
+49001,"Beaver County, Utah",UT,n,3.058,22.848,5.143,3857.0,321.0
+49003,"Box Elder County, Utah",UT,n,3.583,24.511,1.657,33032.0,3232.0
+49005,"Cache County, Utah",UT,n,3.167,21.549,0.834,78610.0,6102.0
+49007,"Carbon County, Utah",UT,n,5.2,29.949,3.645,10750.0,2028.0
+49009,"Daggett County, Utah",UT,n,3.775,31.726,3.691,410.0,45.0
+49011,"Davis County, Utah",UT,n,3.383,20.495,0.833,207947.0,14249.0
+49013,"Duchesne County, Utah",UT,n,3.917,28.722,2.211,10557.0,1515.0
+49015,"Emery County, Utah",UT,n,4.608,27.106,3.209,5076.0,605.0
+49017,"Garfield County, Utah",UT,t,8.267,21.894,4.875,2751.0,175.0
+49019,"Grand County, Utah",UT,n,4.575,15.423,3.871,5846.0,621.0
+49021,"Iron County, Utah",UT,n,3.292,26.199,1.873,34143.0,4275.0
+49023,"Juab County, Utah",UT,n,3.7,21.107,4.097,6452.0,661.0
+49025,"Kane County, Utah",UT,n,3.842,26.093,5.187,4276.0,261.0
+49027,"Millard County, Utah",UT,n,3.825,24.796,2.898,6540.0,534.0
+49029,"Morgan County, Utah",UT,n,3.225,22.338,2.794,6577.0,238.0
+49031,"Piute County, Utah",UT,n,6.25,32.547,0.914,805.0,81.0
+49033,"Rich County, Utah",UT,n,3.542,22.095,6.328,1268.0,107.0
+49035,"Salt Lake County, Utah",UT,n,3.625,19.573,0.403,719792.0,53059.0
+49037,"San Juan County, Utah",UT,a,4.6,38.73,3.22,7646.0,1771.0
+49039,"Sanpete County, Utah",UT,n,3.817,30.25,2.577,16479.0,2214.0
+49041,"Sevier County, Utah",UT,n,4.283,27.044,2.293,11653.0,1511.0
+49043,"Summit County, Utah",UT,n,3.125,20.078,1.661,25356.0,785.0
+49045,"Tooele County, Utah",UT,n,3.783,19.229,1.595,45284.0,3790.0
+49047,"Uintah County, Utah",UT,n,3.808,32.02,2.684,20088.0,3116.0
+49049,"Utah County, Utah",UT,n,3.717,22.758,0.416,396800.0,29241.0
+49051,"Wasatch County, Utah",UT,n,3.275,19.798,2.033,20049.0,902.0
+49053,"Washington County, Utah",UT,n,3.667,26.34,1.233,98911.0,9685.0
+49055,"Wayne County, Utah",UT,n,5.3,25.272,6.862,1372.0,205.0
+49057,"Weber County, Utah",UT,n,3.708,20.895,0.791,157546.0,12746.0
+50001,"Addison County, Vermont",VT,n,2.367,25.185,1.594,21227.0,4009.0
+50003,"Bennington County, Vermont",VT,n,3.192,26.863,2.272,20224.0,4959.0
+50005,"Caledonia County, Vermont",VT,n,2.608,21.855,1.879,17091.0,4600.0
+50007,"Chittenden County, Vermont",VT,n,2.175,19.968,0.977,103005.0,15005.0
+50009,"Essex County, Vermont",VT,n,3.575,29.429,3.449,3230.0,1008.0
+50011,"Franklin County, Vermont",VT,n,2.783,23.094,2.258,29721.0,6388.0
+50013,"Grand Isle County, Vermont",VT,n,3.317,22.024,2.559,4277.0,721.0
+50015,"Lamoille County, Vermont",VT,n,2.925,18.251,2.263,15459.0,3154.0
+50017,"Orange County, Vermont",VT,n,2.583,22.024,1.725,16731.0,3520.0
+50019,"Orleans County, Vermont",VT,n,4.325,23.011,1.953,15163.0,3999.0
+50021,"Rutland County, Vermont",VT,n,2.842,27.79,1.718,33409.0,8180.0
+50023,"Washington County, Vermont",VT,n,2.558,20.709,1.291,34653.0,6972.0
+50025,"Windham County, Vermont",VT,n,2.675,24.415,2.131,25246.0,6334.0
+50027,"Windsor County, Vermont",VT,n,2.408,24.108,2.063,31903.0,6609.0
+51001,"Accomack County, Virginia",VA,n,4.75,27.241,2.669,17140.0,3186.0
+51003,"Albemarle County, Virginia",VA,n,3.333,25.723,1.183,62727.0,5192.0
+51005,"Alleghany County, Virginia",VA,n,4.267,32.485,3.025,7949.0,1307.0
+51007,"Amelia County, Virginia",VA,n,3.525,28.739,4.191,7569.0,1179.0
+51009,"Amherst County, Virginia",VA,n,3.633,26.998,2.517,17388.0,2821.0
+51011,"Appomattox County, Virginia",VA,n,3.525,25.945,3.083,9145.0,1674.0
+51013,"Arlington County, Virginia",VA,n,3.075,15.301,0.584,162140.0,6757.0
+51015,"Augusta County, Virginia",VA,n,2.975,19.404,1.833,44353.0,4188.0
+51017,"Bath County, Virginia",VA,n,2.767,30.209,6.905,2227.0,524.0
+51019,"Bedford County, Virginia",VA,n,3.6,27.24,1.657,44723.0,5370.0
+51021,"Bland County, Virginia",VA,n,3.675,34.192,6.201,3697.0,272.0
+51023,"Botetourt County, Virginia",VA,n,3.225,26.056,2.78,18724.0,1928.0
+51025,"Brunswick County, Virginia",VA,n,4.583,23.761,3.685,9628.0,1508.0
+51027,"Buchanan County, Virginia",VA,t,6.833,53.386,5.922,11186.0,3415.0
+51029,"Buckingham County, Virginia",VA,n,4.15,31.079,3.297,10006.0,1714.0
+51031,"Campbell County, Virginia",VA,n,3.642,24.581,2.076,31605.0,5496.0
+51033,"Caroline County, Virginia",VA,n,3.583,21.567,2.511,18920.0,2605.0
+51035,"Carroll County, Virginia",VA,n,4.108,31.09,3.697,15950.0,3336.0
+51036,"Charles City County, Virginia",VA,n,3.875,24.583,2.782,3755.0,671.0
+51037,"Charlotte County, Virginia",VA,n,4.142,28.626,3.673,6107.0,1386.0
+51041,"Chesterfield County, Virginia",VA,n,3.608,21.316,0.771,217571.0,24997.0
+51043,"Clarke County, Virginia",VA,n,3.5,24.487,2.704,8421.0,574.0
+51045,"Craig County, Virginia",VA,n,4.058,33.381,9.812,2710.0,411.0
+51047,"Culpeper County, Virginia",VA,n,3.375,21.243,1.801,30105.0,3241.0
+51049,"Cumberland County, Virginia",VA,n,3.325,24.181,5.339,5382.0,939.0
+51051,"Dickenson County, Virginia",VA,a,4.917,39.294,3.927,7557.0,2066.0
+51053,"Dinwiddie County, Virginia",VA,n,3.733,24.121,2.606,16483.0,2969.0
+51057,"Essex County, Virginia",VA,n,4.217,38.482,4.746,5808.0,1239.0
+51059,"Fairfax County, Virginia",VA,n,3.5,20.204,0.393,686172.0,46825.0
+51061,"Fauquier County, Virginia",VA,n,2.992,21.004,1.268,42545.0,3239.0
+51063,"Floyd County, Virginia",VA,n,3.283,23.279,3.155,8588.0,996.0
+51065,"Fluvanna County, Virginia",VA,n,3.217,21.583,3.177,16040.0,1345.0
+51067,"Franklin County, Virginia",VA,n,3.8,28.277,1.959,30156.0,5571.0
+51069,"Frederick County, Virginia",VA,n,3.425,21.294,1.559,53691.0,5958.0
+51071,"Giles County, Virginia",VA,n,3.783,28.963,3.072,9396.0,1405.0
+51073,"Gloucester County, Virginia",VA,n,3.142,28.028,2.526,22693.0,3184.0
+51075,"Goochland County, Virginia",VA,n,3.358,22.414,2.505,14918.0,1140.0
+51077,"Grayson County, Virginia",VA,n,3.742,33.512,3.737,8616.0,1841.0
+51079,"Greene County, Virginia",VA,n,2.942,19.725,3.121,11676.0,1381.0
+51081,"Greensville County, Virginia",VA,n,6.292,27.066,6.653,7352.0,1044.0
+51083,"Halifax County, Virginia",VA,n,4.992,31.145,2.704,17537.0,4666.0
+51085,"Hanover County, Virginia",VA,n,3.175,20.353,1.237,64108.0,4919.0
+51087,"Henrico County, Virginia",VA,n,3.658,19.894,0.773,197955.0,23771.0
+51089,"Henry County, Virginia",VA,n,5.242,31.107,2.453,26767.0,7196.0
+51091,"Highland County, Virginia",VA,n,3.642,38.144,6.569,1163.0,337.0
+51093,"Isle of Wight County, Virginia",VA,n,3.508,24.797,2.54,22693.0,2519.0
+51095,"James City County, Virginia",VA,n,3.717,23.793,1.892,41530.0,4897.0
+51097,"King and Queen County, Virginia",VA,n,3.308,29.083,4.188,3854.0,903.0
+51099,"King George County, Virginia",VA,n,3.583,23.046,2.194,16448.0,1603.0
+51101,"King William County, Virginia",VA,n,3.117,18.256,2.971,10872.0,897.0
+51103,"Lancaster County, Virginia",VA,n,5.1,30.407,5.049,4870.0,734.0
+51105,"Lee County, Virginia",VA,a,4.9,47.802,3.945,12452.0,3663.0
+51107,"Loudoun County, Virginia",VA,n,3.5,18.001,0.632,260439.0,12693.0
+51109,"Louisa County, Virginia",VA,n,3.85,25.182,2.512,23008.0,3610.0
+51111,"Lunenburg County, Virginia",VA,n,4.567,34.886,4.458,6619.0,1233.0
+51113,"Madison County, Virginia",VA,n,3.225,24.565,4.142,7600.0,1299.0
+51115,"Mathews County, Virginia",VA,n,3.725,32.091,5.667,4341.0,835.0
+51117,"Mecklenburg County, Virginia",VA,n,4.158,28.803,2.628,16143.0,3134.0
+51119,"Middlesex County, Virginia",VA,n,3.525,29.967,4.866,5303.0,915.0
+51121,"Montgomery County, Virginia",VA,n,4.083,37.188,1.385,59655.0,5395.0
+51125,"Nelson County, Virginia",VA,n,3.425,26.943,4.856,7589.0,1111.0
+51127,"New Kent County, Virginia",VA,n,3.175,19.329,2.683,15155.0,1107.0
+51131,"Northampton County, Virginia",VA,n,4.475,27.277,4.002,6144.0,1155.0
+51133,"Northumberland County, Virginia",VA,n,5.925,34.582,6.681,5643.0,806.0
+51135,"Nottoway County, Virginia",VA,n,4.05,33.254,4.181,9126.0,1312.0
+51137,"Orange County, Virginia",VA,n,3.683,23.074,2.266,21296.0,2500.0
+51139,"Page County, Virginia",VA,n,4.3,29.653,3.206,13291.0,2521.0
+51141,"Patrick County, Virginia",VA,n,4.067,31.366,3.506,9194.0,2204.0
+51143,"Pittsylvania County, Virginia",VA,n,4.175,32.066,1.704,33389.0,8118.0
+51145,"Powhatan County, Virginia",VA,n,2.992,22.702,2.926,18950.0,1618.0
+51147,"Prince Edward County, Virginia",VA,a,5.308,41.426,3.284,12667.0,2316.0
+51149,"Prince George County, Virginia",VA,n,3.25,26.398,2.297,26062.0,2514.0
+51153,"Prince William County, Virginia",VA,n,3.592,20.938,0.54,292108.0,25873.0
+51155,"Pulaski County, Virginia",VA,n,4.2,30.056,3.177,19475.0,3531.0
+51157,"Rappahannock County, Virginia",VA,n,3.217,27.295,4.813,3984.0,606.0
+51159,"Richmond County, Virginia",VA,n,4.225,22.798,4.464,5468.0,562.0
+51161,"Roanoke County, Virginia",VA,n,3.333,23.591,1.561,54330.0,7253.0
+51163,"Rockbridge County, Virginia",VA,n,3.258,27.572,2.961,11996.0,2117.0
+51165,"Rockingham County, Virginia",VA,n,3.108,22.429,1.637,47054.0,4932.0
+51167,"Russell County, Virginia",VA,a,4.8,42.032,3.521,14263.0,4399.0
+51169,"Scott County, Virginia",VA,a,4.275,38.722,2.719,11851.0,3201.0
+51171,"Shenandoah County, Virginia",VA,n,3.75,25.352,2.246,24321.0,4108.0
+51173,"Smyth County, Virginia",VA,n,4.717,34.223,2.836,16427.0,4031.0
+51175,"Southampton County, Virginia",VA,n,3.758,24.524,3.282,10326.0,1900.0
+51177,"Spotsylvania County, Virginia",VA,n,3.708,22.779,1.13,85131.0,9961.0
+51179,"Stafford County, Virginia",VA,n,3.708,22.36,1.178,97656.0,6850.0
+51181,"Surry County, Virginia",VA,n,3.95,28.716,4.434,3623.0,482.0
+51183,"Sussex County, Virginia",VA,n,3.775,29.374,4.385,6846.0,1248.0
+51185,"Tazewell County, Virginia",VA,a,5.342,39.501,2.68,21449.0,5070.0
+51187,"Warren County, Virginia",VA,n,3.508,27.523,2.332,24613.0,4006.0
+51191,"Washington County, Virginia",VA,n,3.742,30.649,1.696,29873.0,6247.0
+51193,"Westmoreland County, Virginia",VA,n,5.175,36.737,4.611,10194.0,2207.0
+51195,"Wise County, Virginia",VA,a,4.742,40.442,3.233,20810.0,5894.0
+51197,"Wythe County, Virginia",VA,n,3.742,31.454,2.885,15935.0,3065.0
+51199,"York County, Virginia",VA,n,3.483,23.93,1.897,40286.0,2849.0
+51510,"Alexandria city, Virginia",VA,n,3.258,13.804,0.714,106566.0,6956.0
+51520,"Bristol city, Virginia",VA,n,4.075,32.501,4.919,9065.0,1858.0
+51530,"Buena Vista city, Virginia",VA,n,3.8,36.504,7.6,3382.0,1016.0
+51540,"Charlottesville city, Virginia",VA,n,3.05,28.942,2.011,30057.0,3709.0
+51550,"Chesapeake city, Virginia",VA,n,3.667,23.882,1.028,149045.0,16501.0
+51570,"Colonial Heights city, Virginia",VA,n,3.875,22.179,2.567,10201.0,1994.0
+51580,"Covington city, Virginia",VA,a,4.775,41.738,6.729,3006.0,643.0
+51590,"Danville city, Virginia",VA,n,6.092,33.522,2.736,22763.0,7191.0
+51595,"Emporia city, Virginia",VA,t,7.983,29.312,5.488,2879.0,1082.0
+51600,"Fairfax city, Virginia",VA,n,3.2,18.662,2.245,14726.0,946.0
+51610,"Falls Church city, Virginia",VA,n,3.6,18.597,2.796,8432.0,517.0
+51620,"Franklin city, Virginia",VA,n,5.208,33.707,7.117,4361.0,1415.0
+51630,"Fredericksburg city, Virginia",VA,n,3.975,26.327,2.793,17839.0,2410.0
+51640,"Galax city, Virginia",VA,n,3.775,31.132,8.179,3551.0,1100.0
+51650,"Hampton city, Virginia",VA,n,4.45,27.728,1.646,81016.0,15667.0
+51660,"Harrisonburg city, Virginia",VA,n,4.0,36.802,2.215,30434.0,4578.0
+51670,"Hopewell city, Virginia",VA,n,5.008,31.268,4.231,13341.0,3867.0
+51678,"Lexington city, Virginia",VA,a,5.442,51.566,8.278,4109.0,515.0
+51680,"Lynchburg city, Virginia",VA,n,4.775,34.407,1.748,45437.0,9032.0
+51683,"Manassas city, Virginia",VA,n,3.233,19.417,2.046,25779.0,2068.0
+51685,"Manassas Park city, Virginia",VA,n,3.367,18.003,2.241,10926.0,1149.0
+51690,"Martinsville city, Virginia",VA,n,5.658,29.559,4.231,7281.0,2250.0
+51700,"Newport News city, Virginia",VA,n,4.258,26.475,1.365,109376.0,19883.0
+51710,"Norfolk city, Virginia",VA,n,4.317,26.911,1.112,147252.0,24684.0
+51720,"Norton city, Virginia",VA,a,4.542,40.461,10.627,1890.0,676.0
+51730,"Petersburg city, Virginia",VA,n,5.567,31.042,3.093,19358.0,5732.0
+51735,"Poquoson city, Virginia",VA,n,3.225,21.332,3.563,6920.0,676.0
+51740,"Portsmouth city, Virginia",VA,n,4.683,29.532,1.79,57729.0,13496.0
+51750,"Radford city, Virginia",VA,a,4.767,39.508,3.853,10207.0,1628.0
+51760,"Richmond city, Virginia",VA,n,4.067,24.882,0.918,148781.0,28044.0
+51770,"Roanoke city, Virginia",VA,n,3.925,27.464,1.951,56721.0,13182.0
+51775,"Salem city, Virginia",VA,n,3.5,26.22,2.742,14552.0,1525.0
+51790,"Staunton city, Virginia",VA,n,3.233,25.012,2.721,14659.0,2869.0
+51800,"Suffolk city, Virginia",VA,n,3.883,25.835,1.753,58267.0,7604.0
+51810,"Virginia Beach city, Virginia",VA,n,3.475,22.852,0.834,274315.0,28143.0
+51820,"Waynesboro city, Virginia",VA,n,3.233,24.831,3.417,13368.0,2530.0
+51830,"Williamsburg city, Virginia",VA,a,5.375,49.042,3.12,8065.0,909.0
+51840,"Winchester city, Virginia",VA,n,3.7,25.501,3.245,15745.0,2424.0
+53001,"Adams County, Washington",WA,n,4.817,29.328,2.208,10280.0,2133.0
+53003,"Asotin County, Washington",WA,n,3.133,29.482,3.081,11924.0,3083.0
+53005,"Benton County, Washington",WA,n,4.683,27.275,1.012,118406.0,21819.0
+53007,"Chelan County, Washington",WA,n,4.467,24.858,1.634,43577.0,7601.0
+53009,"Clallam County, Washington",WA,n,4.883,33.169,1.821,39043.0,9321.0
+53011,"Clark County, Washington",WA,n,4.625,24.912,0.525,302346.0,49502.0
+53013,"Columbia County, Washington",WA,n,4.5,25.083,6.053,2101.0,415.0
+53015,"Cowlitz County, Washington",WA,n,5.292,30.542,1.758,62605.0,14853.0
+53017,"Douglas County, Washington",WA,n,5.183,23.881,2.181,24211.0,4016.0
+53019,"Ferry County, Washington",WA,t,7.3,45.129,5.016,3737.0,1286.0
+53021,"Franklin County, Washington",WA,n,5.225,24.438,1.697,54988.0,11107.0
+53023,"Garfield County, Washington",WA,n,4.133,34.292,6.311,1191.0,396.0
+53025,"Grant County, Washington",WA,n,6.142,28.624,1.863,55146.0,12244.0
+53027,"Grays Harbor County, Washington",WA,n,5.658,35.756,2.053,42345.0,11178.0
+53029,"Island County, Washington",WA,n,4.483,30.427,1.615,46958.0,5949.0
+53031,"Jefferson County, Washington",WA,n,4.933,34.44,2.432,15822.0,3536.0
+53033,"King County, Washington",WA,n,4.983,21.898,0.268,1471725.0,173494.0
+53035,"Kitsap County, Washington",WA,n,4.342,26.79,1.022,163092.0,23162.0
+53037,"Kittitas County, Washington",WA,n,4.808,30.435,2.17,28605.0,5273.0
+53039,"Klickitat County, Washington",WA,n,4.833,34.13,3.786,12925.0,2723.0
+53041,"Lewis County, Washington",WA,n,5.708,31.471,1.959,46828.0,11272.0
+53043,"Lincoln County, Washington",WA,n,5.592,31.973,2.863,5742.0,1334.0
+53045,"Mason County, Washington",WA,n,5.333,36.05,2.095,36898.0,8569.0
+53047,"Okanogan County, Washington",WA,n,5.183,29.055,2.384,23327.0,5817.0
+53049,"Pacific County, Washington",WA,n,6.292,33.263,3.702,12068.0,3280.0
+53051,"Pend Oreille County, Washington",WA,n,5.833,34.794,3.647,7285.0,2293.0
+53053,"Pierce County, Washington",WA,n,5.467,24.967,0.492,558037.0,88093.0
+53055,"San Juan County, Washington",WA,n,3.783,26.828,1.748,9249.0,1639.0
+53057,"Skagit County, Washington",WA,n,4.8,26.641,1.229,71586.0,12797.0
+53059,"Skamania County, Washington",WA,n,4.567,28.788,2.715,7040.0,1353.0
+53061,"Snohomish County, Washington",WA,n,5.125,22.982,0.5,516428.0,64860.0
+53063,"Spokane County, Washington",WA,n,4.267,27.046,0.755,321721.0,71451.0
+53065,"Stevens County, Washington",WA,n,5.533,37.245,1.941,24770.0,6583.0
+53067,"Thurston County, Washington",WA,n,4.358,26.934,1.151,174618.0,27799.0
+53069,"Wahkiakum County, Washington",WA,t,6.975,37.779,8.278,2199.0,486.0
+53071,"Walla Walla County, Washington",WA,n,4.217,27.474,1.737,34158.0,6439.0
+53073,"Whatcom County, Washington",WA,n,4.442,24.838,1.195,136694.0,24348.0
+53075,"Whitman County, Washington",WA,n,3.85,34.715,2.444,29520.0,4575.0
+53077,"Yakima County, Washington",WA,n,5.908,28.552,1.044,138047.0,36381.0
+54001,"Barbour County, West Virginia",WV,a,4.883,40.231,3.491,8479.0,2289.0
+54003,"Berkeley County, West Virginia",WV,n,3.592,23.63,1.264,77163.0,12584.0
+54005,"Boone County, West Virginia",WV,a,5.075,43.377,3.544,11673.0,3856.0
+54007,"Braxton County, West Virginia",WV,a,4.15,43.745,4.002,6703.0,1840.0
+54009,"Brooke County, West Virginia",WV,n,4.75,30.219,2.515,11986.0,2268.0
+54011,"Cabell County, West Virginia",WV,n,3.9,30.908,1.596,52684.0,12489.0
+54013,"Calhoun County, West Virginia",WV,t,6.808,46.756,7.579,3199.0,1056.0
+54015,"Clay County, West Virginia",WV,t,7.3,47.731,5.803,4007.0,1831.0
+54017,"Doddridge County, West Virginia",WV,n,3.617,38.14,7.11,4676.0,1069.0
+54019,"Fayette County, West Virginia",WV,n,4.958,37.7,2.548,21787.0,5991.0
+54021,"Gilmer County, West Virginia",WV,a,4.142,41.95,4.49,4506.0,852.0
+54023,"Grant County, West Virginia",WV,n,4.142,27.534,3.836,5825.0,1170.0
+54025,"Greenbrier County, West Virginia",WV,n,4.367,35.164,2.923,17693.0,5108.0
+54027,"Hampshire County, West Virginia",WV,n,3.75,34.379,3.577,13157.0,2631.0
+54029,"Hancock County, West Virginia",WV,n,4.85,29.401,2.824,15702.0,3940.0
+54031,"Hardy County, West Virginia",WV,n,3.583,30.802,3.448,7875.0,2111.0
+54033,"Harrison County, West Virginia",WV,n,3.742,32.08,2.016,36723.0,8382.0
+54035,"Jackson County, West Virginia",WV,n,5.175,37.088,3.908,15319.0,4179.0
+54037,"Jefferson County, West Virginia",WV,n,3.208,24.57,1.322,34910.0,4337.0
+54039,"Kanawha County, West Virginia",WV,n,4.067,31.364,1.392,98903.0,24593.0
+54041,"Lewis County, West Virginia",WV,n,4.675,35.632,3.25,9267.0,2445.0
+54043,"Lincoln County, West Virginia",WV,a,5.1,48.641,5.085,10812.0,4256.0
+54045,"Logan County, West Virginia",WV,a,5.542,43.407,2.96,17267.0,5557.0
+54047,"McDowell County, West Virginia",WV,t,10.392,60.843,4.677,10402.0,4332.0
+54049,"Marion County, West Virginia",WV,n,4.175,27.72,1.67,31847.0,6617.0
+54051,"Marshall County, West Virginia",WV,n,4.55,27.657,2.777,16552.0,3446.0
+54053,"Mason County, West Virginia",WV,n,3.5,37.801,3.678,13893.0,3180.0
+54055,"Mercer County, West Virginia",WV,n,4.4,34.797,2.337,31587.0,8404.0
+54057,"Mineral County, West Virginia",WV,n,4.308,31.721,3.166,14753.0,3399.0
+54059,"Mingo County, West Virginia",WV,t,7.142,57.239,4.06,12133.0,5238.0
+54061,"Monongalia County, West Virginia",WV,n,3.425,29.41,1.59,68272.0,10197.0
+54063,"Monroe County, West Virginia",WV,n,4.258,37.916,6.651,6338.0,1648.0
+54065,"Morgan County, West Virginia",WV,n,3.483,26.651,3.104,9682.0,1896.0
+54067,"Nicholas County, West Virginia",WV,a,5.133,40.968,4.292,12968.0,3339.0
+54069,"Ohio County, West Virginia",WV,n,4.242,30.476,2.206,22736.0,5672.0
+54071,"Pendleton County, West Virginia",WV,n,3.083,32.512,5.468,2961.0,629.0
+54073,"Pleasants County, West Virginia",WV,n,4.275,31.52,5.677,4474.0,963.0
+54075,"Pocahontas County, West Virginia",WV,a,4.95,47.006,5.275,4043.0,1375.0
+54077,"Preston County, West Virginia",WV,n,4.042,28.017,2.469,20575.0,3724.0
+54079,"Putnam County, West Virginia",WV,n,3.508,25.824,1.945,32277.0,5027.0
+54081,"Raleigh County, West Virginia",WV,n,4.367,37.758,2.723,39887.0,10701.0
+54083,"Randolph County, West Virginia",WV,n,5.217,33.262,2.609,15600.0,3326.0
+54085,"Ritchie County, West Virginia",WV,n,5.15,37.175,5.18,4515.0,1157.0
+54087,"Roane County, West Virginia",WV,a,6.192,49.093,3.826,7482.0,2525.0
+54089,"Summers County, West Virginia",WV,a,4.625,44.94,6.092,6493.0,2171.0
+54091,"Taylor County, West Virginia",WV,n,4.033,32.175,4.739,9217.0,2821.0
+54093,"Tucker County, West Virginia",WV,n,4.208,33.831,4.773,3648.0,792.0
+54095,"Tyler County, West Virginia",WV,a,5.125,40.737,4.539,4413.0,1383.0
+54097,"Upshur County, West Virginia",WV,n,4.692,38.38,3.692,12904.0,3224.0
+54099,"Wayne County, West Virginia",WV,n,4.633,34.976,2.937,21150.0,4955.0
+54101,"Webster County, West Virginia",WV,a,5.5,44.879,4.385,4338.0,1834.0
+54103,"Wetzel County, West Virginia",WV,n,5.85,37.96,4.003,7638.0,1684.0
+54105,"Wirt County, West Virginia",WV,a,6.05,39.062,6.006,2727.0,595.0
+54107,"Wood County, West Virginia",WV,n,4.383,29.351,1.674,46305.0,11001.0
+54109,"Wyoming County, West Virginia",WV,a,5.9,49.151,4.373,11523.0,4315.0

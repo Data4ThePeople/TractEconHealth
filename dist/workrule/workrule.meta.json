@@ -1,0 +1,11 @@
+{
+  "title": "Counties that meet the work rule exception test, and those a no-job test adds",
+  "caption": "Counties in the 40 states and D.C. that expanded Medicaid. Click a state to zoom in.",
+  "source": "Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024",
+  "alt": "Interactive map of U.S. counties. 114 counties in expansion states meet the high-unemployment exception's unemployment test; 118 more would qualify if a county's share of adults without a job also counted, most of them in Kentucky, West Virginia, Virginia, Arkansas, Louisiana and South Dakota.",
+  "width": "full",
+  "data_through": "October 2026 (unemployment, preliminary); 2020-2024 (jobs)",
+  "cadence": "Averages",
+  "method_link": "https://www.data4thepeople.com/p/medicaid-work-rule-counties#how-we-built-this",
+  "still": "posts/medicaid-work-rule-counties/images/01-map-either-test.png"
+}
