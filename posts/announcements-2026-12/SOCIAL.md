@@ -32,7 +32,7 @@ Your support helps us keep this work free for anyone to read.
 https://donate.mazloweb.com/donate/support-data-4-the-people
 ```
 
-### LinkedIn (405 characters)
+### LinkedIn (395 characters)
 
 ```
 Data 4 The People now has its own 501(c)(3) status.
@@ -40,7 +40,7 @@ We received our IRS determination letter last week.
 
 Our goal is to bring public data to you in a form that can bring insight, spur discussion, and lead to positive change.
 
-Your support helps us keep doing this work.
+Your support makes that possible.
 
 What place should we look at next?
 
