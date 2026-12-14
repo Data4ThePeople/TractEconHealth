@@ -4,7 +4,7 @@ Sent Monday, December 14, 2026 (morning). Draft only; not sent. Announcements on
 
 Links:
 - Interview video: https://youtu.be/dYn0F6cufYo (tracking code removed from the link Eric gave)
-- Donate link: Eric to add (not in the repo)
+- Donate link: Eric's current fiscal sponsor (Mazlo) donation page, for now. The email makes no tax claim, so the sponsor needs no explanation; the donation page and its receipt cover that.
 
 ```
 Subject:  Two pieces of news from Data 4 The People
@@ -27,7 +27,7 @@ Two pieces of news
 We have two things to share with you this week.
 
 We are now a 501(c)(3) nonprofit
-Last week, the IRS sent us our determination letter. Data 4 The People is now a 501(c)(3) public charity. That means gifts to Data 4 The People are tax-deductible to the extent allowed by law. Your support helps us keep this work free for anyone to read.
+Last week, the IRS sent us our determination letter. Data 4 The People is now a 501(c)(3) public charity. Your support helps us keep this work free for anyone to read.
 
 [Button: Support our work]
 
@@ -44,7 +44,6 @@ Data 4 The People
 
 ## Open items for Eric
 
-1. The donate link for the "Support our work" button.
-2. The tax-deductibility sentence: confirm the wording with your adviser, and whether the letter says the status applies back to your founding date (if so, we can say so).
-3. The air date of the interview, if you want it in the email.
-4. One line on what you talked about, if the summary above is too general.
+1. Paste the Mazlo donation link into the "Support our work" button.
+2. The air date of the interview, if you want it in the email.
+3. One line on what you talked about, if the summary above is too general.
