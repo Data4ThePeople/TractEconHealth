@@ -1,6 +1,6 @@
 ---
-title:
-subtitle:
+title: "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception"
+subtitle: "Medicaid work requirements start January 1. A county can be excused only if its unemployment rate is high, a test that leaves out 118 counties where few adults have jobs."
 slug: medicaid-work-rule-counties
 date:
 section: Data 4 Thought
@@ -16,7 +16,7 @@ caption_spacer: 20px
 dividers: false
 ---
 
-# Title
+# The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception
 
 Over the past few weeks, we spent a lot of time educating ourselves (and many of you) about the history of 10 of the poorest and least healthy communities in America. The stories of these forgotten communities all taught one lesson: they are where they are because the machinery of America put them there. If this statement offends you, go read them. Click the links and read the sources. Each is a fully traceable and sourced record of what happened to the people in these places over the past century. Then ask yourself: what would my life be like if these things had happened to the community where I grew up? It takes courage to do this: to admit how ugly and inhumane this country has been to its own people. Those of us who have never lived through it cannot pretend it didn’t happen, to protect a pure idea of America, and call that patriotism. My version of patriotism is believing this country can be better to all its people, and trying to play some small role in getting it there. To start, we have to see the ugliness in enough detail that it sticks in our memories, so enough of us wake up each day wanting to make sure it never happens again.
 
