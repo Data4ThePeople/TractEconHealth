@@ -1,4 +1,4 @@
-"""Build a self-contained review copy of the work-rule post: posts/medicaid-work-rule-counties/review/index.html.
+"""Build a self-contained review copy of the work-rule post: dist/workrule-review/index.html (served by GitHub Pages).
 Images are embedded, so the file can be sent as one attachment. The interactive map loads from its live URL."""
 import base64, html, os, re
 
@@ -78,6 +78,6 @@ ul{{padding-left:22px}} li{{margin-bottom:8px}}
 {chr(10).join(out)}
 </main></body></html>
 """
-os.makedirs(f"{POST}/review", exist_ok=True)
-open(f"{POST}/review/index.html", "w").write(page)
-print(f"wrote {POST}/review/index.html ({len(page) // 1024} KB)")
+os.makedirs("dist/workrule-review", exist_ok=True)
+open("dist/workrule-review/index.html", "w").write(page)
+print(f"wrote dist/workrule-review/index.html ({len(page) // 1024} KB)")
