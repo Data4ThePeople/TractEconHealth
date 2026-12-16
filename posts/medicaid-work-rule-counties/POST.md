@@ -68,7 +68,9 @@ We also built an interactive map that shows the counties that meet the unemploym
 
 <iframe src="https://data4thepeople.github.io/TractEconHealth/dist/workrule/" width="100%" height="780" loading="lazy" style="border:0" title="Counties that meet the work rule exception test, and those a no-job test adds: interactive map"></iframe>
 
-[eric to conclude]
+Work requirements start in just weeks. Whatever you think of the rule itself, the way we decide who gets an exception matters. The unemployment rate was built to track how many people are looking for work. It was not built to tell us whether a place has work to offer. In Owsley County and 117 other counties, a normal unemployment rate sits next to a no-job share far above the U.S. figure.
+
+Over the past few weeks, this series showed how places like these came to be where they are: the coal the steel mills stopped needing, the tobacco quota that ended, the factories that closed. The people who stayed are still there. As this rule begins, I hope we look closely at the numbers we use to decide who gets help, and at the people behind them. Find your county on the map above. Then read the story of a place like Owsley, and ask what you would want the rule to see if it were your home.
 
 ## What these numbers do not tell you
 
