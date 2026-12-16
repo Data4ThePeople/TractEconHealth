@@ -304,3 +304,4 @@ None.
 - 2026-12-16 Work rule post 2a: edits 125-136 accepted and applied. Eric confirmed the NEJM (Sommers 2019) 'more than 95%' sentence by hand.
 - 2026-12-16 Work rule post 2a: edit 137 and lobbying edits 138-142 accepted and applied (calls to delay, reverse or change the law reworded as analysis; Step 4 lawmaker emails stay alerts).
 - 2026-12-16 Work rule post: step 2a done (Eric). Step 2b started.
+- 2026-12-16 Work rule post 2b: readability edits 143-159 accepted and applied.
