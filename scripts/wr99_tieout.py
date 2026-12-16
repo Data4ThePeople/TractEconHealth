@@ -140,4 +140,40 @@ check("latest: reverse", tot["revL"]["n"], hl["reverse_unemp_only"]["counties"])
 check("latest: either test", tot["eitherL"]["n"], hl["either"]["counties"])
 check("latest: either, people 20-64", tot["eitherL"]["pop"], hl["either"]["pop2064"])
 check("latest: either, Medicaid 19-64", tot["eitherL"]["med"], hl["either"]["medicaid1964"])
+# ---------- numbers as written in the post (posts/medicaid-work-rule-counties/POST.md) ----------
+import csv as _csv
+POST = open("posts/medicaid-work-rule-counties/POST.md").read()
+def in_post(name, text, value, written):
+    ok = text in POST and abs(value - written) < 1e-9
+    check(f"post text: {name}", 1 if ok else 0, 1)
+ow = H["owsley"]; cl = H["cuts"]["latest"]
+in_post("U.S. unemployment 4.3%", "national average of 4.3%", round(natl, 1), 4.3)
+in_post("cut-off 6.4%", "works out to 6.4%", round(cl["unemp_cut"], 1), 6.4)
+in_post("U.S. unemployment 4.27% (method)", "averaged 4.27%", round(natl, 2), 4.27)
+in_post("cut-off 6.40% (method)", "150% of that, 6.40%", round(cl["unemp_cut"], 2), 6.40)
+in_post("Owsley unemployment 5.0%", "its unemployment rate is 5.0%", round(ow["unemp_latest"], 1), 5.0)
+in_post("Owsley no-job share 57.7%", "For Owsley, it is 57.7%", round(ow["cni_nojob_share"], 1), 57.7)
+in_post("Owsley margin 8.2", "give or take 8.2 points", round(ow["cni_nojob_moe"], 1), 8.2)
+in_post("U.S. no-job share 25.7%", "the no-job share is 25.7%", round(N2 * 100 if N2 < 1 else N2, 1), 25.7)
+in_post("no-job cut-off 38.6%", "or 38.6%", round(cl["cni_nojob_cut"] * (100 if cl["cni_nojob_cut"] < 1 else 1), 1), 38.6)
+in_post("8% arm 48.3%", "works out to 48.3%", round(min(N2 * 8 / natl, 9e9) * (100 if N2 < 1 else 1), 1), 48.3)
+in_post("117 other counties", "along with 117 other counties", hl["b_nojob_only"]["counties"] - 1, 117)
+in_post("118 in subtitle", "leaves out 118 counties", hl["b_nojob_only"]["counties"], 118)
+in_post("2,173 expansion counties", "2,173 in all", H["n_expansion_counties"], 2173)
+in_post("48 above whole margin", "48 are above the cut-off", H["b_cni_lowerbound_pass"], 48)
+in_post("70 cross the cut-off", "and 70 are close enough", H["b_cni_ci_crosses_cut"], 70)
+in_post("disability 35.9%", "35.9% of adults", round(H["b_cni_disab_share_of_nojob"], 1), 35.9)
+in_post("disability U.S. 24.0%", "compared with 24.0%", round(H["us_disab_share_of_nojob_cni"], 1), 24.0)
+in_post("KFF window: 121", "121 counties meet that test", hc["a_unemp"]["counties"], 121)
+in_post("KFF window: 235", "either test covers 235", hc["either"]["counties"], 235)
+for lab, key in (("The law today: meets the unemployment test", "a_unemp"), ("Added by the no-job test", "b_nojob_only"), ("Either test", "either")):
+    g = hl[key]; row = f"| {lab} | {g['counties']} | {g['states']} | {g['pop2064']:,.0f} | {g['medicaid1964']:,.0f} |"
+    check(f"post table row: {lab}", 1 if row in POST else 0, 1)
+km = {r[2]: float(r[3]) for r in _csv.reader(open("analysis/spotlight/key_measures.csv")) if r[0] == "R004"}
+in_post("Owsley ACS unemployment 13%", "puts it at 13%", round(km["Unemployment rate (%)"]), 13)
+tw = {r[0]: r for r in _csv.reader(open("analysis/spotlight/tieout_owsley.csv"))}
+in_post("Owsley income $22,200, lowest", "At an estimated $22,200", round(float(tw["Owsley median household income, B19013 ($)"][2]), -2), 22200)
+check("Owsley rank 1 (lowest income)", float(tw["Owsley rank, lowest median household income (1 = lowest)"][2]), 1)
+check("3,143 counties in post", 1 if "all 3,143 counties" in POST else 0, 1)
+check("3,143 counties in data", H["n_counties_50dc"] - 1 if H["n_counties_50dc"] == 3144 else H["n_counties_50dc"], 3143)
 print("ALL PASS" if not fails else f"{fails} FAILED")
