@@ -44,7 +44,7 @@ The problem here is the poorest counties have been poor for a long time. Employe
 
 Where we can see the problem for places with the weakest labor markets is in the percent of the 18-to-64-year-old population that does not have a job. This is the age group that, if jobs are available, should be working, and also very close to the age group that will, starting in just weeks, be subject to work requirements. For America, the ratio is 25.7%. For Owsley, the ratio is 57.7%. This measure captures the true struggle of people in Owsley to work. But if we don’t measure this properly, we will say to these people, “go get a job if you want healthcare,” when there are no places to work. All we will be doing is piling another ugly and inhumane injustice onto a community that has been subject to them for a century now. And this one comes from our lack of understanding of the measures we use.
 
-The chart below plots both measures for every county in the states that expanded Medicaid. Owsley sits far above the no-job cut-off but to the left of the unemployment cut-off, along with 117 other counties.
+The chart below plots both measures for every county in the states that expanded Medicaid. For the no-job test, we set the cut-off the way the law sets the unemployment one: 150% of the U.S. share, or 38.6%. Owsley sits far above that line but to the left of the unemployment cut-off, along with 117 other counties.
 
 #### Two ways to measure hardship in a county
 
