@@ -1,0 +1,94 @@
+---
+title:
+subtitle:
+slug: medicaid-work-rule-counties
+date:
+section: Data 4 Thought
+hero: images/medicaid-work-rule-counties-hero-1680x1080.png
+hero_alt:
+meta_title:
+description:
+keywords:
+schema_type: article
+drop_cap: true
+heading_spacer: 20px
+caption_spacer: 20px
+dividers: false
+---
+
+# Title
+
+Over the course of the past few weeks we spend a lot of time educating ourselves (and many of you) about the history of ten of the poorest and least healthy American communities. The stories of these forgotten communities all surfaced one learning – these communities are where they are because the machinery of America put them there. If you are offended in any way by this statement, go read them. Click the links and read the sources. Each is a fully traceable and sourced record of what happened to the people in these places over the past century. Then think… what would my life be like if these things had happened to the community in which I grew up? It takes courage to do this – to acknowledge how ugly and inhumane the history of this country has been to its own people. But for those of who have never experienced this, we cannot pretend this didn’t happen to protect the perceived purity of the concept of America – and call that patriotism. My version of patriotism is actively believing this county can be better to all its people and trying to play some small role to get it there. But to start, we have to see the ugliness in enough detail to make it stick in our memories, so enough of us wake up each day wanting to make sure it never happens again.
+
+As you read this series, you may have a different impression of Medicaid, the health program about 66 million Americans and their kids rely on when they have nowhere else to turn for health care ([Centers for Medicare & Medicaid Services, August 2026](https://www.medicaid.gov/medicaid/program-information/medicaid-and-chip-enrollment-data/report-highlights)). In less than a month, this program is facing the largest cuts it has ever experienced. The policy, signed into law in 2025, is complicated and fire may proverbial arrows at the program to cut its expenses by at least 10%. The arrow I will focus on today is work requirements. Starting January 1, 2027, adults ages 19 to 64 who get Medicaid through the expansion must show that they worked, volunteered or took part in a work program at least 80 hours a month, or went to school at least half time ([Centers for Medicare & Medicaid Services](https://www.cms.gov/newsroom/fact-sheets/medicaid-community-engagement-requirement-certain-individuals-interim-final-rule-comment-period-cms)). Some people are exempt, such as parents of children 13 and under and people who are pregnant or medically frail, and states check at sign-up and at each renewal, which will now come every six months instead of every year ([KFF](https://www.kff.org/medicaid/health-provisions-in-the-2025-federal-budget-reconciliation-law/)).
+
+## Work requirements
+
+Work requirements have been tried before. In 2018, Arkansas became the first state to take Medicaid away from people for not reporting enough work. In about five months, more than 18,000 people lost coverage, about 1 in 4 of those the rule applied to ([U.S. Court of Appeals for the D.C. Circuit, Gresham v. Azar, 2020](https://caselaw.findlaw.com/court/us-dc-circuit/2047804.html)). Researchers who followed the program found it did not increase employment over the next 18 months, and more than 70% of the Arkansans they surveyed were unsure whether the rule was even in effect ([Sommers and others, Health Affairs, 2020](https://pubmed.ncbi.nlm.nih.gov/32897784/)). An earlier study by the same team found that more than 95% of the people the rule targeted already met it or should have been exempt ([Harvard T.H. Chan School of Public Health, 2019](https://hsph.harvard.edu/news/coverage-losses-substantial-confusion-in-arkansas-following-implementation-of-medicaid-work-requirements/)). That suggests much of the coverage loss came from the reporting itself, not from people who refused to work.
+
+Courts stopped Arkansas's rule, but not because it was unconstitutional. A federal judge ruled in 2019 that the federal government had approved it without weighing how many people would lose coverage, and an appeals court agreed in 2020: "Failure to consider whether the project will result in coverage loss is arbitrary and capricious" ([Gresham v. Azar](https://caselaw.findlaw.com/court/us-dc-circuit/2047804.html)). A judge blocked Kentucky's plan the same way before it started. Kentucky had expected about 95,000 people to lose coverage ([KFF, 2018](https://www.kff.org/medicaid/issue-brief/explaining-stewart-v-azar-implications-of-the-courts-decision-on-kentuckys-medicaid-waiver/)). In New Hampshire, nearly 17,000 people had not reported their hours after the first month, and the state put the rule on hold ([New Hampshire letter to CMS, July 9, 2019](https://www.medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Waivers/1115/downloads/nh/granite-advantage-health-care-program/nh-granite-advantage-health-care-program-temp-delay-20190709.pdf)).
+
+Georgia started its own version, Pathways, in 2023. The state expected more than 25,000 people in the first year. It had fewer than 3,500 in the first 15 months. Through early 2025, about two-thirds of the $80 million spent on Pathways went to running the program rather than to health care ([U.S. Government Accountability Office, 2025](https://www.gao.gov/assets/gao-25-108160.pdf)). And this time, states say they are short on time. In a KFF survey of 43 states early this year, 29 said there was not enough time to add new data sources to check people's work, and only 14 planned to add eligibility staff ([KFF, April 30, 2026](https://www.kff.org/medicaid/an-early-look-at-policy-decisions-as-states-get-ready-to-implement-work-requirements/)).
+
+In short, I expect work requirements to be chaos for the most vulnerable Americans. I expect people who have not been educated on how to deal with far more red tape (none of us have) to turn to departments that are not staffed or prepared to handle the deluge of people that need their help.
+
+The best way to avoid this is to delay or completely reverse the work requirements rule. America needs to think this through, once it learns the history of these communities. And if it still decides this is the right policy, we should spend years preparing for implementation to ensure the people who are working don’t have disruptions in their coverage. 
+
+## The broken unemployment rate
+
+We also should think through how we should approach work rule exemptions for our most vulnerable places. Namely, using the unemployment rate alone to determine if a place should be exempt from work rules.
+
+To best understand the problem here, please go read our story on [Owsley county](https://www.data4thepeople.com/p/spotlight-owsley-county). At just $22,200, Owsley county has the lowest median income of all 3,143 counties in America. But it’s unemployment rate is 5.0%, not much higher than the national average. As such, it will not meet the exemption test forcing the poorest people in America off Medicaid if they cannot find jobs.
+
+The problem here is the poorest counties have been poor for a long time. Employers left years ago, and the people that could leave went as well. Their labor forces have declined, along with their participation rate. This is what the unemployment rate misses. It only counts people who are actively looking for work. Counties that have been in structural decline for decades are far past that point. There is no work to look for anymore!  And so theior unwemployment rates have declined as both the numerator and denominator have fallen, leaving this measure blind to the plight of these local economies.
+
+Where we can see the problem for places with the weakest labor markets is in the percent of the 18-64 year old population that does not have a job. This is the age group that, if jobs are available, should be working, and also very close to the age group that will starting in just weeks, be subject to wortk requirements. For America, the ratio is 25.7%. For Owsley, the ratio is 57.7%. This measure captures the true struggle of people in Owsley to work. But if we don’t measure this properly, we will say to these people, “go get a job if you want healthcare,” when there are no places to work. All we will be doing is piling another ugly and inhumane injustice onto a community that has been subject to them for a century now. And this one comes from our lack of understanding of the measures we use.
+
+The chart below plots both measures for every county in the states that expanded Medicaid. Owsley sits far above the no-job cut-off but to the left of the unemployment cut-off, along with 117 other counties.
+
+#### Two ways to measure hardship in a county
+
+![Scatter plot of 2,173 counties. Unemployment rates run from about 1% to 19%, and the share of adults 18 to 64 without a job from about 5% to 67%. Counties right of the unemployment cut-off (6.4%) meet the unemployment test. 118 counties sit above the no-job cut-off (38.6%) but left of the unemployment cut-off, including Owsley County, Ky., and Oglala Lakota County, S.D.](images/02-scatter-two-tests.png)
+*Each dot is a county in an expansion state. Rates above 14% are drawn at 14% (3 counties).*
+Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024
+
+What if we added this second test to the work requirement exemption? The table below shows how many counties and people would be saved from having to find works in places that likely haven’t had any work to find for years. Kentucky and West Virigina have the most counties that would be added to the exemption if we fixed the measure.
+
+#### How many counties and people each test covers
+
+| States that expanded Medicaid (40 and D.C.) | Counties | States | People ages 20 to 64 | Ages 19 to 64 with Medicaid or similar coverage |
+|---|---|---|---|---|
+| The law today: meets the unemployment test | 114 | 24 | 4,450,065 | 1,530,955 |
+| Added by the no-job test | 118 | 18 | 1,083,538 | 343,198 |
+| Either test | 232 | 29 | 5,533,603 | 1,874,153 |
+
+We ghave also created an inrteractive map so you can see the counties that would be exempt based on the unemployment rate test, in addition to those that would be added by the no-job test.
+
+#### Counties that meet the work rule exception test, and those a no-job test adds
+
+<iframe src="https://data4thepeople.github.io/TractEconHealth/dist/workrule/" width="100%" height="780" loading="lazy" style="border:0" title="Counties that meet the work rule exception test, and those a no-job test adds: interactive map"></iframe>
+
+[eric to conclude]
+
+## What these numbers do not tell you
+
+- **The two measures cover different years.** The unemployment rates are averages from November 2025 to October 2026. The no-job share comes from the Census Bureau's 2020-2024 survey, which includes the pandemic years.
+- **Small counties have wide margins.** Owsley's no-job share is 57.7%, give or take 8.2 points. Of the 118 counties the no-job test adds, 48 are above the cut-off across their whole margin of error, and 70 are close enough that the true value could fall below it.
+- **Many adults without a job may already be exempt.** The no-job share includes students, people with disabilities, caregivers and early retirees, and the law exempts many of them on its own terms. In the 118 added counties, 35.9% of adults 18 to 64 without a job report a disability, compared with 24.0% nationally. A high no-job share shows that few local adults are working. It does not show how many people would lose Medicaid.
+- **The Medicaid counts are a rough size, not the number of people the rule covers.** They include everyone 19 to 64 who reports Medicaid or other coverage based on income, including people covered because of a disability or a pregnancy, who are not subject to the rule. People also tend to under-report Medicaid in surveys.
+- **The exception is up to each state.** A state must ask for it county by county, and four states (Indiana, Iowa, Missouri and Oklahoma) have said they will not use it ([KFF, April 30, 2026](https://www.kff.org/medicaid/an-early-look-at-policy-decisions-as-states-get-ready-to-implement-work-requirements/)). Federal rules do not set which 12 months to use, so the list of counties could change with the months a state picks.
+- **These numbers do not say why few adults have jobs in these counties.**
+
+## How we built this
+
+**The law's test.** A state may excuse people from the work rule in a county whose unemployment rate is "at or above the lesser of (AA) 8 percent; or (BB) 1.5 times the national unemployment rate" ([Public Law 119-21, section 71119](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). CMS's rule says the rate must come from the Bureau of Labor Statistics "or another reliable source," but does not set a time period ([Federal Register, June 3, 2026](https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals)).
+
+**The unemployment test.** We averaged each county's monthly unemployment rate from the [Bureau of Labor Statistics](https://download.bls.gov/pub/time.series/la/) over the latest 12 months of county data, November 2025 to October 2026 (October is preliminary). The U.S. rate over the same months averaged 4.27%, so the cut-off is 150% of that, 6.40%, which is lower than 8%. As a check, we also used the months KFF used, February 2025 to January 2026: 121 counties meet that test, and either test covers 235 ([KFF, May 18, 2026](https://www.kff.org/medicaid/a-look-at-the-high-unemployment-hardship-exception-to-medicaid-work-requirements-based-on-unemployment-data-from-february-2025-to-january-2026/)).
+
+**The no-job test.** The no-job share is the share of people ages 18 to 64 without a job, from the Census Bureau's [American Community Survey](https://api.census.gov/data/2024/acs/acs5) 2020-2024, table C18120. It leaves out people living in prisons, jails and nursing homes, who are not subject to the work rule. The U.S. share is 25.7%. We set the cut-off the way the law sets the unemployment cut-off: 150% of the national figure, 38.6%. (The law's other arm, 8% unemployment, works out to 48.3% when applied the same way, so the lower 38.6% applies.)
+
+**People.** People ages 20 to 64 come from table B23001. People ages 19 to 64 with Medicaid or other coverage based on income come from table C27007. Margins of error use the Census Bureau's formulas.
+
+**Places.** We counted every county and county equivalent in the 40 states and D.C. that expanded Medicaid, as listed by [KFF](https://www.kff.org/medicaid/status-of-state-medicaid-expansion-decisions/): 2,173 in all. Connecticut is counted by its planning regions, as both the Bureau of Labor Statistics and the Census Bureau now report it.
+
+**Checks.** We checked every number in this post with our own tie-out script, and a separate check that did not see our numbers rebuilt them from the raw data and matched. The county data, code and full method are in our [GitHub repository](https://github.com/Data4ThePeople/TractEconHealth).
