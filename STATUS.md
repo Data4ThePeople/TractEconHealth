@@ -335,3 +335,4 @@ None.
 - 2026-12-17 Work rule post 4a: OUTREACH.md list of 27 (7 House members, 2 Medicaid agencies, 13 media, 5 policy groups and national), KY and WV only, heads-up framing (Eric). Waiting on Eric to confirm rows.
 - 2026-12-17 Work rule post 4b: 14 Gmail drafts saved (not sent); 6 web-form texts in OUTREACH.md (5 House offices, WVCBP). Rows 4-5 wait for the new members' offices.
 - 2026-12-17 Work rule post 4b: Eric sent row 8 (Beth Fisher). Closing line added to the other 13 Gmail drafts and 6 form texts (Eric).
+- 2026-12-17 Work rule post 4b: Joan Alker's draft replaced with a reply in her Dec. 11 thread (Eric); standalone draft deleted.

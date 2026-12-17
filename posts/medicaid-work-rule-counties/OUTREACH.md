@@ -86,7 +86,7 @@ Every note is a heads-up with no ask. All but row 8 (sent before the change) end
 | 23 | Kelly Taulbee, kelly@kyvoicesforhealth.org | Heads-up: county data on the work rule exception | Dec. 17, 2026 |
 | 24 | Dustin Pugel, dpugel@kypolicy.org | Eastern Kentucky and the work rule exception | Dec. 17, 2026 |
 | 26 | Jennifer Tolbert, KFFmedia@kff.org | For Jennifer Tolbert: a second test for the exception | Dec. 17, 2026 |
-| 27 | Joan Alker, Joan.Alker@georgetown.edu | Follow-up: the high-unemployment exception | Dec. 17, 2026 |
+| 27 | Joan Alker, Joan.Alker@georgetown.edu | Re: Owsley County and the high-unemployment exception (reply in the Dec. 11 thread; she answered that day) | Dec. 17, 2026 |
 
 ### Web form texts (paste into each office's form)
 
