@@ -318,3 +318,4 @@ None.
 - 2026-12-17 Work rule post: step 2d done (Eric). Step 2e started.
 - 2026-12-17 Work rule post 2e: meta title, description, 8 keywords (Claude's, Eric approved); edits 172 (closing links to West Dayton, McDowell, Owsley, Martinsville) and 173 (Common questions, 3 FAQ) applied. Tie-out table checks fixed for the HTML table: 62/62. Importer: 55 blocks, no errors.
 - 2026-12-17 Work rule post: step 2e done (Eric). Step 2f started.
+- 2026-12-17 Work rule post 2f: dry run clean (42 slices, 2 uploads); draft ayPF5BEAACsA7GA4 created in the Migration Release (tags and author empty).
