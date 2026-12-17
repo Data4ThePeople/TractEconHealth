@@ -334,3 +334,4 @@ None.
 - 2026-12-17 Work rule post 4a: 118 added counties mapped to 38 House districts (119th Congress, Census relationship file, land-area share > 1%) in analysis/workrule/added_counties_districts.csv. Research under way: reporters and advocates, 18 state Medicaid agencies, House members from Jan. 3, 2027.
 - 2026-12-17 Work rule post 4a: OUTREACH.md list of 27 (7 House members, 2 Medicaid agencies, 13 media, 5 policy groups and national), KY and WV only, heads-up framing (Eric). Waiting on Eric to confirm rows.
 - 2026-12-17 Work rule post 4b: 14 Gmail drafts saved (not sent); 6 web-form texts in OUTREACH.md (5 House offices, WVCBP). Rows 4-5 wait for the new members' offices.
+- 2026-12-17 Work rule post 4b: Eric sent row 8 (Beth Fisher). Closing line added to the other 13 Gmail drafts and 6 form texts (Eric).

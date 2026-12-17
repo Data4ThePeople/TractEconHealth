@@ -67,13 +67,13 @@ Checked and left off: Lexington Herald-Leader (site blocked); Courier Journal, W
 
 ## 4b. Drafts (Eric, Dec. 17: rows 1-3, 6-9, 11, 12, 15, 16, 18, 20-27)
 
-Every note is a heads-up with no ask, and every number is in the post. No URL is in any text: add the post link by selecting the title and pressing Cmd+K.
+Every note is a heads-up with no ask. All but row 8 (sent before the change) end with "Happy to answer any questions you may have about this work." (Eric, Dec. 17), and every number is in the post. No URL is in any text: add the post link by selecting the title and pressing Cmd+K.
 
 ### Gmail drafts (saved, not sent)
 
 | # | Recipient | Subject | Drafted |
 |---|---|---|---|
-| 8 | Beth Fisher, Beth.Fisher@ky.gov | Heads-up: county data on the work rule exception | Dec. 17, 2026 |
+| 8 | Beth Fisher, Beth.Fisher@ky.gov | Heads-up: county data on the work rule exception | Dec. 17, 2026; sent by Eric Dec. 17 |
 | 9 | DoHS Communications, dohscommunications@wv.gov | Heads-up: county data on the work rule exception | Dec. 17, 2026 |
 | 11 | Sylvia Goodman, sgoodman@lpm.org | The work rule exception and eastern Kentucky | Dec. 17, 2026 |
 | 12 | Al Cross, Al.Cross@uky.edu | For Kentucky Health News: the work rule exception | Dec. 17, 2026 |
@@ -102,6 +102,8 @@ While working with county data on Medicaid's new work rule, we found a gap we wa
 
 The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
 
+Happy to answer any questions you may have about this work.
+
 Eric Pachman
 Data 4 The People
 ```
@@ -117,6 +119,8 @@ I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a findin
 While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
 
 The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Happy to answer any questions you may have about this work.
 
 Eric Pachman
 Data 4 The People
@@ -134,6 +138,8 @@ While working with county data on Medicaid's new work rule, we found a gap we wa
 
 The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
 
+Happy to answer any questions you may have about this work.
+
 Eric Pachman
 Data 4 The People
 ```
@@ -149,6 +155,8 @@ I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a findin
 While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
 
 The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Happy to answer any questions you may have about this work.
 
 Eric Pachman
 Data 4 The People
@@ -166,6 +174,8 @@ While working with county data on Medicaid's new work rule, we found a gap we wa
 
 The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
 
+Happy to answer any questions you may have about this work.
+
 Eric Pachman
 Data 4 The People
 ```
@@ -181,6 +191,8 @@ Sean, your State of Working West Virginia report pointed to how many adults are 
 While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
 
 Our post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Happy to answer any questions you may have about this work.
 
 Eric Pachman
 Data 4 The People
