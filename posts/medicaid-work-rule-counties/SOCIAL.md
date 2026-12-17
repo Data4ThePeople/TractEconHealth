@@ -1,7 +1,14 @@
 # Social posts: medicaid-work-rule-counties
 
 Post: https://www.data4thepeople.com/p/medicaid-work-rule-counties
-Publishing Dec. 17, 2026, 6:45 a.m. Eastern. Every number below is in the post. Text and link only.
+Publishing Dec. 17, 2026, 6:45 a.m. Eastern. Every number below is in the post.
+
+Image for all three posts (Eric, Dec. 17, 2026: a one-time exception to the text-and-link rule): `images/social-scatter-1600x900.png`, built by `scripts/wr08_social_image.py`.
+Alt text (379 characters):
+
+```
+Scatter plot titled "The unemployment rate misses places with few jobs." Each dot is a county in a state that expanded Medicaid. Blue dots right of a 6.4% unemployment line meet the unemployment test. Orange dots above a 38.6% no-job line but left of the unemployment line are the 118 counties a no-job test would add, including Owsley County, Ky., and Oglala Lakota County, S.D.
+```
 
 ## X (258 characters, link counted as 23)
 

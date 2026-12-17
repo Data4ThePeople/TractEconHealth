@@ -329,3 +329,4 @@ None.
 - 2026-12-17 Work rule post 2g: Eric's email text for part two, with edits 174-176; subject, preview and headline set by Eric.
 - 2026-12-17 Work rule post: step 2g done (Eric). Step 3 started.
 - 2026-12-17 Work rule post 3: SOCIAL.md drafted (X, Bluesky, LinkedIn with optional first comment).
+- 2026-12-17 Work rule post 3: Eric asked for the scatter plot as the social image (one-time exception to the text-and-link rule). images/social-scatter-1600x900.png with title, explainer and source drawn in (scripts/wr08_social_image.py); alt text in SOCIAL.md. LinkedIn post rewritten around Eric's angle (the unemployment rate beyond the Fed).
