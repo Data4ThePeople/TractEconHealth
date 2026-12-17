@@ -332,3 +332,4 @@ None.
 - 2026-12-17 Work rule post 3: Eric asked for the scatter plot as the social image (one-time exception to the text-and-link rule). images/social-scatter-1600x900.png with title, explainer and source drawn in (scripts/wr08_social_image.py); alt text in SOCIAL.md. LinkedIn post rewritten around Eric's angle (the unemployment rate beyond the Fed).
 - 2026-12-17 Work rule post: step 3 done (Eric). Step 4a started.
 - 2026-12-17 Work rule post 4a: 118 added counties mapped to 38 House districts (119th Congress, Census relationship file, land-area share > 1%) in analysis/workrule/added_counties_districts.csv. Research under way: reporters and advocates, 18 state Medicaid agencies, House members from Jan. 3, 2027.
+- 2026-12-17 Work rule post 4a: OUTREACH.md list of 27 (7 House members, 2 Medicaid agencies, 13 media, 5 policy groups and national), KY and WV only, heads-up framing (Eric). Waiting on Eric to confirm rows.
