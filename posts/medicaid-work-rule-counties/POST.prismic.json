@@ -1,6 +1,9 @@
 {
   "page_title": "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception",
   "page_subtitle": "Medicaid work requirements start January 1. A county can be excused only if its unemployment rate is high, a test that leaves out 118 counties where few adults have jobs.",
+  "meta_title": "Medicaid Work Rule: The Exception That Misses Poor Counties",
+  "meta_description": "Medicaid work requirements start in 2027. The high-unemployment exception misses 118 counties where few adults have jobs, including Owsley County, Ky.",
+  "meta_keywords": "Medicaid work requirements 2027, Medicaid work requirement exemption, Medicaid high unemployment exception, Medicaid work requirements by county, Medicaid work requirements Kentucky, poorest county in America, Owsley County Kentucky, Arkansas Medicaid work requirements",
   "make_this_main_post": false,
   "slices": [
     {
@@ -604,7 +607,48 @@
           {
             "type": "paragraph",
             "text": "Over the past few weeks, this series showed how places like these came to be where they are: the redlining that kept loans out of city neighborhoods, the coal the steel mills stopped needing, the tobacco quota that ended, the factories that closed. The people who stayed are still there. As this rule begins, I hope we look closely at the numbers we use to decide who gets help, and at the people behind them. Find your county on the map above. Then read the story of a place like Owsley, and ask what you would want the rule to see if it were your home.",
-            "spans": [],
+            "spans": [
+              {
+                "start": 93,
+                "end": 148,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-west-dayton",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 150,
+                "end": 190,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-mcdowell-county",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 192,
+                "end": 220,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-owsley-county",
+                  "target": "_blank"
+                }
+              },
+              {
+                "start": 222,
+                "end": 247,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://www.data4thepeople.com/p/spotlight-martinsville-henry",
+                  "target": "_blank"
+                }
+              }
+            ],
             "direction": "ltr"
           }
         ]
@@ -905,6 +949,28 @@
           },
           {
             "type": "paragraph",
+            "text": "Photo. The photo at the top shows people waiting for relief checks in Calipatria, California, in 1937. Dorothea Lange took it for the Farm Security Administration (Library of Congress, FSA/OWI Collection).",
+            "spans": [
+              {
+                "start": 0,
+                "end": 6,
+                "type": "strong"
+              },
+              {
+                "start": 164,
+                "end": 203,
+                "type": "hyperlink",
+                "data": {
+                  "link_type": "Web",
+                  "url": "https://hdl.loc.gov/loc.pnp/fsa.8b31768",
+                  "target": "_blank"
+                }
+              }
+            ],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
             "text": "Checks. We checked every number in this post with our own tie-out script, and a separate check that did not see our numbers rebuilt them from the raw data and matched. The county data, code and full method are in our GitHub repository.",
             "spans": [
               {
@@ -927,7 +993,133 @@
           }
         ]
       }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading2",
+            "text": "Common questions",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "5px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading3",
+            "text": "When do Medicaid work requirements start?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "January 1, 2027, for adults ages 19 to 64 who get Medicaid through the expansion. In 30 states and D.C., people who don't meet the rule will not lose coverage until July 2027.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading3",
+            "text": "Which counties qualify for the high-unemployment exception?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "A county qualifies if its unemployment rate is at least 8%, or at least 150% of the national rate, whichever is lower. From November 2025 to October 2026, that cut-off is 6.4%. In the 40 states and D.C. that expanded Medicaid, 114 counties meet it. The state must ask for the exception.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
+    },
+    {
+      "slice_type": "spacer",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "spacer_value": "20px"
+      }
+    },
+    {
+      "slice_type": "paragarph_text",
+      "slice_label": null,
+      "variation": "default",
+      "version": "initial",
+      "items": [],
+      "primary": {
+        "paragraph_text": [
+          {
+            "type": "heading3",
+            "text": "Does Owsley County, Kentucky, qualify?",
+            "spans": [],
+            "direction": "ltr"
+          },
+          {
+            "type": "paragraph",
+            "text": "No. Its unemployment rate was 5.0%, below the 6.4% cut-off, even though 57.7% of its adults ages 18 to 64 do not have a job.",
+            "spans": [],
+            "direction": "ltr"
+          }
+        ]
+      }
     }
   ],
-  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception\",\n  \"description\": \"\",\n  \"articleSection\": \"Data 4 Thought\",\n  \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n  \"inLanguage\": \"en-US\",\n  \"isAccessibleForFree\": true,\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Eric Pachman\",\n    \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Data 4 The People\",\n    \"url\": \"https://data4thepeople.com\"\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.data4thepeople.com/p/medicaid-work-rule-counties\"\n  }\n}"
+  "schema": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"Article\",\n      \"headline\": \"The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception\",\n      \"description\": \"Medicaid work requirements start in 2027. The high-unemployment exception misses 118 counties where few adults have jobs, including Owsley County, Ky.\",\n      \"articleSection\": \"Data 4 Thought\",\n      \"license\": \"https://www.data4thepeople.com/terms-of-use\",\n      \"inLanguage\": \"en-US\",\n      \"isAccessibleForFree\": true,\n      \"keywords\": [\n        \"Medicaid work requirements 2027\",\n        \"Medicaid work requirement exemption\",\n        \"Medicaid high unemployment exception\",\n        \"Medicaid work requirements by county\",\n        \"Medicaid work requirements Kentucky\",\n        \"poorest county in America\",\n        \"Owsley County Kentucky\",\n        \"Arkansas Medicaid work requirements\"\n      ],\n      \"author\": {\n        \"@type\": \"Person\",\n        \"name\": \"Eric Pachman\",\n        \"url\": \"https://www.data4thepeople.com/authors/eric-pachman\"\n      },\n      \"publisher\": {\n        \"@type\": \"Organization\",\n        \"name\": \"Data 4 The People\",\n        \"url\": \"https://data4thepeople.com\"\n      },\n      \"mainEntityOfPage\": {\n        \"@type\": \"WebPage\",\n        \"@id\": \"https://www.data4thepeople.com/p/medicaid-work-rule-counties\"\n      },\n      \"@id\": \"https://www.data4thepeople.com/p/medicaid-work-rule-counties#article\"\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"@id\": \"https://www.data4thepeople.com/p/medicaid-work-rule-counties#faq\",\n      \"mainEntity\": [\n        {\n          \"@type\": \"Question\",\n          \"name\": \"When do Medicaid work requirements start?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"January 1, 2027, for adults ages 19 to 64 who get Medicaid through the expansion. In 30 states and D.C., people who don't meet the rule will not lose coverage until July 2027.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Which counties qualify for the high-unemployment exception?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"A county qualifies if its unemployment rate is at least 8%, or at least 150% of the national rate, whichever is lower. From November 2025 to October 2026, that cut-off is 6.4%. In the 40 states and D.C. that expanded Medicaid, 114 counties meet it. The state must ask for the exception.\"\n          }\n        },\n        {\n          \"@type\": \"Question\",\n          \"name\": \"Does Owsley County, Kentucky, qualify?\",\n          \"acceptedAnswer\": {\n            \"@type\": \"Answer\",\n            \"text\": \"No. Its unemployment rate was 5.0%, below the 6.4% cut-off, even though 57.7% of its adults ages 18 to 64 do not have a job.\"\n          }\n        }\n      ]\n    }\n  ]\n}"
 }

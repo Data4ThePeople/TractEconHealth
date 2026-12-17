@@ -1,3 +1,4 @@
+import re
 """Work-rule exception check: tie-out. Recomputes the headline numbers from the saved raw files with separate code
 (plain csv/json, no pandas) and compares them with analysis/workrule/headline.json. Prints PASS/FAIL per check.
 """
@@ -167,8 +168,9 @@ in_post("disability U.S. 24.0%", "compared with 24.0%", round(H["us_disab_share_
 in_post("KFF window: 121", "121 counties meet that test", hc["a_unemp"]["counties"], 121)
 in_post("KFF window: 235", "either test covers 235", hc["either"]["counties"], 235)
 for lab, key in (("The law today: meets the unemployment test", "a_unemp"), ("Added by the no-job test", "b_nojob_only"), ("Either test", "either")):
-    g = hl[key]; row = f"| {lab} | {g['counties']} | {g['states']} | {g['pop2064']:,.0f} | {g['medicaid1964']:,.0f} |"
-    check(f"post table row: {lab}", 1 if row in POST else 0, 1)
+    g = hl[key]; want = [lab, str(g['counties']), str(g['states']), f"{g['pop2064']:,.0f}", f"{g['medicaid1964']:,.0f}"]
+    rows_html = [[re.sub(r"<[^>]+>", "", c) for c in re.findall(r"<td[^>]*>(.*?)</td>", tr)] for tr in re.findall(r"<tr>(.*?)</tr>", POST)]
+    check(f"post table row: {lab}", 1 if want in rows_html else 0, 1)
 km = {r[2]: float(r[3]) for r in _csv.reader(open("analysis/spotlight/key_measures.csv")) if r[0] == "R004"}
 in_post("Owsley ACS unemployment 13%", "puts it at 13%", round(km["Unemployment rate (%)"]), 13)
 tw = {r[0]: r for r in _csv.reader(open("analysis/spotlight/tieout_owsley.csv"))}
@@ -176,4 +178,5 @@ in_post("Owsley income $22,200, lowest", "At an estimated $22,200", round(float(
 check("Owsley rank 1 (lowest income)", float(tw["Owsley rank, lowest median household income (1 = lowest)"][2]), 1)
 check("3,143 counties in post", 1 if "all 3,143 counties" in POST else 0, 1)
 check("3,143 counties in data", H["n_counties_50dc"] - 1 if H["n_counties_50dc"] == 3144 else H["n_counties_50dc"], 3143)
+in_post("FAQ: 114 counties meet it", "114 counties meet it", hl["a_unemp"]["counties"], 114)
 print("ALL PASS" if not fails else f"{fails} FAILED")

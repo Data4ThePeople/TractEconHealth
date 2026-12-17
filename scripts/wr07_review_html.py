@@ -31,6 +31,8 @@ while i < len(lines):
         if meta.get("subtitle"): out.append(f'<p class="sub">{inline(meta["subtitle"])}</p>')
     elif ln.startswith("## "):
         out.append(f"<h2>{inline(ln[3:])}</h2>")
+    elif ln.startswith("### "):
+        out.append(f"<h3>{inline(ln[4:])}</h3>")
     elif ln.startswith("#### "):
         out.append(f'<p class="ctitle">{inline(ln[5:])}</p>')
     elif ln.startswith("<iframe"):
@@ -70,7 +72,7 @@ body{{margin:0;background:#f5f6f7;color:#15181c;font:17px/1.6 Inter,-apple-syste
 main{{max-width:760px;margin:0 auto;background:#fff;padding:32px 40px 60px}}
 .banner{{background:#fff4e5;border:1px solid #f0c28a;padding:10px 14px;font-size:14px;color:#555d67;margin-bottom:24px}}
 h1{{font-size:34px;line-height:1.2;margin:8px 0 8px}} .sub{{font-size:19px;color:#555d67;margin:0 0 28px}}
-h2{{font-size:23px;margin:40px 0 10px}} a{{color:#0b5cab}}
+h2{{font-size:23px;margin:40px 0 10px}} h3{{font-size:18px;margin:24px 0 6px}} a{{color:#0b5cab}}
 .ctitle{{font-weight:700;margin:28px 0 6px}} figure{{margin:0 0 24px}} img{{width:100%;height:auto;display:block}}
 figcaption{{font-size:14px;color:#555d67;margin-top:6px}} .src{{font-style:normal}}
 table{{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 24px;font-variant-numeric:tabular-nums}}

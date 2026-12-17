@@ -316,3 +316,4 @@ None.
 - 2026-12-17 Work rule post: step 2c done (Eric). Step 2d started: Eric wants a real photo that conveys people losing health care access, else the main map; no AI image.
 - 2026-12-17 Work rule post 2d: hero is Dorothea Lange's 1937 photo of people waiting for relief checks, Calipatria, Calif. (LOC fsa.8b31768; rights 'No known restrictions', confirmed by Eric; downloaded from Wikimedia Commons with Eric's OK). Crop keeps the sidewalk, trims sky. Alt 366 characters; credit in How we built this.
 - 2026-12-17 Work rule post: step 2d done (Eric). Step 2e started.
+- 2026-12-17 Work rule post 2e: meta title, description, 8 keywords (Claude's, Eric approved); edits 172 (closing links to West Dayton, McDowell, Owsley, Martinsville) and 173 (Common questions, 3 FAQ) applied. Tie-out table checks fixed for the HTML table: 62/62. Importer: 55 blocks, no errors.
