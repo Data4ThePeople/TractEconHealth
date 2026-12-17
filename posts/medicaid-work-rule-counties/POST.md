@@ -2,7 +2,8 @@
 title: "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception"
 subtitle: "Medicaid work requirements start January 1. A county can be excused only if its unemployment rate is high, a test that leaves out 118 counties where few adults have jobs."
 slug: medicaid-work-rule-counties
-date:
+date: 2026-12-17
+time: 06:45:00-05:00
 section: Data 4 Thought
 hero: images/medicaid-work-rule-counties-hero-1680x1080.png
 hero_alt: "Black-and-white photo from 1937 of men and women standing in a long line along a small-town sidewalk in Calipatria, California, waiting for relief checks during the Great Depression. Most wear hats and work clothes. A woman near the middle holds a baby. Storefront signs and a parked car are behind them. Photo by Dorothea Lange for the Farm Security Administration."
