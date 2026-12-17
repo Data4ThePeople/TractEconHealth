@@ -310,3 +310,4 @@ None.
 - 2026-12-16 Work rule post 2b: independent source check of cited facts done; look-over edits 160-168 accepted and applied (30 states and D.C.; Georgia full-year equivalents; exception needs a state request; others). Tie-out 61/61.
 - 2026-12-16 Work rule post: review copy for outside readers at https://data4thepeople.github.io/TractEconHealth/dist/workrule-review/ (scripts/wr07_review_html.py; Eric: GitHub, not an artifact). Interactive map and PNGs rebuilt in the Dec. 15 palette (amber for added counties).
 - 2026-12-17 Work rule post 2b: edit 169 accepted and applied (Georgia Pathways explained as a work rule for getting in, not losing coverage). Review copy rebuilt.
+- 2026-12-17 Work rule post 2b: edit 170 accepted and applied (New Hampshire's work rule named). Review copy rebuilt.
