@@ -3,7 +3,7 @@
 Post URL: https://www.data4thepeople.com/p/medicaid-work-rule-counties
 
 ```
-Subject:  The exception that misses Owsley
+Subject:  Who the Medicaid exception leaves out
 Preview:  Medicaid work rules start in January. The test for exceptions leaves out 118 counties.
 ```
 
@@ -18,7 +18,7 @@ Black-and-white photo from 1937 of men and women standing in a long line along a
 ## 2. Headline
 
 ```
-The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception
+Medicaid's Work Exception Misses Some of the Poorest Places in America
 ```
 
 ## 3. Body, part one
