@@ -311,3 +311,4 @@ None.
 - 2026-12-16 Work rule post: review copy for outside readers at https://data4thepeople.github.io/TractEconHealth/dist/workrule-review/ (scripts/wr07_review_html.py; Eric: GitHub, not an artifact). Interactive map and PNGs rebuilt in the Dec. 15 palette (amber for added counties).
 - 2026-12-17 Work rule post 2b: edit 169 accepted and applied (Georgia Pathways explained as a work rule for getting in, not losing coverage). Review copy rebuilt.
 - 2026-12-17 Work rule post 2b: edit 170 accepted and applied (New Hampshire's work rule named). Review copy rebuilt.
+- 2026-12-17 Work rule post 2b: edit 171 accepted and applied (Arkansas 18,000 = about 25% of those subject). Review copy rebuilt.
