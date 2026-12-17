@@ -19,13 +19,15 @@ Owsley County, Ky., has the lowest median household income of all 3,143 U.S. cou
 https://www.data4thepeople.com/p/medicaid-work-rule-counties
 ```
 
-## LinkedIn (1235 characters)
+## LinkedIn (1473 characters)
 
 ```
-Medicaid's work rule starts January 1. Its exception for struggling places looks only at the unemployment rate.
-That rate misses some of the poorest places in America.
+The unemployment rate's blind spots aren't just a problem for investors watching the Fed and interest rates.
+In a matter of weeks, they will put people's health care at risk.
 
-Owsley County, Kentucky, has the lowest median household income of all 3,143 counties in America. Its unemployment rate is 5.0%, below the 6.4% cut-off, so it does not qualify. Yet 57.7% of its adults ages 18 to 64 do not have a job. The unemployment rate counts only people who are actively looking for work. In places where employers left years ago, many adults have stopped looking.
+Starting January 1, Medicaid's new work rule requires many adults to show 80 hours of work a month to keep their coverage. States can ask to excuse people in counties with high unemployment. But the unemployment rate counts only people who are actively looking for work. In places where employers left years ago, many adults have stopped looking, and the rate doesn't see them.
+
+Owsley County, Kentucky, has the lowest median household income of all 3,143 counties in America. Its unemployment rate is 5.0%, below the 6.4% cut-off, so it does not qualify. Yet 57.7% of its adults ages 18 to 64 do not have a job.
 
 Work rules have been tried before. When Arkansas tried one in 2018, more than 18,000 people lost coverage in about five months, and more than 95% of the people the rule targeted already met it or should have been exempt.
 
@@ -35,7 +37,7 @@ Should a measure that counts only people looking for work decide where people mu
 
 https://www.data4thepeople.com/p/medicaid-work-rule-counties
 
-#DataJournalism #Medicaid #Kentucky #WestVirginia #RuralHealth
+#DataJournalism #Medicaid #UnemploymentRate #Kentucky #RuralHealth
 ```
 
 First comment (optional, 216 characters, Eric's standard text):
