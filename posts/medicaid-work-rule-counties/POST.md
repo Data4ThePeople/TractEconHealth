@@ -24,6 +24,8 @@ If you read this series, you may now see Medicaid differently. It is the health 
 
 ## Past work requirements cost people coverage over paperwork
 
+::: spacer 5px
+
 Work requirements have been tried before. In 2018, Arkansas became the first state to take Medicaid away from people for not reporting enough work ([Harvard T.H. Chan School of Public Health, 2019](https://hsph.harvard.edu/news/coverage-losses-substantial-confusion-in-arkansas-following-implementation-of-medicaid-work-requirements/)). In about five months, more than 18,000 people lost coverage. That was about 25% of everyone who had to meet the rule ([U.S. Court of Appeals for the D.C. Circuit, Gresham v. Azar, 2020](https://caselaw.findlaw.com/court/us-dc-circuit/2047804.html)). Researchers who followed the program found it did not increase employment over the next 18 months, and more than 70% of the Arkansans they surveyed were unsure whether the rule was even in effect ([Sommers and others, Health Affairs, 2020](https://pubmed.ncbi.nlm.nih.gov/32897784/)). An earlier study by the same team found that more than 95% of the people the rule targeted already met it or should have been exempt ([Harvard T.H. Chan School of Public Health, 2019](https://hsph.harvard.edu/news/coverage-losses-substantial-confusion-in-arkansas-following-implementation-of-medicaid-work-requirements/)). That suggests much of the coverage loss came from the reporting itself, not from people who refused to work.
 
 Courts stopped Arkansas's rule, but not because it was unconstitutional. A federal judge ruled in 2019 that the federal government had approved it without weighing how many people would lose coverage, and an appeals court agreed in 2020: "Failure to consider whether the project will result in coverage loss is arbitrary and capricious" ([Gresham v. Azar](https://caselaw.findlaw.com/court/us-dc-circuit/2047804.html)). A judge blocked Kentucky's plan the same way before it started. Kentucky had expected about 95,000 people to lose coverage ([KFF, 2018](https://www.kff.org/medicaid/issue-brief/explaining-stewart-v-azar-implications-of-the-courts-decision-on-kentuckys-medicaid-waiver/)). New Hampshire also tried a work rule, starting in June 2019. After the first month, nearly 17,000 people had not reported their hours, and the state put the rule on hold ([New Hampshire letter to CMS, July 9, 2019](https://www.medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Waivers/1115/downloads/nh/granite-advantage-health-care-program/nh-granite-advantage-health-care-program-temp-delay-20190709.pdf)).
@@ -35,6 +37,8 @@ In short, I expect work requirements to bring chaos to the most vulnerable Ameri
 The history above shows how much depends on the way a work rule is carried out. In Arkansas, most of the people the rule targeted already met it or should have been exempt, yet more than 18,000 lost coverage. America should know the history of these communities, and how past work rules played out, as this one begins. People who are working, or who qualify for an exemption, should not lose their coverage over paperwork.
 
 ## The unemployment rate misses places with few jobs
+
+::: spacer 5px
 
 It is also worth looking closely at how the exception treats our most vulnerable places. It uses the unemployment rate alone to decide whether a place can be exempt from work rules. Under the law, a state can ask the federal government to excuse people in a county whose unemployment rate is at least 8%, or at least 150% of the national rate, whichever is lower ([Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). Over the latest 12 months, that works out to 6.4%.
 
@@ -49,18 +53,15 @@ The chart below plots both measures for every county in the states that expanded
 #### Two ways to measure hardship in a county
 
 ![Scatter plot of 2,173 counties. Unemployment rates run from about 1% to 19%, and the share of adults 18 to 64 without a job from about 5% to 67%. Counties right of the unemployment cut-off (6.4%) meet the unemployment test. 118 counties sit above the no-job cut-off (38.6%) but left of the unemployment cut-off, including Owsley County, Ky., and Oglala Lakota County, S.D.](images/02-scatter-two-tests.png)
-*Each dot is a county in an expansion state. Rates above 14% are drawn at 14% (3 counties).*
-Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024
+*Bureau of Labor Statistics; Census Bureau, American Community Survey 2020-2024. Each dot is a county in a state that expanded Medicaid. Unemployment rates above 14% are drawn at 14% (3 counties).*
 
 What would change if the exception also counted this second measure? The table below shows how many counties and people would qualify, if their states asked, in places that likely haven’t had much work for years. Kentucky and West Virginia have the most counties that would be added if both measures counted.
 
 #### How many counties and people each test covers
 
-| States that expanded Medicaid (40 and D.C.) | Counties | States | People ages 20 to 64 | Ages 19 to 64 with Medicaid or other income-based coverage |
-|---|---|---|---|---|
-| The law today: meets the unemployment test | 114 | 24 | 4,450,065 | 1,530,955 |
-| Added by the no-job test | 118 | 18 | 1,083,538 | 343,198 |
-| Either test | 232 | 29 | 5,533,603 | 1,874,153 |
+::: html 260px
+<table style="width:100%;border-collapse:collapse;font-family:Inter,-apple-system,Helvetica,Arial,sans-serif;font-size:15px;line-height:1.35;color:#15181c;font-variant-numeric:tabular-nums"><thead><tr><th style="padding:8px 6px;border-bottom:1px solid #dde1e5;color:#555d67;font-weight:600;vertical-align:bottom;text-align:left">States that expanded Medicaid (40 and D.C.)</th><th style="padding:8px 6px;border-bottom:1px solid #dde1e5;color:#555d67;font-weight:600;vertical-align:bottom;text-align:right">Counties</th><th style="padding:8px 6px;border-bottom:1px solid #dde1e5;color:#555d67;font-weight:600;vertical-align:bottom;text-align:right">States</th><th style="padding:8px 6px;border-bottom:1px solid #dde1e5;color:#555d67;font-weight:600;vertical-align:bottom;text-align:right">People ages 20 to 64</th><th style="padding:8px 6px;border-bottom:1px solid #dde1e5;color:#555d67;font-weight:600;vertical-align:bottom;text-align:right">Ages 19 to 64 with Medicaid or other income-based coverage</th></tr></thead><tbody><tr><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:left">The law today: meets the unemployment test</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">114</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">24</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">4,450,065</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">1,530,955</td></tr><tr><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:left">Added by the no-job test</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">118</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">18</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">1,083,538</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;text-align:right">343,198</td></tr><tr><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;font-weight:600;text-align:left">Either test</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;font-weight:600;text-align:right">232</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;font-weight:600;text-align:right">29</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;font-weight:600;text-align:right">5,533,603</td><td style="padding:8px 6px;border-bottom:1px solid #dde1e5;vertical-align:top;font-weight:600;text-align:right">1,874,153</td></tr></tbody></table>
+:::
 
 We also built an interactive map that shows the counties that meet the unemployment test, along with those the no-job test would add.
 
@@ -68,11 +69,17 @@ We also built an interactive map that shows the counties that meet the unemploym
 
 <iframe src="https://data4thepeople.github.io/TractEconHealth/dist/workrule/" width="100%" height="780" loading="lazy" style="border:0" title="Counties that meet the work rule exception test, and those a no-job test adds: interactive map"></iframe>
 
+::: spacer 20px
+
 Work requirements start in just weeks. Whatever you think of the rule itself, the way we decide who gets an exception matters. The unemployment rate was built to track how many people are looking for work. It was not built to tell us whether a place has work to offer. In Owsley County and 117 other counties, a normal unemployment rate sits next to a no-job share far above the U.S. figure.
 
 Over the past few weeks, this series showed how places like these came to be where they are: the redlining that kept loans out of city neighborhoods, the coal the steel mills stopped needing, the tobacco quota that ended, the factories that closed. The people who stayed are still there. As this rule begins, I hope we look closely at the numbers we use to decide who gets help, and at the people behind them. Find your county on the map above. Then read the story of a place like Owsley, and ask what you would want the rule to see if it were your home.
 
+::: divider
+
 ## What these numbers do not tell you
+
+::: spacer 5px
 
 - **The two measures cover different years.** The unemployment rates are averages from November 2025 to October 2026. The no-job share comes from the Census Bureau's 2020-2024 survey, which includes the pandemic years.
 - **Small counties have wide margins.** Owsley's no-job share is 57.7%, give or take 8.2 points. Of the 118 counties the no-job test adds, 48 are above the cut-off across their whole margin of error, and 70 are close enough that the true value could fall below it.
@@ -82,6 +89,8 @@ Over the past few weeks, this series showed how places like these came to be whe
 - **These numbers do not say why few adults have jobs in these counties.**
 
 ## How we built this
+
+::: spacer 5px
 
 **The law's test.** A state may ask to excuse people from the work rule in a county whose unemployment rate is "at or above the lesser of (AA) 8 percent; or (BB) 1.5 times the national unemployment rate" ([Public Law 119-21, section 71119](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm)). CMS's rule says the rate must come from the Bureau of Labor Statistics "or another reliable source," but does not set a time period ([Federal Register, June 3, 2026](https://www.federalregister.gov/documents/2026/06/03/2026-11094/medicaid-program-community-engagement-requirement-for-certain-individuals)).
 

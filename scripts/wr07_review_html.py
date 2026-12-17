@@ -19,8 +19,13 @@ def inline(t):
 out, lines, i = [], body.strip().split("\n"), 0
 while i < len(lines):
     ln = lines[i]
-    if not ln.strip():
+    if not ln.strip() or ln.startswith("::: spacer") or ln.strip() == "::: divider":
         i += 1; continue
+    if ln.startswith("::: html"):  # raw HTML block, as the importer embeds it
+        i += 1; block = []
+        while lines[i].strip() != ":::":
+            block.append(lines[i]); i += 1
+        out.append("\n".join(block)); i += 1; continue
     if ln.startswith("# "):
         out.append(f"<h1>{inline(ln[2:])}</h1>")
         if meta.get("subtitle"): out.append(f'<p class="sub">{inline(meta["subtitle"])}</p>')
