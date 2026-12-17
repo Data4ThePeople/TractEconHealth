@@ -320,3 +320,4 @@ None.
 - 2026-12-17 Work rule post: step 2e done (Eric). Step 2f started.
 - 2026-12-17 Work rule post 2f: dry run clean (42 slices, 2 uploads); draft ayPF5BEAACsA7GA4 created in the Migration Release (tags and author empty).
 - 2026-12-17 Work rule post 2f: publish date set to 2026-12-17, 6:45 am ET (Eric); draft ayPF5BEAACsA7GA4 updated.
+- 2026-12-17 Work rule post: Eric's sentence 'go read their stories' applied; draft and review copy updated.
