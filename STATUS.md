@@ -322,3 +322,4 @@ None.
 - 2026-12-17 Work rule post 2f: publish date set to 2026-12-17, 6:45 am ET (Eric); draft ayPF5BEAACsA7GA4 updated.
 - 2026-12-17 Work rule post: Eric's sentence 'go read their stories' applied; draft and review copy updated.
 - 2026-12-17 Work rule post: note at the top (data from public sources; opinions are Eric's), as a no-title blurb; draft and review copy updated.
+- 2026-12-17 Work rule post: table given its own white box (current dark site hid the dark text); draft updated.
