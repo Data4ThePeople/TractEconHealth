@@ -309,3 +309,4 @@ None.
 - 2026-12-16 Work rule post 2b: closing drafted by Claude at Eric's request (Eric approved). wr99_tieout.py now checks every number as written in POST.md: 61/61 pass. Independent source check of the post's cited facts running.
 - 2026-12-16 Work rule post 2b: independent source check of cited facts done; look-over edits 160-168 accepted and applied (30 states and D.C.; Georgia full-year equivalents; exception needs a state request; others). Tie-out 61/61.
 - 2026-12-16 Work rule post: review copy for outside readers at https://data4thepeople.github.io/TractEconHealth/dist/workrule-review/ (scripts/wr07_review_html.py; Eric: GitHub, not an artifact). Interactive map and PNGs rebuilt in the Dec. 15 palette (amber for added counties).
+- 2026-12-17 Work rule post 2b: edit 169 accepted and applied (Georgia Pathways explained as a work rule for getting in, not losing coverage). Review copy rebuilt.
