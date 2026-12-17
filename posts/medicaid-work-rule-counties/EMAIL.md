@@ -4,7 +4,7 @@ Post URL: https://www.data4thepeople.com/p/medicaid-work-rule-counties
 
 ```
 Subject:  Who the Medicaid exception leaves out
-Preview:  Medicaid's Work Exception Misses Some of the Poorest Places in America
+Preview:  Medicaid's Exception Misses Some of the Poorest Places
 ```
 
 ## 1. Hero
