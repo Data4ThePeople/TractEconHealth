@@ -21,6 +21,13 @@ while i < len(lines):
     ln = lines[i]
     if not ln.strip() or ln.startswith("::: spacer") or ln.strip() == "::: divider":
         i += 1; continue
+    if ln.strip() == "::: dropcap":
+        i += 1; continue
+    if ln.startswith("::: blurb"):  # boxed note
+        i += 1; block = []
+        while lines[i].strip() != ":::":
+            block.append(inline(lines[i])); i += 1
+        out.append('<div class="blurb">' + " ".join(block) + "</div>"); i += 1; continue
     if ln.startswith("::: html"):  # raw HTML block, as the importer embeds it
         i += 1; block = []
         while lines[i].strip() != ":::":
@@ -78,7 +85,7 @@ figcaption{{font-size:14px;color:#555d67;margin-top:6px}} .src{{font-style:norma
 table{{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 24px;font-variant-numeric:tabular-nums}}
 th,td{{border-bottom:1px solid #dde1e5;padding:8px 6px;text-align:right;vertical-align:top}} th:first-child,td:first-child{{text-align:left}}
 th{{font-weight:600;color:#555d67}} iframe.viz{{border:0;width:100%;height:780px;margin-bottom:24px}}
-ul{{padding-left:22px}} li{{margin-bottom:8px}}
+ul{{padding-left:22px}} .blurb{{background:#f5f6f7;padding:14px 18px;margin:0 0 24px;font-size:16px}} li{{margin-bottom:8px}}
 @media (max-width:600px){{main{{padding:20px 16px}} h1{{font-size:27px}}}}
 </style></head><body><main>
 <div class="banner">Review draft from Data 4 The People. Not yet published; please do not share. The interactive map needs an internet connection.</div>
