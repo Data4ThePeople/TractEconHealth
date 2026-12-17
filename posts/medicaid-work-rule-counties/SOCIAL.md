@@ -10,18 +10,18 @@ Alt text (379 characters):
 Scatter plot titled "The unemployment rate misses places with few jobs." Each dot is a county in a state that expanded Medicaid. Blue dots right of a 6.4% unemployment line meet the unemployment test. Orange dots above a 38.6% no-job line but left of the unemployment line are the 118 counties a no-job test would add, including Owsley County, Ky., and Oglala Lakota County, S.D.
 ```
 
-## X (258 characters, link counted as 23)
+## X (255 characters, link counted as 23)
 
 ```
-Owsley County, Ky., has the lowest median household income of all 3,143 U.S. counties. Its unemployment rate is 5.0%, below the 6.4% cut-off for Medicaid's work rule exception. Yet 57.7% of its adults ages 18 to 64 do not have a job.
+The unemployment rate's blind spots aren't just the Fed's problem. In January, the rate helps decide who must work to keep Medicaid. The poorest county in America misses the exception, yet 57.7% of its adults 18 to 64 have no job.
 
 https://www.data4thepeople.com/p/medicaid-work-rule-counties
 ```
 
-## Bluesky (295 characters)
+## Bluesky (292 characters)
 
 ```
-Owsley County, Ky., has the lowest median household income of all 3,143 U.S. counties. Its unemployment rate is 5.0%, below the 6.4% cut-off for Medicaid's work rule exception. Yet 57.7% of its adults ages 18 to 64 do not have a job.
+The unemployment rate's blind spots aren't just the Fed's problem. In January, the rate helps decide who must work to keep Medicaid. The poorest county in America misses the exception, yet 57.7% of its adults 18 to 64 have no job.
 
 https://www.data4thepeople.com/p/medicaid-work-rule-counties
 ```
