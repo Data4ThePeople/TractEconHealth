@@ -326,3 +326,4 @@ None.
 - 2026-12-17 Work rule map: tooltip fixed (shared CSS since Dec. 15 shows a tooltip only with class 'on'; wr06 now sets it). State picker 44px tall. Embed height 780 -> 920 (viz check: no scroll at 360-1100px). Draft and review copy updated.
 - 2026-12-17 Work rule post: step 2f done (Eric). Step 2g started.
 - 2026-12-17 Work rule post 2g: EMAIL.md drafted from the post (subject 32, preview 86; scatter as the chart); hero email JPG 245KB. Waiting on Eric: approve or reject.
+- 2026-12-17 Work rule post 2g: Eric's email text for part two, with edits 174-176; subject, preview and headline set by Eric.

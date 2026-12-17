@@ -46,9 +46,9 @@ Scatter plot of 2,173 counties. Unemployment rates run from about 1% to 19%, and
 ```
 The law lets a state ask to excuse people in counties with high unemployment. But the unemployment rate counts only people who are actively looking for work. In places where employers left years ago, many adults have stopped looking.
 
-Owsley County, Kentucky, has the lowest median household income of all 3,143 counties in America. Its unemployment rate is 5.0%, below the 6.4% cut-off, so it does not qualify. Yet 57.7% of its adults ages 18 to 64 do not have a job.
+Owsley County, Kentucky, has the lowest median household income of all 3,143 counties in America. Its unemployment rate is 5.0%, below the 6.4% cut-off, so it does not qualify. Yet 57.7% of its adults ages 18 to 64 do not have a job. The law will require many working-age adults in Owsley to show 80 hours of work a month to keep their health care, when there are few places left to find work. The unemployment rate is blind to this reality in some of America's poorest communities.
 
-If the exception also counted the share of adults without a job, 118 more counties would qualify. Kentucky and West Virginia have the most. Our interactive map shows every county, and which test it meets.
+If the exception also counted the share of adults without a job, 118 more counties would qualify for the exception. Kentucky and West Virginia have the most. Our interactive map shows every county, and which test it meets.
 ```
 
 ## 6. Call to action
