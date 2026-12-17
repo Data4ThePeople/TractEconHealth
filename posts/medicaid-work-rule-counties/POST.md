@@ -5,7 +5,7 @@ slug: medicaid-work-rule-counties
 date:
 section: Data 4 Thought
 hero: images/medicaid-work-rule-counties-hero-1680x1080.png
-hero_alt:
+hero_alt: "Black-and-white photo from 1937 of men and women standing in a long line along a small-town sidewalk in Calipatria, California, waiting for relief checks during the Great Depression. Most wear hats and work clothes. A woman near the middle holds a baby. Storefront signs and a parked car are behind them. Photo by Dorothea Lange for the Farm Security Administration."
 meta_title:
 description:
 keywords:
@@ -101,5 +101,7 @@ Over the past few weeks, this series showed how places like these came to be whe
 **People.** People ages 20 to 64 come from table B23001. People ages 19 to 64 with Medicaid or other coverage based on income come from table C27007. Margins of error use the Census Bureau's formulas.
 
 **Places.** We counted every county and county equivalent in the 40 states and D.C. that expanded Medicaid, as listed by [KFF](https://www.kff.org/medicaid/status-of-state-medicaid-expansion-decisions/): 2,173 in all. Connecticut is counted by its planning regions, as both the Bureau of Labor Statistics and the Census Bureau now report it.
+
+**Photo.** The photo at the top shows people waiting for relief checks in Calipatria, California, in 1937. Dorothea Lange took it for the Farm Security Administration ([Library of Congress, FSA/OWI Collection](https://hdl.loc.gov/loc.pnp/fsa.8b31768)).
 
 **Checks.** We checked every number in this post with our own tie-out script, and a separate check that did not see our numbers rebuilt them from the raw data and matched. The county data, code and full method are in our [GitHub repository](https://github.com/Data4ThePeople/TractEconHealth).

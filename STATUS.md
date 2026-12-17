@@ -314,3 +314,4 @@ None.
 - 2026-12-17 Work rule post 2b: edit 171 accepted and applied (Arkansas 18,000 = about 25% of those subject). Review copy rebuilt.
 - 2026-12-17 Work rule post: step 2b done (Eric). Step 2c: slice markup added (spacers after ## headings, source folded into the scatter caption, table as ::: html, spacer after the map embed, divider above the limits). Importer convert-only: 46 blocks, no errors (hero warnings only, for 2d).
 - 2026-12-17 Work rule post: step 2c done (Eric). Step 2d started: Eric wants a real photo that conveys people losing health care access, else the main map; no AI image.
+- 2026-12-17 Work rule post 2d: hero is Dorothea Lange's 1937 photo of people waiting for relief checks, Calipatria, Calif. (LOC fsa.8b31768; rights 'No known restrictions', confirmed by Eric; downloaded from Wikimedia Commons with Eric's OK). Crop keeps the sidewalk, trims sky. Alt 366 characters; credit in How we built this.
