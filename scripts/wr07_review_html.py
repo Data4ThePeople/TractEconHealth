@@ -84,7 +84,7 @@ h2{{font-size:23px;margin:40px 0 10px}} h3{{font-size:18px;margin:24px 0 6px}} a
 figcaption{{font-size:14px;color:#555d67;margin-top:6px}} .src{{font-style:normal}}
 table{{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 24px;font-variant-numeric:tabular-nums}}
 th,td{{border-bottom:1px solid #dde1e5;padding:8px 6px;text-align:right;vertical-align:top}} th:first-child,td:first-child{{text-align:left}}
-th{{font-weight:600;color:#555d67}} iframe.viz{{border:0;width:100%;height:780px;margin-bottom:24px}}
+th{{font-weight:600;color:#555d67}} iframe.viz{{border:0;width:100%;height:920px;margin-bottom:24px}}
 ul{{padding-left:22px}} .blurb{{background:#f5f6f7;padding:14px 18px;margin:0 0 24px;font-size:16px}} li{{margin-bottom:8px}}
 @media (max-width:600px){{main{{padding:20px 16px}} h1{{font-size:27px}}}}
 </style></head><body><main>

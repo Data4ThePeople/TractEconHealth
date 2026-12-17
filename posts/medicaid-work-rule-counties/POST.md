@@ -73,7 +73,7 @@ We also built an interactive map that shows the counties that meet the unemploym
 
 #### Counties that meet the work rule exception test, and those a no-job test adds
 
-<iframe src="https://data4thepeople.github.io/TractEconHealth/dist/workrule/" width="100%" height="780" loading="lazy" style="border:0" title="Counties that meet the work rule exception test, and those a no-job test adds: interactive map"></iframe>
+<iframe src="https://data4thepeople.github.io/TractEconHealth/dist/workrule/" width="100%" height="920" loading="lazy" style="border:0" title="Counties that meet the work rule exception test, and those a no-job test adds: interactive map"></iframe>
 
 ::: spacer 20px
 

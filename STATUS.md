@@ -323,3 +323,4 @@ None.
 - 2026-12-17 Work rule post: Eric's sentence 'go read their stories' applied; draft and review copy updated.
 - 2026-12-17 Work rule post: note at the top (data from public sources; opinions are Eric's), as a no-title blurb; draft and review copy updated.
 - 2026-12-17 Work rule post: table given its own white box (current dark site hid the dark text); draft updated.
+- 2026-12-17 Work rule map: tooltip fixed (shared CSS since Dec. 15 shows a tooltip only with class 'on'; wr06 now sets it). State picker 44px tall. Embed height 780 -> 920 (viz check: no scroll at 360-1100px). Draft and review copy updated.

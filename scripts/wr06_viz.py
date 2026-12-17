@@ -155,7 +155,7 @@ html,body{margin:0;background:#fff}
 .summary .v.t{color:var(--d4-s1-text)}
 .summary .v.a{color:var(--d4-s2-text)}
 .summary .sub{font-size:13px;color:var(--d4-text-muted)}
-.pk select{font:inherit;font-size:13px;padding:2px 4px;margin-left:4px;border:1px solid var(--d4-grid);border-radius:4px;background:#fff;color:var(--d4-text)}
+.pk select{font:inherit;font-size:16px;min-height:44px;padding:4px 8px;margin-left:4px;border:1px solid var(--d4-grid);border-radius:4px;background:#fff;color:var(--d4-text)}
 .mapwrap{position:relative}
 svg{display:block;width:100%;height:auto;touch-action:manipulation}
 path.c{stroke:#fff;stroke-width:0.4;vector-effect:non-scaling-stroke;cursor:pointer}
@@ -315,15 +315,16 @@ function placeTip(ev) {
   if (y + th > wr.height) y = Math.max(0, ev.clientY - wr.top - th - 14);
   tip.style.left = x + "px"; tip.style.top = y + "px";
 }
-function showTip(p, ev) { tip.innerHTML = tipHTML(p); tip.hidden = false; placeTip(ev); }
-function hideTip() { tip.hidden = true; if (pinned) pinned.classList.remove("on"); pinned = null; }
+function setTip(on) { tip.hidden = !on; tip.classList.toggle("on", on); }  // shared CSS shows a tooltip only with class "on"
+function showTip(p, ev) { tip.innerHTML = tipHTML(p); setTip(true); placeTip(ev); }
+function hideTip() { setTip(false); if (pinned) pinned.classList.remove("on"); pinned = null; }
 gC.addEventListener("pointermove", ev => {
   if (ev.pointerType !== "mouse" || pinned) return;
   const p = ev.target.closest("path.c"); if (!p) return;
-  if (cur && p.dataset.s !== cur) { tip.hidden = true; return; }
+  if (cur && p.dataset.s !== cur) { setTip(false); return; }
   showTip(p, ev);
 });
-gC.addEventListener("pointerleave", () => { if (!pinned) tip.hidden = true; });
+gC.addEventListener("pointerleave", () => { if (!pinned) setTip(false); });
 gC.addEventListener("click", ev => {
   const p = ev.target.closest("path.c"); if (!p) return;
   if (p.dataset.s !== cur) {
