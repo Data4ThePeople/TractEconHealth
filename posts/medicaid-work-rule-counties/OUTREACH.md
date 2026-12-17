@@ -197,3 +197,17 @@ Happy to answer any questions you may have about this work.
 Eric Pachman
 Data 4 The People
 ```
+
+### House press offices (Eric, Dec. 17: press staff instead of contact forms)
+
+Checked Gmail first: no earlier emails to or from these addresses. None of the five offices' 2026 press releases carries a press contact line; the two emails below are from the offices' own staff and press pages.
+
+| # | Office | Contact | Where seen | Status |
+|---|---|---|---|---|
+| 1 | Hal Rogers, KY-5 | Danielle Smoot, communications director, danielle.smoot@mail.house.gov | https://halrogers.house.gov/staff-information | Gmail draft, Dec. 17, 2026 |
+| 6 | Carol Miller, WV-1 | Nicolas Gray and Kylie Schoen, nicolas.gray@mail.house.gov, kylie.schoen@mail.house.gov | https://miller.house.gov/press | Gmail draft, Dec. 17, 2026 |
+| 2 | James Comer, KY-1 | No press email published | | Web form; it asks for an address but shows no in-district check |
+| 3 | Brett Guthrie, KY-2 | No press email published | | Web form; ZIP field, no in-district check shown |
+| 7 | Riley Moore, WV-2 | No press email published | | Form requires an in-district address; DC office (202) 225-2711 can give the press contact |
+
+The two drafts say "Owsley is one of 118 counties in the same boat" in place of "We found 118 counties like it."

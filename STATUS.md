@@ -337,3 +337,4 @@ None.
 - 2026-12-17 Work rule post 4b: Eric sent row 8 (Beth Fisher). Closing line added to the other 13 Gmail drafts and 6 form texts (Eric).
 - 2026-12-17 Work rule post 4b: Joan Alker's draft replaced with a reply in her Dec. 11 thread (Eric); standalone draft deleted.
 - 2026-12-17 Work rule post 4b: Eric edited and sent all of today's emails. New rule in PROCESS.md 4b: check Gmail for prior emails and replies to each contact and follow up in that thread (from Dec. 17 on).
+- 2026-12-17 Work rule post 4b: House press contacts: Gmail drafts to Rogers's and Miller's press staff; Comer and Guthrie via web forms; Moore has no published press email and an in-district form.
