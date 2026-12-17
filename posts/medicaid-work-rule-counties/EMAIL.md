@@ -4,7 +4,7 @@ Post URL: https://www.data4thepeople.com/p/medicaid-work-rule-counties
 
 ```
 Subject:  Who the Medicaid exception leaves out
-Preview:  Medicaid work rules start in January. The test for exceptions leaves out 118 counties.
+Preview:  Medicaid's Work Exception Misses Some of the Poorest Places in America
 ```
 
 ## 1. Hero
