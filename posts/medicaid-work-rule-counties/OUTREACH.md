@@ -65,6 +65,123 @@ Kentucky's Medicaid changes page lists "very high unemployment" among reasons fo
 
 Checked and left off: Lexington Herald-Leader (site blocked); Courier Journal, WEKU, WKYU, WMMT, WKMS and Lex18 (no 2026 work-rule story found); local papers in or near the added counties (no recent work-rule story found; the Mountain Eagle's editor address is a personal account); WVNS (site blocked); WDRB (staff byline only); Phil Galewitz, Liz Carey and Adam Searing [Dec. 11] (outside the narrower scope); West Virginia Citizen Action (advocacy coalition); aggregator sites.
 
-## 4b. Drafts
+## 4b. Drafts (Eric, Dec. 17: rows 1-3, 6-9, 11, 12, 15, 16, 18, 20-27)
 
-(Filled in after Eric confirms rows.)
+Every note is a heads-up with no ask, and every number is in the post. No URL is in any text: add the post link by selecting the title and pressing Cmd+K.
+
+### Gmail drafts (saved, not sent)
+
+| # | Recipient | Subject | Drafted |
+|---|---|---|---|
+| 8 | Beth Fisher, Beth.Fisher@ky.gov | Heads-up: county data on the work rule exception | Dec. 17, 2026 |
+| 9 | DoHS Communications, dohscommunications@wv.gov | Heads-up: county data on the work rule exception | Dec. 17, 2026 |
+| 11 | Sylvia Goodman, sgoodman@lpm.org | The work rule exception and eastern Kentucky | Dec. 17, 2026 |
+| 12 | Al Cross, Al.Cross@uky.edu | For Kentucky Health News: the work rule exception | Dec. 17, 2026 |
+| 15 | WYMT newsroom, news@wymt.com | For WYMT: eastern Kentucky and the work rule exception | Dec. 17, 2026 |
+| 16 | Edward Smith, newstips@wlky.com | For Edward Smith: the work rule exception | Dec. 17, 2026 |
+| 18 | Erin Beck, erinbeck@mountainstatespotlight.org | West Virginia counties and the work rule exception | Dec. 17, 2026 |
+| 20 | Maria Young, myoung@wvpublic.org | West Virginia counties and the work rule exception | Dec. 17, 2026 |
+| 21 | Shelby Burrough, news@wchstv.com | For Shelby Burrough: the work rule exception | Dec. 17, 2026 |
+| 22 | Chase Campbell, news@wtap.com | For Chase Campbell: the work rule exception | Dec. 17, 2026 |
+| 23 | Kelly Taulbee, kelly@kyvoicesforhealth.org | Heads-up: county data on the work rule exception | Dec. 17, 2026 |
+| 24 | Dustin Pugel, dpugel@kypolicy.org | Eastern Kentucky and the work rule exception | Dec. 17, 2026 |
+| 26 | Jennifer Tolbert, KFFmedia@kff.org | For Jennifer Tolbert: a second test for the exception | Dec. 17, 2026 |
+| 27 | Joan Alker, Joan.Alker@georgetown.edu | Follow-up: the high-unemployment exception | Dec. 17, 2026 |
+
+### Web form texts (paste into each office's form)
+
+**1. Hal Rogers**, form: https://halrogers.house.gov/contact  
+Subject: Medicaid work rule data for Kentucky's 5th District
+
+```
+Dear Representative Rogers,
+
+I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a finding that touches Kentucky's 5th District, including Owsley, Breathitt, Clay, Harlan and Perry counties.
+
+While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
+
+The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Eric Pachman
+Data 4 The People
+```
+
+**2. James Comer**, form: https://comer.house.gov/contact  
+Subject: Medicaid work rule data for Kentucky's 1st District
+
+```
+Dear Representative Comer,
+
+I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a finding that touches Kentucky's 1st District, including Casey, Cumberland and Fulton counties.
+
+While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
+
+The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Eric Pachman
+Data 4 The People
+```
+
+**3. Brett Guthrie**, form: https://guthrie.house.gov/contact  
+Subject: Medicaid work rule data for Kentucky's 2nd District
+
+```
+Dear Representative Guthrie,
+
+I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a finding that touches Kentucky's 2nd District, including Edmonson County.
+
+While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
+
+The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Eric Pachman
+Data 4 The People
+```
+
+**6. Carol Miller**, form: https://miller.house.gov/contact  
+Subject: Medicaid work rule data for West Virginia's 1st District
+
+```
+Dear Representative Miller,
+
+I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a finding that touches West Virginia's 1st District, including Boone, Logan, Lincoln, Wyoming and Webster counties.
+
+While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
+
+The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Eric Pachman
+Data 4 The People
+```
+
+**7. Riley Moore**, form: https://rileymoore.house.gov/contact  
+Subject: Medicaid work rule data for West Virginia's 2nd District
+
+```
+Dear Representative Moore,
+
+I run Data 4 The People, a nonprofit newsroom. This is a heads-up about a finding that touches West Virginia's 2nd District, including Barbour and Tyler counties.
+
+While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
+
+The post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Eric Pachman
+Data 4 The People
+```
+
+**25. Sean O'Leary**, form: https://wvpolicy.org/contact/  
+Subject: For Sean O'Leary: adults outside the labor force
+
+```
+Hello, this is for Sean O'Leary.
+
+Sean, your State of Working West Virginia report pointed to how many adults are outside the labor force. That is the gap we found in the work rule's exception.
+
+While working with county data on Medicaid's new work rule, we found a gap we wanted to flag. States can ask to excuse people in counties with high unemployment, but that rate counts only people who are looking for work. Owsley County, Kentucky, has the lowest median household income of all 3,143 counties. Its unemployment rate is 5.0%, below the 6.4% cut-off, yet 57.7% of its adults ages 18 to 64 do not have a job. We found 118 counties like it. Kentucky and West Virginia have the most.
+
+Our post is "The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception." Its map shows every county.
+
+Eric Pachman
+Data 4 The People
+```
