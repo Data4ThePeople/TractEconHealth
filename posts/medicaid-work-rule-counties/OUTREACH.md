@@ -69,7 +69,7 @@ Checked and left off: Lexington Herald-Leader (site blocked); Courier Journal, W
 
 Every note is a heads-up with no ask. All but row 8 (sent before the change) end with "Happy to answer any questions you may have about this work." (Eric, Dec. 17), and every number is in the post. No URL is in any text: add the post link by selecting the title and pressing Cmd+K.
 
-### Gmail drafts (saved, not sent)
+### Gmail drafts (saved by Claude; Eric edited and sent all of them Dec. 17, 2026)
 
 | # | Recipient | Subject | Drafted |
 |---|---|---|---|
