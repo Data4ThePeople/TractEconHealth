@@ -1,0 +1,45 @@
+# Social posts: medicaid-work-rule-counties
+
+Post: https://www.data4thepeople.com/p/medicaid-work-rule-counties
+Publishing Dec. 17, 2026, 6:45 a.m. Eastern. Every number below is in the post. Text and link only.
+
+## X (258 characters, link counted as 23)
+
+```
+Owsley County, Ky., has the lowest median household income of all 3,143 U.S. counties. Its unemployment rate is 5.0%, below the 6.4% cut-off for Medicaid's work rule exception. Yet 57.7% of its adults ages 18 to 64 do not have a job.
+
+https://www.data4thepeople.com/p/medicaid-work-rule-counties
+```
+
+## Bluesky (295 characters)
+
+```
+Owsley County, Ky., has the lowest median household income of all 3,143 U.S. counties. Its unemployment rate is 5.0%, below the 6.4% cut-off for Medicaid's work rule exception. Yet 57.7% of its adults ages 18 to 64 do not have a job.
+
+https://www.data4thepeople.com/p/medicaid-work-rule-counties
+```
+
+## LinkedIn (1235 characters)
+
+```
+Medicaid's work rule starts January 1. Its exception for struggling places looks only at the unemployment rate.
+That rate misses some of the poorest places in America.
+
+Owsley County, Kentucky, has the lowest median household income of all 3,143 counties in America. Its unemployment rate is 5.0%, below the 6.4% cut-off, so it does not qualify. Yet 57.7% of its adults ages 18 to 64 do not have a job. The unemployment rate counts only people who are actively looking for work. In places where employers left years ago, many adults have stopped looking.
+
+Work rules have been tried before. When Arkansas tried one in 2018, more than 18,000 people lost coverage in about five months, and more than 95% of the people the rule targeted already met it or should have been exempt.
+
+If the exception also counted the share of adults without a job, 118 more counties would qualify. Kentucky and West Virginia have the most. Our interactive map shows every county, and which test it meets.
+
+Should a measure that counts only people looking for work decide where people must prove they work to keep their health care?
+
+https://www.data4thepeople.com/p/medicaid-work-rule-counties
+
+#DataJournalism #Medicaid #Kentucky #WestVirginia #RuralHealth
+```
+
+First comment (optional, 216 characters, Eric's standard text):
+
+```
+LinkedIn suppresses posts with external links. Let's fight back against this with likes and comments to get Data 4 The People's work on more people's feeds. If you appreciate our work, please like or comment. Thanks!
+```
