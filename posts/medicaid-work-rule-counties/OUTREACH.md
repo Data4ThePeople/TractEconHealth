@@ -207,7 +207,7 @@ Checked Gmail first: no earlier emails to or from these addresses. None of the f
 | 1 | Hal Rogers, KY-5 | Danielle Smoot, communications director, danielle.smoot@mail.house.gov | https://halrogers.house.gov/staff-information | Gmail draft, Dec. 17, 2026 |
 | 6 | Carol Miller, WV-1 | Nicolas Gray and Kylie Schoen, nicolas.gray@mail.house.gov, kylie.schoen@mail.house.gov | https://miller.house.gov/press | Gmail draft, Dec. 17, 2026 |
 | 2 | James Comer, KY-1 | No press email published | | Eric called the DC office Dec. 17 and left a message; waiting for an email (no forms, per Eric) |
-| 3 | Brett Guthrie, KY-2 | No press email published | | Eric called the DC office Dec. 17 and spoke with staff |
+| 3 | Brett Guthrie, KY-2 | No press email published | | Eric called the DC office Dec. 17 and spoke with staff; no email given. No note sent (no forms, per Eric). |
 | 7 | Riley Moore, WV-2 | Lauren Ridinger, lauren.ridinger@mail.house.gov | Given by the DC office by phone to Eric, Dec. 17 | Gmail draft, Dec. 17, 2026 (no earlier emails in Gmail) |
 
 The two drafts say "Owsley is one of 118 counties in the same boat" in place of "We found 118 counties like it."
