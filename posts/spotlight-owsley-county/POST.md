@@ -54,7 +54,7 @@ The map below shows the county and its neighbors. Its two census tracts make up 
 
 #### Owsley County, in the hills of eastern Kentucky
 
-![Map of Owsley County, Kentucky, shaded blue, with a dotted line between its two census tracts. Booneville sits near the center, where state highways KY 11, 28 and 30 meet. The South Fork of the Kentucky River runs north through the county. Neighboring Lee, Breathitt, Perry, Clay and Jackson counties are labeled. An inset shows the county's place in eastern Kentucky.](images/00b-locator.png)
+![Map of Owsley County, Kentucky, shaded blue, with a dotted line between its two census tracts. Booneville sits near the center, where state highways KY 11, 28 and 30 meet. The South Fork of the Kentucky River runs north through the county. Neighboring Lee, Breathitt, Perry, Clay and Jackson counties are labeled. An inset shows the county's place in eastern Kentucky.](images/v2/00b-locator.png)
 *Tract, county, road and water lines from the Census Bureau.*
 
 ## A crop the government set
@@ -79,7 +79,7 @@ Owsley's population peaked at 8,957 in the 1940 census. By 1970 it was 5,023, 44
 
 #### Owsley County peaked at 8,957 people in 1940
 
-![Line chart of Owsley County's population in each census from 1900 to 2020. It starts at 6,874 in 1900, peaks at 8,957 in 1940, falls to about 5,000 by 1970, rises to about 5,700 in 1980, and falls to 4,051 in 2020.](images/01b-county-population.png)
+![Line chart of Owsley County's population in each census from 1900 to 2020. It starts at 6,874 in 1900, peaks at 8,957 in 1940, falls to about 5,000 by 1970, rises to about 5,700 in 1980, and falls to 4,051 in 2020.](images/v2/01b-county-population.png)
 *Counts are for the whole county.*
 
 Starting in the 1960s and 1970s, many Owsley men found work in coal mines in neighboring counties ([Al Jazeera, 2016](https://www.aljazeera.com/features/2016/11/8/inside-owsley-americas-poorest-white-county)). In the 1970s, new rules and the OPEC oil embargo "drove up the price of coal and generated an enormous boom in the coal economy" in Kentucky and nearby states. By 1983, oil prices had fallen, new mines had opened in the West, and new machines needed fewer miners, so the boom turned to a bust ([Black, McKinnish and Sanders, Economic Journal, 2005](https://spot.colorado.edu/~mckinnis/PyramidFinal031904.pdf)). Owsley's population grew back for one decade, to 5,709 in 1980, then fell again to 5,036 in 1990 ([Census Bureau county counts](https://web.archive.org/web/2019/https://www.census.gov/population/cencounts/ky190090.txt)).
@@ -110,7 +110,7 @@ Changes to tobacco demand forced changes on the farms even before the quota ende
 
 #### Most of Owsley's farms grew tobacco until the quota ended
 
-![Two-panel chart. Top panel: burley tobacco grown in Owsley County, in pounds, from federal survey estimates: about 2.0 million in 1972, 2.6 million in 1982, 1.6 million in 1999, 205,000 in 2005 and 215,000 in 2014. Bottom panel: farms in each Census of Agriculture. All farms: 260 in 1997, 227 in 2002, 195 in 2007, 163 in 2012, 153 in 2017, 84 in 2022. Farms that grew tobacco: 222 in 1997, 163 in 2002, 26 in 2007, 15 in 2012. A dotted line marks 2004, when the quota ended.](images/04-tobacco.png)
+![Two-panel chart. Top panel: burley tobacco grown in Owsley County, in pounds, from federal survey estimates: about 2.0 million in 1972, 2.6 million in 1982, 1.6 million in 1999, 205,000 in 2005 and 215,000 in 2014. Bottom panel: farms in each Census of Agriculture. All farms: 260 in 1997, 227 in 2002, 195 in 2007, 163 in 2012, 153 in 2017, 84 in 2022. Farms that grew tobacco: 222 in 1997, 163 in 2002, 26 in 2007, 15 in 2012. A dotted line marks 2004, when the quota ended.](images/v2/04-tobacco.png)
 *The county survey estimates in Quick Stats end in 2014. The 2017 and 2022 farm censuses report no tobacco for the county.*
 
 Imports were part of the reason quotas kept falling. The price support kept U.S. leaf more expensive than imported leaf, and as limits on imports eased, cigarette makers bought more foreign tobacco. USDA later wrote, "The continued decline of quotas cast doubt on the continued viability of the quota and price support system." That doubt built wide support for ending the program and paying owners for the lost quota value ([Federal Register, April 4, 2005](https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm)). On Oct. 22, 2004, a federal law ended tobacco quotas and price supports starting with the 2005 crop. Quota holders were paid $7 a pound and growers $3 a pound, spread over 10 years ([Pub. L. 108-357, Title VI](https://www.govinfo.gov/content/pkg/PLAW-108publ357/html/PLAW-108publ357.htm)). Payments nationwide were estimated at about $9.6 billion, paid mainly from assessments on tobacco manufacturers and importers ([Federal Register, April 4, 2005](https://www.govinfo.gov/content/pkg/FR-2005-04-04/html/05-6455.htm); [Will Snell, University of Kentucky, 2025](https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/Historical%20Review%20of%20%E2%80%9CGovernment%E2%80%9D%20Payments%20to%20Kentucky%20Farmers.pdf)).
@@ -127,7 +127,7 @@ In [Martinsville, Virginia](https://www.data4thepeople.com/p/spotlight-martinsvi
 
 #### Government payments grew from a third of Owsley's income to nearly two thirds
 
-![Line chart of payments to people as a share of personal income, 1969 to 2025. Owsley County: 34% in 1969, 48% in 1990, 50% in 2004, 59% in 2014 and 64% in 2025. Kentucky: 10% in 1969 and 27% in 2025. United States: 8% in 1969 and 19% in 2025. Dotted lines mark 2004, when the tobacco quota ended, and 2014, when Medicaid expanded.](images/05-transfers-share.png)
+![Line chart of payments to people as a share of personal income, 1969 to 2025. Owsley County: 34% in 1969, 48% in 1990, 50% in 2004, 59% in 2014 and 64% in 2025. Kentucky: 10% in 1969 and 27% in 2025. United States: 8% in 1969 and 19% in 2025. Dotted lines mark 2004, when the tobacco quota ended, and 2014, when Medicaid expanded.](images/v2/05-transfers-share.png)
 *Almost all of these payments come from government. Medicare and Medicaid are mostly paid to doctors, hospitals and nursing homes for residents' care.*
 
 Much of the support is health care: Medicare and Medicaid pay doctors, clinics, hospitals and nursing homes for care that residents get. The chart also shows that Owsley's share was already 50% before the quota ended. It jumped in 2014, the year Kentucky expanded Medicaid, from 54% to 59%, and again in 2020, from 59% to 65%. In 2020, payments to Owsley residents rose $21.2 million. Medicaid rose $8.2 million. Pandemic aid added most of the rest: stimulus checks and other new payments ($3.2 million), unemployment benefits ($3.0 million) and food aid ($2.1 million) ([U.S. Bureau of Economic Analysis](https://apps.bea.gov/regional/downloadzip.htm)). At the start of the pandemic, Congress gave states extra federal money if they kept people enrolled in Medicaid through the end of the public health emergency ([KFF](https://www.kff.org/medicaid/issue-brief/10-things-to-know-about-the-unwinding-of-the-medicaid-continuous-enrollment-provision/)).
@@ -140,14 +140,14 @@ On Jan. 1, 2014, Kentucky expanded Medicaid to nearly all adults with incomes up
 
 #### Since 2014, Medicaid has paid more than all work located in Owsley earns
 
-![Line chart, Owsley County, in dollars of each year. Earnings from all work located in the county: $12.8 million in 1990, $30.1 million in 2014 and $39.8 million in 2022. Medicaid payments for residents' care: $4.4 million in 1990, $32.4 million in 2014 and $56.5 million in 2022. A dotted line marks 2014, when Medicaid expanded.](images/06-medicaid-earnings.png)
+![Line chart, Owsley County, in dollars of each year. Earnings from all work located in the county: $12.8 million in 1990, $30.1 million in 2014 and $39.8 million in 2022. Medicaid payments for residents' care: $4.4 million in 1990, $32.4 million in 2014 and $56.5 million in 2022. A dotted line marks 2014, when Medicaid expanded.](images/v2/06-medicaid-earnings.png)
 *Dollars are not adjusted for inflation. Earnings include wages, benefits and business owners' income from work located in the county, wherever the worker lives.*
 
 Today, 57% of Owsley adults ages 19 to 64 are on Medicaid or other public coverage based on income. In Kentucky the figure is 24%, and in the U.S. 16%. Only 8% of Owsley adults in that age range have no health insurance, about the same as Kentucky ([Census Bureau, American Community Survey 2020-2024](https://www.census.gov/programs-surveys/acs)). The chart below shows those shares, along with the share of adults who have a job at ages 20 to 64 and at ages 25 to 54.
 
 #### More than half of Owsley's working-age adults are on Medicaid
 
-![Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 20 to 64: Owsley 43%, Kentucky 71%, United States 75%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.](images/07-coverage.png)
+![Bar chart, 2020-2024. On Medicaid, ages 19 to 64: Owsley County 57%, Kentucky 24%, United States 16%. No health insurance, ages 19 to 64: Owsley 8%, Kentucky 8%, United States 12%. Have a job, ages 20 to 64: Owsley 43%, Kentucky 71%, United States 75%. Have a job, ages 25 to 54: Owsley 57%, Kentucky 76%, United States 79%.](images/v2/07-coverage.png)
 *Survey estimates for a small county. The margin of error is about 8 points for Medicaid and for having a job at ages 20 to 64, and 11 points at ages 25 to 54. Ages 20 to 64 is the closest age range in the Census table to the 2027 work rule, which covers ages 19 to 64.*
 
 ## Kentucky tried a work rule first

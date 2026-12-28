@@ -110,5 +110,68 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/JnZ-JPwXwRjO9i_Z_spotlight-martinsville-henry-hero-1680x1080.png?auto=format,compress",
     "stamp": "3118679:1796928762"
+  },
+  "images/v2/00b-locator.png": {
+    "id": "M0iU2hw-nSBM96zb",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/M0iU2hw-nSBM96zb_00b-locator.png?auto=format,compress",
+    "stamp": "260648:1798484728"
+  },
+  "images/v2/07-jobs.png": {
+    "id": "wWYQpZ0VB7hC27N-",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/wWYQpZ0VB7hC27N-_07-jobs.png?auto=format,compress",
+    "stamp": "124454:1798484728"
+  },
+  "images/v2/06-us-jobs.png": {
+    "id": "jbUjVodAxt6xlpP9",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/jbUjVodAxt6xlpP9_06-us-jobs.png?auto=format,compress",
+    "stamp": "121906:1798484728"
+  },
+  "images/v2/06b-prices.png": {
+    "id": "CAE7hFF35p1XdSwN",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/CAE7hFF35p1XdSwN_06b-prices.png?auto=format,compress",
+    "stamp": "71471:1798484729"
+  },
+  "images/v2/01b-county-population.png": {
+    "id": "7clFNU5DyA83N1us",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/7clFNU5DyA83N1us_01b-county-population.png?auto=format,compress",
+    "stamp": "113285:1798484728"
+  },
+  "images/v2/05-unemployment.png": {
+    "id": "1k1jJxVnBtZnT5s9",
+    "width": 1600,
+    "height": 1500,
+    "url": "https://images.prismic.io/data4thepeople/1k1jJxVnBtZnT5s9_05-unemployment.png?auto=format,compress",
+    "stamp": "206536:1798484728"
+  },
+  "images/v2/05b-age.png": {
+    "id": "NnHcXA2HmkDpsMID",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/NnHcXA2HmkDpsMID_05b-age.png?auto=format,compress",
+    "stamp": "113830:1798484729"
+  },
+  "images/v2/08-income.png": {
+    "id": "pShfsYYaMLLp73Ah",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/pShfsYYaMLLp73Ah_08-income.png?auto=format,compress",
+    "stamp": "103180:1798484728"
+  },
+  "images/v2/03-low-income-vacancy.png": {
+    "id": "pkO5sfRT4viBYFMj",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/pkO5sfRT4viBYFMj_03-low-income-vacancy.png?auto=format,compress",
+    "stamp": "116810:1798484728"
   }
 }

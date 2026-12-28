@@ -1,0 +1,11 @@
+{
+  "title": "Unemployment fell after 2009, but fewer people were working",
+  "caption": "Martinsville and Henry County combined, yearly averages, by where people live. People who stop looking for work, or move away, drop out of the labor force and out of the unemployment rate. U.S. rate dashed.",
+  "source": "U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics (Martinsville city and Henry County, summed); U.S. rate LNU04000000",
+  "source_ids": [],
+  "alt": "Two-panel line chart titled \"Unemployment fell after 2009, but fewer people were working.\" Top panel: unemployment rate, Martinsville and Henry County together, 8.1% in 1990, a peak of 15.0% in 2009 and 4.9% in 2025; U.S. rate dashed, 9.3% in 2009 and 4.3% in 2025. Bottom panel: labor force, 40,340 in 1990, 32,367 in 2009 and 26,423 in 2025; people working, 37,091 in 1990, 27,525 in 2009 and 25,118 in 2025.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": null
+}

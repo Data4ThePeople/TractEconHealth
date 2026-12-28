@@ -75,5 +75,26 @@
     "height": 825,
     "url": "https://images.prismic.io/data4thepeople/lv3dxjOd__kzwa-0_03b-boardwalk-1940.jpg?auto=format,compress",
     "stamp": "193799:1796827309"
+  },
+  "images/v2/00b-locator.png": {
+    "id": "7lZn4oELEbcXayP1",
+    "width": 1600,
+    "height": 1140,
+    "url": "https://images.prismic.io/data4thepeople/7lZn4oELEbcXayP1_00b-locator.png?auto=format,compress",
+    "stamp": "215951:1798484633"
+  },
+  "images/v2/01c-land-base.png": {
+    "id": "wBM1fLa6p85A2XLC",
+    "width": 1600,
+    "height": 800,
+    "url": "https://images.prismic.io/data4thepeople/wBM1fLa6p85A2XLC_01c-land-base.png?auto=format,compress",
+    "stamp": "135553:1798484633"
+  },
+  "images/v2/08-poverty.png": {
+    "id": "eDi2A-iF5pXoeYx7",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/eDi2A-iF5pXoeYx7_08-poverty.png?auto=format,compress",
+    "stamp": "117360:1798484634"
   }
 }

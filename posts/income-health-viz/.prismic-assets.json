@@ -12,5 +12,19 @@
     "height": 1080,
     "url": "https://images.prismic.io/data4thepeople/nnxQ46Zq73cYHmbP_income-health-viz-hero-1680x1080.png?auto=format,compress",
     "stamp": "623979:1795106924"
+  },
+  "images/v2/01-county-life-expectancy.png": {
+    "id": "lDDzvQvTuFmcKf_x",
+    "width": 1600,
+    "height": 1150,
+    "url": "https://images.prismic.io/data4thepeople/lDDzvQvTuFmcKf_x_01-county-life-expectancy.png?auto=format,compress",
+    "stamp": "268069:1798484724"
+  },
+  "images/v2/income-health-viz-hero-1680x1080.png": {
+    "id": "CZdP96ROjFHEGzOK",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/CZdP96ROjFHEGzOK_income-health-viz-hero-1680x1080.png?auto=format,compress",
+    "stamp": "415298:1798484724"
   }
 }

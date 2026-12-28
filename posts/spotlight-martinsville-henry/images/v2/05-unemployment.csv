@@ -1,0 +1,145 @@
+date,value,series
+1990,8.05,"Unemployment rate, Martinsville and Henry County"
+1991,10.92,"Unemployment rate, Martinsville and Henry County"
+1992,6.96,"Unemployment rate, Martinsville and Henry County"
+1993,5.99,"Unemployment rate, Martinsville and Henry County"
+1994,8.03,"Unemployment rate, Martinsville and Henry County"
+1995,8.41,"Unemployment rate, Martinsville and Henry County"
+1996,7.09,"Unemployment rate, Martinsville and Henry County"
+1997,3.95,"Unemployment rate, Martinsville and Henry County"
+1998,4.07,"Unemployment rate, Martinsville and Henry County"
+1999,6.87,"Unemployment rate, Martinsville and Henry County"
+2000,5.45,"Unemployment rate, Martinsville and Henry County"
+2001,6.21,"Unemployment rate, Martinsville and Henry County"
+2002,10.54,"Unemployment rate, Martinsville and Henry County"
+2003,10.13,"Unemployment rate, Martinsville and Henry County"
+2004,9.81,"Unemployment rate, Martinsville and Henry County"
+2005,7.15,"Unemployment rate, Martinsville and Henry County"
+2006,5.24,"Unemployment rate, Martinsville and Henry County"
+2007,6.11,"Unemployment rate, Martinsville and Henry County"
+2008,9.02,"Unemployment rate, Martinsville and Henry County"
+2009,14.96,"Unemployment rate, Martinsville and Henry County"
+2010,14.67,"Unemployment rate, Martinsville and Henry County"
+2011,12.57,"Unemployment rate, Martinsville and Henry County"
+2012,10.59,"Unemployment rate, Martinsville and Henry County"
+2013,9.24,"Unemployment rate, Martinsville and Henry County"
+2014,7.88,"Unemployment rate, Martinsville and Henry County"
+2015,6.74,"Unemployment rate, Martinsville and Henry County"
+2016,5.9,"Unemployment rate, Martinsville and Henry County"
+2017,5.26,"Unemployment rate, Martinsville and Henry County"
+2018,4.21,"Unemployment rate, Martinsville and Henry County"
+2019,3.74,"Unemployment rate, Martinsville and Henry County"
+2020,9.26,"Unemployment rate, Martinsville and Henry County"
+2021,5.57,"Unemployment rate, Martinsville and Henry County"
+2022,3.69,"Unemployment rate, Martinsville and Henry County"
+2023,3.73,"Unemployment rate, Martinsville and Henry County"
+2024,4.19,"Unemployment rate, Martinsville and Henry County"
+2025,4.94,"Unemployment rate, Martinsville and Henry County"
+1990,5.6,"Unemployment rate, United States"
+1991,6.8,"Unemployment rate, United States"
+1992,7.5,"Unemployment rate, United States"
+1993,6.9,"Unemployment rate, United States"
+1994,6.1,"Unemployment rate, United States"
+1995,5.6,"Unemployment rate, United States"
+1996,5.4,"Unemployment rate, United States"
+1997,4.9,"Unemployment rate, United States"
+1998,4.5,"Unemployment rate, United States"
+1999,4.2,"Unemployment rate, United States"
+2000,4.0,"Unemployment rate, United States"
+2001,4.7,"Unemployment rate, United States"
+2002,5.8,"Unemployment rate, United States"
+2003,6.0,"Unemployment rate, United States"
+2004,5.5,"Unemployment rate, United States"
+2005,5.1,"Unemployment rate, United States"
+2006,4.6,"Unemployment rate, United States"
+2007,4.6,"Unemployment rate, United States"
+2008,5.8,"Unemployment rate, United States"
+2009,9.3,"Unemployment rate, United States"
+2010,9.6,"Unemployment rate, United States"
+2011,8.9,"Unemployment rate, United States"
+2012,8.1,"Unemployment rate, United States"
+2013,7.4,"Unemployment rate, United States"
+2014,6.2,"Unemployment rate, United States"
+2015,5.3,"Unemployment rate, United States"
+2016,4.9,"Unemployment rate, United States"
+2017,4.4,"Unemployment rate, United States"
+2018,3.9,"Unemployment rate, United States"
+2019,3.7,"Unemployment rate, United States"
+2020,8.1,"Unemployment rate, United States"
+2021,5.3,"Unemployment rate, United States"
+2022,3.6,"Unemployment rate, United States"
+2023,3.6,"Unemployment rate, United States"
+2024,4.0,"Unemployment rate, United States"
+2025,4.3,"Unemployment rate, United States"
+1990,40340.0,Labor force
+1991,40387.0,Labor force
+1992,38984.0,Labor force
+1993,38013.0,Labor force
+1994,38123.0,Labor force
+1995,37631.0,Labor force
+1996,36711.0,Labor force
+1997,35179.0,Labor force
+1998,34731.0,Labor force
+1999,34464.0,Labor force
+2000,35643.0,Labor force
+2001,35310.0,Labor force
+2002,34907.0,Labor force
+2003,34546.0,Labor force
+2004,32351.0,Labor force
+2005,31599.0,Labor force
+2006,31145.0,Labor force
+2007,32006.0,Labor force
+2008,31662.0,Labor force
+2009,32367.0,Labor force
+2010,30017.0,Labor force
+2011,28502.0,Labor force
+2012,28360.0,Labor force
+2013,29077.0,Labor force
+2014,28521.0,Labor force
+2015,27774.0,Labor force
+2016,26989.0,Labor force
+2017,27196.0,Labor force
+2018,27063.0,Labor force
+2019,27095.0,Labor force
+2020,27176.0,Labor force
+2021,26924.0,Labor force
+2022,27292.0,Labor force
+2023,27614.0,Labor force
+2024,27272.0,Labor force
+2025,26423.0,Labor force
+1990,37091.0,Working
+1991,35978.0,Working
+1992,36270.0,Working
+1993,35735.0,Working
+1994,35060.0,Working
+1995,34466.0,Working
+1996,34109.0,Working
+1997,33790.0,Working
+1998,33316.0,Working
+1999,32098.0,Working
+2000,33701.0,Working
+2001,33119.0,Working
+2002,31227.0,Working
+2003,31045.0,Working
+2004,29177.0,Working
+2005,29339.0,Working
+2006,29514.0,Working
+2007,30051.0,Working
+2008,28807.0,Working
+2009,27525.0,Working
+2010,25615.0,Working
+2011,24919.0,Working
+2012,25357.0,Working
+2013,26391.0,Working
+2014,26273.0,Working
+2015,25902.0,Working
+2016,25397.0,Working
+2017,25765.0,Working
+2018,25924.0,Working
+2019,26082.0,Working
+2020,24659.0,Working
+2021,25424.0,Working
+2022,26286.0,Working
+2023,26583.0,Working
+2024,26129.0,Working
+2025,25118.0,Working

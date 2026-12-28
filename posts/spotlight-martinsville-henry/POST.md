@@ -58,7 +58,7 @@ The map below shows where the eight tracts sit.
 
 #### The Martinsville area, on the Smith River
 
-![Map titled "The Martinsville area, on the Smith River." Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded blue cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A green line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.](images/00b-locator.png)
+![Map titled "The Martinsville area, on the Smith River." Henry County, Virginia, with the North Carolina line along its southern edge. Eight census tracts shaded blue cover most of the city of Martinsville and the land west of it, including Fieldale and part of Collinsville. Bassett, to the northwest, is outside the shaded area. A light blue line shows the Smith River running through the tracts. Gray lines show U.S. 220 and U.S. 58. An inset shows the location in Virginia.](images/v2/00b-locator.png)
 *Tract, place, road and water lines from the Census Bureau.*
 
 ## Sweatshirts, nylon and furniture
@@ -86,7 +86,7 @@ In 1987, 28,994 jobs in Henry County and Martinsville were in manufacturing, the
 
 #### Factory jobs fell 81% from 1987 to 2022
 
-![Line chart titled "Factory jobs fell 81% from 1987 to 2022." Jobs located in Henry County and Martinsville together. Manufacturing jobs: 23,136 in 1969, a peak of 28,994 in 1987, 24,880 in 1990, 15,438 in 2000 and 5,395 in 2022. All other jobs: 16,170 in 1969 and 27,939 in 2022. All jobs: 49,408 in 1990 and 33,334 in 2022. The lines break in 2001, when industry codes changed.](images/07-jobs.png)
+![Line chart titled "Factory jobs fell 81% from 1987 to 2022." Jobs located in Henry County and Martinsville together. Manufacturing jobs: 23,136 in 1969, a peak of 28,994 in 1987, 24,880 in 1990, 15,438 in 2000 and 5,395 in 2022. All other jobs: 16,170 in 1969 and 27,939 in 2022. All jobs: 49,408 in 1990 and 33,334 in 2022. The lines break in 2001, when industry codes changed.](images/v2/07-jobs.png)
 *Jobs located in the area, including the self-employed. Industry codes changed in 2001, so the years before and after are not an exact match.*
 
 The losses started before the big trade deals. Factory jobs fell 23% from 1987 to 1993 (same BEA source). Then the rules changed. NAFTA took effect on Jan. 1, 1994, and phased out duties on textiles and clothing made in Mexico and Canada ([Congressional Research Service](https://www.everycrsreport.com/reports/R42965.html)). A 2000 law gave clothing from the Caribbean Basin similar treatment ([Public Law 106-200](https://www.govinfo.gov/content/pkg/PLAW-106publ200/html/PLAW-106publ200.htm)). China joined the World Trade Organization in December 2001 ([WTO](https://www.wto.org/english/thewto_e/countries_e/china_e.htm)), and quotas on textile and clothing imports ended on Jan. 1, 2005 ([WTO](https://www.wto.org/english/tratop_e/texti_e/texintro_e.htm)). The federal government tied many of the area's job losses to trade. Under the Trade Act, the Labor Department certifies groups of workers for help with retraining when their jobs are lost to imports or when production moves to another country. It certified these Martinsville-area workers, among others:
@@ -107,7 +107,7 @@ Martinsville was not alone. Across the country, the same industries shrank. The 
 
 #### U.S. apparel jobs fell 91% from 1990 to 2025
 
-![Line chart titled "U.S. apparel jobs fell 91% from 1990 to 2025." U.S. jobs in thousands, yearly averages. Apparel: 902.8 thousand in 1990 and 79.0 thousand in 2025. Textile mills: 491.8 thousand in 1990 and 82.0 thousand in 2025. Furniture: 601.7 thousand in 1990, a peak of 680.1 thousand in 2000, and 337.8 thousand in 2025.](images/06-us-jobs.png)
+![Line chart titled "U.S. apparel jobs fell 91% from 1990 to 2025." U.S. jobs in thousands, yearly averages. Apparel: 902.8 thousand in 1990 and 79.0 thousand in 2025. Textile mills: 491.8 thousand in 1990 and 82.0 thousand in 2025. Furniture: 601.7 thousand in 1990, a peak of 680.1 thousand in 2000, and 337.8 thousand in 2025.](images/v2/06-us-jobs.png)
 *U.S. totals, not Martinsville.*
 
 From 1990 to 2025, U.S. apparel jobs fell 91% and textile mill jobs fell 83%. Furniture jobs fell 44% from 1990 to 2025, and 50% from their peak in 2000. All U.S. manufacturing jobs fell 29% over the same years ([U.S. Bureau of Labor Statistics, Current Employment Statistics](https://www.bls.gov/ces/)).
@@ -116,7 +116,7 @@ Hundreds of thousands of U.S. apparel jobs went away as production moved oversea
 
 #### Since 1990, clothing prices rose 6%; all prices rose 146%
 
-![Line chart titled "Since 1990, clothing prices rose 6%; all prices rose 146%." U.S. consumer prices, 1990 = 100. Clothing: 100 in 1990, a high of 108 in 1993 and 106 in 2025. All prices: 100 in 1990, 132 in 2000 and 246 in 2025.](images/06b-prices.png)
+![Line chart titled "Since 1990, clothing prices rose 6%; all prices rose 146%." U.S. consumer prices, 1990 = 100. Clothing: 100 in 1990, a high of 108 in 1993 and 106 in 2025. All prices: 100 in 1990, 132 in 2000 and 246 in 2025.](images/v2/06b-prices.png)
 *U.S. prices, not Martinsville. The index adjusts for some changes in quality.*
 
 The state and county tried to bring in new work. In 2006, Virginia created the New College Institute in Martinsville and charged it by law to "Seek to diversify the region's economy" ([Code of Virginia](https://law.lis.virginia.gov/vacode/23.1-3111/)). The county built the Commonwealth Crossing business park. Press Glass, a glass maker, announced 212 jobs there in 2018 and 335 more in 2023, and Crown Holdings announced a can plant with 126 jobs in 2021 ([Virginia Economic Development Partnership, 2018](https://vedp.org/press-release/2018-07/PressGlass); [2023](https://vedp.org/press-release/2023-08/pressglass-henry-county); [Office of the Governor, 2021](https://web.archive.org/web/2021id_/https://www.governor.virginia.gov/newsroom/all-releases/2021/january/headline-891720-en.html)). These are jobs announced, not a count of people hired.
@@ -125,7 +125,7 @@ The chart below shows the area's population over the past century.
 
 #### Martinsville and Henry County peaked at 75,803 people in 1980
 
-![Line chart titled "Martinsville and Henry County peaked at 75,803 people in 1980." People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020. A dotted line marks 1987, the year factory jobs in the area peaked.](images/01b-county-population.png)
+![Line chart titled "Martinsville and Henry County peaked at 75,803 people in 1980." People counted in each census, Martinsville city and Henry County together: 19,265 in 1900, 48,470 in 1950, a peak of 75,803 in 1980, 73,346 in 2000 and 64,433 in 2020. A dotted line marks 1987, the year factory jobs in the area peaked.](images/v2/01b-county-population.png)
 *Martinsville city and Henry County together, not just the eight tracts in this story.*
 
 Martinsville and Henry County together had 19,265 people in 1900, 48,470 in 1950 and 75,803 in 1980, the peak. By 2020, the count was 64,433, 15% below the peak ([Census Bureau county counts, via NBER](https://data.nber.org/census/population/cencounts/cencounts.csv); [Census API](https://api.census.gov/data/2020/dec/pl)).
@@ -142,7 +142,7 @@ The chart below shows the unemployment rate on top, and the number of people wor
 
 #### Unemployment fell after 2009, but fewer people were working
 
-![Two-panel line chart titled "Unemployment fell after 2009, but fewer people were working." Top panel: unemployment rate, Martinsville and Henry County together, 8.1% in 1990, a peak of 15.0% in 2009 and 4.9% in 2025; U.S. rate dashed, 9.3% in 2009 and 4.3% in 2025. Bottom panel: labor force, 40,340 in 1990, 32,367 in 2009 and 26,423 in 2025; people working, 37,091 in 1990, 27,525 in 2009 and 25,118 in 2025.](images/05-unemployment.png)
+![Two-panel line chart titled "Unemployment fell after 2009, but fewer people were working." Top panel: unemployment rate, Martinsville and Henry County together, 8.1% in 1990, a peak of 15.0% in 2009 and 4.9% in 2025; U.S. rate dashed, 9.3% in 2009 and 4.3% in 2025. Bottom panel: labor force, 40,340 in 1990, 32,367 in 2009 and 26,423 in 2025; people working, 37,091 in 1990, 27,525 in 2009 and 25,118 in 2025.](images/v2/05-unemployment.png)
 *Yearly averages for people who live in Martinsville and Henry County, wherever they work.*
 
 From 2009 to 2025, the number of unemployed people fell by 3,537. But the number of people working did not go up. It fell by 2,407, or 9%. The labor force fell by 5,944, or 18%. The drop in the unemployment rate came from a smaller labor force, not from more people working. Compared with 1990, 32% fewer people in Martinsville and Henry County were working in 2025 ([U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics, Martinsville](https://data.bls.gov/timeseries/LAUCN516900000000003); [Henry County](https://data.bls.gov/timeseries/LAUCN510890000000003)).
@@ -151,7 +151,7 @@ Most of the smaller labor force comes from fewer people of working age and more 
 
 #### Fewer people of working age, more people 65 and older
 
-![Line chart titled "Fewer people of working age, more people 65 and older." Martinsville and Henry County together. People ages 25 to 54: 26,969 in 1969, a peak of 32,259 in 1995 and 20,968 in 2024, 35% below the peak. People 65 and older: 4,085 in 1969, 10,286 in 1990 and 14,945 in 2024.](images/05b-age.png)
+![Line chart titled "Fewer people of working age, more people 65 and older." Martinsville and Henry County together. People ages 25 to 54: 26,969 in 1969, a peak of 32,259 in 1995 and 20,968 in 2024, 35% below the peak. People 65 and older: 4,085 in 1969, 10,286 in 1990 and 14,945 in 2024.](images/v2/05b-age.png)
 *People living in Martinsville city and Henry County together, July of each year, 1969-2024. People 65 and older were 6% of residents in 1969 and 24% in 2024.*
 
 The Census Bureau's survey shows the same pattern in the eight tracts. In 2008-2012, the survey put unemployment at 15%. In 2020-2024, it put the rate at 4%, below the U.S. rate of 5%. Over those years, the number of people 16 and older fell 13%, and the labor force fell 15%. The number of people working fell slightly, by about 3%, a change within the survey's margin of error. Today, about 51% of people 16 and older in the tracts are in the labor force, and about 49% are working. For the country, those shares are 63% and 60% ([Census Bureau, American Community Survey, table B23025](https://api.census.gov/data/2024/acs/acs5)).
@@ -188,7 +188,7 @@ Over the same years, the makeup of the area's income changed. The chart below sh
 
 #### Wages fell as a share of income, and government payments rose
 
-![Line chart titled "Wages fell as a share of income, and government payments rose." Share of personal income in Henry County and Martinsville. Wages and salaries from jobs in the area: 87.0% in 1969, 64.9% in 1990, 40.4% in 2010 and 37.5% in 2025. Government payments to people: 5.7% in 1969, 14.2% in 1990, 33.4% in 2010 and 40.0% in 2025. The lines cross in 2020 and stay close after that.](images/08-income.png)
+![Line chart titled "Wages fell as a share of income, and government payments rose." Share of personal income in Henry County and Martinsville. Wages and salaries from jobs in the area: 87.0% in 1969, 64.9% in 1990, 40.4% in 2010 and 37.5% in 2025. Government payments to people: 5.7% in 1969, 14.2% in 1990, 33.4% in 2010 and 40.0% in 2025. The lines cross in 2020 and stay close after that.](images/v2/08-income.png)
 *Wages are counted where the jobs are. Government payments include Social Security, Medicare, Medicaid, SSI, SNAP and unemployment benefits.*
 
 In 1969, wages and salaries from jobs in Henry County and Martinsville made up 87% of personal income. Government payments to people made up 6%. In 2020, government payments passed wages for the first time, boosted by pandemic relief such as stimulus payments and extra unemployment benefits. Without those, wages would have stayed slightly ahead that year. Since then the two have been close, and wages were slightly higher in 2024. But the gap had been closing for decades. In 1969, wages were 81 percentage points ahead. By 2019, the year before the pandemic, they were 3 points ahead. For the country, government payments made up 8% of income in 1969 and 19% in 2025. In 2025, government payments made up 40% of the area's income, compared with 19% for the country. Income per person was 70% of the U.S. figure ([U.S. Bureau of Economic Analysis, personal income by major component](https://apps.bea.gov/regional/downloadzip.htm)).
@@ -210,7 +210,7 @@ While the population fell, the share of people with low incomes rose. The data d
 
 #### More people with low incomes, more homes empty
 
-![Line chart titled "More people with low incomes, more homes empty." The eight tracts. People below 200% of the poverty line: 40% in 1990, 44% in 2000, 55% in 2008-2012 and 56% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024. Homes vacant: 7% in 1990, 9% in 2000, 15% in 2010 and 19% in 2020-2024.](images/03-low-income-vacancy.png)
+![Line chart titled "More people with low incomes, more homes empty." The eight tracts. People below 200% of the poverty line: 40% in 1990, 44% in 2000, 55% in 2008-2012 and 56% in 2020-2024. U.S. share below 200%, dashed: 31% in 1990 and 28% in 2020-2024. Homes vacant: 7% in 1990, 9% in 2000, 15% in 2010 and 19% in 2020-2024.](images/v2/03-low-income-vacancy.png)
 *Income for 2010 is from the 2008-2012 survey. Vacancy for 2010 is from the census, and for 2020-2024 from the survey. The 2020 census count was 16%.*
 
 In 1990, 40% of people in the tracts lived below 200% of the poverty line. By 2020-2024, it was 56%. For the country, the share went from 31% to 28% ([NHGIS (IPUMS)](https://www.nhgis.org/); [Census Bureau, American Community Survey](https://api.census.gov/data/2024/acs/acs5)).

@@ -1,0 +1,11 @@
+{
+  "title": "Life expectancy rises with county income",
+  "caption": "Each dot is one of 2,869 counties. The orange line joins the middle county in each of 20 equal-size income groups. Counties under 500 people, mostly group quarters, or in Kentucky and Pennsylvania are left out.",
+  "source": "County Health Rankings & Roadmaps, March 2026 release, from NCHS mortality files (life expectancy 2021-2023); U.S. Census Bureau, American Community Survey 2020-2024 (income)",
+  "source_ids": [],
+  "alt": "Scatter plot of 2,869 U.S. counties as blue dots, median household income across and life expectancy up. An orange line through the middle county in each of 20 equal-size income groups climbs from 70.7 years at about $41,000 to 80.8 years at about $113,000. A dashed line at about $75,000 marks where gains slow: above it, life expectancy rises about 36% as fast, but keeps rising. One outlier, Oliver County, North Dakota, shows 107.9 years from very few deaths.",
+  "width": "wide",
+  "data_through": "2023",
+  "cadence": null,
+  "method_link": "https://github.com/Data4ThePeople/TractEconHealth/blob/main/DATASETS.md"
+}

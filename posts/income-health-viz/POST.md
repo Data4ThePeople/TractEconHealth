@@ -5,8 +5,8 @@ slug: income-health-viz
 date: 2026-11-20
 time: 07:30:00-05:00
 section: Visualization
-hero: images/income-health-viz-hero-1680x1080.png
-hero_alt: Scatter plot titled Income and health, neighborhood by neighborhood. Each dot is a U.S. census tract, with median household income across, up to $250,000, and a health index from 0 to 100 up. The dots climb steeply from lower left, and an orange line through the middle bends and flattens above about $110,000 but keeps rising. Text at left: 0.82 rank correlation between income and a health index built from 14 CDC measures; above $110,000 the index rises about 27% as fast.
+hero: images/v2/income-health-viz-hero-1680x1080.png
+hero_alt: Income and health by neighborhood: an interactive chart where each dot is a U.S. census tract. Scatter plot with median household income across, up to $250,000, and a health index from 0 to 100 up, where higher is healthier. The blue dots climb steeply from lower left. An orange line through the middle tract in each income group bends and flattens above about $110,000 but keeps rising.
 meta_title: Income and Health by Census Tract: Interactive Chart
 description: Free interactive chart of income and health for about 78,000 U.S. census tracts and 2,900 counties, from Census and CDC data, with county life expectancy.
 keywords: income and health by census tract, median household income and health, income and life expectancy by county, CDC PLACES census tract data, health and wealth gap, social determinants of health data, income and health inequality in the United States, income and obesity by census tract
@@ -108,8 +108,10 @@ At the county level, income tracks life expectancy, which comes from death recor
 
 The chart below shows that county check. Each dot is a county, and the line follows the middle county as income rises: from 70.7 years in the lowest-income group of counties to 80.8 years in the highest. It climbs fastest at the low end and keeps climbing at the top, the same shape as the health index. For counties, the slowdown comes at about $75,000 rather than $110,000: above it, life expectancy rises about 36% as fast. The bend sits lower because a county blends many neighborhoods, rich and poor, so county incomes bunch closer to the middle. No county in the chart tops about $182,000, while 2,841 tracts do.
 
-![Scatter plot of 2,869 U.S. counties, median household income across and life expectancy up. An orange line through the middle county in each of 20 equal-size income groups climbs from 70.7 years at about $41,000 to 80.8 years at about $113,000. A dashed line at about $75,000 marks where gains slow: above it, life expectancy rises about 36% as fast, but keeps rising. Rank correlation 0.73. One outlier, Oliver County, North Dakota, shows 107.9 years from very few deaths.](images/01-county-life-expectancy.png)
-*Life expectancy, 2021-2023: County Health Rankings & Roadmaps, March 2026 release. Income: U.S. Census Bureau, American Community Survey 2020-2024.*
+#### Life expectancy rises with county income
+
+![Scatter plot of 2,869 U.S. counties as blue dots, median household income across and life expectancy up. An orange line through the middle county in each of 20 equal-size income groups climbs from 70.7 years at about $41,000 to 80.8 years at about $113,000. A dashed line at about $75,000 marks where gains slow: above it, life expectancy rises about 36% as fast, but keeps rising. One outlier, Oliver County, North Dakota, shows 107.9 years from very few deaths.](images/v2/01-county-life-expectancy.png)
+*Each dot is one of 2,869 counties. The orange line joins the middle county in each of 20 equal-size income groups. Life expectancy, 2021-2023: County Health Rankings & Roadmaps, March 2026 release. Income: U.S. Census Bureau, American Community Survey 2020-2024.*
 
 To see this in the chart above, switch Show to Counties and pick Life expectancy, or [open that view directly](https://data4thepeople.github.io/TractEconHealth/dist/#county&y=life_expectancy).
 
@@ -187,7 +189,7 @@ These are the main limits. The full list is in [DATASETS.md](https://github.com/
 
 ::: spacer 5px
 
-The code, the data sources and the full method are at [github.com/Data4ThePeople/TractEconHealth](https://github.com/Data4ThePeople/TractEconHealth). Every step is in the scripts, in order. If you get a different number from us, tell us, and we will look.
+The code, the data sources and the full method are in [our GitHub repository](https://github.com/Data4ThePeople/TractEconHealth). Every step is in the scripts, in order. If you get a different number from us, tell us, and we will look.
 
 ::: divider
 
