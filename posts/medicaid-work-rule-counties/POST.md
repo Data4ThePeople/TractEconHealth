@@ -20,7 +20,7 @@ dividers: false
 # The Poorest County in America Doesn't Qualify for Medicaid's Work Rule Exception
 
 ::: blurb
-**A note before you read:** The data in this post comes from public sources, linked throughout, and our method is at the end. The opinions and commentary mixed in with it are my own.
+**A note before you read:** This post is based on public data, but it has more of my own opinion in it than usual. The sources are linked throughout, and our method is at the end.
 :::
 
 ::: dropcap
